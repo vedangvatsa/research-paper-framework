@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-10-06T11:45:53.511667+00:00",
+  "file": "release/LLM_Personality_Research_FC-1.zip",
+  "file_count": 1471,
+  "bytes": 26714784,
+  "sha256": "7593342d9b0e7e74b7a2ff3517ad4dde717d8586c38ddd9ef3dd605134b2fbcc",
+  "credential_scan_passed": true,
+  "zip_hashes_verified": true,
+  "offline_smoke_test_passed": true,
+  "desktop_copy": "/Users/vedang/Desktop/LLM_Personality_Research_FC-1.zip"
+}

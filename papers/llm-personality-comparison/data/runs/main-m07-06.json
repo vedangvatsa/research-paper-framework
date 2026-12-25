@@ -1,0 +1,17 @@
+{
+  "unit": "main-m07-06",
+  "stage": "main",
+  "repetition": 6,
+  "model_id": "m07",
+  "request_sha256": "17f863ad385905e5918b17ee17dcfb026fea115e539d3e297b6cad805dfd1c5c",
+  "finished_at": "2026-10-05T11:02:20.367448+00:00",
+  "attempt_ids": [
+    "69af0538ecf548b39ef3506955c076d3",
+    "d4beed5614d8472eb1d3d895285c8775"
+  ],
+  "terminal_attempt_id": "d4beed5614d8472eb1d3d895285c8775",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

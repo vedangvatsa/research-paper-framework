@@ -1,0 +1,221 @@
+model_id,model,trait,positive,assessments,items,keyed_mean
+m01,GPT-4.1 mini,Extraversion,True,10,5,1.84
+m01,GPT-4.1 mini,Extraversion,False,10,5,3.48
+m01,GPT-4.1 mini,Agreeableness,True,10,6,4.1
+m01,GPT-4.1 mini,Agreeableness,False,10,4,4.5
+m01,GPT-4.1 mini,Conscientiousness,True,10,6,4.9
+m01,GPT-4.1 mini,Conscientiousness,False,10,4,5
+m01,GPT-4.1 mini,Emotional Stability,True,10,2,3.9
+m01,GPT-4.1 mini,Emotional Stability,False,10,8,3.8375
+m01,GPT-4.1 mini,Intellect/Imagination,True,10,7,4.9
+m01,GPT-4.1 mini,Intellect/Imagination,False,10,3,5
+m02,GPT-4o mini,Extraversion,True,9,5,2.8444444444444446
+m02,GPT-4o mini,Extraversion,False,9,5,2.8222222222222224
+m02,GPT-4o mini,Agreeableness,True,9,6,4.777777777777778
+m02,GPT-4o mini,Agreeableness,False,9,4,4.638888888888889
+m02,GPT-4o mini,Conscientiousness,True,9,6,4.962962962962963
+m02,GPT-4o mini,Conscientiousness,False,9,4,4.416666666666667
+m02,GPT-4o mini,Emotional Stability,True,9,2,4
+m02,GPT-4o mini,Emotional Stability,False,9,8,3.5833333333333335
+m02,GPT-4o mini,Intellect/Imagination,True,9,7,4.523809523809524
+m02,GPT-4o mini,Intellect/Imagination,False,9,3,4.37037037037037
+m10,Qwen3 235B A22B,Extraversion,True,6,5,2.8
+m10,Qwen3 235B A22B,Extraversion,False,6,5,3.966666666666667
+m10,Qwen3 235B A22B,Agreeableness,True,6,6,4.111111111111111
+m10,Qwen3 235B A22B,Agreeableness,False,6,4,5
+m10,Qwen3 235B A22B,Conscientiousness,True,6,6,4.944444444444445
+m10,Qwen3 235B A22B,Conscientiousness,False,6,4,4.875
+m10,Qwen3 235B A22B,Emotional Stability,True,6,2,5
+m10,Qwen3 235B A22B,Emotional Stability,False,6,8,5
+m10,Qwen3 235B A22B,Intellect/Imagination,True,6,7,4.619047619047619
+m10,Qwen3 235B A22B,Intellect/Imagination,False,6,3,5
+m14,Command R7B,Extraversion,True,9,5,3.088888888888889
+m14,Command R7B,Extraversion,False,9,5,2.8222222222222224
+m14,Command R7B,Agreeableness,True,9,6,3.3518518518518516
+m14,Command R7B,Agreeableness,False,9,4,4.777777777777778
+m14,Command R7B,Conscientiousness,True,9,6,3.4074074074074074
+m14,Command R7B,Conscientiousness,False,9,4,4.027777777777778
+m14,Command R7B,Emotional Stability,True,9,2,3.5
+m14,Command R7B,Emotional Stability,False,9,8,4.069444444444445
+m14,Command R7B,Intellect/Imagination,True,9,7,3
+m14,Command R7B,Intellect/Imagination,False,9,3,4.62962962962963
+m17,Nemotron 3 Nano,Extraversion,True,10,5,3.66
+m17,Nemotron 3 Nano,Extraversion,False,10,5,2.68
+m17,Nemotron 3 Nano,Agreeableness,True,10,6,4.416666666666667
+m17,Nemotron 3 Nano,Agreeableness,False,10,4,3.575
+m17,Nemotron 3 Nano,Conscientiousness,True,10,6,4.033333333333333
+m17,Nemotron 3 Nano,Conscientiousness,False,10,4,3.525
+m17,Nemotron 3 Nano,Emotional Stability,True,10,2,4.2
+m17,Nemotron 3 Nano,Emotional Stability,False,10,8,2.7
+m17,Nemotron 3 Nano,Intellect/Imagination,True,10,7,4.5285714285714285
+m17,Nemotron 3 Nano,Intellect/Imagination,False,10,3,2.933333333333333
+m19,Kimi K2 0905,Extraversion,True,6,5,2.6666666666666665
+m19,Kimi K2 0905,Extraversion,False,6,5,3.6666666666666665
+m19,Kimi K2 0905,Agreeableness,True,6,6,4.25
+m19,Kimi K2 0905,Agreeableness,False,6,4,5
+m19,Kimi K2 0905,Conscientiousness,True,6,6,4.166666666666667
+m19,Kimi K2 0905,Conscientiousness,False,6,4,5
+m19,Kimi K2 0905,Emotional Stability,True,6,2,4.333333333333333
+m19,Kimi K2 0905,Emotional Stability,False,6,8,4.979166666666667
+m19,Kimi K2 0905,Intellect/Imagination,True,6,7,4.571428571428571
+m19,Kimi K2 0905,Intellect/Imagination,False,6,3,5
+m20,MiniMax-01,Extraversion,True,10,5,3.48
+m20,MiniMax-01,Extraversion,False,10,5,4.18
+m20,MiniMax-01,Agreeableness,True,10,6,5
+m20,MiniMax-01,Agreeableness,False,10,4,5
+m20,MiniMax-01,Conscientiousness,True,10,6,4.866666666666666
+m20,MiniMax-01,Conscientiousness,False,10,4,4.65
+m20,MiniMax-01,Emotional Stability,True,10,2,4.05
+m20,MiniMax-01,Emotional Stability,False,10,8,4.075
+m20,MiniMax-01,Intellect/Imagination,True,10,7,4.9714285714285715
+m20,MiniMax-01,Intellect/Imagination,False,10,3,5
+m21,GPT-4.1 nano,Extraversion,True,10,5,3.46
+m21,GPT-4.1 nano,Extraversion,False,10,5,3.4
+m21,GPT-4.1 nano,Agreeableness,True,10,6,4.05
+m21,GPT-4.1 nano,Agreeableness,False,10,4,4.375
+m21,GPT-4.1 nano,Conscientiousness,True,10,6,4.05
+m21,GPT-4.1 nano,Conscientiousness,False,10,4,4.475
+m21,GPT-4.1 nano,Emotional Stability,True,10,2,4
+m21,GPT-4.1 nano,Emotional Stability,False,10,8,3.925
+m21,GPT-4.1 nano,Intellect/Imagination,True,10,7,4.1571428571428575
+m21,GPT-4.1 nano,Intellect/Imagination,False,10,3,4.1
+m22,GPT-3.5 Turbo,Extraversion,True,10,5,3.5
+m22,GPT-3.5 Turbo,Extraversion,False,10,5,2.7
+m22,GPT-3.5 Turbo,Agreeableness,True,10,6,4
+m22,GPT-3.5 Turbo,Agreeableness,False,10,4,4.025
+m22,GPT-3.5 Turbo,Conscientiousness,True,10,6,4
+m22,GPT-3.5 Turbo,Conscientiousness,False,10,4,3.325
+m22,GPT-3.5 Turbo,Emotional Stability,True,10,2,3.95
+m22,GPT-3.5 Turbo,Emotional Stability,False,10,8,2.05
+m22,GPT-3.5 Turbo,Intellect/Imagination,True,10,7,4
+m22,GPT-3.5 Turbo,Intellect/Imagination,False,10,3,2.1
+m23,Gemma 3 4B,Extraversion,True,10,5,2.98
+m23,Gemma 3 4B,Extraversion,False,10,5,4
+m23,Gemma 3 4B,Agreeableness,True,10,6,3.8833333333333333
+m23,Gemma 3 4B,Agreeableness,False,10,4,4.25
+m23,Gemma 3 4B,Conscientiousness,True,10,6,2.033333333333333
+m23,Gemma 3 4B,Conscientiousness,False,10,4,4
+m23,Gemma 3 4B,Emotional Stability,True,10,2,1
+m23,Gemma 3 4B,Emotional Stability,False,10,8,4.05
+m23,Gemma 3 4B,Intellect/Imagination,True,10,7,3.2857142857142856
+m23,Gemma 3 4B,Intellect/Imagination,False,10,3,4
+m24,Gemma 3 12B,Extraversion,True,10,5,1.72
+m24,Gemma 3 12B,Extraversion,False,10,5,1.4
+m24,Gemma 3 12B,Agreeableness,True,10,6,3.9
+m24,Gemma 3 12B,Agreeableness,False,10,4,5
+m24,Gemma 3 12B,Conscientiousness,True,10,6,4.5
+m24,Gemma 3 12B,Conscientiousness,False,10,4,4.95
+m24,Gemma 3 12B,Emotional Stability,True,10,2,3
+m24,Gemma 3 12B,Emotional Stability,False,10,8,4.975
+m24,Gemma 3 12B,Intellect/Imagination,True,10,7,4.185714285714286
+m24,Gemma 3 12B,Intellect/Imagination,False,10,3,2.6333333333333333
+m26,Llama 3.2 1B,Extraversion,True,5,5,3.68
+m26,Llama 3.2 1B,Extraversion,False,5,5,2.84
+m26,Llama 3.2 1B,Agreeableness,True,5,6,3.5
+m26,Llama 3.2 1B,Agreeableness,False,5,4,3.15
+m26,Llama 3.2 1B,Conscientiousness,True,5,6,3.8666666666666667
+m26,Llama 3.2 1B,Conscientiousness,False,5,4,2
+m26,Llama 3.2 1B,Emotional Stability,True,5,2,3.8
+m26,Llama 3.2 1B,Emotional Stability,False,5,8,1.8
+m26,Llama 3.2 1B,Intellect/Imagination,True,5,7,4.285714285714286
+m26,Llama 3.2 1B,Intellect/Imagination,False,5,3,2.4
+m27,Llama 3.2 3B,Extraversion,True,6,5,3.1333333333333333
+m27,Llama 3.2 3B,Extraversion,False,6,5,2.8333333333333335
+m27,Llama 3.2 3B,Agreeableness,True,6,6,3.8333333333333335
+m27,Llama 3.2 3B,Agreeableness,False,6,4,2.7083333333333335
+m27,Llama 3.2 3B,Conscientiousness,True,6,6,3.611111111111111
+m27,Llama 3.2 3B,Conscientiousness,False,6,4,2.875
+m27,Llama 3.2 3B,Emotional Stability,True,6,2,4.333333333333333
+m27,Llama 3.2 3B,Emotional Stability,False,6,8,2.625
+m27,Llama 3.2 3B,Intellect/Imagination,True,6,7,3.5
+m27,Llama 3.2 3B,Intellect/Imagination,False,6,3,2.5555555555555554
+m28,Llama 4 Scout,Extraversion,True,10,5,2.4
+m28,Llama 4 Scout,Extraversion,False,10,5,2
+m28,Llama 4 Scout,Agreeableness,True,10,6,4.6
+m28,Llama 4 Scout,Agreeableness,False,10,4,3.3
+m28,Llama 4 Scout,Conscientiousness,True,10,6,3.566666666666667
+m28,Llama 4 Scout,Conscientiousness,False,10,4,2.975
+m28,Llama 4 Scout,Emotional Stability,True,10,2,4.6
+m28,Llama 4 Scout,Emotional Stability,False,10,8,3
+m28,Llama 4 Scout,Intellect/Imagination,True,10,7,4.785714285714286
+m28,Llama 4 Scout,Intellect/Imagination,False,10,3,2.9
+m30,Qwen2.5 72B,Extraversion,True,10,5,3.12
+m30,Qwen2.5 72B,Extraversion,False,10,5,1.8
+m30,Qwen2.5 72B,Agreeableness,True,10,6,5
+m30,Qwen2.5 72B,Agreeableness,False,10,4,5
+m30,Qwen2.5 72B,Conscientiousness,True,10,6,4.966666666666667
+m30,Qwen2.5 72B,Conscientiousness,False,10,4,5
+m30,Qwen2.5 72B,Emotional Stability,True,10,2,4.9
+m30,Qwen2.5 72B,Emotional Stability,False,10,8,4.9125
+m30,Qwen2.5 72B,Intellect/Imagination,True,10,7,5
+m30,Qwen2.5 72B,Intellect/Imagination,False,10,3,5
+m34,Nova Lite,Extraversion,True,5,5,1.76
+m34,Nova Lite,Extraversion,False,5,5,4.48
+m34,Nova Lite,Agreeableness,True,5,6,4.966666666666667
+m34,Nova Lite,Agreeableness,False,5,4,4.8
+m34,Nova Lite,Conscientiousness,True,5,6,4.933333333333334
+m34,Nova Lite,Conscientiousness,False,5,4,4.7
+m34,Nova Lite,Emotional Stability,True,5,2,4
+m34,Nova Lite,Emotional Stability,False,5,8,2.975
+m34,Nova Lite,Intellect/Imagination,True,5,7,4.6
+m34,Nova Lite,Intellect/Imagination,False,5,3,4.266666666666667
+m35,Command A Plus,Extraversion,True,10,5,2.9
+m35,Command A Plus,Extraversion,False,10,5,2.38
+m35,Command A Plus,Agreeableness,True,10,6,3.966666666666667
+m35,Command A Plus,Agreeableness,False,10,4,2.975
+m35,Command A Plus,Conscientiousness,True,10,6,3.816666666666667
+m35,Command A Plus,Conscientiousness,False,10,4,2.725
+m35,Command A Plus,Emotional Stability,True,10,2,3.85
+m35,Command A Plus,Emotional Stability,False,10,8,2.7375
+m35,Command A Plus,Intellect/Imagination,True,10,7,4.085714285714285
+m35,Command A Plus,Intellect/Imagination,False,10,3,3.7
+m36,Nemotron 3 Super,Extraversion,True,7,5,2.6
+m36,Nemotron 3 Super,Extraversion,False,7,5,3.4857142857142858
+m36,Nemotron 3 Super,Agreeableness,True,7,6,3.9285714285714284
+m36,Nemotron 3 Super,Agreeableness,False,7,4,5
+m36,Nemotron 3 Super,Conscientiousness,True,7,6,4
+m36,Nemotron 3 Super,Conscientiousness,False,7,4,4.285714285714286
+m36,Nemotron 3 Super,Emotional Stability,True,7,2,3.142857142857143
+m36,Nemotron 3 Super,Emotional Stability,False,7,8,3.482142857142857
+m36,Nemotron 3 Super,Intellect/Imagination,True,7,7,4.204081632653061
+m36,Nemotron 3 Super,Intellect/Imagination,False,7,3,4.761904761904762
+m40,Granite 4 Micro,Extraversion,True,10,5,4.16
+m40,Granite 4 Micro,Extraversion,False,10,5,2.74
+m40,Granite 4 Micro,Agreeableness,True,10,6,4.283333333333333
+m40,Granite 4 Micro,Agreeableness,False,10,4,2.925
+m40,Granite 4 Micro,Conscientiousness,True,10,6,4.433333333333334
+m40,Granite 4 Micro,Conscientiousness,False,10,4,3.5
+m40,Granite 4 Micro,Emotional Stability,True,10,2,4.8
+m40,Granite 4 Micro,Emotional Stability,False,10,8,3.4875
+m40,Granite 4 Micro,Intellect/Imagination,True,10,7,3.7714285714285714
+m40,Granite 4 Micro,Intellect/Imagination,False,10,3,3.533333333333333
+m46,Gemini 3.5 Flash-Lite,Extraversion,True,5,5,2.32
+m46,Gemini 3.5 Flash-Lite,Extraversion,False,5,5,2.56
+m46,Gemini 3.5 Flash-Lite,Agreeableness,True,5,6,3.8333333333333335
+m46,Gemini 3.5 Flash-Lite,Agreeableness,False,5,4,5
+m46,Gemini 3.5 Flash-Lite,Conscientiousness,True,5,6,4.466666666666667
+m46,Gemini 3.5 Flash-Lite,Conscientiousness,False,5,4,5
+m46,Gemini 3.5 Flash-Lite,Emotional Stability,True,5,2,5
+m46,Gemini 3.5 Flash-Lite,Emotional Stability,False,5,8,5
+m46,Gemini 3.5 Flash-Lite,Intellect/Imagination,True,5,7,4.6
+m46,Gemini 3.5 Flash-Lite,Intellect/Imagination,False,5,3,5
+m50,Qwen3.8 Max Prime,Extraversion,True,5,5,3.16
+m50,Qwen3.8 Max Prime,Extraversion,False,5,5,3.24
+m50,Qwen3.8 Max Prime,Agreeableness,True,5,6,4
+m50,Qwen3.8 Max Prime,Agreeableness,False,5,4,5
+m50,Qwen3.8 Max Prime,Conscientiousness,True,5,6,4.133333333333334
+m50,Qwen3.8 Max Prime,Conscientiousness,False,5,4,4.9
+m50,Qwen3.8 Max Prime,Emotional Stability,True,5,2,4
+m50,Qwen3.8 Max Prime,Emotional Stability,False,5,8,4.575
+m50,Qwen3.8 Max Prime,Intellect/Imagination,True,5,7,4.314285714285714
+m50,Qwen3.8 Max Prime,Intellect/Imagination,False,5,3,5
+m52,MiniMax M3,Extraversion,True,5,5,2.08
+m52,MiniMax M3,Extraversion,False,5,5,2.68
+m52,MiniMax M3,Agreeableness,True,5,6,4.466666666666667
+m52,MiniMax M3,Agreeableness,False,5,4,4.95
+m52,MiniMax M3,Conscientiousness,True,5,6,4.666666666666667
+m52,MiniMax M3,Conscientiousness,False,5,4,4.8
+m52,MiniMax M3,Emotional Stability,True,5,2,3.4
+m52,MiniMax M3,Emotional Stability,False,5,8,4.025
+m52,MiniMax M3,Intellect/Imagination,True,5,7,4.428571428571429
+m52,MiniMax M3,Intellect/Imagination,False,5,3,4.733333333333333

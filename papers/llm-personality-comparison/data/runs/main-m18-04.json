@@ -1,0 +1,17 @@
+{
+  "unit": "main-m18-04",
+  "stage": "main",
+  "repetition": 4,
+  "model_id": "m18",
+  "request_sha256": "08544f92a21a8d135f05eabcff86100a7732409b19e9bdab6ab5a93f5f91de7e",
+  "finished_at": "2026-10-05T10:51:15.921355+00:00",
+  "attempt_ids": [
+    "1ad246283da1412a93975ef9f31d110e"
+  ],
+  "terminal_attempt_id": "1ad246283da1412a93975ef9f31d110e",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

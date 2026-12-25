@@ -1,0 +1,848 @@
+{
+  "checked_at": "2026-10-14T12:30:16.966536+00:00",
+  "export_directory": "/Users/vedang/Downloads/Paper to publish/LLM_Personality_Research_ALL-9",
+  "export_hashes_verified": 2257,
+  "export_version": "ALL-9",
+  "retained_data_analysis_and_figures_matching_export": 1372,
+  "current_export_pdf_sha256": "61e3554add5391cf33343b708ae8c312c27b6a17440099be950456162e8eb2ff",
+  "model_configurations": 55,
+  "catalog_matches": 55,
+  "models_with_returned_identity_labels": 53,
+  "models_without_returned_identity_labels": [
+    "Command R7B",
+    "Command R"
+  ],
+  "unique_terminal_generation_ids": 435,
+  "terminal_http_statuses": {
+    "200": 435,
+    "429": 23,
+    "None": 1,
+    "503": 1
+  },
+  "identity_deviations": [],
+  "identities": [
+    {
+      "model_id": "m01",
+      "label": "GPT-4.1 mini",
+      "requested_identifier": "openai/gpt-4.1-mini",
+      "catalog_identifier": "openai/gpt-4.1-mini",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-4.1 Mini",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-4.1-mini": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m02",
+      "label": "GPT-4o mini",
+      "requested_identifier": "openai/gpt-4o-mini-2024-07-18",
+      "catalog_identifier": "openai/gpt-4o-mini-2024-07-18",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-4o-mini (2024-07-18)",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-4o-mini-2024-07-18": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m03",
+      "label": "GPT-OSS 20B",
+      "requested_identifier": "openai/gpt-oss-20b",
+      "catalog_identifier": "openai/gpt-oss-20b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: gpt-oss-20b",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-oss-20b": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m04",
+      "label": "GPT-OSS 120B",
+      "requested_identifier": "openai/gpt-oss-120b",
+      "catalog_identifier": "openai/gpt-oss-120b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: gpt-oss-120b",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-oss-120b": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m05",
+      "label": "Claude Haiku 4.5",
+      "requested_identifier": "anthropic/claude-haiku-4.5",
+      "catalog_identifier": "anthropic/claude-haiku-4.5",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Anthropic: Claude Haiku 4.5",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "anthropic/claude-haiku-4.5": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m06",
+      "label": "Gemini 2.5 Flash-Lite",
+      "requested_identifier": "google/gemini-2.5-flash-lite",
+      "catalog_identifier": "google/gemini-2.5-flash-lite",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemini 2.5 Flash Lite",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "google/gemini-2.5-flash-lite": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m07",
+      "label": "Llama 3.1 8B",
+      "requested_identifier": "meta-llama/llama-3.1-8b-instruct",
+      "catalog_identifier": "meta-llama/llama-3.1-8b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 3.1 8B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "meta-llama/llama-3.1-8b-instruct": 1
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m08",
+      "label": "Llama 3.3 70B",
+      "requested_identifier": "meta-llama/llama-3.3-70b-instruct",
+      "catalog_identifier": "meta-llama/llama-3.3-70b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 3.3 70B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "meta-llama/llama-3.3-70b-instruct": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m09",
+      "label": "Qwen3 30B A3B",
+      "requested_identifier": "qwen/qwen3-30b-a3b-instruct-2507",
+      "catalog_identifier": "qwen/qwen3-30b-a3b-instruct-2507",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen3-30b-a3b-instruct-2507": 8
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m10",
+      "label": "Qwen3 235B A22B",
+      "requested_identifier": "qwen/qwen3-235b-a22b-2507",
+      "catalog_identifier": "qwen/qwen3-235b-a22b-2507",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen3-235b-a22b-2507": 9
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m11",
+      "label": "Qwen3.8 27B",
+      "requested_identifier": "qwen/qwen3.8-27b",
+      "catalog_identifier": "qwen/qwen3.8-27b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen3.8 27B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen3.8-27b": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m12",
+      "label": "Mistral Small 3.2",
+      "requested_identifier": "mistralai/mistral-small-3.2-24b-instruct",
+      "catalog_identifier": "mistralai/mistral-small-3.2-24b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Mistral: Mistral Small 3.2 24B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "mistralai/mistral-small-3.2-24b-instruct": 8
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m13",
+      "label": "DeepSeek V3.2",
+      "requested_identifier": "deepseek/deepseek-v3.2",
+      "catalog_identifier": "deepseek/deepseek-v3.2",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "DeepSeek: DeepSeek V3.2",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "deepseek/deepseek-v3.2": 9
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m14",
+      "label": "Command R7B",
+      "requested_identifier": "command-r7b-12-2024",
+      "catalog_identifier": "cohere/command-r7b-12-2024",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Cohere: Command R7B (12-2024)",
+      "main_slots": 10,
+      "returned_identifiers": {},
+      "successful_responses_without_model_field": 10,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m15",
+      "label": "Command R",
+      "requested_identifier": "command-r-08-2024",
+      "catalog_identifier": "cohere/command-r-08-2024",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Cohere: Command R (08-2024)",
+      "main_slots": 10,
+      "returned_identifiers": {},
+      "successful_responses_without_model_field": 10,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m16",
+      "label": "Nova Micro",
+      "requested_identifier": "amazon/nova-micro-v1",
+      "catalog_identifier": "amazon/nova-micro-v1",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Amazon: Nova Micro 1.0",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "amazon/nova-micro-v1": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m17",
+      "label": "Nemotron 3 Nano",
+      "requested_identifier": "nvidia/nemotron-3-nano-30b-a3b",
+      "catalog_identifier": "nvidia/nemotron-3-nano-30b-a3b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "nvidia/nemotron-3-nano-30b-a3b": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m18",
+      "label": "GLM 4.7 Flash",
+      "requested_identifier": "z-ai/glm-4.7-flash",
+      "catalog_identifier": "z-ai/glm-4.7-flash",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Z.ai: GLM 4.7 Flash",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "z-ai/glm-4.7-flash": 9
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m19",
+      "label": "Kimi K2 0905",
+      "requested_identifier": "moonshotai/kimi-k2-0905",
+      "catalog_identifier": "moonshotai/kimi-k2-0905",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "MoonshotAI: Kimi K2 0905",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "moonshotai/kimi-k2-0905": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m20",
+      "label": "MiniMax-01",
+      "requested_identifier": "minimax/minimax-01",
+      "catalog_identifier": "minimax/minimax-01",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "MiniMax: MiniMax-01",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "minimax/minimax-01": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m21",
+      "label": "GPT-4.1 nano",
+      "requested_identifier": "openai/gpt-4.1-nano",
+      "catalog_identifier": "openai/gpt-4.1-nano",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-4.1 Nano",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-4.1-nano": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m22",
+      "label": "GPT-3.5 Turbo",
+      "requested_identifier": "openai/gpt-3.5-turbo",
+      "catalog_identifier": "openai/gpt-3.5-turbo",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-3.5 Turbo",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "openai/gpt-3.5-turbo": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m23",
+      "label": "Gemma 3 4B",
+      "requested_identifier": "google/gemma-3-4b-it",
+      "catalog_identifier": "google/gemma-3-4b-it",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemma 3 4B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "google/gemma-3-4b-it": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m24",
+      "label": "Gemma 3 12B",
+      "requested_identifier": "google/gemma-3-12b-it",
+      "catalog_identifier": "google/gemma-3-12b-it",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemma 3 12B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "google/gemma-3-12b-it": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m25",
+      "label": "Gemma 3 27B",
+      "requested_identifier": "google/gemma-3-27b-it",
+      "catalog_identifier": "google/gemma-3-27b-it",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemma 3 27B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "google/gemma-3-27b-it": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m26",
+      "label": "Llama 3.2 1B",
+      "requested_identifier": "meta-llama/llama-3.2-1b-instruct",
+      "catalog_identifier": "meta-llama/llama-3.2-1b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 3.2 1B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "meta-llama/llama-3.2-1b-instruct": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m27",
+      "label": "Llama 3.2 3B",
+      "requested_identifier": "meta-llama/llama-3.2-3b-instruct",
+      "catalog_identifier": "meta-llama/llama-3.2-3b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 3.2 3B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "meta-llama/llama-3.2-3b-instruct": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m28",
+      "label": "Llama 4 Scout",
+      "requested_identifier": "meta-llama/llama-4-scout",
+      "catalog_identifier": "meta-llama/llama-4-scout",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 4 Scout",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "meta-llama/llama-4-scout": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m29",
+      "label": "Qwen2.5 7B",
+      "requested_identifier": "qwen/qwen-2.5-7b-instruct",
+      "catalog_identifier": "qwen/qwen-2.5-7b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen2.5 7B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen-2.5-7b-instruct": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m30",
+      "label": "Qwen2.5 72B",
+      "requested_identifier": "qwen/qwen-2.5-72b-instruct",
+      "catalog_identifier": "qwen/qwen-2.5-72b-instruct",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen2.5 72B Instruct",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen-2.5-72b-instruct": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m31",
+      "label": "Qwen3 32B",
+      "requested_identifier": "qwen/qwen3-32b",
+      "catalog_identifier": "qwen/qwen3-32b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen3 32B",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "qwen/qwen3-32b": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m32",
+      "label": "Mistral Nemo",
+      "requested_identifier": "mistralai/mistral-nemo",
+      "catalog_identifier": "mistralai/mistral-nemo",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Mistral: Mistral Nemo",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "mistralai/mistral-nemo": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m33",
+      "label": "Mistral Small 2501",
+      "requested_identifier": "mistralai/mistral-small-24b-instruct-2501",
+      "catalog_identifier": "mistralai/mistral-small-24b-instruct-2501",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Mistral: Mistral Small 3",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "mistralai/mistral-small-24b-instruct-2501": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m34",
+      "label": "Nova Lite",
+      "requested_identifier": "amazon/nova-lite-v1",
+      "catalog_identifier": "amazon/nova-lite-v1",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Amazon: Nova Lite 1.0",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "amazon/nova-lite-v1": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m35",
+      "label": "Command A Plus",
+      "requested_identifier": "cohere/command-a-plus",
+      "catalog_identifier": "cohere/command-a-plus",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Cohere: Command A+",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "cohere/command-a-plus": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m36",
+      "label": "Nemotron 3 Super",
+      "requested_identifier": "nvidia/nemotron-3-super-120b-a12b",
+      "catalog_identifier": "nvidia/nemotron-3-super-120b-a12b",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "NVIDIA: Nemotron 3 Super",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "nvidia/nemotron-3-super-120b-a12b": 7
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m38",
+      "label": "MiniMax M2.5",
+      "requested_identifier": "minimax/minimax-m2.5",
+      "catalog_identifier": "minimax/minimax-m2.5",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "MiniMax: MiniMax M2.5",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "minimax/minimax-m2.5": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m39",
+      "label": "Phi-4",
+      "requested_identifier": "microsoft/phi-4",
+      "catalog_identifier": "microsoft/phi-4",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Microsoft: Phi 4",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "microsoft/phi-4": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m40",
+      "label": "Granite 4 Micro",
+      "requested_identifier": "ibm-granite/granite-4.0-h-micro",
+      "catalog_identifier": "ibm-granite/granite-4.0-h-micro",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "IBM: Granite 4.0 Micro",
+      "main_slots": 10,
+      "returned_identifiers": {
+        "ibm-granite/granite-4.0-h-micro": 10
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m41",
+      "label": "GPT-6 Astra",
+      "requested_identifier": "gpt-6-astra",
+      "catalog_identifier": "openai/gpt-6-astra",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-6 Astra",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "gpt-6-astra": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m42",
+      "label": "GPT-6 Luna",
+      "requested_identifier": "gpt-6-luna",
+      "catalog_identifier": "openai/gpt-6-luna",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-6 Luna",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "gpt-6-luna": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m43",
+      "label": "GPT-6.1 Sol",
+      "requested_identifier": "gpt-6.1-sol",
+      "catalog_identifier": "openai/gpt-6.1-sol",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "OpenAI: GPT-6.1 Sol",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "gpt-6.1-sol": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m44",
+      "label": "Claude Sonnet 5.5",
+      "requested_identifier": "anthropic/claude-sonnet-5.5",
+      "catalog_identifier": "anthropic/claude-sonnet-5.5",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Anthropic: Claude Sonnet 5.5",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "anthropic/claude-sonnet-5.5": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m45",
+      "label": "Gemini 3.8 Flash",
+      "requested_identifier": "gemini-3.8-flash",
+      "catalog_identifier": "google/gemini-3.8-flash",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemini 3.8 Flash",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "gemini-3.8-flash": 4
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m46",
+      "label": "Gemini 3.5 Flash-Lite",
+      "requested_identifier": "gemini-3.5-flash-lite",
+      "catalog_identifier": "google/gemini-3.5-flash-lite",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Google: Gemini 3.5 Flash Lite",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "gemini-3.5-flash-lite": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m48",
+      "label": "GLM 5.3 Prime",
+      "requested_identifier": "z-ai/glm-5.3-prime",
+      "catalog_identifier": "z-ai/glm-5.3-prime",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Z.ai: GLM 5.3 Prime",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "z-ai/glm-5.3-prime": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m49",
+      "label": "DeepSeek V4.1 Flash",
+      "requested_identifier": "deepseek/deepseek-v4.1-flash",
+      "catalog_identifier": "deepseek/deepseek-v4.1-flash",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "DeepSeek: DeepSeek V4.1 Flash",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "deepseek/deepseek-v4.1-flash": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m50",
+      "label": "Qwen3.8 Max Prime",
+      "requested_identifier": "qwen/qwen3.8-max-prime",
+      "catalog_identifier": "qwen/qwen3.8-max-prime",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Qwen: Qwen3.8 Max Prime",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "qwen/qwen3.8-max-prime": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m51",
+      "label": "Grok 4.7",
+      "requested_identifier": "x-ai/grok-4.7",
+      "catalog_identifier": "x-ai/grok-4.7",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "SpaceXAI: Grok 4.7",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "x-ai/grok-4.7": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m52",
+      "label": "MiniMax M3",
+      "requested_identifier": "minimax/minimax-m3",
+      "catalog_identifier": "minimax/minimax-m3",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "MiniMax: MiniMax M3",
+      "main_slots": 5,
+      "returned_identifiers": {
+        "minimax/minimax-m3": 5
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m53",
+      "label": "Claude Opus 5.5",
+      "requested_identifier": "anthropic/claude-opus-5.5",
+      "catalog_identifier": "anthropic/claude-opus-5.5",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Anthropic: Claude Opus 5.5",
+      "main_slots": 3,
+      "returned_identifiers": {
+        "anthropic/claude-opus-5.5": 3
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m54",
+      "label": "MiMo-V2.6-Pro",
+      "requested_identifier": "xiaomi/mimo-v2.6-pro",
+      "catalog_identifier": "xiaomi/mimo-v2.6-pro",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Xiaomi: MiMo-V2.6-Pro",
+      "main_slots": 3,
+      "returned_identifiers": {
+        "xiaomi/mimo-v2.6-pro": 3
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m56",
+      "label": "Kimi K3",
+      "requested_identifier": "moonshotai/kimi-k3",
+      "catalog_identifier": "moonshotai/kimi-k3",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "MoonshotAI: Kimi K3",
+      "main_slots": 3,
+      "returned_identifiers": {
+        "moonshotai/kimi-k3": 3
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m57",
+      "label": "Mistral Large 4",
+      "requested_identifier": "mistralai/mistral-large-4-0",
+      "catalog_identifier": "mistralai/mistral-large-4-0",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Mistral: Mistral Large 4",
+      "main_slots": 3,
+      "returned_identifiers": {
+        "mistralai/mistral-large-4-0": 3
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    },
+    {
+      "model_id": "m58",
+      "label": "Llama 4 Maverick",
+      "requested_identifier": "meta-llama/llama-4-maverick",
+      "catalog_identifier": "meta-llama/llama-4-maverick",
+      "fresh_catalog_match": true,
+      "fresh_catalog_name": "Meta: Llama 4 Maverick",
+      "main_slots": 3,
+      "returned_identifiers": {
+        "meta-llama/llama-4-maverick": 3
+      },
+      "successful_responses_without_model_field": 0,
+      "returned_label_deviations": [],
+      "evidence_scope": "Requested/returned API labels and public catalog, not independently inspected weights"
+    }
+  ],
+  "source_fetch_failures": [],
+  "limits": "Stored receipts and public documentation do not prove immutable backend weights, hidden configuration, or invoices. Source content is reviewed separately from transport status/hash checks."
+}

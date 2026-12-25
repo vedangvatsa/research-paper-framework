@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m12-e458cf5a4f",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m12",
+  "request_sha256": "e458cf5a4f3b17c6898839a27ef8f7d245b9a97df2db68e3c86cd5bfe5fe26fb",
+  "finished_at": "2026-10-05T10:21:47.037186+00:00",
+  "attempt_ids": [
+    "c7300a88ba7a4600b4bd5258e5643b35"
+  ],
+  "terminal_attempt_id": "c7300a88ba7a4600b4bd5258e5643b35",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

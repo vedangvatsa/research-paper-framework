@@ -1,0 +1,16 @@
+{
+  "unit": "setup-m47-57c5fca0f310",
+  "model_id": "m47",
+  "phase": "setup",
+  "repetition": 0,
+  "attempt_units": [
+    "setup-m47-57c5fca0f310-a1",
+    "setup-m47-57c5fca0f310-a2"
+  ],
+  "terminal_unit": "setup-m47-57c5fca0f310-a2",
+  "completed_at": "2026-10-05T22:13:17.411866+00:00",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

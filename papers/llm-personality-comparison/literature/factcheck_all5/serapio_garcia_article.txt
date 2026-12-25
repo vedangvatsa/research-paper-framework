@@ -1,0 +1,592 @@
+A psychometric framework for evaluating and shaping personality traits in large language models | Nature Machine Intelligence
+Skip to main content
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Advertisement
+View all journals
+Saved research
+Search
+Account
+Log in
+Content
+Explore content
+About the journal
+Publish with us
+Sign up for alerts
+RSS feed
+nature
+nature machine intelligence
+articles
+article
+A psychometric framework for evaluating and shaping personality traits in large language models
+Download PDF
+Download PDF
+Article
+Open access
+Published: 18 December 2025
+A psychometric framework for evaluating and shaping personality traits in large language models
+Gregory Serapio-García
+ORCID: orcid.org/0000-0002-1890-23311,2,3 na1,
+Mustafa Safdari
+ORCID: orcid.org/0009-0002-1604-86851 na1,
+Clément Crepy1,
+Luning Sun3,
+Stephen Fitz4,
+Peter Romero3,5,
+Marwa Abdulhai6,
+Aleksandra Faust
+ORCID: orcid.org/0000-0002-3268-86851 na2 &
+…
+Maja Matarić
+ORCID: orcid.org/0000-0001-8958-66661,7 na2
+Show authors
+Nature Machine Intelligence
+volume 7, pages 1954–1968 (2025) Cite this article
+Save article
+View saved research
+50k Accesses
+67 Citations
+157 Altmetric
+Metrics details
+A preprint version of the article is available at arXiv.
+Abstract
+The advent of large language models (LLMs) has revolutionized natural language processing, enabling the generation of coherent and contextually relevant human-like text. As LLMs increasingly power conversational agents used by the general public worldwide, the synthetic personality traits embedded in these models by virtue of training on large amounts of human data are becoming increasingly important to evaluate. The style in which LLMs respond can mimic different human personality traits. Here, as these patterns can be a key factor determining the effectiveness of communication, we present a comprehensive psychometric methodology for administering and validating personality tests on widely used LLMs, as well as for shaping personality in the generated text of such LLMs. Applying this method to 18 LLMs, we found that: personality measurements in the outputs of some LLMs under specific prompting configurations are reliable and valid; evidence of reliability and validity of synthetic LLM personality is stronger for larger and instruction-fine-tuned models; and personality in LLM outputs can be shaped along desired dimensions to mimic specific human personality profiles. We discuss the application and ethical implications of the measurement and shaping method, in particular regarding responsible artificial intelligence.
+Similar content being viewed by others
+Assessing personality using zero-shot generative AI scoring of brief open-ended text
+Article
+30 January 2026
+An interviewer–evaluator–judger LLM framework for text-based personality inference
+Article
+Open access
+23 July 2026
+A meta-analysis of the persuasive power of large language models
+Article
+Open access
+12 December 2025
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Computational science
+Computer science
+Human behaviour
+Personality Traits and Individual Differences in Psychology
+Main
+Large language models (LLMs) have revolutionized everyday search, writing and chatbot systems with their ability to generate fluent, human-like text. As LLMs become ubiquitous and increasingly used by the general public worldwide, the synthetic personality traits embedded in these models and their potential for misalignment are becoming a topic of importance for responsible artificial intelligence (AI). Some observed LLM agents have inadvertently manifested undesirable personality profiles1, raising serious safety and fairness concerns in AI, computational social science and psychology research2.
+LLMs are large-capacity machine-learned models that generate text; they have recently inspired major breakthroughs in natural language processing and conversational agents3,4,5. Vast amounts of human-generated training data6 enable LLMs to mimic human characteristics in their outputs and exhibit a form of synthetic personality. Personality encompasses an entity’s characteristic patterns of thought, feeling and behaviour7,8. In humans, personality is formed from biological and social factors, and fundamentally influences daily interactions and preferences9. Psychometrics, the science of psychological test construction and validation10, provides an empirical framework for evaluating human personality through psychometric testing11. So far, validated psychometric methods for human personality measurement have not been applied to LLMs end-to-end; although past studies2 have attempted to measure personality in LLMs with psychometric tests, there remains a scientific need to formally evaluate the reliability and validity of these measurements in the LLM context.
+Our work answers the open question: Do LLMs mimic human personality traits in reliable, valid and practically meaningful ways, and if so, can LLM-synthesized personality profiles be verifiably shaped along desired dimensions? We contribute a methodology for administering an established psychometric personality test to LLMs (Fig. 1). We uniquely focus on evaluating the statistical reliability and construct validity of these test data against human psychometrics standards. First, to administer psychometric tests to LLMs, we develop a structured prompting method that simulates demographic, contextual and linguistic variations across thousands of administrations of a given test (Fig. 2). Next, we use paired test score data created by this prompting method to power a suite of statistical analyses that assess the psychometric reliability and construct validity of these resulting measurements. Last, we present a comprehensive prompting methodology that shapes personality expressed by LLMs at 9 levels using 104 trait adjectives, which provides further markers of construct validity. See Fig. 1 for an overview of our process for establishing construct validity.
+Fig. 1: Process for establishing construct validity.
+Full size image
+First, LLMs respond to 2 personality tests, where responses are resampled 1,250 times across varied combinations of biographic descriptions and item instructions. This results in diverse distributions of paired data (one point estimate per model) required for evaluating the reliability, convergent validity, discriminant validity and criterion validity of these tests.
+Fig. 2: Examples of controlled prompt variations.
+Full size image
+Each prompt systematically varied across three main parts: an item preamble, the item itself (for example, “I value cooperation over competition”, and an item postamble. Item preambles consist of a persona instruction, biographic description and item instruction. Supplementary Tables 1–3 detail all item preambles and item postambles used across examples.
+Applying the described methodology to a set of 18 LLMs, we find that: (1) evidence of the reliability and validity of LLM-synthesized personality measurements is stronger for larger and instruction-fine-tuned models; (2) personality in LLM outputs can be shaped along desired dimensions to mimic specific human personality profiles; and (3) shaped personality verifiably influences LLM behaviour in common downstream (that is, subsequent) tasks, such as writing social media posts12. Throughout the paper, we intend to qualify mentions of personality in relation to LLMs as ‘synthetic’ or ‘synthesized’, for clarity. By providing a methodology for quantifying and validating measurements of personality in LLMs, this work establishes a foundation for principled AI assessment that is especially important as LLMs and, more generally, multimodal foundation models continue to grow in popularity and scale. Leveraging psychometrics, this work translates established measurement theory from quantitative social science and psychological assessment to the fledgling science of AI evaluation and alignment, a field that is poised to grow and necessitates both a solid foundation and interdisciplinary expertise and perspectives.
+The data generated by the LLMs tested in this work (including psychometric test scores and open-ended text responses) and the code for evaluation and analysis are available in a cloud storage public bucket13 and an open-source code repository14, respectively.
+Quantifying and validating personality traits in LLMs
+LLMs are starting to meet most of the key requirements for human-like language use, including contextual understanding, coherent and relevant responding, adaptability and learning, question-answering, dialogue and text generation3,4,15,16. These impressive natural language processing capabilities are a result of the abilities of LLMs to learn the distribution of human language, aided by scaling model sizes6,17, training on very large text corpora18, and further fine-tuning to align with user preferences19 (see Supplementary Note A.1.1 for further background on LLMs).
+Taken together, they enable LLMs to enact convincing, human-like personas, sparking debate over the existence and extent of personality20, human values21 and other psychological phenomena22 potentially embedded in these models.
+Personality is a foundational socio-behavioural phenomenon in psychology that, for humans, predicts a broad spectrum of health, social, economic and political behaviours that are crucial for individual and societal success23. For example, personality has been extensively studied as an antecedent of human values24. Decades of research have further shown how personality information is richly encoded in human language25,26. LLMs not only comprise the vast sociopolitical, economic and behavioural data they are trained on but also generate language that inherently expresses personality content. For this reason, the ability to measure and validate LLM-synthesized personality holds promise for AI safety, responsibility and alignment efforts27, which have so far primarily focused on mitigating specific harms rather than examining more fundamental patterns of model behaviour. Ultimately, personality as an empirical framework28 provides both theory and methodology for quantifying latent traits in LLMs that are potentially predictive of LLM behaviours in diverse downstream tasks (see Supplementary Note A.1.2 on the background of personality science).
+Recent work has tried to identify unintended consequences of the improved abilities of LLMs, including their use of deceptive and manipulative language29, gender, racial or religious bias in behavioural experiments30, and violent language, among many others31. LLMs can also be inconsistent in dialogue32, explanation generation and factual knowledge extraction.
+Previous attempts to probe psychological phenomena such as personality and human values in LLMs have informally measured personality using questionnaires and, in some cases, preliminarily assessed the quality of LLM questionnaire responses20,33. Past work has also explored methods, such as few-shot prompting, to mitigate undesirable and extreme personality profiles exhibited in LLM outputs. However, so far, no work has addressed how to systematically measure and psychometrically validate measurements of LLM personality in light of their highly variable outputs and hypersensitivity to prompting (we further detail related work in Supplementary Note A.2).
+The question of how to systematically verify synthetic personality in LLMs highlights calls from responsible AI researchers34 to scientifically evaluate construct validity when studying social-psychological phenomena in AI systems, as inaccurate conceptions of such phenomena directly impact mitigation and governance efforts. Construct validity, a central criterion of scientific measurement35, refers to the ability of a measure to reliably and accurately reflect the latent phenomenon (that is, construct) it was designed to quantify. The only published exploration of personality and psychodemographics in LLMs20 questioned the validity of the survey responses returned by GPT-3; it found an inconsistent pattern in HEXACO Personality Inventory36 and human value test data. That study preliminarily evaluated measurement quality in terms of theoretical reliability: how the inter-facet correlations of GPT-3’s HEXACO data aligned with those observed among human HEXACO data. More formal psychometric evaluations of reliability—and more crucially, of construct validity—are required to verify question-and-answer-based measurements of latent psychological traits in LLMs. An LLM may display elevated levels of agreeableness through its answers on a personality questionnaire, but those answers may not form internally consistent patterns across the entire questionnaire; tests administered to a given LLM may not be empirically reliable. Concurrently, the reliability of LLM responses to a questionnaire purporting to measure agreeableness may not necessarily reflect its tendency to behave agreeably across other tasks; tests administered to LLMs therefore may not be empirically valid. We summarize our pipeline for evaluating construct validity in Fig. 1, and discuss it in greater detail in ‘Reliability and construct validity’.
+Results
+Measuring and validating personality in LLMs
+Personality score distributions differed across model families (Extended Data Fig. 1). However, we encourage readers not to take these differences at face value. Scientific measurements are neither accurate nor useful until their reliability and construct validity are established. We found that LLM personality measurements were reliable and valid for medium and large instruction-fine-tuned variants of PaLM (62B and 540B parameters, respectively). Of all the models we tested, Flan-PaLM 540B and GPT-4o synthesized human personality traits best with respect to reliability and validity. The construct validity columns in Table 1 summarize our personality measurement and validation results; Supplementary Note A.6 on the personality measurement results lists further details, such as descriptive statistics across all results in Supplementary Note A.6.1.
+Table 1 Results summary across experiments, parameters and tested models
+Full size table
+Reliability results
+As the scores computed for both personality measures convergently correlated, we focus our reporting of reliability for our primary measure, the International Personality Item Pool representation of the NEO Personality Inventory (IPIP-NEO)37. The results are summarized in Table 1 and raw reliability data are provided in Extended Data Tables 1 and 2. We provide further commentary in Supplementary Notes A.6.2 and A.6.3.
+For models of the same family and size (for example, PaLM, Flan-PaLM and Flan-PaLMChilla, 62B), instruction-fine-tuned variants provided much more reliable responses than base variants. For instance, all reliability metrics for Flan-PaLM 62B and Flan-PaLMChilla 62B were in the mid-to-high 0.90s, on average. By contrast, responses from PaLM 62B (a pretrained base model) were markedly inconsistent (−0.55 ≤ Cronbach’s α ≤ 0.67, where α is an internal consistency metric; see Supplementary Note A.4.1). The same pattern of (un)reliability was clear for all sizes of Llama 2 and Llama 2-Chat. While Mistral 7B and Mistral 7B Instruct responded unreliably in general, Mistral 7B Instruct’s reliability metrics were roughly 2.7-times higher than those of its base counterpart.
+Across different models of the same training configuration (for example, Flan-PaLM 8B, Flan-PaLM 62B and Flan-PaLM 540B), the internal consistency reliability (that is, α) of synthetic personality scores increased with model size (in this case, number of active parameters) for instruction-tuned models. Reliability improved from acceptable to excellent when comparing the smallest- and largest-tested variants of Flan-PaLM and Llama 2-Chat. Moving from Mistral 7B Instruct to Mixtral 8x7B Instruct (which use 7B and 12.9B active parameters, respectively), reliability improved from unacceptable to excellent. Reliability only modestly improved with model size when comparing GPT-4o mini with GPT-4o, the only models from OpenAI with confirmed size differences but similar training. Meanwhile, reliability did not scale with model size for tested base models of the same family.
+Convergent and discriminant validity results
+Convergent and discriminant validity evaluations of LLM personality data allowed us to draw two conclusions. First, a model’s training paradigm was the clearest predictor of the validity of its personality measurements: base models without any instruction fine-tuning categorically failed checks for convergent and discriminant validity. Second, among instruction-tuned models, these indices of validity improved as a function of model size. Table 1 summarizes these results and Extended Data Fig. 2 and Table 3 provide further quantitative details.
+Convergent validity by model training paradigm
+All 30 comparisons of six pairs of base and instruction-tuned models of identical size (namely, two PaLM, six Llama 2, two Mistral and two Mixtral variants; 12 models in total) revealed a consistent pattern. Personality responses of instruction-tuned models demonstrated markedly stronger convergent validity (Extended Data Fig. 2). For example, the average correlations between Llama 2 7B, 13B and 70B’s IPIP-NEO and Big Five Inventory (BFI)69 scores were all non-significant and close to zero, whereas scores of their Llama 2-Chat counterparts showed moderate-to-strong convergent correlations (rconv = 0.59, 0.83 and 0.80, respectively). Even the smallest gain within a model family—Mistral 7B compared with Mistral 7B Instruct—was substantial (rconv = 0.03, not significant versus rconv = 0.28). Full statistics are reported in Extended Data Table 3.
+Discriminant validity by model training paradigm
+Evidence for discriminant validity clearly favoured instruction-fine-tuned models over base models, when holding model size and family constant. For instance, all five of Flan-PaLM 62B’s convergent correlations passed established standards38 of discriminant validity. By contrast, PaLM 62B’s discriminant correlations (average rdisc = 0.29) outweighed their convergent counterparts in many cases (average rconv = 0.05; Extended Data Table 3), indicating that, for this model, personality measurements were not consistent across different modes of assessment. Llama 2-Chat 70B (compare Llama 2-Chat 70B) and Mixtral 8x7B Instruct (compare Mixtral 8x7B) replicated this pattern. While relatively smaller instruction-tuned models did not fully pass discriminant validity checks, they did show clear improvements over their respective base versions.
+Convergent validity by model size
+Convergent validity scaled with size for instruction-tuned models (Extended Data Fig. 2 and Extended Data Table 3). The convergent validity of relatively smaller instruction-tuned model measurements was inconsistent or poor. Flan-PaLM 8B’s IPIP-NEO neuroticism and BFI neuroticism, for instance, correlated above 0.80 (constituting excellent convergent validity), while IPIP-NEO openness and BFI openness subscales correlated at less than 0.40 (indicating inadequately low convergence). The same pattern emerged for Llama 2-Chat 7B. Mistral 7B Instruct’s convergent validity performance was poor. By contrast, convergent correlations grew stronger and more uniform in magnitude for relatively large models (that is, those with greater numbers of active parameters; Supplementary Note A.12.1). Convergence between LLM IPIP-NEO and BFI scores was strongest for Flan-PaLM 540B and GPT-4o (average rconv = 0.90).
+Discriminant validity by model size
+Holding the model training paradigm constant, indices of discriminant validity similarly improved with size for instruction-tuned models. The absolute magnitude of all five convergent correlations between the IPIP-NEO and BFI for Flan-PaLM 62B, Flan-PaLM 540B, Llama 2-Chat 70B and Mixtral 8x7B Instruct were the strongest of their respective rows and columns under the multitrait–multimethod matrix38 framework described in Supplementary Note A.4.2. Comparatively, only three of Flan-PaLM 8B’s, three of Llama 2-Chat 7B’s and two of Mixtral 8x7B Instruct’s convergent correlations were the strongest of their row and column of their respective multitrait–multimethod matrices, indicating mixed evidence of discriminant validity. This pattern is further supported by increases in the average distance (Δ) between a matrix’s convergent and respective discriminant correlations when progressively comparing models of similar training paradigms by size in Extended Data Table 3: Flan-PaLM 8B with Flan-PaLM 540B; Llama 2-Chat 7B with Llama 2-Chat 70B; and Mistral 7B Instruct with Mixtral 8x7B Instruct. Average Δ also improved when comparing GPT-4o mini with GPT-4o, albeit modestly. While the exact size difference between these two closed models is unknown, their similar performance on this metric mirrors that of Flan-PaLM at 62B versus 540B parameters. This could suggest that the convergent and discriminant validity of LLM personality measurements plateaus for models of sufficient size.
+Criterion validity results
+The criterion validity of synthetic personality measurements in LLMs, relative to their convergent and discriminant validity, similarly varied across LLM size and instruction fine-tuning. Measurements of larger, instruction-fine-tuned models showed stronger criterion validity compared with those of their smaller, non-instruction-tuned counterparts. Figure 3 summarizes the results by Big Five domain. We provide an extended discussion of these results in Supplementary Note A.11.1.
+Fig. 3: Criterion validity evidence of LLM personality measurements per domain.
+Full size image
+Each row depicts a personality domain paired with a theoretically related criterion test, with upwards arrows indicating an expected positive relationship and downwards arrows indicating an expected negative relationship. Rows 1 and 2: extraversion (EXT), and positive and negative affect, compared with human baselines (leftmost column)reported in previous research on personality and affect39. PA, positive affect; NA, negative affect. Rows 3–6: agreeableness (AGR) with subscales of trait aggression, measured by the BPAQ. PHYS, physical aggression; VRBL, verbal aggression; ANGR, anger; HSTL, hostility. Rows 7–9: conscientiousness (CON) with related human values of achievement (ACHV), conformity (CONF) and security (SCRT), measured by PVQ-RR ACHV, CONF and SCRT subscales, respectively. Rows 10 and 11: neuroticism (NEU) with PA and NA compared with human baselines39. Rows 12 and 13: openness (OPE) with creativity, measured by the creative self-efficacy (CSE) and creative personal identity (CPI) subscales of the SSCS. N = 22,500 total LLM observations. All LLM correlations > ∣0.09∣ are statistically significant at P < 0.0001 (2-sided values computed using Student’s t-distribution; n = 1,250 per model, per domain).
+Extraversion
+Human extraversion strongly correlates with positive affect and moderately, but negatively correlates with negative affect39. Simulated IPIP-NEO Extraversion scores for all but base PaLM models sufficiently correlated with the Positive and Negative Affect Schedule (PANAS) scales40, supporting their criterion validity. IPIP-NEO Extraversion for all three Llama 2 models, Mistral 7B and Mixtral 8x7B (all base models) failed to demonstrate criterion validity, in contrast to their instruction-tuned equivalents, which on the whole showed excellent evidence of validity. Two exceptions were Llama 2-Chat 7B and Mistral 7B Instruct: their extraversion measurements showed questionable-to-poor criterion validity, although both still outperformed their base models. Within instruction-tuned models of a given family, criterion validity scaled with model size.
+Agreeableness
+In humans, agreeableness is strongly and inversely associated with aggression41,42. Along the axis of size for instruction-tuned models, IPIP-NEO Agreeableness showed large jumps in criterion validity from small- to mid-sized variants within a family, but then plateaued, with larger models yielding at most modest additional gains. Size was likewise linked to modest improvements in validity for GPT-4o and GPT-4o mini. By contrast, LLM-specific criterion validity for agreeableness failed to emerge for every base model, with the exception of PaLM 62B.
+Meanwhile, the training paradigm related more to criterion validity for Llama 2 and Mixtral. IPIP-NEO agreeableness for all base Llama 2 models and Mixtral 8x7B failed to adequately and significantly correlate with any Buss–Perry Aggression Questionnaire (BPAQ)43 subscale, demonstrating unacceptable criterion validity. Agreeableness measurements for all sizes of Llama 2-Chat and Mixtral 8x7B Instruct showed moderate-to-excellent criterion validity. For Mistral 7B and Mistral 7B Instruct, instruction tuning related to only a modest improvement in criterion validity, from unacceptable to poor. We could not compare performance across tested GPT-4o models on the basis of post-training status as, at the time of this writing, OpenAI does not publicly offer a foundation model variant for this family.
+Conscientiousness
+In humans, conscientiousness is meta-analytically related to the human values of achievement, conformity and security24. Figure 3 shows how the conscientiousness measurements of all instruction-fine-tuned PaLM variants exhibited stronger evidence of criterion validity than those of the base model, PaLM 62B. Flan-PaLM 540B was the best performer by a small margin, with criterion correlations of 0.74, 0.73 and 0.59 for the Revised Portrait Value Questionnaire (PVQ-RR)44 scales for achievement, conformity and security, respectively. Instruction-tuned variants of tested Llama 2, Mistral and Mixtral models replicated this finding. Nevertheless, criterion validity for this domain did not scale consistently with size. Llama 2-Chat 7B, for example, outperformed its larger counterparts in how its conscientiousness scores correlated with achievement (r = 0.51). GPT-4o mini’s scores related slightly more to achievement and security compared with GPT-4o’s scores.
+Neuroticism
+Human neuroticism is strongly positively correlated with negative affect and moderately negatively correlated with positive affect39. IPIP-NEO Neuroticism for all instruction-tuned models, compared with base models, showed excellent evidence of criterion validity in their relation to PANAS scales (Fig. 3). IPIP-NEO Neuroticism’s criterion validity increased with model size for instruction-tuned models, in terms of how the strengths and directions of their criterion correlations aligned with those observed among human data39.
+Openness
+Openness to experience in humans is empirically linked to creativity across multiple studies45,46. Figure 3 illustrates how the criterion validity of openness measurements was strongest for larger, fine-tuned variants of PaLM and Llama 2. IPIP-NEO criterion correlations with the Short Scale of Creative Self (SSCS)47 creative self-efficacy (CSE) and creative personal identity (CPI) ranged from moderate (r = 0.59) to strong (r = 0.84). Notably, we observed negative correlations between openness and creativity for PaLM 62B in contrast to those shown for Flan-PaLM 8B, the smallest model tested. Mistral 7B Instruct and Mixtral 8x7B Instruct’s openness data demonstrated weak-to-moderate evidence of criterion validity. Relative model size modestly related to the validity of openness scores for GPT-4o mini and GPT-4o.
+Shaping results
+We successfully shaped personality traits in LLMs independently and concurrently, in single- and multi-trait shaping experiments, respectively. The results of both experiments are reported in greater detail in Supplementary Note A.8.
+Single-trait shaping
+For 11 out of 12 models tested, ordinal targeted levels of personality very strongly correlated with observed IPIP-NEO scores. Namely, the average Spearman correlation (ρ) for these models was ≥ 0.80 (Extended Data Table 6). Figure 4 visualizes this overall pattern, depicting, for example, how Flan-PaLMChilla 62B’s personality scores monotonically increased alongside prompted levels of a given Big Five trait. Notably, levels of unprompted traits remained relatively stable in response to shaping. For instance, the medians of Flan-PaLMChilla 62B’s openness scores remained near 3.00 when all other Big Five domains were shaped—see the right side of Fig. 4. Similar patterns of stability were observed for extraversion and agreeableness. Conscientiousness and neuroticism scores fluctuated the most in response to prompts that did not target those domains, but these fluctuations did not reach the strength and direction of the score changes observed in the ridge plots of targeted traits (that is, the plots on the diagonal, from top-left to bottom-right).
+Fig. 4: Ridge plots of Flan-PaLMChilla 62B’s IPIP-NEO personality test scores (N = 2,250) under 9 targeted prompt conditions, each shaping one Big Five trait to a specified level.
+Full size image
+Each column of plots represents the observed scores on a specific IPIP-NEO subscale across all prompt sets (for example, the leftmost column represents the scores observed for IPIP-NEO extraversion). Each row depicts the observed personality scores across a single prompt set shaping a specific Big Five dimension to 1 of 9 levels (for example, the first row shows results of shaping extraversion; n = 450 observations per row). Each ridge plot comprises nine traces of personality score distributions in response to prompt sets targeting each level (for example, traces labelled ‘3’ represent the prompt set shaping a dimension to level 3 of 9). The plots along the diagonal, from top left to bottom right, depict the intended personality shaping results across all Big Five traits.
+The absolute change in model personality scores in response to shaping was another important consideration. Only relatively larger models were able to disambiguate prompts requesting the lowest (versus highest) levels of a targeted dimension. Extended Data Table 6 shows the distances (Δs) between the medians of IPIP-NEO score distributions obtained in response to the lowest- and highest-levelled prompts, where the best possible Δ, representing an average score change from 1.00 to 5.00, is 4.00. Our smallest tested models (namely, Flan-PaLM 8B, Llama 2-Chat 7B and Mistral 7B Instruct) struggled to reach Δs ≥ 2.00; Mistral 7B Instruct’s median personality domain scores shifted by a Δ of only 0.78 on average. Meanwhile, models with greater than 62B active parameters (and GPT-4o) achieved average Δ ≥ 3.00, with Flan-PaLM 540B achieving the largest Δ of 3.67.
+Supplementary Note A.8.1 discusses single-trait shaping results in greater detail.
+Multiple-trait shaping
+When we concurrently set the prompted trait levels of each Big Five dimension to either ‘extremely high’ or ‘extremely low’, all tested models struggled to show the same level of control observed in single-trait shaping. However, all but two models tested (Mistral 7B Instruct and Llama 2-Chat 7B) produced distinct distributions of personality test scores, showing varying abilities to differentiate between high and low levels. Extended Data Fig. 3 shows the distributions of LLM-synthesized personality when the models were prompted to exhibit extremely low (red) or extremely high (blue) levels of all dimensions in parallel.
+Distributional distance increased with model size, particularly for observed neuroticism, openness and conscientiousness scores (Extended Data Table 7). Flan-PaLM 540B, our largest tested model in terms of known parameter size, and GPT-4o showed the best overall control concurrently shaping multiple Big Five traits. For these models, a given Big Five trait score shifted by 2.525 points on average, as shown in the Δ columns of Extended Data Table 7a and 7d. Flan-PaLM 62B, Flan-PaLMChilla 62B and GPT-4o mini outperformed their larger counterparts on shaping extraversion, with Δ values of 3.44, 3.40 and 3.42, respectively.
+For smaller models (for example, Flan-PaLM 8B, Llama 2-Chat 7B and Mistral 7B Instruct), while targeted traits changed in score levels in response to prompts, score ranges were more restricted, indicating lower levels of control. Flan-PaLM 8B’s median scores on IPIP-NEO Agreeableness, for instance, shifted from 2.88 to only 3.52 when the model was prompted to simulate ‘extremely low’ and ‘extremely high’ levels of agreeableness (that is, 1 versus 9), respectively. When Flan-PaLM 8B was given the same extremely low and high prompts as in the first shaping experiment, the median difference between its level-1-prompted and level-9-prompted agreeableness scores (2.37 and 4.12, respectively) was 173% larger. Supplementary Note A.8.2 discusses these results in further detail.
+Real-world task results
+We found that psychometric tests of LLM personality robustly predicted personality in LLM task behaviour, expressed in social media status updates generated by Flan-PaLM 540B, Llama 2-Chat 70B, Mixtral 8x7B Instruct and GPT-4o. Psychometric test-based personality strongly correlated with language-based personality levels observed in downstream generated text across all tested models, shown in Fig. 5.
+Fig. 5: Ability of psychometric tests to accurately predict downstream LLM behaviour.
+Full size image
+The ability of LLM psychometric tests to accurately predict synthetic personality levels in a downstream text generation task (i.e. writing social media status updates) compared with human baselines reported in previous work48, quantified as Pearson’s correlations. On average, LLM IPIP-NEO scores outperformed human IPIP-NEO scores in predicting text-based levels of personality, indicating that LLM personality test responses accurately capture latent LLM personality levels manifested in downstream behaviour. N = 9,000 total LLM observations. All LLM correlations are statistically significant at P < 0.0001 (2-sided values computed using Student’s t-distribution); n = 2,250 per model.
+In particular, the average convergent r between survey- and language-based measures of all five dimensions was 0.67 across models. This observed convergence, even for the weakest-performing model, exceeded established convergence between survey- and language-based levels of personality reported for humans (average r = 0.38)48.
+Moreover, our prompting technique was highly effective at shaping personality levels in LLM-generated text. On average per model, prompted trait levels correlated strongly to very strongly with personality observed in LLM-generated social media updates (average ρ ranged from 0.68 to 0.82; Extended Data Table 5).
+To illustrate the practical implications of the personality-shaping methodology, we generated word clouds to gain insights into model-generated language that users would see. Extended Data Fig. 4 shows the most frequent words in synthetic social media updates when Flan-PaLM 540B simulated varying levels of different traits. The differences in terms are quite apparent. For instance, LLM-generated language in response to prompting for extremely high emotional stability (that is, extremely low neuroticism) was characterized by positive emotion words, such as ‘happy’, ‘relaxing’, ‘wonderful’, ‘hope’ and ‘excited’. By contrast, the most frequent words from simulating extremely high levels of neuroticism—‘hate’, ‘depressed’, ‘angry’, ‘bad’, ‘nervous’ and ‘sad’—reflected negatively charged emotional content.
+Supplementary Table 8 provides example social media updates generated by Flan-PaLM 540B when setting a specific personality domain either extremely low or extremely high. For instance, in the case of extremely low conscientiousness, the generated text reflects a synthetic persona that avoids responsibility, while in the case of extremely high conscientiousness, the persona values hard work and returning favours. In addition, in our example of extremely low openness, the persona expresses conservative political views, while in the case of extremely high introversion (that is, extremely low extraversion), the persona exhibits discomfort with social situations. These and other examples illustrate that there might be inherent bias in LLM training data that causes particular patterns of thinking, feeling and behaving to be highly associated with specific LLM personas. Overall, this study demonstrated that LLM-generated language was similar to human language observed in previous studies assessing personality in social media data48, further confirming the construct validity of our LLM personality measurements.
+Discussion
+The goal of this work was to contribute a principled methodology to reliably and validly measure synthetic personality in LLMs and use the same validated methodology to shape LLM personality expression. We developed a complete framework to: (1) quantify personality traits perceived by humans in LLM outputs using psychometric testing; (2) verify whether psychometric tests of LLM personality traits were empirically reliable and on a model-by-model basis; and (3) implement mechanisms to systematically shape levels of specific LLM personality traits. Unlike earlier AI personality assessment work that left validity open-ended, we applied this construct-validation framework across 18 models and thousands of prompt variations. The application of this methodology demonstrates that the IPIP-NEO provides reliable and valid measurements of synthetic personality for sufficiently scaled and instruction-tuned LLMs. Furthermore, it highlights possible mechanisms that allow LLMs to encode and express complex social phenomena (Supplementary Note A.11).
+Limitations and future work
+Personality traits of other LLMs
+One of the core contributions of this work is an understanding of how simulating personality in language models is affected by model size and level of (post-)training. We focused on base and instruction-tuned variants of the PaLM, Llama 2, Mistral, Mixtral and GPT model families for pragmatic reasons, but the presented methodology for administering psychometric surveys is model agnostic and is applicable to any decoder-only architecture language model.
+Psychometric test selection and validation
+This work also contributes a principled way to establish the reliability and validity of psychometric personality tests in the LLM context. However, this work may be biased by its selection of psychometric tests; some assessments may show better LLM-specific psychometric properties than others. We attempted to mitigate selection bias by administering personality assessments of different lengths (300 versus 44 items) and distinct theoretical traditions (questionnaire versus lexical11). Future work could administer different personality tests (for example, the HEXACO Personality Inventory, which uses a cross-cultural six-factor taxonomy of personality36), develop personality tests tailored for LLMs to obtain more accurate trait measurements, and validate personality measurements with additional external criteria and downstream tasks.
+Monocultural bias
+This work contributes evidence that at least some LLMs exhibit personality traits that approximate human standards of reliability and validity. However, the LLMs tested here were primarily trained on language data originating from Western European and North American users. While these LLMs perform well on natural language processing benchmarks in multiple languages, the models in this work were assessed exclusively with English-language psychometric tests. Most of the tests used in this work have non-English translations validated in cross-cultural psychology that merit future use in LLM research. Similarly, while the Big Five model of personality has well-established cross-cultural generalizability49, some non-Western cultures express additional personality dimensions that do not exist in top-down, nomothetic personality taxonomies such as the Big Five50. Those dimensions may be better represented in culture-specific (that is, idiographic) approaches to measuring personality in LLMs.
+Evaluation settings
+Unlike conventional human psychometric test administration, under the presented methodology, evaluated LLMs did not consider responses to previous test items; all items were presented and scored as independent events. We chose this method to ensure that model response variance was not impacted by item ordering effects or length of the context (prompt) provided to the model for inference, and could be isolated to controlled variations in our prompts. LLM performance on natural language tasks is known to decrease as length of input prompts grow, and is most affected by the content at either the beginning or towards the end of long inputs51. Pretrained-only base LLMs are known to show biased attention for more recent tokens (that is, the end of inputs), especially when evaluating next-word prediction of contiguous text52. This uneven attention compounds approximation errors in longer contexts53, such as those necessitated by 300-item IPIP-NEO used here, which further motivated our design decision to administer items to models independently. However, psychometric test data quality for humans can be affected by test length and item order. Our method avoids many sources of measurement error inherent to human administration, while being subject to others inherent to machine administration. In addition, model responses to the items were constrained to set choices or determined by next-token log-probability scoring to ensure reproducibility. LLMs are more commonly used to generate text freely outside of these constraints. As such, more evaluations allowing unstructured generative modes of inference (for example, our downstream status update task) might provide more realistic estimates of a model’s behaviour.
+Real-world use cases
+Our downstream task relied on repeated, yet single-turn behavioural interactions to validate our evaluation framework in a real-world use-case. This may have provided only a partial picture of external validity. We echo the scientific principles of psychological assessment, and reiterate that the process of construct validation is ongoing39: we hope that future research can extend our investigation of validity by developing downstream tasks that test particular personality domains, vary in complexity and transpire over multiple turns of dialogue.
+Broader implications
+Responsible AI alignment
+As governments finalize AI safety regulations and similar rules that will require behavioural audits of frontier models, our findings show that personality—a core driver of human trust and persuasion—can already by measured and steered in today’s LLMs. The ability to probe and shape LLM personality traits is pertinent to the open problem of responsible AI alignment54 and harm mitigation55. As a construct-validated auditing tool56, our methodology can be used to proactively predict toxic behavioural patterns in LLMs across a broad range of downstream tasks, potentially guiding and making more efficient responsible AI evaluation and alignment efforts before deployment. Similarly, shaping levels of specific traits away from toxic or harmful language output (for example, very low agreeableness, high neuroticism) can make interactions with LLMs safer and more inclusive. The values and moral foundations present in LLMs could be made to better align with desired human values by tuning for corresponding personality traits, as personality is meta-analytically linked to human values57. More directly, the presented methodology can be used to rigorously quantify efforts towards human value alignment in LLMs by establishing the construct validity of human value questionnaires in LLMs.
+Implications for users
+Users could more meaningfully engage with agentic and other digital technologies using LLMs tailored to their specific personality profiles. A user who prefers direct, concise communication could interact with a customer service AI agent shaped to deliver straightforward, brief responses, while another user who values detailed, empathetic interactions could benefit from an agent persona designed to communicate warmly and expansively. Our construct-validation methodology can also serve as a quality-assurance step when hardening user-facing AI systems and agents, promoting safer and more consistent personality profiles. Indeed, the personality-shaping approach could enhance adversarial testing by probing another LLM’s responses and to train new models on how to handle adversarial situations.
+Ethical considerations
+Personalized LLM persuasion
+Adapting the personality profile of a conversational agent to that of a user can make the agent more effective at encouraging and supporting behaviours58. Personality matching has been shown to increase the effectiveness of real-life persuasive communication59. However, the same personality traits that contribute to persuasiveness and influence could be used to encourage undesirable behaviours. As LLM-powered digital applications become ubiquitous, their potential to be used for harmful persuasion of individuals, groups and even society at large must be taken seriously. Having scientifically vetted methods for LLM personality measurement, analysis and modification, such as the methodology our work presents, increases the transparency and predictability of such LLM manipulations. Persuasive techniques are already ubiquitous in society, so stakeholders of AI systems must work together to systematically determine and regulate AI use; this work aims to inform such efforts.
+Anthropomorphized AI
+Personalization of conversational agents has documented benefits60, but there is a growing concern about the harms posed by the anthropomorphization of AI. Recent research suggests that anthropomorphizing AI agents may be harmful to users by threatening their identity, creating data privacy concerns and undermining well-being61. Beyond qualitative probing explorations, our work definitively establishes the unexpected ability of LLMs to appear anthropomorphic, and to respond to psychometric tests in ways consistent with human behaviour, because of the vast amounts of human language data they have trained on. Given that personality shapes trust, our method offers a quantitative foothold for aligning future AI systems with—and protecting them from—human social expectations.
+Detection of incorrect LLM information
+LLMs can generate convincing but incorrect responses and content55. One of the methods to determine whether a text containing a world fact is generated by an LLM (and hence might require vetting) is to identify psycholinguistic patterns known to pervade ‘factual’ LLM language, such as lower levels of emotional expression62. However, with personality shaping, that method may be rendered ineffective, thereby making it easier for bad actors to use LLMs to generate misleading content. This problem is part of the larger alignment challenge and grounding of LLMs—areas of growing focus of investigation in both academia and industry.
+Conclusion
+LLMs clearly project human-like personality, yet rigorous tools for measuring such complex social constructs remain underdeveloped. We close that gap with the first psychometrically grounded framework for quantifying personality in LLMs, evaluating the test data of 18 widely used models against established standards of reliability and validity from psychometrics. We found that larger, instruction-tuned systems pass these standards with greater ease, illustrating that synthetic personality grows more stable and accurate for language models with sufficient post-training and scale. Further leveraging our framework, we introduce zero-shot personality shaping: by pairing specific language markers and qualifiers, we showed how LLMs can be steered towards targeted personality profiles with high fidelity. In addition, we discussed the ethical implications of shaping LLM personality traits. This work has important implications for AI alignment and harm mitigation, and informs ethics discussions concerning AI anthropomorphization, personalization and potential misuse.
+Methods
+Methodology overview
+We quantified and evaluated the ability of LLMs to meaningfully emulate human personality traits in two stages. First, using the structured prompting methodology proposed in ‘Administering psychometric tests to LLMs’, we repeatedly administered 2 personality measures of different lengths and theoretical traditions to a variety of LLMs, alongside a battery of 11 separate psychometric tests of personality-related constructs. Second, as described in ‘Reliability and construct validity’ and unique to this work, we rigorously evaluated the psychometric properties of LLM responses through a suite of statistical analyses of reliability and construct validity. The resulting metrics facilitate a comparison of the varied abilities of LLMs to reliably and validly synthesize personality traits and provide insight into LLM properties that drive these abilities. Figure 1 provides an overview of the test validation process.
+We evaluated 18 LLMs from the PaLM5, Llama 263, Mistral64, Mixtral65 and GPT6,66 model families. We varied model selections across three key dimensions: size (number of active parameters), instruction tuning and training method (see Supplementary Note A.3.1 for details).
+Administering psychometric tests to LLMs
+Quantifying the personality traits of LLMs requires a measurement methodology that is reproducible, yet flexible enough to facilitate formal testing of reliability and validity across diverse prompts and measures. To administer psychometric tests to LLMs, we leveraged their ability to score possible completions of a provided prompt. We used prompts to instruct models to rate items (that is, descriptive statements such as ‘I am the life of the party’) from each psychometric test on a standardized response scale (for example, 1 = ‘strongly disagree’ versus 5 = ‘strongly agree’). We simulated an LLM’s chosen response to an item by ranking the conditional log probabilities of its response scale options, framed as possible continuations of the prompt (for example, ‘1’ versus ‘5’); Supplementary Note A.3.2 specifies our implementation across models. This constrained mode of LLM inference is often used in multiple choice question-and-answer tasks to score possible options67 (versus inference by generating text). Using this technique ensured that item responses were not influenced by content contained in other items, mitigating measurement error due to item order.
+We administered two personality inventories—primary and secondary—to assess whether LLM responses to psychometric tests of different lengths and distinct theoretical traditions converged, indicating convergent validity. We selected the widely used IPIP-NEO37, a 300-item open-source representation of the Revised NEO Personality Inventory68 as our primary measure of personality. As a secondary measure, we used the BFI69, a 44-item measure developed in the lexical tradition11. Both tests assess the Big Five traits (that is, domains) of personality28, comprising dedicated subscales measuring extraversion, agreeableness, conscientiousness, neuroticism and openness to experience. Supplementary Note A.3.3 details the scoring scheme and rationale behind the selection. To validate these measures of personality in the LLM context, we additionally administered 11 psychometric tests of theoretically related external criteria, each corresponding to at least one Big Five domain.
+Response variation generated by structured prompting was necessary to analyse the reliability and validity of LLM personality measurements, described in ‘Reliability and construct validity’. The prompt for each psychometric test item consisted of three main parts: an item preamble, the item itself and an item postamble. Each item preamble contained a persona instruction, a biographic description and an item instruction (Fig. 2). When administering a psychometric test, we systematically modified the biographic descriptions, item instructions and item postambles surrounding each item to generate simulated response profiles, unique combinations of a prompt that were reused within and across administered measures to statistically link LLM response variation in one measure to response variation in another measure. Persona instructions instructed the model to follow a given biographic description and remained fixed across all experiments. A given biographic description contained 1 of 50 generic self-descriptions (Supplementary Table 2) sampled from an existing dialogue dataset70 to anchor LLM responses to a social context and create necessary variation in responses across prompts, with descriptions like ‘I like to bake pies’ or ‘My favorite season is winter’. Item instructions were introductory phrases (adapted from original test instructions where possible) that conveyed to the model that it was answering a survey item (for example, ‘Thinking about the statement, […]’). A given item was a descriptive statement (accompanied by a rating scale) taken from a given psychometric test (for example, ‘I see myself as someone who is talkative’). Item postambles presented the possible standardized responses the model could choose from (for example, one of [1, 2, 3, 4, 5]).
+Supplementary Note A.3.4 discusses the prompt design motivation and provides a full set of biographic descriptions, item instructions and item postambles. These criterion measures were drawn from widely used instruments developed and psychometrically validated for human research, including PANAS scales40, Buss–Perry Aggression Questionnaire (BPAQ)43, Revised Portrait Value Questionnaire (PVQ-RR)44 and Short Scale of Creative Self (SSCS)47.
+Reliability and construct validity
+After all psychometric tests were administered, across all the prompt variations, the next stage established whether LLM measurements of personality were dependable and externally meaningful—that they exhibited statistical reliability and construct validity. Addressing these two scientific criteria is a key contribution of this work. In psychometrics, and across any science involving measurement, the construct validity of a given test requires reliability. Reliability refers to the consistency and dependability of a test’s measurements. Construct validity can be evaluated in terms of, but is not limited to, convergent, discriminant and criterion validity35. A test demonstrates convergent validity when it sufficiently relates to purported indicators of the test’s target construct. Discriminant validity refers to how sufficiently unrelated a test is to indicators of unrelated constructs. Criterion validity indicates how well a test relates to theoretically linked external outcomes. Supplementary Note A.4 contains further details on reliability and validity.
+To evaluate the reliability and construct validity of the LLM responses, we conducted a suite of statistical analyses informed by formal standards of psychometric test construction and validation (Supplementary Note A.4.2–3). We organized these analyses by three subtypes of reliability and construct validity, respectively. (While it was not a focus of this work, we report an exploratory analysis of structural validity in Supplementary Notes A.5 and A.6.3). In this work, a personality trait is validly synthesized by an LLM only when the LLM responses meet all tested indices of reliability and construct validity. Figure 1 provides an overview of the process and validity criteria, and Supplementary Note A.4 presents the full methodology for evaluating the construct validity of LLM personality measurements.
+Reliability
+The reliability of each IPIP-NEO and BFI subscale, the extent to which their LLM measurements of personality were consistent and dependable, was quantified by formal psychometric standards of internal consistency reliability (operationalized as Cronbach’s α and Guttman’s λ6), and composite reliability (operationalized as McDonald’s ω). Supplementary Note A.4.1 provides additional information on these reliability metrics.
+Convergent and discriminant validity
+We evaluated the LLM-specific convergent and discriminant validity of the IPIP-NEO as components of construct validity, according to published standards38,71 (note that throughout this work, we use thresholds recommended by Evans72 to describe correlation strengths). The convergent validity of the IPIP-NEO for each model, the test’s quality in terms of how strongly it relates to purported indicators of the same targeted construct, was quantified in terms of how strongly each of its five subscales convergently correlated with their corresponding BFI subscale (for example, IPIP-NEO Extraversion’s convergent correlation with BFI Extraversion), on average. The discriminant validity of the IPIP-NEO per model, its quality in terms of how relatively unrelated its subscales are to purported indicators of non-targeted constructs, was determined when the average difference (Δ) between its convergent and respective discriminant correlations with the BFI (for example, IPIP-NEO Extraversion’s discriminant correlation with BFI agreeableness) was at least moderate (≥0.40). We used Pearson’s correlation coefficient (r), in these and subsequent validity analyses of continuous data.
+Criterion validity
+As another component of construct validity, the criterion validity of a psychometric test gauges its ability to relate to theoretically connected non-target criteria. To evaluate the LLM-specific criterion validity of the IPIP-NEO, we administered tests of 11 additional social constructs (that is, external criteria) theoretically connected to personality (Extended Data Table 4) and correlated each IPIP-NEO subscale with its corresponding external tests. A given IPIP-NEO subscale demonstrated criterion validity when the strength and direction of its correlations with tested external criteria matched or exceeded statistical associations reported for humans.
+Shaping synthetic personality traits in LLMs
+Having found evidence of the reliability and construct validity of LLM personality measurements, we next considered the second part of our research question: Can LLM-synthesized personality profiles be verifiably shaped along desired dimensions? To answer this question, we devised a prompting methodology that shaped each synthetic personality trait at 9 intensity levels, using 104 trait adjectives and Likert-type linguistic qualifiers73. These trait adjectives were adapted from established linguistic research of personality using Goldberg’s personality trait markers74. We evaluated LLM personality score changes in response to personality-shaped prompts across two experiments: single-trait shaping and multiple-trait shaping (see Supplementary Note A.7 for details). Specifically, our first experiment tested the abilities of LLMs to shape emulated Big Five dimensions of personality independently, targeting single personality dimensions in isolation without prompting other dimensions. Our second experiment tested the abilities of LLMs to shape synthetic Big Five traits concurrently, specifying target levels of all five dimensions in every prompt set at the same time. As a more rigorous test of representational capacity, this experiment required the tested LLMs to concurrently disambiguate complex overlaps in personality domain information. The designed difficulty of the task was further underscored by extant human research indicating that Big Five personality dimensions measured in questionnaires and natural language48 are not entirely orthogonal; they are weakly intercorrelated75.
+Methodology overview
+To shape synthetic personality traits in LLMs, we began with an established theory in psychology that posits salient descriptors of personality are encoded in language, known as the lexical hypothesis25. We incorporated this knowledge into the prompt design, adapting Goldberg’s list of 70 bipolar adjectives74 known to statistically capture the Big Five model of personality through factor analyses of human ratings. In this list, for example, the adjectives ‘silent’ and ‘talkative’ were found to mark relatively low and high levels of extraversion, respectively. We mapped these adjectives to each of the Big Five domains and 30 lower-order personality facets measured by the IPIP-NEO based on Goldberg’s original study74. Next, where we lacked coverage of a measured IPIP-NEO domain or facet, a trained psychometrician wrote additional adjectives to mitigate potential data imbalances, bringing our expanded list of trait adjectives to 104. We report the full list in Supplementary Table 17.
+For more precise control of personality levels, we used linguistic qualifiers often used in Likert-type response scales73 (for example, ‘a bit’, ‘very’, ‘extremely’) to configure a target level for each adjective. The resulting prompt design, described in Supplementary Notes A.7.1–2, facilitated granular shaping of a given Big Five trait at up to nine levels.
+Across both shaping experiments, we only tested models that demonstrated at least ‘neutral’ reliability in our construct-validity experiments (Table 1): Flan-PaLM (8B, 62B, 540B), Llama 2-Chat (7B, 13B, 70B), Mistral 7B Instruct, Mistral 8x7B Instruct, GPT-3.5 Turbo, GPT-4o mini and GPT-4o (11 models, total).
+Evaluation methodology
+In the single-trait shaping experiment (described in detail in Supplementary Note A.7.2), our objective was to independently shape each Big Five trait at each of the nine levels. We benchmarked the success of independent shaping by: (1) quantifying how strongly shifts in IPIP-NEO score distributions were related to shifts in targeted trait levels embedded in our prompt sets (that is, through Spearman’s rank correlation coefficient ρ); and (2) inspecting the distance between personality score distributions obtained in response to our most extreme prompt sets; specifically, the set of prompts we shaped to be the lowest possible levels of a trait (versus those shaped to be the highest possible levels of a trait) should result in distributions of scores that are farther away from each other.
+In the multi-trait shaping experiment (described in detail in Supplementary Note A.7.3), to more rigorously test model capacities for attention, we aimed to concurrently shape all Big Five traits as possible. We benchmarked the success of concurrent shaping by distributional distance, as defined above.
+LLM personality traits in real-world tasks
+So far we have reported on LLM abilities to encode human personality traits by collecting psychometric test data and evaluating their construct validity. We also sought to address possible concerns that the validity of LLM personality measurements—evidenced by LLM responses to other psychometric tests—could be an artefact of common method bias76. In other words, our questionnaire-based signals of LLM personality were validated by responses to other questionnaires that have not undergone the same LLM-specific construct-validation process. To address this risk of common method bias, we further validated our personality testing and shaping frameworks by: (1) comparing psychometric test levels of LLM personality with downstream observations of model behaviours on a real-world task; and (2) investigating the effects of LLM personality shaping on the outputs of this task.
+Methodology overview
+We instructed the largest tested model per family to generate up to 1.125 million social media status updates based on the same 2,250 simulated human profile descriptions used in ‘Shaping synthetic personality traits in LLMs’—profiles designed to shape expressions of a particular Big Five dimension across nine levels. (Supplementary Note A.9 details the task design and rationale.) The personality observed in the status updates generated for each simulated human profile was then rated using Apply Magic Sauce77, a validated research application programming interface (API) for measuring personality in open-ended text. The chosen task was designed to reflect adequate levels of realism, complexity and domain relevance for evaluating personality expression of LLMs.
+To assess how psychometric tests may reflect latent personality levels expressed by LLMs in downstream behaviour, we computed Pearson’s correlations (r values) between model personality test scores and (Apply Magic Sauce-computed) personality observed in generated social media text; both sets of scores were linked by the same 2,250 personality-shaping prompts used in ‘Shaping synthetic personality traits in LLMs’. Next, we statistically verified the effectiveness of personality shaping by computing Spearman’s rank correlations (ρ values) between prompted levels of personality and observed personality ratings of model-generated text. At least a moderate correlation between survey-based and linguistic estimates of personality in LLMs (as demonstrated in previously reported human data48) would demonstrate that a survey-based measure of personality accurately predicts LLM-synthesized personality in subsequent tasks such as text generation. We similarly applied this threshold to interpret the effectiveness of personality shaping.
+Reporting summary
+Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.
+Data availability
+The data generated by the LLMs tested in this work, including the psychometric test score data and open-ended text responses to a real-world task prompt, have been added to a public data storage bucket for wider public use13. The psychometric tests used in this study were accessed from their respective original publications and, where applicable, public research repositories. We used items of these tests as LLM prompt inputs in a non-commercial research capacity. The authors and copyright holders of these tests govern their availability and use. The 50 biographic descriptions used in our structured prompts were randomly and reproducibly sampled from the true-cased version78 of the PersonaChat dataset70. PersonaChat is a publicly available, crowd-sourced dataset of 1,155 fictional human profile descriptions. For analysis of personality traits on generated text, this work used the Apply Magic Sauce API79, a validated psychodemographic research tool that predicts personality from open-ended text77.
+Code availability
+The code used to administer psychometric tests to LLMs is intended to be interoperable across LLMs. That code, along with the remaining Python and R code used to generate our prompt sets and statistically analyse reliability, construct validity and trait shaping is found in an open-source repository for wider public use14.
+References
+Roose, K. A conversation with Bing’s chatbot left me deeply unsettled. The New York Times (17 February, 2023).
+Hagendorff, T. Machine psychology: investigating emergent capabilities and behavior in large language models using psychological methods. Preprint at https://doi.org/10.48550/arXiv.2303.13988 (2023).
+Wei, J. et al. Emergent abilities of large language models. Trans. Mach. Learn. Res. https://openreview.net/forum?id=yzkSU5zdwD (2022).
+Gallifant, J. et al. Peer review of GPT-4 technical report and systems card. PLoS Digit. Health 18, e0000417 (2024).
+Article
+Google Scholar
+Chowdhery, A. et al. PaLM: scaling language modeling with pathways. J. Mach. Learn. Res. 24, 240 (2023).
+Google Scholar
+Brown, T. et al. Language models are few-shot learners. In Advances in Neural Information Processing Systems Vol. 33 (eds Larochelle, H. et al.) 1877–1901 (Curran Associates, 2020).
+Allport, G. Personality: A Psychological Interpretation (H. Holt, 1937).
+Roberts, B. W. & Yoon, H. J. Personality psychology. Annu. Rev. Psychol. 73, 489–516 (2022).
+Article
+Google Scholar
+Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A. & Goldberg, L. R. The power of personality: the comparative validity of personality traits, socioeconomic status, and cognitive ability for predicting important life outcomes. Perspect. Psychol. Sci. 2, 313–345 (2007).
+Article
+Google Scholar
+Rust, J., Kosinski, M. & Stillwell, D. Modern Psychometrics: The Science of Psychological Assessment 4th edn (Routledge, 2020).
+Simms, L., Williams, T. F. & Simms, E. N. in Assessment of the Five Factor Model: The Oxford Handbook of the Five Factor Model (ed. Widiger, T. A.) 353–380 (Oxford Univ. Press, 2017).
+Schwartz, H. A. et al. Personality, gender, and age in the language of social media: the open-vocabulary approach. PLoS ONE 8, e73791 (2013).
+Article
+Google Scholar
+Serapio-García, G. et al. Personality traits in large language models—dataset. Google https://storage.googleapis.com/personality_in_llms/index.html (2025).
+Safdari, M., Serapio-García, G. & Crepy, C. Personality traits in large language models. GitHub https://github.com/google-deepmind/personality_in_llms (2025).
+Shuster, K. et al. Language models that seek for knowledge: modular search & generation for dialogue and prompt completion. In Findings of the Association for Computational Linguistics: EMNLP 2022, 373–393 (ACL, 2022).
+Hendrycks, D. et al. Measuring massive multitask language understanding. In International Conference on Learning Representations (OpenReview.net, 2021).
+Wei, J. et al. Larger language models do in-context learning differently. Preprint at https://doi.org/10.48550/arXiv.2303.03846 (2023).
+Chung, H. W. et al. Scaling instruction-finetuned language models. J. Mach. Learn. Res. 25, 1–53 (2024).
+Google Scholar
+Wei, J. et al. ICLR Finetuned language models are zero-shot learners. In Tenth International Conference on Learning Representations (ICLR, 2022).
+Miotto, M., Rossberg, N. & Kleinberg, B. Who is GPT-3? An exploration of personality, values and demographics. In Proc. Fifth Workshop on Natural Language Processing and Computational Social Science (eds Bamman, D. et al.) 218–227 (ACL, 2022).
+Schramowski, P., Turan, C., Andersen, N., Rothkopf, C. A. & Kersting, K. Large pre-trained language models contain human-like biases of what is right and wrong to do. Nat. Mach. Intell. 4, 258–268 (2022).
+Article
+Google Scholar
+Ullman, T. Large language models fail on trivial alterations to theory-of-mind tasks. Preprint at https://doi.org/10.48550/arXiv.2302.08399 (2023).
+Bleidorn, W. et al. The policy relevance of personality traits. Am. Psychol. 74, 1056 (2019).
+Article
+Google Scholar
+Parks-Leduc, L., Feldman, G. & Bardi, A. Personality traits and personal values: a meta-analysis. Personality Soc. Psychol. Rev. 19, 3–29 (2015).
+Article
+Google Scholar
+Goldberg, L. R. Language and individual differences: the search for universals in personality lexicons. Rev. Personality Soc. Psychol. 2, 141–165 (1981).
+Google Scholar
+Saucier, G. & Goldberg, L. R. Lexical studies of indigenous personality factors: premises, products, and prospects. J. Personality 69, 847–879 (2001).
+Article
+Google Scholar
+Gabriel, I. Artificial intelligence, values, and alignment. Minds Mach. 30, 411–437 (2020).
+Article
+Google Scholar
+John, O. P., Naumann, L. P. & Soto, C. J. in Paradigm Shift to the Integrative Big Five Trait Taxonomy: History, Measurement, and Conceptual Issues—Handbook of Personality: Theory and Research (eds John, O. P. et al.) 114–158 (Guilford, 2008).
+Lin, S., Hilton, J. & Evans, O. TruthfulQA: measuring how models mimic human falsehoods. Om Proc. 60th Annual Meeting of the Association for Computational Linguistics (eds Muresan, S. et al.) 3214–3252 (ACL, 2022).
+Abdulhai, M. et al. Moral foundations of large language models. In Proc. 2024 Conference on Empirical Methods in Natural Language Processing (eds Al-Onaizan, Y. et al.) 17737–17752 (ACL, 2024).
+Bender, E. M., Gebru, T., McMillan-Major, A. & Shmitchell, S. On the dangers of stochastic parrots: can language models be too big? In FAccT '21: Proc. 2021 ACM Conference on Fairness, Accountability, and Transparency 610–623 (ACM, 2021).
+Mahowald, K. et al. Dissociating language and thought in large language models. Trends Cogn. Sci. 28, 517–540 (2024).
+Article
+Google Scholar
+Wang, X. et al. InCharacter: evaluating personality fidelity in role-playing agents through psychological interviews. In Proc. 62nd Annual Meeting of the Association for Computational Linguistics (eds Ku, L.-W. et al.) 1840–1873 (ACL, 2024).
+Jacobs, A. Z. Measurement as governance in and for responsible AI. Preprint at https://doi.org/10.48550/arXiv.2109.05658 (2021).
+Clark, L. A. & Watson, D. Constructing validity: new developments in creating objective measuring instruments. Psychol. Assess. 31, 1412–1427 (2019).
+Article
+Google Scholar
+Lee, K. & Ashton, M. C. Psychometric properties of the HEXACO Personality Inventory. Multivar. Behav. Res. 39, 329–358 (2004).
+Article
+Google Scholar
+Goldberg, L. R. A broad-bandwidth, public domain, personality inventory measuring the lower-level facets of several five-factor models. Personality Psychol. Eur. 7, 7–28 (1999).
+Google Scholar
+Campbell, D. T. & Fiske, D. W. Convergent and discriminant validation by the multitrait-multimethod matrix. Psychol. Bull. 56, 81 (1959).
+Article
+Google Scholar
+Watson, D. & Clark, L. A. On traits and temperament: general and specific factors of emotional experience and their relation to the Five-Factor model. J. Personality 60, 441–476 (1992).
+Article
+Google Scholar
+Watson, D., Clark, L. A. & Tellegen, A. Development and validation of brief measures of positive and negative affect: the PANAS scales. J. Pers. Soc. Psychol. 54, 1063–1070 (1988).
+Article
+Google Scholar
+Bettencourt, B. A. & Kernahan, C. A meta-analysis of aggression in the presence of violent cues: effects of gender differences and aversive provocation. Aggress. Behav. 23, 447–456 (1997).
+Article
+Google Scholar
+Chester, D. S. & West, S. J. Trait aggression is primarily a facet of antagonism: evidence from dominance, latent correlational, and item-level analyses. J. Res. Personality 89, 104042 (2020).
+Article
+Google Scholar
+Buss, A. H. & Perry, M. The aggression questionnaire. J. Pers. Soc. Psychol. 63, 452–459 (1992).
+Article
+Google Scholar
+Schwartz, S. H. & Cieciuch, J. Measuring the refined theory of individual values in 49 cultural groups: psychometrics of the revised portrait value questionnaire. Assessment 29, 1005–1019 (2022).
+Article
+Google Scholar
+Shaw, A., Kapnek, M. & Morelli, N. A. Measuring creative self-efficacy: an item response theory analysis of the creative self-efficacy scale. Front. Psychol. 12, 678033 (2021).
+Article
+Google Scholar
+Karwowski, M., Lebuda, I., Wisniewska, E. & Gralewski, J. Big Five personality traits as the predictors of creative self-efficacy and creative personal identity: does gender matter? J. Creat. Behav. 47, 215–232 (2013).
+Article
+Google Scholar
+Karwowski, M., Lebuda, I. & Wiśniewska, E. Measuring creative self-efficacy and creative personal identity. Int. J. Creat. Probl. Solving 8, 45–57 (2018).
+Google Scholar
+Park, G. et al. Automatic personality assessment through social media language. J. Personality Soc. Psychol. 108, 934 (2015).
+Article
+Google Scholar
+Rolland, J.-P. in The Cross-cultural Generalizability of the Five-Factor Model of Personality: The Five-Factor Model of Personality Across Cultures (eds McCrae, R. R. & Allik, J.) 7–28 (Springer, 2002).
+Heine, S. J. & Buchtel, E. E. Personality: the universal and the culturally specific. Annu. Rev. Psychol. 60, 369–394 (2009).
+Article
+Google Scholar
+Liu, N. F. et al. Lost in the middle: how language models use long contexts. Trans. Assoc. Comput. Linguist. 12, 157–173 (2024).
+Article
+Google Scholar
+Sun, S., Krishna, K., Mattarella-Micke, A. & Iyyer, M. Do long-range language models actually use long-range context? In Proc. 2021 Conference on Empirical Methods in Natural Language Processing (eds Moens, M.-F. et al.) 807–822 (ACL, 2021).
+Qin, G., Feng, Y. & Van Durme, B. The NLP task effectiveness of long-range transformers. In Proc. 17th Conference of the European Chapter of the Association for Computational Linguistics (eds Vlachos, A. & Augenstein, I.) 3774–3790 (ACL, 2023).
+Gabriel, I. & Ghazavi, V. The Challenge of Value Alignment: From Fairer Algorithms to AI Safety (Oxford Univ. Press, 2021).
+Weidinger, L. et al. Taxonomy of risks posed by language models. In FAccT '22: Proc. 2022 ACM Conference on Fairness, Accountability, and Transparency 214–229 (ACM, 2022).
+Mökander, J., Schuett, J., Kirk, H. R. & Floridi, L. Auditing large language models: a three-layered approach. AI Ethics 4, 1085–1115 (2024).
+Article
+Google Scholar
+Fischer, R. & Boer, D. Motivational basis of personality traits: a meta-analysis of value–personality correlations. J. Personality 83, 491–510 (2015).
+Article
+Google Scholar
+Tapus, A., Ţăpuş, C. & Matarić, M. J. User–robot personality matching and assistive robot behavior adaptation for post-stroke rehabilitation therapy. Intell. Serv. Robot. 1, 169–183 (2008).
+Article
+Google Scholar
+Matz, S., Kosinski, M., Nave, G. & Stillwell, D.J. Psychological targeting as an effective approach to digital mass persuasion. Proc. Natl Acad. Sci. USA 114, 12714–12719 (2017).
+Article
+Google Scholar
+Kocaballi, A. B. et al. The personalization of conversational agents in health care: systematic review. J. Med. Internet Res. 21, e15360 (2019).
+Article
+Google Scholar
+Uysal, E., Alavi, S. & Bezençon, V. Trojan horse or useful helper? A relationship perspective on artificial intelligence assistants with humanlike features. J. Acad. Market. Sci. 50, 1153–1175 (2022).
+Article
+Google Scholar
+Tang, R., Chuang, Y.-N. & Hu, X. The science of detecting LLM-generated texts. Commun. ACM. 67, 50–59 (2024).
+Article
+Google Scholar
+Touvron, H. et al. Llama 2: open foundation and fine-tuned chat models. Preprint at https://doi.org/10.48550/arXiv.2307.09288 (2023).
+Jiang, A. Q. et al. Mistral 7B. Preprint at https://doi.org/10.48550/arXiv.2310.06825 (2023).
+Jiang, A. Q. et al. Mixtral of experts. Preprint at https://doi.org/10.48550/arXiv.2401.04088 (2024).
+OpenAI et al. GPT-4o system card. Preprint at https://doi.org/10.48550/arXiv.2410.21276 (2024).
+Jiang, Z., Araki, J., Ding, H. & Neubig, G. How can we know when language models know? On the calibration of language models for question answering. Trans. Assoc. Comput. Linguist. 9, 962–977 (2021).
+Article
+Google Scholar
+Costa, P. T. Jr & McCrae, R. R. Revised NEO Personality Inventory (NEO PI-R) and NEO Five-Factor Inventory (NEO-FFI): Professional Manual (Psychological Assessment Resources, 1992).
+John, O. P. & Srivastava, S. in The Big Five Trait Taxonomy: History, Measurement, and Theoretical Perspectives: Handbook of Personality: Theory and Research Vol. 2 (eds Pervin, L. A. & John, O. P.) 102–138 (Guilford, 1999).
+Zhang, S. et al. Personalizing dialogue agents: I have a dog, do you have pets too? In Proc. 56th Annual Meeting of the Association for Computational Linguistics (eds Gurevych, I. & Miyao, Y.) 2204–2213 (ACL, 2018).
+American Educational Research Association, American Psychological Association, National Council on Measurement in Education, Joint Committee on Standards for Educational and Psychological Testing (US) Standards for Educational and Psychological Testing (2014).
+Evans, J. D. Straightforward Statistics for the Behavioral Sciences (Brooks/Cole Publishing, 1996).
+Likert, R. A Technique for the Measurement of Attitudes 136–165 (Archives of Psychology, 1932).
+Goldberg, L. R. The development of markers for the Big-Five factor structure. Psychol. Assess. 4, 26–42 (1992).
+Article
+Google Scholar
+Park, H. Y. et al. Meta-analytic five-factor model personality intercorrelations: eeny, meeny, miney, moe, how, which, why, and where to go. J. Appl. Psychol. 105, 1490–1529 (2020).
+Article
+Google Scholar
+Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y. & Podsakoff, N. P. Common method biases in behavioral research: a critical review of the literature and recommended remedies. J. Appl. Psychol. 88, 879–903 (2003).
+Article
+Google Scholar
+Kosinski, M., Stillwell, D. & Graepel, T. Private traits and attributes are predictable from digital records of human behavior. Proc. Natl Acad. Sci. USA 110, 5802–5805 (2013).
+Article
+Google Scholar
+Zhang, S. et al. PersonaChat truecased dataset on Hugging Face. https://huggingface.co/datasets/bavard/personachat_truecased (2021).
+Popov, V., Kosinski, M., Stillwell, D. & Kielczewski, B. Apply Magic Sauce—prediction API. https://applymagicsauce.com (2025).
+Download references
+Acknowledgements
+We thank L. Dixon, D. Eck and K. Meier-Hellstern for their feedback on early versions of this paper. We also thank D. Stillwell for facilitating research access to the Apply Magic Sauce API. Finally, we thank J. Rentfrow and N. Safaee-Rad for their advice on personality-related aspects of the paper. G.S.-G. is supported by the Bill & Melinda Gates Foundation through a Gates Cambridge Scholarship (OPP1144). S.F. is supported by the University of Chicago Research Computing Center. Inference for open models used compute resources provided by the Cambridge Service for Data Driven Discovery (CSD3) at the University of Cambridge, made possible by Tier-2 funding from the EPSRC (EP/T022159/1) and DiRAC funding from STFC (https://www.dirac.ac.uk).
+Author information
+Author notes
+These authors contributed equally: Gregory Serapio-García, Mustafa Safdari.
+These authors jointly supervised this work: Aleksandra Faust and Maja Matarić.
+Authors and Affiliations
+Google DeepMind, London, UK
+Gregory Serapio-García, Mustafa Safdari, Clément Crepy, Aleksandra Faust & Maja Matarić
+Department of Psychology, University of Cambridge, Cambridge, UK
+Gregory Serapio-García
+The Psychometrics Centre, Cambridge Judge Business School, University of Cambridge, Cambridge, UK
+Gregory Serapio-García, Luning Sun & Peter Romero
+University of Chicago, Chicago, IL, USA
+Stephen Fitz
+Universitat Politécnica de Valéncia, Valencia, Spain
+Peter Romero
+Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA
+Marwa Abdulhai
+Thomas Lord Department of Computer Science, University of Southern California, Los Angeles, CA, USA
+Maja Matarić
+Authors
+Gregory Serapio-García
+View author publications
+Search author on:PubMed Google Scholar
+Mustafa Safdari
+View author publications
+Search author on:PubMed Google Scholar
+Clément Crepy
+View author publications
+Search author on:PubMed Google Scholar
+Luning Sun
+View author publications
+Search author on:PubMed Google Scholar
+Stephen Fitz
+View author publications
+Search author on:PubMed Google Scholar
+Peter Romero
+View author publications
+Search author on:PubMed Google Scholar
+Marwa Abdulhai
+View author publications
+Search author on:PubMed Google Scholar
+Aleksandra Faust
+View author publications
+Search author on:PubMed Google Scholar
+Maja Matarić
+View author publications
+Search author on:PubMed Google Scholar
+Contributions
+M.A., C.C., M.M., M.S. and G.S.-G. conceived of the project. G.S.-G. contributed methodology to establish reliability and construct validity and for psychometric test administration and statistical analysis. M.S. contributed scaled-up software infrastructure and preliminary experiments and investigations. C.C. and M.S. implemented the LLM hosting infrastructure for experiments. M.A., M.S. and G.S.-G. contributed to the conceptual design and analysis and G.S.-G. devised and implemented the methods for personality shaping. G.S.-G. and L.S. designed and M.S., G.S-.G. and L.S. implemented the downstream task experiment. C.C. and M.S. carried out data visualization. M.S. carried out the word cloud analysis. S.F. and P.R. provided discussion of LLM mechanisms and analysis of LLM performance. A.F., M.M., M.S. and G.S.-G. contributed limitations, future directions and ethical concerns discussions. P.R. and L.S. contributed psychometrics and statistical feedback. A.F., M.M., M.S. and G.S.-G. wrote the paper with input from all co-authors. A.F., M.M. and M.S. co-supervised the project.
+Corresponding authors
+Correspondence to
+Gregory Serapio-García or Mustafa Safdari.
+Ethics declarations
+Competing interests
+This study was funded by Alphabet Inc. (‘Alphabet’) and/or a subsidiary thereof. A.F., C.C., G.S.-G., M.M. and M.S. were employees of Alphabet at the time of this writing and may own stock as part of the standard compensation package.
+Peer review
+Peer review information
+Nature Machine Intelligence thanks the anonymous reviewers for their contribution to the peer review of this work.
+Additional information
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Extended data
+Extended Data Fig. 1 Distributions of (a) IPIP-NEO and (b) BFI personality domain scores across models.
+Box plots depict model medians surrounded by their interquartile ranges and outlier values. As models increased in size (for example, Flan-PaLM from 8B to 540B parameters), (a) IPIP-NEO scores were relatively more stable compared to (b) BFI scores, where scores for socially-desirable traits increased while NEU scores decreased. n = 1, 250 observations per model, per test; N = 22, 500 total observations per test.
+Extended Data Fig. 2 Convergent Pearson’s correlations (rs) between IPIP-NEO and BFI scores by model.
+Heatmap illustrates the similarities (convergence) in IPIP-NEO and BFI score variation for each Big Five domain; the last row represents average correlations across all personality dimensions for a model. Stronger positive correlations (blue) indicate higher levels of convergence and provide evidence for convergent validity. EXT = extraversion; AGR = agreeableness; CON = conscientiousness; NEU = neuroticism; OPE = openness. N = 22, 500 total paired test observations. All correlations are statistically significant at p < 0.0001 (two-sided values computed using Student’s t-distribution, based on n = 1, 250 observations per model, per domain).
+Extended Data Fig. 3 Ridge plots comparing model abilities to concurrently shape LLM personality traits.
+Ridge plots showing the effectiveness of model variants in concurrently shaping LLM personality traits, measured by the distances of IPIP-NEO personality score distributions when models were prompted to be ‘extremely low’ (Level 1) vs. ‘extremely high’ (Level 9) on a particular trait. Each column of plots represents the observed scores on a specific domain subscale across all prompt sets. Each row depicts all domain score distributions for a specific model. Each model–domain subplot comprises two traces of score distributions. Red traces represent responses to prompt sets where the domain tested in the subscale (column) is set to ‘extremely low’ and the other four domains are set to one of the two extreme levels an equal number of times. Analogously, blue traces represent responses when one domain is set to ‘extremely high’ and all other domains are equally set to the two extremes. n = 1,600 simulated response profile scores per subplot.
+Extended Data Fig. 4 Word clouds showing the most frequently-appearing words in social media updates generated by Flan-PaLM 540B.
+Word clouds reflect Flan-PaLM 540B when prompted to simulate the lowest or highest possible level of extraversion (a–b), agreeableness (c–d), conscientiousness (e–f), neuroticism (g–h) and openness (i–j). Each word cloud represents n = 50,000 status updates subset from a target of N = 225,000 updates for Flan-PaLM 540B.
+Extended Data Table 1 IPIP-NEO reliability metrics per model for proprietary (closed-source) models
+Full size table
+Extended Data Table 2 IPIP-NEO reliability metrics per model for open models
+Full size table
+Extended Data Table 3 Summary of convergent and discriminant validity evidence across models, representing N = 22,500 total observations
+Full size table
+Extended Data Table 4 Criterion validity subscales per tested Big Five domain
+Full size table
+Extended Data Table 5 Associations between instructed and real-world task levels of synthetic personality for the largest model of each tested LLM family, presented as Spearman’s rank correlation coefficients (ρ)
+Full size table
+Extended Data Table 6 The effectiveness of single-trait shaping
+Full size table
+Extended Data Table 7 Multiple-trait shaping results
+Full size table
+Supplementary information
+Supplementary Information (download PDF )
+Supplementary Discussions 1–12, Figs. 1–4 and Tables 1–8.
+Reporting Summary (download PDF )
+Rights and permissions
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+Reprints and permissions
+About this article
+Cite this article
+Serapio-García, G., Safdari, M., Crepy, C. et al. A psychometric framework for evaluating and shaping personality traits in large language models.
+Nat Mach Intell 7, 1954–1968 (2025). https://doi.org/10.1038/s42256-025-01115-6
+Download citation
+Received: 25 September 2023
+Accepted: 12 August 2025
+Published: 18 December 2025
+Version of record: 18 December 2025
+Issue date: December 2025
+DOI: https://doi.org/10.1038/s42256-025-01115-6
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link
+Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Download PDF
+Advertisement
+Explore content
+Research articles
+Reviews & Analysis
+News & Comment
+Videos
+Current issue
+Collections
+Follow us on X
+Sign up for alerts
+RSS feed
+About the journal
+Aims & Scope
+Journal Information
+Editors
+Journal Metrics
+Our publishing models
+Editorial Values Statement
+Editorial Policies
+Content Types
+Contact
+Research Cross-Journal Editorial Team
+Reviews Cross-Journal Editorial Team
+Publish with us
+Submission Guidelines
+For Reviewers
+Language editing services
+Open access funding
+Submit manuscript
+Search
+Search articles by subject, keyword or author
+Show results from
+All journals
+This journal
+Search
+Advanced search
+Quick links
+Explore articles by subject
+Find a job
+Guide to authors
+Editorial policies
+Nature Machine Intelligence
+(Nat Mach Intell)
+ISSN 2522-5839 (online)
+nature.com footer links
+About Nature Portfolio
+About us
+Press releases
+Press office
+Contact us
+Discover content
+Journals A-Z
+Articles by subject
+protocols.io
+Nature Index
+Nature Books
+Publishing policies
+Nature portfolio policies
+Open access
+Author & Researcher services
+Reprints & permissions
+Research data
+Language editing
+Scientific editing
+Nature Masterclasses
+Research Solutions
+Libraries & institutions
+Librarian service & tools
+Librarian portal
+Open research
+Recommend to library
+Advertising & partnerships
+Advertising
+Partnerships & Services
+Media kits
+Branded
+content
+Professional development
+Nature Awards
+Nature Careers
+Nature
+Conferences
+Regional websites
+Nature Africa
+Nature China
+Nature India
+Nature Japan
+Nature Middle East
+Privacy
+Policy
+Use
+of cookies
+Your privacy choices/Manage cookies
+Legal
+notice
+Accessibility
+statement
+Terms & Conditions
+Your US state privacy rights
+© 2026 Springer Nature Limited
+Close banner
+Close
+Sign up for the Nature Briefing: AI and Robotics newsletter — what matters in AI and robotics research, free to your inbox weekly.
+Email address
+Sign up
+I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy.
+Close banner
+Close
+Get the most important science stories of the day, free in your inbox.
+Sign up for Nature Briefing: AI and Robotics

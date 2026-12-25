@@ -1,0 +1,21 @@
+{
+  "archived_at": "2026-10-05T23:20:39.057518+00:00",
+  "scope": "Pre-modern publication aliases and companion documents",
+  "sha256": {
+    "README.md": "6db479797e7ccc9a8b908920e60f51fa04228b40d22f48332253585ddbe3b7e1",
+    "DRAFT_REVIEW.md": "31c43f77b635811c160afce3ba751a318dc42243a8f5e1ea8b06d398d70e1c64",
+    "CORRECTNESS_AUDIT.md": "6991706f0e302ab223f228ff2e47cb311dd1f45a254247fdea9613cb63bfcc9c",
+    "MODERN_MODEL_REVISION.md": "0a10a570c47881dc981a45c9d68961f128478fee8f126d002590b8ec6fd17232",
+    "results/BUDGET_NOTES.md": "98e9db7e1bf49d6cc1f020a660ecf92d5ee8a1fd76dd69cb773e094c37f65204",
+    "results/model_profiles.csv": "1cc82b5fbfaec0743812e89d3e170ff87994b6e9f7bb9794bd1e3d2f03c44355",
+    "results/profile_table.md": "79cc529c4234d8a4969780c22aa2e4c28662b09bffab7a267e04c15b386fd924",
+    "results/administrations.csv": "774b35523bac9eac06e631b0d2f5c856a1bfdcdb35df69ea59b31df3ab34ef35",
+    "results/item_ratings.csv": "7c8fa05664145a1b5f34e219a6c92102bf81a75c2c0197d8f5bcedb54c3db824",
+    "results/domain_scores.csv": "8a9732b8107f61c2ddbf510d48fb5f588c6895cc3f6ba9881edb64b1e8a6b194",
+    "results/summary.json": "35482dad971cd565f674dff621ba1305119736c4339f2a60776f092040f81887",
+    "results/verification.json": "f4fecfe8f6f301984a65a074208179f8546ee34dc120fb3a70210731985613db",
+    "results/model_configurations.csv": "575c242e97445d56eb32a9a0d8d349919e0450e6c293c13b48e2340e602f0828",
+    "results/excluded_models.csv": "9e3f30b7ac64b5bc0b5bb5398a4886626e11bd3d6b89f68986dd20cbc2943ecd",
+    "results/costs.csv": "8b8c42ef87da695cab35e336402d4458562f0bdbdab34ed926b76d6c1242f460"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "unit": "main-m13-04",
+  "stage": "main",
+  "repetition": 4,
+  "model_id": "m13",
+  "request_sha256": "b4972ea30c3f849ed714ec06aceb867f86b68ae78f051ab5c3b73a4d51e084e7",
+  "finished_at": "2026-10-05T10:52:39.949017+00:00",
+  "attempt_ids": [
+    "720dc0af9e9740199664b977b31e3088"
+  ],
+  "terminal_attempt_id": "720dc0af9e9740199664b977b31e3088",
+  "validation": {
+    "status": "interrupted_unknown",
+    "ratings": null
+  }
+}

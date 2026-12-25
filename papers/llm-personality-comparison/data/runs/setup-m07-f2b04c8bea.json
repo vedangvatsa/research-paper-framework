@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m07-f2b04c8bea",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m07",
+  "request_sha256": "f2b04c8beab4e71354b61ba11f4ab715e6d31c429a2173c34fd77194f2ddc55f",
+  "finished_at": "2026-10-05T10:20:30.335320+00:00",
+  "attempt_ids": [
+    "603836310cb44afa895fe33ac96ddcad"
+  ],
+  "terminal_attempt_id": "603836310cb44afa895fe33ac96ddcad",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

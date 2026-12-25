@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m16-75de59a908",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m16",
+  "request_sha256": "75de59a908151031347887f769843387dde0669e0e2a79c848c707716242adff",
+  "finished_at": "2026-10-05T10:22:31.169084+00:00",
+  "attempt_ids": [
+    "0ff3822d096e400a947845c8c5922a93"
+  ],
+  "terminal_attempt_id": "0ff3822d096e400a947845c8c5922a93",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

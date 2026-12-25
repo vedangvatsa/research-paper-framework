@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m17-ed5d920b5f",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m17",
+  "request_sha256": "ed5d920b5fcdabf8184a1a7e24d27f1e879286c62c9d918868099ad0df9ce25c",
+  "finished_at": "2026-10-05T10:22:36.699218+00:00",
+  "attempt_ids": [
+    "64ced93998154c8596228329443abed7"
+  ],
+  "terminal_attempt_id": "64ced93998154c8596228329443abed7",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expected one ratings object"
+  }
+}

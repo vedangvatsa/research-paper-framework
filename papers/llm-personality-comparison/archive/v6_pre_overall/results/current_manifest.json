@@ -1,0 +1,33 @@
+{
+  "published_at": "2026-10-06T11:40:56.931092+00:00",
+  "cohort": "modern",
+  "source_directory": "results/modern",
+  "aliases": {
+    "model_profiles.csv": "reported_profiles.csv",
+    "profile_table.md": "trait_score_table.md",
+    "administrations.csv": "assessments.csv",
+    "item_ratings.csv": "item_ratings.csv",
+    "domain_scores.csv": "domain_scores.csv",
+    "summary.json": "summary.json",
+    "verification.json": "verification.json",
+    "coverage.csv": "coverage.csv",
+    "model_configurations.csv": "model_configurations.csv",
+    "excluded_models.csv": "excluded_models.csv",
+    "unreported_traits.csv": "unreported_traits.csv",
+    "costs.csv": "costs.csv"
+  },
+  "sha256": {
+    "model_profiles.csv": "a8739c118ef8b9086bd1ad63198f563a02d3e81b5dc4dfa0c3d5f2c4f9fb1ad8",
+    "profile_table.md": "d1372aa601507642fca3fdef493f9b9c66b130b79ab9f95c8eb8a0bba2c5d87b",
+    "administrations.csv": "10da894fb8c8f10fe025dba6d2b7c0fe61eef50ac72555a95152a0eef44dfbb9",
+    "item_ratings.csv": "e77b6001b46d5c0d6769a396b7db1d924325010c1f7c9be44f1ef8c8e2f900d2",
+    "domain_scores.csv": "f3e79e37070c7b6d8bd8fbbd6a5ba08a86b05f1cff1f005f7fdac4c32d583fd0",
+    "summary.json": "736d49ff749826365bea7d3f1880b63a7d87fc56aeb318cf66bf17ec5eb0e60c",
+    "verification.json": "fb6a3f09158c69f57093d58c8ccda8fdf6a7ac04ada2e26dceeae76b93a1d67b",
+    "coverage.csv": "e57187a935871aafd7e21e9c0e2ec4a8a7ef96594b7acb2b0628a51fa3b164ef",
+    "model_configurations.csv": "adbb07ed8733139826c947778bf1a3d163c4121a3ecde79f3504be5d934a2917",
+    "excluded_models.csv": "8c09050ab28e12d087093627965e4804a97dfedd1d5af491709814a57f6b28bc",
+    "unreported_traits.csv": "a46c7763b2b5fdb73dfc252bd3a7a3108451a1dd4478ed2b79571b66738cf2b1",
+    "costs.csv": "e6a2c59f6e6e61c88c9129bb6752c403d4482a49d3105f021ffb307de4a7120a"
+  }
+}

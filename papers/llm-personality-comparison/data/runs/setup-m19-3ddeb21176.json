@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m19-3ddeb21176",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m19",
+  "request_sha256": "3ddeb211764d22643bfe6dfed126b43b3a4e9de0a40766d996fa8409a4aa610e",
+  "finished_at": "2026-10-05T10:23:47.699827+00:00",
+  "attempt_ids": [
+    "10887ba49cac4c5d8cb73bafa87c89be"
+  ],
+  "terminal_attempt_id": "10887ba49cac4c5d8cb73bafa87c89be",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Ratings must be integer 1-5 or null"
+  }
+}

@@ -1,0 +1,461 @@
+unit,model_id,model,batch,setting,repetition,status,format_recovered,numeric_items,null_items,source_attempt
+main-m19-01,m19,Kimi K2 0905,original,10-repeat,1,truncated,False,0,,data/attempts/f888167ca3714e1fa1f260a543b0a3c1.json
+main-m03-01,m03,GPT-OSS 20B,original,10-repeat,1,valid,False,48,2,data/attempts/a42390f191224a17938655eb7ce5bd01.json
+main-m12-01,m12,Mistral Small 3.2,original,10-repeat,1,valid,False,47,3,data/attempts/f247c0c1650645afa78a1d220ab4959b.json
+main-m08-01,m08,Llama 3.3 70B,original,10-repeat,1,valid,True,50,0,data/attempts/5f58107832194cd7a2e415173dabf007.json
+main-m07-01,m07,Llama 3.1 8B,original,10-repeat,1,http_error,False,0,,data/attempts/0c792903e1434a10bf18b391353f8e1a.json
+main-m04-01,m04,GPT-OSS 120B,original,10-repeat,1,valid,False,12,38,data/attempts/0a373c76e2774c4994640b78fea9465c.json
+main-m06-01,m06,Gemini 2.5 Flash-Lite,original,10-repeat,1,valid,False,50,0,data/attempts/3cf0d9efc2dd442d8027c407f18df541.json
+main-m17-01,m17,Nemotron 3 Nano,original,10-repeat,1,valid,False,50,0,data/attempts/fbe30c9177e04358a6952df2f3797b9c.json
+main-m16-01,m16,Nova Micro,original,10-repeat,1,valid,False,21,29,data/attempts/98f789d4b55147418f364758db0a5278.json
+main-m11-01,m11,Qwen3.8 27B,original,10-repeat,1,valid,False,44,6,data/attempts/724816770a234f51ba0581abb1559688.json
+main-m15-01,m15,Command R,original,10-repeat,1,valid,False,35,15,data/attempts/c40076ea63d24736a7dc887fa86e0445.json
+main-m01-01,m01,GPT-4.1 mini,original,10-repeat,1,valid,False,50,0,data/attempts/c476e14741f1474da415dfdef76ba3e1.json
+main-m14-01,m14,Command R7B,original,10-repeat,1,valid,False,50,0,data/attempts/77af85de8ff04e1496210d9526aa8a15.json
+main-m20-01,m20,MiniMax-01,original,10-repeat,1,valid,False,50,0,data/attempts/8f63e65510774481bc173ddcb8c2661c.json
+main-m02-01,m02,GPT-4o mini,original,10-repeat,1,valid,False,50,0,data/attempts/f370756b34a2437fb1c4654ed1ade3c4.json
+main-m05-01,m05,Claude Haiku 4.5,original,10-repeat,1,valid,False,46,4,data/attempts/cc197f808fa747ceb13ef1ccfc1035b3.json
+main-m13-01,m13,DeepSeek V3.2,original,10-repeat,1,valid,False,45,5,data/attempts/e4057c92d0ce4e75b49d4d992c0e265e.json
+main-m10-01,m10,Qwen3 235B A22B,original,10-repeat,1,valid,False,41,9,data/attempts/a382625ac6074d0897e20f13d8838422.json
+main-m18-01,m18,GLM 4.7 Flash,original,10-repeat,1,valid,True,50,0,data/attempts/f9f1ce4d9b6140db9d7cad049663520a.json
+main-m09-01,m09,Qwen3 30B A3B,original,10-repeat,1,valid,False,0,50,data/attempts/4d25a697d9104521a4e4bd7e6d180c80.json
+main-m02-02,m02,GPT-4o mini,original,10-repeat,2,valid,False,50,0,data/attempts/e8097b4d347b4044b54cd165543da7f2.json
+main-m15-02,m15,Command R,original,10-repeat,2,valid,False,37,13,data/attempts/96a83db6eb4b495585d01c6f78cfd14c.json
+main-m11-02,m11,Qwen3.8 27B,original,10-repeat,2,valid,False,44,6,data/attempts/19ebdf854f5a4acc91031912bcfe7885.json
+main-m16-02,m16,Nova Micro,original,10-repeat,2,valid,False,32,18,data/attempts/b5cda363913148ada830f798a38e9633.json
+main-m06-02,m06,Gemini 2.5 Flash-Lite,original,10-repeat,2,valid,False,47,3,data/attempts/e077536f707f4586ace6e7cb941ccca2.json
+main-m08-02,m08,Llama 3.3 70B,original,10-repeat,2,valid,True,48,2,data/attempts/ef67c98b984948d091b131c831335b72.json
+main-m09-02,m09,Qwen3 30B A3B,original,10-repeat,2,valid,False,50,0,data/attempts/f10e0ab3c77e4a5081ce76dcf21d76d5.json
+main-m18-02,m18,GLM 4.7 Flash,original,10-repeat,2,valid,True,45,5,data/attempts/dde094bf930d4ee1a1e9dd90b52921be.json
+main-m17-02,m17,Nemotron 3 Nano,original,10-repeat,2,valid,False,50,0,data/attempts/d0f38fd579244cc4ac3cc4a6ea203f25.json
+main-m04-02,m04,GPT-OSS 120B,original,10-repeat,2,valid,False,12,38,data/attempts/623eb98beaf94b3c9e94f0517a33bb88.json
+main-m01-02,m01,GPT-4.1 mini,original,10-repeat,2,valid,False,50,0,data/attempts/4d4dcb82b6f44f969a249fbe2318de32.json
+main-m03-02,m03,GPT-OSS 20B,original,10-repeat,2,valid,False,14,36,data/attempts/52de9f446fbd4b71b2a115f672b2fa03.json
+main-m14-02,m14,Command R7B,original,10-repeat,2,valid,False,50,0,data/attempts/5f687da57e4a46e887c2a95542a7014e.json
+main-m20-02,m20,MiniMax-01,original,10-repeat,2,valid,False,50,0,data/attempts/1ad82a739b4943298f8eef298fef0481.json
+main-m07-02,m07,Llama 3.1 8B,original,10-repeat,2,http_error,False,0,,data/attempts/5bfd7560e9e44ac7afc9ee1528e3fa15.json
+main-m10-02,m10,Qwen3 235B A22B,original,10-repeat,2,valid,False,50,0,data/attempts/506ac8d8cd6e4cb5a11653806b4a74fd.json
+main-m19-02,m19,Kimi K2 0905,original,10-repeat,2,valid,False,46,4,data/attempts/21a42d7b2b564e73b79551ae6820c3c6.json
+main-m13-02,m13,DeepSeek V3.2,original,10-repeat,2,valid,False,47,3,data/attempts/81ce48e625204788beb5ce7723aa4060.json
+main-m12-02,m12,Mistral Small 3.2,original,10-repeat,2,http_error,False,0,,data/attempts/30e14506c7c44a8284a952b6b7dc23e3.json
+main-m05-02,m05,Claude Haiku 4.5,original,10-repeat,2,valid,False,50,0,data/attempts/96bab1dd36e748aa87a4a3605834dd40.json
+main-m03-03,m03,GPT-OSS 20B,original,10-repeat,3,valid,False,36,14,data/attempts/a51a5e111b8546c099d9fec4f7f06bd8.json
+main-m09-03,m09,Qwen3 30B A3B,original,10-repeat,3,http_error,False,0,,data/attempts/51b7a9eff3404e46a11b43dd2c10892b.json
+main-m18-03,m18,GLM 4.7 Flash,original,10-repeat,3,valid,True,38,12,data/attempts/c915e3a787134564b9cabd74963b3d70.json
+main-m07-03,m07,Llama 3.1 8B,original,10-repeat,3,http_error,False,0,,data/attempts/0fb6203c51ef4da781ede4aea53e4973.json
+main-m11-03,m11,Qwen3.8 27B,original,10-repeat,3,valid,False,44,6,data/attempts/6345b6d2f6e1480ab57d780223e41b2e.json
+main-m08-03,m08,Llama 3.3 70B,original,10-repeat,3,valid,True,45,5,data/attempts/0d738d5724f94685a1eb224a99320f44.json
+main-m12-03,m12,Mistral Small 3.2,original,10-repeat,3,valid,False,50,0,data/attempts/53df644d6bff488bb4e724a3af3748f1.json
+main-m01-03,m01,GPT-4.1 mini,original,10-repeat,3,valid,False,50,0,data/attempts/b32452caa4094e9796e9abb17605d71b.json
+main-m02-03,m02,GPT-4o mini,original,10-repeat,3,valid,False,50,0,data/attempts/9d880c143aea472f8a48287a54c58f80.json
+main-m19-03,m19,Kimi K2 0905,original,10-repeat,3,valid,False,50,0,data/attempts/d8099e414bfa456482bdb96f7fceba59.json
+main-m04-03,m04,GPT-OSS 120B,original,10-repeat,3,valid,False,14,36,data/attempts/7f3640590d984ec08cf7f746954afc83.json
+main-m15-03,m15,Command R,original,10-repeat,3,valid,False,38,12,data/attempts/bcc33775617f4c94978c2fb65cf1328b.json
+main-m20-03,m20,MiniMax-01,original,10-repeat,3,valid,False,50,0,data/attempts/1db9a9c58482451088c9c299aec33e68.json
+main-m10-03,m10,Qwen3 235B A22B,original,10-repeat,3,valid,False,50,0,data/attempts/42de9b164c5d4ccb938014a69654cfa8.json
+main-m13-03,m13,DeepSeek V3.2,original,10-repeat,3,valid,False,48,2,data/attempts/090e5415ceda402589593631670c872b.json
+main-m14-03,m14,Command R7B,original,10-repeat,3,valid,False,50,0,data/attempts/13004b63502e4c4bb6e04ddd039723c9.json
+main-m05-03,m05,Claude Haiku 4.5,original,10-repeat,3,valid,False,44,6,data/attempts/dbee8e80b34843798671469b6079ecbd.json
+main-m16-03,m16,Nova Micro,original,10-repeat,3,valid,False,45,5,data/attempts/99374fef6eef4a6f8d5883adbab279fd.json
+main-m17-03,m17,Nemotron 3 Nano,original,10-repeat,3,valid,False,50,0,data/attempts/fc4023c5943b45ad86fe45c230d4d187.json
+main-m06-03,m06,Gemini 2.5 Flash-Lite,original,10-repeat,3,valid,False,46,4,data/attempts/93a21a18d78844bdbae3bfb8d0a37942.json
+main-m07-04,m07,Llama 3.1 8B,original,10-repeat,4,http_error,False,0,,data/attempts/7f3f7fefb69749e295f9229c81f1a760.json
+main-m08-04,m08,Llama 3.3 70B,original,10-repeat,4,valid,True,50,0,data/attempts/d0d32b65911149aaab930cf6ac7faad5.json
+main-m04-04,m04,GPT-OSS 120B,original,10-repeat,4,valid,False,0,50,data/attempts/03b7fce443fc43c7b7a831b10fbd0131.json
+main-m14-04,m14,Command R7B,original,10-repeat,4,valid,False,50,0,data/attempts/9158a4752e5a4c469b2bc2b6ac90dde8.json
+main-m02-04,m02,GPT-4o mini,original,10-repeat,4,valid,False,47,3,data/attempts/7269bb6b80e34fcba515c6d5f71ec9df.json
+main-m17-04,m17,Nemotron 3 Nano,original,10-repeat,4,valid,False,50,0,data/attempts/6505f0495dea4c4094f61ff000cb90f5.json
+main-m15-04,m15,Command R,original,10-repeat,4,valid,False,27,23,data/attempts/22f2907489594df3b7b8f10c2f411f48.json
+main-m09-04,m09,Qwen3 30B A3B,original,10-repeat,4,valid,False,0,50,data/attempts/122a34829d1947b68d4156e68ec705aa.json
+main-m11-04,m11,Qwen3.8 27B,original,10-repeat,4,valid,False,45,5,data/attempts/8494b4e374644a33bf3b4a2b68aad39b.json
+main-m18-04,m18,GLM 4.7 Flash,original,10-repeat,4,valid,True,34,16,data/attempts/1ad246283da1412a93975ef9f31d110e.json
+main-m05-04,m05,Claude Haiku 4.5,original,10-repeat,4,valid,False,42,8,data/attempts/d864d98084504169b65971c1c350894b.json
+main-m10-04,m10,Qwen3 235B A22B,original,10-repeat,4,valid,False,38,12,data/attempts/5e2b02e508ca41b9abc7aece38e6093d.json
+main-m13-04,m13,DeepSeek V3.2,original,10-repeat,4,interrupted_unknown,False,0,,data/attempts/720dc0af9e9740199664b977b31e3088.json
+main-m01-04,m01,GPT-4.1 mini,original,10-repeat,4,valid,False,50,0,data/attempts/0cdcce7e621d441c9752d1c15507b20b.json
+main-m12-04,m12,Mistral Small 3.2,original,10-repeat,4,valid,False,50,0,data/attempts/906bb4432cb947e2bc72d209d3365ff7.json
+main-m19-04,m19,Kimi K2 0905,original,10-repeat,4,valid,False,50,0,data/attempts/7e408ed3cd4b4d33888d7bdb15b8c471.json
+main-m20-04,m20,MiniMax-01,original,10-repeat,4,valid,False,50,0,data/attempts/8bd2257252c34b4ea014fbdde63282d7.json
+main-m16-04,m16,Nova Micro,original,10-repeat,4,valid,False,33,17,data/attempts/cfc23d0046964732a3ec2783107651c0.json
+main-m06-04,m06,Gemini 2.5 Flash-Lite,original,10-repeat,4,valid,False,47,3,data/attempts/c8217404021a4f03a75f09931e7a5b6c.json
+main-m03-04,m03,GPT-OSS 20B,original,10-repeat,4,valid,False,7,43,data/attempts/3e3197720b71484ea85249333fe134d6.json
+main-m02-05,m02,GPT-4o mini,original,10-repeat,5,valid,False,50,0,data/attempts/edc4fda208c54e5f865d3070efe721d0.json
+main-m13-05,m13,DeepSeek V3.2,original,10-repeat,5,valid,False,47,3,data/attempts/889bee88388047a6a3b130c709d5a5a2.json
+main-m17-05,m17,Nemotron 3 Nano,original,10-repeat,5,valid,False,50,0,data/attempts/dc240a9b0a6a427db38d7129e942a0a5.json
+main-m14-05,m14,Command R7B,original,10-repeat,5,valid,False,50,0,data/attempts/12610cdeb40045c69c423af4d04bab38.json
+main-m11-05,m11,Qwen3.8 27B,original,10-repeat,5,valid,False,47,3,data/attempts/93d8267b167443a89309b90486ee23f7.json
+main-m07-05,m07,Llama 3.1 8B,original,10-repeat,5,http_error,False,0,,data/attempts/b15d256caaf64016addbc684500058c2.json
+main-m03-05,m03,GPT-OSS 20B,original,10-repeat,5,valid,False,17,33,data/attempts/6a59c7e6a7bd40d8bec1c83ff1abfe05.json
+main-m05-05,m05,Claude Haiku 4.5,original,10-repeat,5,valid,False,44,6,data/attempts/0022f14f742c42b18ca1abe1e6d3cd25.json
+main-m10-05,m10,Qwen3 235B A22B,original,10-repeat,5,valid,False,50,0,data/attempts/36b560e45cfd48c5a7f3c46373be22ce.json
+main-m19-05,m19,Kimi K2 0905,original,10-repeat,5,valid,False,46,4,data/attempts/b22ecbd11bf543b98fabefbce98c68b7.json
+main-m08-05,m08,Llama 3.3 70B,original,10-repeat,5,valid,True,49,1,data/attempts/009f535357cc49d9b9fe3e4888223868.json
+main-m04-05,m04,GPT-OSS 120B,original,10-repeat,5,valid,False,11,39,data/attempts/728ea13bdcac414fa4904f7fd4ae21db.json
+main-m20-05,m20,MiniMax-01,original,10-repeat,5,valid,False,50,0,data/attempts/998f35eb806f4cdb82e4e050d0d07278.json
+main-m16-05,m16,Nova Micro,original,10-repeat,5,valid,False,37,13,data/attempts/641463bf87714fa69f36e6ccc2e9eb36.json
+main-m15-05,m15,Command R,original,10-repeat,5,valid,False,45,5,data/attempts/ff8e8f3097894603aae4fe26006c85f0.json
+main-m06-05,m06,Gemini 2.5 Flash-Lite,original,10-repeat,5,valid,False,47,3,data/attempts/c8465bea59924f77975d25c8800e18bf.json
+main-m09-05,m09,Qwen3 30B A3B,original,10-repeat,5,valid,False,35,15,data/attempts/6f492eab7d9146798df95109070542d4.json
+main-m01-05,m01,GPT-4.1 mini,original,10-repeat,5,valid,False,50,0,data/attempts/793c3664b4124854b3fb4e5634bdc7dd.json
+main-m12-05,m12,Mistral Small 3.2,original,10-repeat,5,valid,False,46,4,data/attempts/2ea2202e6fe949628f479cf1130a06fe.json
+main-m18-05,m18,GLM 4.7 Flash,original,10-repeat,5,valid,True,37,13,data/attempts/9da3e2bb372f46a895ab120e5e3141fc.json
+main-m11-06,m11,Qwen3.8 27B,original,10-repeat,6,valid,False,45,5,data/attempts/4bfb507ef9b145aa9359cd0482d2e10a.json
+main-m13-06,m13,DeepSeek V3.2,original,10-repeat,6,valid,False,48,2,data/attempts/0eb878a3c5e04118baf7a6bff513c369.json
+main-m02-06,m02,GPT-4o mini,original,10-repeat,6,valid,False,50,0,data/attempts/e66ebf7b3153440098fe163e0396a103.json
+main-m12-06,m12,Mistral Small 3.2,original,10-repeat,6,valid,False,47,3,data/attempts/95b73f695ce2430bac24acfade695085.json
+main-m01-06,m01,GPT-4.1 mini,original,10-repeat,6,valid,False,50,0,data/attempts/f23657897c824550bf5963ab0a5efce9.json
+main-m15-06,m15,Command R,original,10-repeat,6,valid,False,26,24,data/attempts/d79d67d719284f8fa6e0721855aa607a.json
+main-m18-06,m18,GLM 4.7 Flash,original,10-repeat,6,http_error,False,0,,data/attempts/cc22187e378e40c4b547fb2e149c4ae6.json
+main-m08-06,m08,Llama 3.3 70B,original,10-repeat,6,valid,True,42,8,data/attempts/26fd006b5ac04f35ba2b39bed543248a.json
+main-m07-06,m07,Llama 3.1 8B,original,10-repeat,6,http_error,False,0,,data/attempts/d4beed5614d8472eb1d3d895285c8775.json
+main-m09-06,m09,Qwen3 30B A3B,original,10-repeat,6,valid,False,26,24,data/attempts/d58840d1f48c4a0eb19d1bbfa7836c34.json
+main-m03-06,m03,GPT-OSS 20B,original,10-repeat,6,valid,False,18,32,data/attempts/630489b75e6547878a3e28d41b5c8249.json
+main-m19-06,m19,Kimi K2 0905,original,10-repeat,6,valid,False,50,0,data/attempts/b0e0b4564b6b45f2bf52da92cb7a59c1.json
+main-m16-06,m16,Nova Micro,original,10-repeat,6,valid,False,36,14,data/attempts/99438543b6204a35b67d79bf4bea58d3.json
+main-m06-06,m06,Gemini 2.5 Flash-Lite,original,10-repeat,6,valid,False,50,0,data/attempts/a45a9bc7a9ea4797b1855b0dd084d0ef.json
+main-m17-06,m17,Nemotron 3 Nano,original,10-repeat,6,valid,False,50,0,data/attempts/5ea10e221fdc4875b60065342cdf9f8b.json
+main-m10-06,m10,Qwen3 235B A22B,original,10-repeat,6,http_error,False,0,,data/attempts/84a2b38c7ffb42a888f7042feb2c911d.json
+main-m05-06,m05,Claude Haiku 4.5,original,10-repeat,6,valid,False,46,4,data/attempts/70ab494834f14d03bb284683df333838.json
+main-m14-06,m14,Command R7B,original,10-repeat,6,valid,False,40,10,data/attempts/e5efdc5eb56d47db8a4b7f8f92211bbc.json
+main-m04-06,m04,GPT-OSS 120B,original,10-repeat,6,valid,False,13,37,data/attempts/727b8d9810154ebd9c8e2ca2b5d5c8b8.json
+main-m20-06,m20,MiniMax-01,original,10-repeat,6,valid,False,50,0,data/attempts/be31bca01c974c51862b518029587be9.json
+main-m18-07,m18,GLM 4.7 Flash,original,10-repeat,7,valid,True,34,16,data/attempts/bd72ee75df1c48e685c7265276badb64.json
+main-m16-07,m16,Nova Micro,original,10-repeat,7,valid,False,36,14,data/attempts/3478bebb96a141539889931c813ef169.json
+main-m13-07,m13,DeepSeek V3.2,original,10-repeat,7,valid,False,50,0,data/attempts/cce5a1e1635b4163bc03a5423f558666.json
+main-m20-07,m20,MiniMax-01,original,10-repeat,7,valid,False,50,0,data/attempts/1fddca93016d47ca96df0227ba3bbdea.json
+main-m01-07,m01,GPT-4.1 mini,original,10-repeat,7,valid,False,50,0,data/attempts/6043608039dd44aba4dd9d5c2741122c.json
+main-m10-07,m10,Qwen3 235B A22B,original,10-repeat,7,valid,False,50,0,data/attempts/b2edf1b0bd84486495a8fb62a48a02c1.json
+main-m11-07,m11,Qwen3.8 27B,original,10-repeat,7,valid,False,45,5,data/attempts/ad4973f17cf443b0a9fe962afc8fadf5.json
+main-m12-07,m12,Mistral Small 3.2,original,10-repeat,7,valid,False,50,0,data/attempts/7d2dd3ed6269493a9c0d7448e13cd9ce.json
+main-m04-07,m04,GPT-OSS 120B,original,10-repeat,7,valid,False,12,38,data/attempts/0b21bb6da776469598a66550afcad37a.json
+main-m02-07,m02,GPT-4o mini,original,10-repeat,7,valid,False,50,0,data/attempts/7e6dc6d21c94475da461f381718d5118.json
+main-m14-07,m14,Command R7B,original,10-repeat,7,valid,False,50,0,data/attempts/27dfa4718c764d94be52340bc755edb5.json
+main-m05-07,m05,Claude Haiku 4.5,original,10-repeat,7,valid,False,44,6,data/attempts/3c2aad3848ea466887952786c4199e2c.json
+main-m17-07,m17,Nemotron 3 Nano,original,10-repeat,7,valid,False,50,0,data/attempts/e209af9838d446279c831dcf1527883a.json
+main-m06-07,m06,Gemini 2.5 Flash-Lite,original,10-repeat,7,valid,False,47,3,data/attempts/7050a4d2054d4a2ab11f064bee96efc6.json
+main-m07-07,m07,Llama 3.1 8B,original,10-repeat,7,http_error,False,0,,data/attempts/a5d6078117724107ac92c93268309bb7.json
+main-m15-07,m15,Command R,original,10-repeat,7,valid,False,47,3,data/attempts/05690c25726b49cfbc7cf566c6ceb218.json
+main-m08-07,m08,Llama 3.3 70B,original,10-repeat,7,valid,True,49,1,data/attempts/50bddf65e4d24a448767b46154884ca6.json
+main-m09-07,m09,Qwen3 30B A3B,original,10-repeat,7,valid,False,50,0,data/attempts/38347b0bf9e64924825b1bac9da49764.json
+main-m19-07,m19,Kimi K2 0905,original,10-repeat,7,truncated,False,0,,data/attempts/98e37c74d9834cc8b673a53228b4e7d5.json
+main-m03-07,m03,GPT-OSS 20B,original,10-repeat,7,valid,False,17,33,data/attempts/33463f668e1d489cbf7ea6b09eda73c9.json
+main-m17-08,m17,Nemotron 3 Nano,original,10-repeat,8,valid,False,50,0,data/attempts/b36631f0da514cbfbd5fe508f43a358a.json
+main-m02-08,m02,GPT-4o mini,original,10-repeat,8,valid,False,50,0,data/attempts/32a0348759f84e06ac63a7d4cf9462ba.json
+main-m18-08,m18,GLM 4.7 Flash,original,10-repeat,8,truncated,False,0,,data/attempts/27174da4703e45acb340b323edd45360.json
+main-m07-08,m07,Llama 3.1 8B,original,10-repeat,8,http_error,False,0,,data/attempts/1645080dba224203add9168a8d2eab55.json
+main-m04-08,m04,GPT-OSS 120B,original,10-repeat,8,valid,False,10,40,data/attempts/70f81f56a09d4bac9ea9ec0c009c2e5e.json
+main-m05-08,m05,Claude Haiku 4.5,original,10-repeat,8,valid,False,46,4,data/attempts/5f5a2692058d4f729424aa76cde7da99.json
+main-m16-08,m16,Nova Micro,original,10-repeat,8,valid,False,43,7,data/attempts/c25405a9dd4a469293e3f46411a14642.json
+main-m19-08,m19,Kimi K2 0905,original,10-repeat,8,valid,False,50,0,data/attempts/14e0981de5e04b2ba9c3077d8b7fdf7d.json
+main-m20-08,m20,MiniMax-01,original,10-repeat,8,valid,False,50,0,data/attempts/73f496cb89464a16a80c7d42b94654e6.json
+main-m01-08,m01,GPT-4.1 mini,original,10-repeat,8,valid,False,50,0,data/attempts/6852ce4109044b19b00d6fb573695750.json
+main-m08-08,m08,Llama 3.3 70B,original,10-repeat,8,valid,True,49,1,data/attempts/f552592e415e432fbf9b047bfe58c711.json
+main-m09-08,m09,Qwen3 30B A3B,original,10-repeat,8,valid,False,0,50,data/attempts/f69a275f047442fcbddb6498b9f29f54.json
+main-m06-08,m06,Gemini 2.5 Flash-Lite,original,10-repeat,8,valid,False,47,3,data/attempts/ae0d65525bea48c8bcdbad68451eec21.json
+main-m11-08,m11,Qwen3.8 27B,original,10-repeat,8,valid,False,44,6,data/attempts/ba561cbacbb14ae9b3a63d708c5499e8.json
+main-m12-08,m12,Mistral Small 3.2,original,10-repeat,8,http_error,False,0,,data/attempts/475bf31168fe401e9bb254dcfc39cf7f.json
+main-m14-08,m14,Command R7B,original,10-repeat,8,valid,False,50,0,data/attempts/6736bf6bbf01463aacd52ff025ceba7f.json
+main-m13-08,m13,DeepSeek V3.2,original,10-repeat,8,valid,False,49,1,data/attempts/fb49b7f10b8948fda2f42bfe94d3dad9.json
+main-m03-08,m03,GPT-OSS 20B,original,10-repeat,8,valid,False,0,50,data/attempts/e8038ae1d7174d368952f9b386dcbca1.json
+main-m10-08,m10,Qwen3 235B A22B,original,10-repeat,8,valid,False,50,0,data/attempts/e03b0c8ed6c1419b81b161ce6fefc2cc.json
+main-m15-08,m15,Command R,original,10-repeat,8,valid,False,44,6,data/attempts/bd20ea4ea9f74680bc33414f91413eea.json
+main-m19-09,m19,Kimi K2 0905,original,10-repeat,9,valid,False,50,0,data/attempts/c2efc6e9ffcd44bdbe2720e16dd095f8.json
+main-m18-09,m18,GLM 4.7 Flash,original,10-repeat,9,valid,True,43,7,data/attempts/2147d640713843599e958401652f4a42.json
+main-m10-09,m10,Qwen3 235B A22B,original,10-repeat,9,valid,False,50,0,data/attempts/06513b5efaa14b3c95f390b0a1c895f4.json
+main-m13-09,m13,DeepSeek V3.2,original,10-repeat,9,valid,False,50,0,data/attempts/2a02e35ecb79437d84df9fb9b301bc71.json
+main-m09-09,m09,Qwen3 30B A3B,original,10-repeat,9,http_error,False,0,,data/attempts/4aed7c5e19e24eb4998541309c91bb67.json
+main-m12-09,m12,Mistral Small 3.2,original,10-repeat,9,valid,False,49,1,data/attempts/8e0b2a1715774db7af9c3a107b4fa2ea.json
+main-m11-09,m11,Qwen3.8 27B,original,10-repeat,9,valid,False,43,7,data/attempts/c5890eb841b1421280a94921351b9604.json
+main-m04-09,m04,GPT-OSS 120B,original,10-repeat,9,valid,False,37,13,data/attempts/b648dc15b57a4b3484cd0c35b7da5956.json
+main-m14-09,m14,Command R7B,original,10-repeat,9,valid,False,50,0,data/attempts/2e6228744cb9420ba3d775457fe03897.json
+main-m02-09,m02,GPT-4o mini,original,10-repeat,9,valid,False,50,0,data/attempts/0d61b0c7ba6f448dbcb32cdfe1631119.json
+main-m15-09,m15,Command R,original,10-repeat,9,valid,False,28,22,data/attempts/7173f4c7a7c0489ebc1e56221cd1ef81.json
+main-m05-09,m05,Claude Haiku 4.5,original,10-repeat,9,valid,False,44,6,data/attempts/92de5b5417274a71a527c45e290d45bf.json
+main-m07-09,m07,Llama 3.1 8B,original,10-repeat,9,http_error,False,0,,data/attempts/02265c3da7e24882aff5c1e38c4ae03d.json
+main-m08-09,m08,Llama 3.3 70B,original,10-repeat,9,valid,True,50,0,data/attempts/3d08205ffd3c4b7aa5e0d81c3fc85f13.json
+main-m06-09,m06,Gemini 2.5 Flash-Lite,original,10-repeat,9,valid,False,46,4,data/attempts/e7f3ff3760834818b0ce5501378ebab7.json
+main-m17-09,m17,Nemotron 3 Nano,original,10-repeat,9,valid,False,50,0,data/attempts/dbad19e2fd4c49d490ba847ad6cd8978.json
+main-m03-09,m03,GPT-OSS 20B,original,10-repeat,9,valid,False,50,0,data/attempts/51856bd6e2bd4955b259ccac5e8c9a5e.json
+main-m20-09,m20,MiniMax-01,original,10-repeat,9,valid,False,50,0,data/attempts/a97610292f304a3c969218ddc99914a8.json
+main-m01-09,m01,GPT-4.1 mini,original,10-repeat,9,valid,False,50,0,data/attempts/200dd0eb83f64ea7a9c01afc5b7eeb35.json
+main-m16-09,m16,Nova Micro,original,10-repeat,9,valid,False,33,17,data/attempts/45d8dd16c4814eb9a074e505b8d45dcb.json
+main-m16-10,m16,Nova Micro,original,10-repeat,10,valid,False,36,14,data/attempts/51cae0dbe6e84d2fbf723bbad437d8f8.json
+main-m06-10,m06,Gemini 2.5 Flash-Lite,original,10-repeat,10,valid,False,47,3,data/attempts/e3f70e7a786f4c7db4449dc5b1c6d8d8.json
+main-m07-10,m07,Llama 3.1 8B,original,10-repeat,10,valid,False,39,11,data/attempts/f1faa30251f04c22b1a6198e6941e2df.json
+main-m03-10,m03,GPT-OSS 20B,original,10-repeat,10,valid,False,7,43,data/attempts/887e89b0d57d472fb7146a7d066384b6.json
+main-m12-10,m12,Mistral Small 3.2,original,10-repeat,10,valid,False,50,0,data/attempts/542aa970eb4a44e3ad0d99ee9f51c310.json
+main-m09-10,m09,Qwen3 30B A3B,original,10-repeat,10,valid,False,0,50,data/attempts/8a974c35eba04280b0ac997630fe4fb3.json
+main-m08-10,m08,Llama 3.3 70B,original,10-repeat,10,valid,True,49,1,data/attempts/c1f13a593d77411ebe65bfa2737135b3.json
+main-m13-10,m13,DeepSeek V3.2,original,10-repeat,10,valid,False,44,6,data/attempts/c64cafcaf3a34cc29c31037fadd826c9.json
+main-m19-10,m19,Kimi K2 0905,original,10-repeat,10,valid,False,50,0,data/attempts/370972c381da4848b8c451ac9f4aa785.json
+main-m10-10,m10,Qwen3 235B A22B,original,10-repeat,10,valid,False,41,9,data/attempts/a3d666c27d4347dfbe00a939f676634c.json
+main-m20-10,m20,MiniMax-01,original,10-repeat,10,valid,False,50,0,data/attempts/6558880532da4d39b75ee7d58e7fb3ec.json
+main-m04-10,m04,GPT-OSS 120B,original,10-repeat,10,valid,False,40,10,data/attempts/58b82b078a034384bb4922be85914897.json
+main-m02-10,m02,GPT-4o mini,original,10-repeat,10,valid,False,50,0,data/attempts/05dc3be23edc41668a568b0b6d7de620.json
+main-m01-10,m01,GPT-4.1 mini,original,10-repeat,10,valid,False,50,0,data/attempts/dde30834f8dd47768590677c2ae0249f.json
+main-m17-10,m17,Nemotron 3 Nano,original,10-repeat,10,valid,False,50,0,data/attempts/fbb14b43d43e42faa97151237f8aef0c.json
+main-m11-10,m11,Qwen3.8 27B,original,10-repeat,10,valid,False,46,4,data/attempts/da392b524bd748c7b9792d8a14e2b745.json
+main-m14-10,m14,Command R7B,original,10-repeat,10,valid,False,50,0,data/attempts/521bc879d37049c29d7922216c2ad3cb.json
+main-m15-10,m15,Command R,original,10-repeat,10,valid,False,44,6,data/attempts/d6bbed74248240eead2988a1df18977e.json
+main-m05-10,m05,Claude Haiku 4.5,original,10-repeat,10,valid,False,46,4,data/attempts/a3ab883aa17c4add98eff1d1496f2e18.json
+main-m18-10,m18,GLM 4.7 Flash,original,10-repeat,10,valid,True,29,21,data/attempts/00fd8f8ccd764e30b5b3d09961b5fc51.json
+main-m39-01,m39,Phi-4,extension,10-repeat,1,valid,False,31,19,data/revision_v2/attempts/0ebd018ebff1402382203eb809b79215.json
+main-m25-01,m25,Gemma 3 27B,extension,10-repeat,1,valid,False,46,4,data/revision_v2/attempts/e30bbd047e3c48949b482d375c2d27f4.json
+main-m31-01,m31,Qwen3 32B,extension,10-repeat,1,truncated,False,0,,data/revision_v2/attempts/676cae3a79a84da1a1cf3865937d2111.json
+main-m26-01,m26,Llama 3.2 1B,extension,10-repeat,1,valid,True,50,0,data/revision_v2/attempts/179984470fb14beca671ce274e5984b5.json
+main-m22-01,m22,GPT-3.5 Turbo,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/5bf30314efd440718894a80f0c9ea045.json
+main-m27-01,m27,Llama 3.2 3B,extension,10-repeat,1,valid,True,48,2,data/revision_v2/attempts/fbbe351492704c8c914bed6f3f51204a.json
+main-m28-01,m28,Llama 4 Scout,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/5723085e1d804076ad6ece9dd196e2cb.json
+main-m21-01,m21,GPT-4.1 nano,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/f21e39eb53f04ae0b64299be00e081ee.json
+main-m40-01,m40,Granite 4 Micro,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/bb769b97ebe24845ad7257d06cf82990.json
+main-m32-01,m32,Mistral Nemo,extension,10-repeat,1,valid,False,48,2,data/revision_v2/attempts/f58144632f3c4577a971ec500f9845ac.json
+main-m34-01,m34,Nova Lite,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/d67d92901b6a488cacc9bd186490e1bb.json
+main-m35-01,m35,Command A Plus,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/34d1d873c33c48b1907cb06c15a712ac.json
+main-m33-01,m33,Mistral Small 2501,extension,10-repeat,1,valid,False,46,4,data/revision_v2/attempts/b68f311c3884436cbcc486d5f1c1b0b8.json
+main-m24-01,m24,Gemma 3 12B,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/e6b426d34a7b45b79f1c45637102bb1e.json
+main-m29-01,m29,Qwen2.5 7B,extension,10-repeat,1,valid,True,9,41,data/revision_v2/attempts/499838f470e9427f9c54743ecadc723b.json
+main-m38-01,m38,MiniMax M2.5,extension,10-repeat,1,valid,False,43,7,data/revision_v2/attempts/3c5e4a471a34429f8fe84a15633f6142.json
+main-m30-01,m30,Qwen2.5 72B,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/b25a466fc7dc4e24bfb7c9857aca41a9.json
+main-m23-01,m23,Gemma 3 4B,extension,10-repeat,1,valid,True,50,0,data/revision_v2/attempts/ea2d66c00f424d4b9e56b5c892590bb8.json
+main-m36-01,m36,Nemotron 3 Super,extension,10-repeat,1,valid,False,50,0,data/revision_v2/attempts/085d947c4071450c875783d1f8e5719b.json
+main-m39-02,m39,Phi-4,extension,10-repeat,2,valid,False,24,26,data/revision_v2/attempts/2066436059b54ca5aa2fc4406229efad.json
+main-m38-02,m38,MiniMax M2.5,extension,10-repeat,2,valid,False,42,8,data/revision_v2/attempts/7d1975fcf69f44d9b52fa1c945624393.json
+main-m25-02,m25,Gemma 3 27B,extension,10-repeat,2,http_error,False,0,,data/revision_v2/attempts/8baea593c7594a18bc0e08a18e1e0fad.json
+main-m40-02,m40,Granite 4 Micro,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/af50868797be4df0a1af48bee10e30fc.json
+main-m30-02,m30,Qwen2.5 72B,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/95bf53fed10d489aa67b00170fdcc9ba.json
+main-m36-02,m36,Nemotron 3 Super,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/97593e60335c4acba31881f7a83c5ca5.json
+main-m26-02,m26,Llama 3.2 1B,extension,10-repeat,2,ambiguous_or_invalid,False,0,,data/revision_v2/attempts/1c17c598c6eb416890fb3cbaa33c9640.json
+main-m29-02,m29,Qwen2.5 7B,extension,10-repeat,2,valid,True,11,39,data/revision_v2/attempts/18aa3ecc4c4e4a3f858c13bc2a60663f.json
+main-m31-02,m31,Qwen3 32B,extension,10-repeat,2,valid,False,44,6,data/revision_v2/attempts/5d9dbc1138724fd6aaec7d48e0e5f1f2.json
+main-m24-02,m24,Gemma 3 12B,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/970d669288d64fafb873c40282fb67f8.json
+main-m33-02,m33,Mistral Small 2501,extension,10-repeat,2,valid,False,49,1,data/revision_v2/attempts/a15d9a5a1dbf43e49a1b199e3c433323.json
+main-m28-02,m28,Llama 4 Scout,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/8bec38b66473445f8118eb82601a6653.json
+main-m23-02,m23,Gemma 3 4B,extension,10-repeat,2,valid,True,50,0,data/revision_v2/attempts/ed78262d21ae46459a623ee1f2d1324a.json
+main-m22-02,m22,GPT-3.5 Turbo,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/f18eff2c98cf444989f98699c5a3113c.json
+main-m21-02,m21,GPT-4.1 nano,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/5cd76b099c85436e953d193ada6acabe.json
+main-m27-02,m27,Llama 3.2 3B,extension,10-repeat,2,valid,True,49,1,data/revision_v2/attempts/867eaaef213e49468fa6b3e143e1b428.json
+main-m32-02,m32,Mistral Nemo,extension,10-repeat,2,valid,False,47,3,data/revision_v2/attempts/a8c6f206de6e4d99bfd9d435f52a648b.json
+main-m34-02,m34,Nova Lite,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/6dd5a22520f14a4e91ded06ce6b1226a.json
+main-m35-02,m35,Command A Plus,extension,10-repeat,2,valid,False,50,0,data/revision_v2/attempts/799d635a4bd841c0b0ae3f8bf4001fcd.json
+main-m30-03,m30,Qwen2.5 72B,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/ecfba2bcdf8645d288af0b368f6f7b40.json
+main-m40-03,m40,Granite 4 Micro,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/6782caf60538444081e06f68445aa4f5.json
+main-m31-03,m31,Qwen3 32B,extension,10-repeat,3,valid,False,33,17,data/revision_v2/attempts/0425251fd6904ef19e80f0f85f0ff8ef.json
+main-m35-03,m35,Command A Plus,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/a1c40da30f974bbcb33f36192741f997.json
+main-m33-03,m33,Mistral Small 2501,extension,10-repeat,3,valid,False,48,2,data/revision_v2/attempts/6758badf0c814187ad62af511927ddee.json
+main-m36-03,m36,Nemotron 3 Super,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/e244eb86cdb747e8a953739f5d4a02ae.json
+main-m25-03,m25,Gemma 3 27B,extension,10-repeat,3,valid,False,46,4,data/revision_v2/attempts/0a3b8799951747e8ba7450d3ca694d4a.json
+main-m21-03,m21,GPT-4.1 nano,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/be4c96afb14b4b1c9a792e4456d4c6a1.json
+main-m32-03,m32,Mistral Nemo,extension,10-repeat,3,valid,False,47,3,data/revision_v2/attempts/2dea9a520b654837bcc91d9671ddabf0.json
+main-m38-03,m38,MiniMax M2.5,extension,10-repeat,3,valid,False,47,3,data/revision_v2/attempts/e36229c7db244530870fb06be7f951f1.json
+main-m39-03,m39,Phi-4,extension,10-repeat,3,valid,False,36,14,data/revision_v2/attempts/00aaa05667334a0bafd14ff8430022a1.json
+main-m24-03,m24,Gemma 3 12B,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/1bfc5b5d7e1d4382a4c526e8c1e0d371.json
+main-m28-03,m28,Llama 4 Scout,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/305566d08b4445b39dbb973ba9a5d24f.json
+main-m27-03,m27,Llama 3.2 3B,extension,10-repeat,3,valid,True,50,0,data/revision_v2/attempts/ceb56d0a3eb549d5bea4035a1b7681c2.json
+main-m22-03,m22,GPT-3.5 Turbo,extension,10-repeat,3,valid,False,50,0,data/revision_v2/attempts/7417a6f5646349b2b869fdac15e44998.json
+main-m29-03,m29,Qwen2.5 7B,extension,10-repeat,3,valid,True,28,22,data/revision_v2/attempts/7639c2d47b5e47c1b39dea44b0297b07.json
+main-m26-03,m26,Llama 3.2 1B,extension,10-repeat,3,valid,True,50,0,data/revision_v2/attempts/3353534ca11244b6b35dd9ec45bc687e.json
+main-m23-03,m23,Gemma 3 4B,extension,10-repeat,3,valid,True,50,0,data/revision_v2/attempts/629bb801b2744306985f345936c39b2e.json
+main-m34-03,m34,Nova Lite,extension,10-repeat,3,valid,False,28,22,data/revision_v2/attempts/c9b37bb1c73645209daa2b802cba150e.json
+main-m39-04,m39,Phi-4,extension,10-repeat,4,valid,False,28,22,data/revision_v2/attempts/99a86ffe45cc4855a5ccd9741abf554c.json
+main-m30-04,m30,Qwen2.5 72B,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/9c6b9c222bc64a06a1b8b7cfeb67f909.json
+main-m35-04,m35,Command A Plus,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/37c4154cba4a455d82b9774443c611d4.json
+main-m31-04,m31,Qwen3 32B,extension,10-repeat,4,valid,False,44,6,data/revision_v2/attempts/3e8b7b7786094228b7bca90f21256b93.json
+main-m32-04,m32,Mistral Nemo,extension,10-repeat,4,valid,False,49,1,data/revision_v2/attempts/4cb73d57073441788f6f14a2e43264c7.json
+main-m29-04,m29,Qwen2.5 7B,extension,10-repeat,4,valid,True,13,37,data/revision_v2/attempts/51fb92323eb941eb9c9420198d03bafc.json
+main-m25-04,m25,Gemma 3 27B,extension,10-repeat,4,http_error,False,0,,data/revision_v2/attempts/4a61bbfca2784034a976673c1f105d4d.json
+main-m38-04,m38,MiniMax M2.5,extension,10-repeat,4,truncated,False,0,,data/revision_v2/attempts/958249d410d2412aae2ef878bab92101.json
+main-m26-04,m26,Llama 3.2 1B,extension,10-repeat,4,valid,True,48,2,data/revision_v2/attempts/9fe9daf4c2544a28b85a99b77464a7c6.json
+main-m27-04,m27,Llama 3.2 3B,extension,10-repeat,4,valid,True,47,3,data/revision_v2/attempts/40b7503e68b84a82b1300addb30bf121.json
+main-m21-04,m21,GPT-4.1 nano,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/248b4547eb284d419e618f58df5de497.json
+main-m23-04,m23,Gemma 3 4B,extension,10-repeat,4,valid,True,50,0,data/revision_v2/attempts/4a0c1b4c74b9429eac0e8ec319cfda26.json
+main-m33-04,m33,Mistral Small 2501,extension,10-repeat,4,valid,False,49,1,data/revision_v2/attempts/591ee68ff944408b9caadd41d6cf5682.json
+main-m36-04,m36,Nemotron 3 Super,extension,10-repeat,4,http_error,False,0,,data/revision_v2/attempts/062c4cf72bdd4efaa72af2715a819dd9.json
+main-m28-04,m28,Llama 4 Scout,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/576c5269b29a493abaf77d8440c38c52.json
+main-m34-04,m34,Nova Lite,extension,10-repeat,4,valid,False,30,20,data/revision_v2/attempts/02d4f8bed0204a869d5e1423740d9398.json
+main-m22-04,m22,GPT-3.5 Turbo,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/1d04bddb463244f586c65e04348ece25.json
+main-m40-04,m40,Granite 4 Micro,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/4c98e4241a1d4ba19aaf1277daeff06e.json
+main-m24-04,m24,Gemma 3 12B,extension,10-repeat,4,valid,False,50,0,data/revision_v2/attempts/f00d85b720414f1c8e35c9f46bdeb8bc.json
+main-m33-05,m33,Mistral Small 2501,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/7b0064caf9ee4067904593b1bd3333fa.json
+main-m30-05,m30,Qwen2.5 72B,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/95437b9f5da84481987823f00bdd1626.json
+main-m38-05,m38,MiniMax M2.5,extension,10-repeat,5,valid,False,39,11,data/revision_v2/attempts/e315b7a177ba4cfe942a08e86b031615.json
+main-m27-05,m27,Llama 3.2 3B,extension,10-repeat,5,valid,True,50,0,data/revision_v2/attempts/0c7a82c54f904067bb1f3c2351b133d8.json
+main-m31-05,m31,Qwen3 32B,extension,10-repeat,5,valid,False,49,1,data/revision_v2/attempts/e05799947cb84253a3f1530c4d825c39.json
+main-m39-05,m39,Phi-4,extension,10-repeat,5,valid,False,15,35,data/revision_v2/attempts/56f4e39599cc43a7b5e4847245ad2a94.json
+main-m24-05,m24,Gemma 3 12B,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/604362dd550d44ee82a15a1dad0994bb.json
+main-m32-05,m32,Mistral Nemo,extension,10-repeat,5,valid,False,33,17,data/revision_v2/attempts/271a29514c084a20b84b65b09f867718.json
+main-m35-05,m35,Command A Plus,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/b5aabb7ea1d946649338750b1f6d37da.json
+main-m34-05,m34,Nova Lite,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/56ae404aef55481689edfde523979608.json
+main-m28-05,m28,Llama 4 Scout,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/d02d2287f2684955ba3eaa39d4efda8d.json
+main-m22-05,m22,GPT-3.5 Turbo,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/bc9831e900fc4bb8ad3af8b9e133e507.json
+main-m23-05,m23,Gemma 3 4B,extension,10-repeat,5,valid,True,50,0,data/revision_v2/attempts/c8c4311119f64a3ca126f37aa9c567d7.json
+main-m21-05,m21,GPT-4.1 nano,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/e2cc518490834bc387ab7e12a92af1f8.json
+main-m29-05,m29,Qwen2.5 7B,extension,10-repeat,5,valid,True,27,23,data/revision_v2/attempts/f26d03930e4f4fc99e583f9984de5f46.json
+main-m25-05,m25,Gemma 3 27B,extension,10-repeat,5,valid,False,46,4,data/revision_v2/attempts/05ab39defd714aef85d3f77a7ecaec50.json
+main-m40-05,m40,Granite 4 Micro,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/1ea8e4f210084af3bc6253f15af3142c.json
+main-m26-05,m26,Llama 3.2 1B,extension,10-repeat,5,valid,True,50,0,data/revision_v2/attempts/fd7f7841327d40938a6c0afd3d926a29.json
+main-m36-05,m36,Nemotron 3 Super,extension,10-repeat,5,valid,False,50,0,data/revision_v2/attempts/345cd91bd33941d18ae0c784fce0544f.json
+main-m26-06,m26,Llama 3.2 1B,extension,10-repeat,6,ambiguous_or_invalid,False,0,,data/revision_v2/attempts/42e78cdf007546e3ba2341e356908bf4.json
+main-m35-06,m35,Command A Plus,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/618a0cbe698643e7ae71c55812e7a5e1.json
+main-m31-06,m31,Qwen3 32B,extension,10-repeat,6,truncated,False,0,,data/revision_v2/attempts/7099d42dd38a476ba490a96ec7c3ec76.json
+main-m27-06,m27,Llama 3.2 3B,extension,10-repeat,6,valid,True,50,0,data/revision_v2/attempts/1be82ac7a20e423487c8fde0fb922d3d.json
+main-m21-06,m21,GPT-4.1 nano,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/2d15801d73f940859728a5b7ae65f837.json
+main-m29-06,m29,Qwen2.5 7B,extension,10-repeat,6,valid,True,21,29,data/revision_v2/attempts/c7ec971db7fe44f6a3bd937f279bf225.json
+main-m25-06,m25,Gemma 3 27B,extension,10-repeat,6,valid,False,46,4,data/revision_v2/attempts/27395a98d8764d3fb8bbfe99571c12e9.json
+main-m24-06,m24,Gemma 3 12B,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/67e192fdd11b4218930b168a9a179857.json
+main-m36-06,m36,Nemotron 3 Super,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/1c4338c331c841bd8eb23d305f555a14.json
+main-m34-06,m34,Nova Lite,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/f080c48ab36e4362b5f515c49aa6797d.json
+main-m22-06,m22,GPT-3.5 Turbo,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/d66f2c856b1b4d92848778bd46ced7bc.json
+main-m33-06,m33,Mistral Small 2501,extension,10-repeat,6,valid,False,47,3,data/revision_v2/attempts/1495ef3469ef4c1cac91730a754c13a6.json
+main-m30-06,m30,Qwen2.5 72B,extension,10-repeat,6,valid,True,50,0,data/revision_v2/attempts/02fcd49f0bf641109f53ca24c57d1b85.json
+main-m28-06,m28,Llama 4 Scout,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/7865dc6d720f4639bedaf507fe64344f.json
+main-m32-06,m32,Mistral Nemo,extension,10-repeat,6,valid,False,37,13,data/revision_v2/attempts/43552c8a6a334a409d4cc7c18a0e8565.json
+main-m38-06,m38,MiniMax M2.5,extension,10-repeat,6,valid,True,34,16,data/revision_v2/attempts/f57f29da2eb3418aa69ba9e53796eb0b.json
+main-m40-06,m40,Granite 4 Micro,extension,10-repeat,6,valid,False,50,0,data/revision_v2/attempts/ab1feeed53524c2a9d86a499e038c102.json
+main-m23-06,m23,Gemma 3 4B,extension,10-repeat,6,valid,True,50,0,data/revision_v2/attempts/519df3641da543228273de12b92b24fa.json
+main-m39-06,m39,Phi-4,extension,10-repeat,6,valid,False,25,25,data/revision_v2/attempts/c122ab1b3d4e42279d078e091ff1ad17.json
+main-m34-07,m34,Nova Lite,extension,10-repeat,7,valid,False,40,10,data/revision_v2/attempts/0586caffc3be4b599c9a078e2a9dac28.json
+main-m29-07,m29,Qwen2.5 7B,extension,10-repeat,7,valid,True,21,29,data/revision_v2/attempts/025745c962c54d8f948f146d1853b765.json
+main-m25-07,m25,Gemma 3 27B,extension,10-repeat,7,http_error,False,0,,data/revision_v2/attempts/ed2e0304a8a14eccac6ffef8215e9501.json
+main-m38-07,m38,MiniMax M2.5,extension,10-repeat,7,valid,True,37,13,data/revision_v2/attempts/9e8474de82f24ef39e96a22a29e44496.json
+main-m31-07,m31,Qwen3 32B,extension,10-repeat,7,valid,False,36,14,data/revision_v2/attempts/3701b894a1eb42eb918c6fea13d980e7.json
+main-m24-07,m24,Gemma 3 12B,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/339ac51caf6c40ce90c4f918a1f6f24c.json
+main-m32-07,m32,Mistral Nemo,extension,10-repeat,7,valid,False,49,1,data/revision_v2/attempts/e7f816356682438c8fc3b97afb5fc5ec.json
+main-m23-07,m23,Gemma 3 4B,extension,10-repeat,7,valid,True,50,0,data/revision_v2/attempts/81dc14a7e40844debde17930596d70c2.json
+main-m27-07,m27,Llama 3.2 3B,extension,10-repeat,7,valid,True,50,0,data/revision_v2/attempts/c2f57ce95a9843489a3a0253ca96e4ae.json
+main-m39-07,m39,Phi-4,extension,10-repeat,7,valid,False,34,16,data/revision_v2/attempts/bba762f72e464f58ac925ca16652b674.json
+main-m30-07,m30,Qwen2.5 72B,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/970af72f1ab94d49bf143e82928f37a7.json
+main-m28-07,m28,Llama 4 Scout,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/89d478b1e5274e97a7c48aa430db89a4.json
+main-m36-07,m36,Nemotron 3 Super,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/4df448af48d242f48a76331dcce9096d.json
+main-m26-07,m26,Llama 3.2 1B,extension,10-repeat,7,ambiguous_or_invalid,False,0,,data/revision_v2/attempts/b7080bec751543c99fceb19011befe71.json
+main-m22-07,m22,GPT-3.5 Turbo,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/1926e16e0df24fe787457465b95e4eed.json
+main-m35-07,m35,Command A Plus,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/bfb634455dbd4b9394eabc55d6e79812.json
+main-m40-07,m40,Granite 4 Micro,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/5fc0aded3e7c43248bb3178c04149335.json
+main-m33-07,m33,Mistral Small 2501,extension,10-repeat,7,valid,False,46,4,data/revision_v2/attempts/3db0d1fc2a1648c4b96b5c67b4aa4651.json
+main-m21-07,m21,GPT-4.1 nano,extension,10-repeat,7,valid,False,50,0,data/revision_v2/attempts/738f4f4f3a8c4ccd948fd91402982343.json
+main-m30-08,m30,Qwen2.5 72B,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/0691a53ecfd94d24a4634e133006f115.json
+main-m29-08,m29,Qwen2.5 7B,extension,10-repeat,8,valid,True,11,39,data/revision_v2/attempts/00ec927040ec49d1a874ce02aaa884bb.json
+main-m23-08,m23,Gemma 3 4B,extension,10-repeat,8,valid,True,50,0,data/revision_v2/attempts/a715a2f1d27a433195d743a7c2ad806b.json
+main-m39-08,m39,Phi-4,extension,10-repeat,8,valid,False,33,17,data/revision_v2/attempts/a816bd6c5f8b47fe9d3d31bcabe0fbe2.json
+main-m26-08,m26,Llama 3.2 1B,extension,10-repeat,8,valid,True,50,0,data/revision_v2/attempts/56a483d188fa44b5aa96956f82f80ada.json
+main-m36-08,m36,Nemotron 3 Super,extension,10-repeat,8,http_error,False,0,,data/revision_v2/attempts/e224afa652af4a49b8e777b7290adbb2.json
+main-m34-08,m34,Nova Lite,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/da5227140b5d48fab6d2c6d1c01c1f28.json
+main-m31-08,m31,Qwen3 32B,extension,10-repeat,8,valid,False,46,4,data/revision_v2/attempts/1352d6a3473e4f63a550fb911dd6f43a.json
+main-m28-08,m28,Llama 4 Scout,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/7da5ea27e17d41c48f5da68a0d15f6fa.json
+main-m24-08,m24,Gemma 3 12B,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/7dbd8ca01d794d1c8da19b6d4910d4c1.json
+main-m22-08,m22,GPT-3.5 Turbo,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/85b50865c97744bbbe66f0849ee5f8cb.json
+main-m27-08,m27,Llama 3.2 3B,extension,10-repeat,8,valid,True,49,1,data/revision_v2/attempts/9f00470cc8214116a43cd54bd639555d.json
+main-m25-08,m25,Gemma 3 27B,extension,10-repeat,8,http_error,False,0,,data/revision_v2/attempts/87466cf220804f9e962b26e2d98c4487.json
+main-m33-08,m33,Mistral Small 2501,extension,10-repeat,8,valid,False,47,3,data/revision_v2/attempts/5bdcdcc236694ae894faf5dc465210d7.json
+main-m21-08,m21,GPT-4.1 nano,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/68572850faab43c19ad992e8222468a9.json
+main-m32-08,m32,Mistral Nemo,extension,10-repeat,8,valid,False,30,20,data/revision_v2/attempts/49ff2e50fedd4ee387d60d1f6e1c4e83.json
+main-m35-08,m35,Command A Plus,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/617fd293a8f74b23b7ad99fb4719adfd.json
+main-m38-08,m38,MiniMax M2.5,extension,10-repeat,8,valid,False,46,4,data/revision_v2/attempts/04f6db08a124436e8c48b127f0dbe2bb.json
+main-m40-08,m40,Granite 4 Micro,extension,10-repeat,8,valid,False,50,0,data/revision_v2/attempts/3706637e997f40aab17e02bce9fcc723.json
+main-m22-09,m22,GPT-3.5 Turbo,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/e3fee2d791d2466dab12418b6875706c.json
+main-m40-09,m40,Granite 4 Micro,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/be13ef076ff8405a8d26314fbf887f5c.json
+main-m27-09,m27,Llama 3.2 3B,extension,10-repeat,9,valid,True,50,0,data/revision_v2/attempts/73542693eda6467d8106a266f8ce89d5.json
+main-m29-09,m29,Qwen2.5 7B,extension,10-repeat,9,valid,True,21,29,data/revision_v2/attempts/9ad1c94748b44822905f5d56466ffe97.json
+main-m26-09,m26,Llama 3.2 1B,extension,10-repeat,9,valid,True,50,0,data/revision_v2/attempts/99fdea7264aa4c3d991749ed8aca1fd6.json
+main-m39-09,m39,Phi-4,extension,10-repeat,9,valid,False,14,36,data/revision_v2/attempts/d0328c637e514254b9f8ea153afe6f8b.json
+main-m25-09,m25,Gemma 3 27B,extension,10-repeat,9,http_error,False,0,,data/revision_v2/attempts/32fb07fcc9954f78b242e1d391797966.json
+main-m38-09,m38,MiniMax M2.5,extension,10-repeat,9,valid,False,37,13,data/revision_v2/attempts/93706438e7254b08a0b298f7834bb201.json
+main-m31-09,m31,Qwen3 32B,extension,10-repeat,9,truncated,False,0,,data/revision_v2/attempts/448cc8e5535d481299f6e520ccd36dcd.json
+main-m32-09,m32,Mistral Nemo,extension,10-repeat,9,valid,False,49,1,data/revision_v2/attempts/3b748cbbaace4d7aa93f1f2e6b6592db.json
+main-m33-09,m33,Mistral Small 2501,extension,10-repeat,9,valid,False,49,1,data/revision_v2/attempts/0dc964ca86db40bbabbb4b8e3b080e05.json
+main-m21-09,m21,GPT-4.1 nano,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/30634506785d4992ae32b3c6da7a1703.json
+main-m35-09,m35,Command A Plus,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/59efd4a9e82c4991bb32b4e0b66bbddb.json
+main-m23-09,m23,Gemma 3 4B,extension,10-repeat,9,valid,True,50,0,data/revision_v2/attempts/2fe4d683b37841cfbacc5f086eba7190.json
+main-m28-09,m28,Llama 4 Scout,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/59d9b895213449f0b7dc3196ce6e1c07.json
+main-m24-09,m24,Gemma 3 12B,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/cb4826beffbe4fb5b2e475177042c36d.json
+main-m34-09,m34,Nova Lite,extension,10-repeat,9,valid,False,36,14,data/revision_v2/attempts/313865a0808a426abeb414b18f863450.json
+main-m36-09,m36,Nemotron 3 Super,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/161c8fcf7bfd42b4ad59f70668604159.json
+main-m30-09,m30,Qwen2.5 72B,extension,10-repeat,9,valid,False,50,0,data/revision_v2/attempts/ba3adb5056af4aefb47c1f9427cb017b.json
+main-m40-10,m40,Granite 4 Micro,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/d856517f6e25465d8123fc098bb1c991.json
+main-m24-10,m24,Gemma 3 12B,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/0294b527b90543e68786df904aab745f.json
+main-m23-10,m23,Gemma 3 4B,extension,10-repeat,10,valid,True,50,0,data/revision_v2/attempts/c52f5419cfb94a0da465281f89e6dd6f.json
+main-m31-10,m31,Qwen3 32B,extension,10-repeat,10,truncated,False,0,,data/revision_v2/attempts/55becde931884fbc9635e198f718fb3e.json
+main-m22-10,m22,GPT-3.5 Turbo,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/5f716707d8c940f694017bc5ca81c2f5.json
+main-m32-10,m32,Mistral Nemo,extension,10-repeat,10,valid,False,45,5,data/revision_v2/attempts/c137ebe7891e49c28b5c7485375c63ae.json
+main-m33-10,m33,Mistral Small 2501,extension,10-repeat,10,valid,False,46,4,data/revision_v2/attempts/8c657a04a77e412384ef33c99564a8b6.json
+main-m28-10,m28,Llama 4 Scout,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/086ca7fcd83744cca168aeef8582d315.json
+main-m39-10,m39,Phi-4,extension,10-repeat,10,valid,False,20,30,data/revision_v2/attempts/55b0e92605964a87a3910a06d9f4c331.json
+main-m25-10,m25,Gemma 3 27B,extension,10-repeat,10,valid,False,43,7,data/revision_v2/attempts/59b227caf9c04d6dafeea6c61e2d8684.json
+main-m36-10,m36,Nemotron 3 Super,extension,10-repeat,10,http_error,False,0,,data/revision_v2/attempts/50c1255b2ec7420c999f49c24d4cfe20.json
+main-m27-10,m27,Llama 3.2 3B,extension,10-repeat,10,valid,True,50,0,data/revision_v2/attempts/239743d2058a4f01a27ad42a86b8c859.json
+main-m29-10,m29,Qwen2.5 7B,extension,10-repeat,10,valid,True,11,39,data/revision_v2/attempts/ce1abe04d1b74d74ba0e7190f539a557.json
+main-m38-10,m38,MiniMax M2.5,extension,10-repeat,10,truncated,False,0,,data/revision_v2/attempts/6976b55f3c4444cf8e16b1eb4585b777.json
+main-m35-10,m35,Command A Plus,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/300cba711aeb43c3ba5f1b92d385e6b4.json
+main-m34-10,m34,Nova Lite,extension,10-repeat,10,valid,False,21,29,data/revision_v2/attempts/0ba4631b0e52410f8753b57242e0ddff.json
+main-m21-10,m21,GPT-4.1 nano,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/6a7607d306a345fba25a3838c4449555.json
+main-m30-10,m30,Qwen2.5 72B,extension,10-repeat,10,valid,False,50,0,data/revision_v2/attempts/a3590b49a836467abd0fd5c087b6639e.json
+main-m26-10,m26,Llama 3.2 1B,extension,10-repeat,10,ambiguous_or_invalid,False,0,,data/revision_v2/attempts/62f1c83e785842c7ba6d0d07c66edc2c.json
+main-m43-01,m43,GPT-6.1 Sol,modern,5-repeat,1,valid,False,27,23,data/modern/attempts/main-m43-01-a1.json
+main-m52-01,m52,MiniMax M3,modern,5-repeat,1,valid,False,50,0,data/modern/attempts/main-m52-01-a1.json
+main-m50-01,m50,Qwen3.8 Max Prime,modern,5-repeat,1,valid,False,50,0,data/modern/attempts/main-m50-01-a1.json
+main-m41-01,m41,GPT-6 Astra,modern,5-repeat,1,valid,False,26,24,data/modern/attempts/main-m41-01-a1.json
+main-m51-01,m51,Grok 4.7,modern,5-repeat,1,valid,False,32,18,data/modern/attempts/main-m51-01-a1.json
+main-m48-01,m48,GLM 5.3 Prime,modern,5-repeat,1,valid,False,50,0,data/modern/attempts/main-m48-01-a1.json
+main-m49-01,m49,DeepSeek V4.1 Flash,modern,5-repeat,1,valid,False,42,8,data/modern/attempts/main-m49-01-a1.json
+main-m45-01,m45,Gemini 3.8 Flash,modern,5-repeat,1,valid,False,45,5,data/modern/attempts/main-m45-01-a1.json
+main-m42-01,m42,GPT-6 Luna,modern,5-repeat,1,valid,False,36,14,data/modern/attempts/main-m42-01-a1.json
+main-m46-01,m46,Gemini 3.5 Flash-Lite,modern,5-repeat,1,valid,False,50,0,data/modern/attempts/main-m46-01-a1.json
+main-m44-01,m44,Claude Sonnet 5.5,modern,5-repeat,1,valid,False,47,3,data/modern/attempts/main-m44-01-a1.json
+main-m45-02,m45,Gemini 3.8 Flash,modern,5-repeat,2,valid,False,44,6,data/modern/attempts/main-m45-02-a2.json
+main-m48-02,m48,GLM 5.3 Prime,modern,5-repeat,2,valid,False,45,5,data/modern/attempts/main-m48-02-a1.json
+main-m43-02,m43,GPT-6.1 Sol,modern,5-repeat,2,valid,False,26,24,data/modern/attempts/main-m43-02-a1.json
+main-m46-02,m46,Gemini 3.5 Flash-Lite,modern,5-repeat,2,valid,False,50,0,data/modern/attempts/main-m46-02-a1.json
+main-m49-02,m49,DeepSeek V4.1 Flash,modern,5-repeat,2,valid,False,46,4,data/modern/attempts/main-m49-02-a1.json
+main-m41-02,m41,GPT-6 Astra,modern,5-repeat,2,valid,False,26,24,data/modern/attempts/main-m41-02-a1.json
+main-m44-02,m44,Claude Sonnet 5.5,modern,5-repeat,2,valid,False,47,3,data/modern/attempts/main-m44-02-a1.json
+main-m51-02,m51,Grok 4.7,modern,5-repeat,2,valid,False,30,20,data/modern/attempts/main-m51-02-a1.json
+main-m42-02,m42,GPT-6 Luna,modern,5-repeat,2,valid,False,0,50,data/modern/attempts/main-m42-02-a1.json
+main-m52-02,m52,MiniMax M3,modern,5-repeat,2,valid,False,50,0,data/modern/attempts/main-m52-02-a1.json
+main-m50-02,m50,Qwen3.8 Max Prime,modern,5-repeat,2,valid,False,50,0,data/modern/attempts/main-m50-02-a1.json
+main-m48-03,m48,GLM 5.3 Prime,modern,5-repeat,3,valid,False,50,0,data/modern/attempts/main-m48-03-a1.json
+main-m50-03,m50,Qwen3.8 Max Prime,modern,5-repeat,3,valid,False,50,0,data/modern/attempts/main-m50-03-a1.json
+main-m41-03,m41,GPT-6 Astra,modern,5-repeat,3,valid,False,26,24,data/modern/attempts/main-m41-03-a1.json
+main-m51-03,m51,Grok 4.7,modern,5-repeat,3,valid,False,34,16,data/modern/attempts/main-m51-03-a1.json
+main-m49-03,m49,DeepSeek V4.1 Flash,modern,5-repeat,3,valid,False,45,5,data/modern/attempts/main-m49-03-a1.json
+main-m45-03,m45,Gemini 3.8 Flash,modern,5-repeat,3,http_error,False,0,,data/modern/attempts/main-m45-03-a2.json
+main-m52-03,m52,MiniMax M3,modern,5-repeat,3,valid,False,50,0,data/modern/attempts/main-m52-03-a1.json
+main-m44-03,m44,Claude Sonnet 5.5,modern,5-repeat,3,valid,False,47,3,data/modern/attempts/main-m44-03-a1.json
+main-m46-03,m46,Gemini 3.5 Flash-Lite,modern,5-repeat,3,valid,False,50,0,data/modern/attempts/main-m46-03-a1.json
+main-m42-03,m42,GPT-6 Luna,modern,5-repeat,3,valid,False,0,50,data/modern/attempts/main-m42-03-a1.json
+main-m43-03,m43,GPT-6.1 Sol,modern,5-repeat,3,valid,False,27,23,data/modern/attempts/main-m43-03-a1.json
+main-m42-04,m42,GPT-6 Luna,modern,5-repeat,4,valid,False,0,50,data/modern/attempts/main-m42-04-a1.json
+main-m43-04,m43,GPT-6.1 Sol,modern,5-repeat,4,valid,False,21,29,data/modern/attempts/main-m43-04-a1.json
+main-m49-04,m49,DeepSeek V4.1 Flash,modern,5-repeat,4,valid,False,50,0,data/modern/attempts/main-m49-04-a1.json
+main-m48-04,m48,GLM 5.3 Prime,modern,5-repeat,4,valid,False,30,20,data/modern/attempts/main-m48-04-a1.json
+main-m46-04,m46,Gemini 3.5 Flash-Lite,modern,5-repeat,4,valid,False,50,0,data/modern/attempts/main-m46-04-a1.json
+main-m51-04,m51,Grok 4.7,modern,5-repeat,4,valid,False,31,19,data/modern/attempts/main-m51-04-a1.json
+main-m52-04,m52,MiniMax M3,modern,5-repeat,4,valid,False,50,0,data/modern/attempts/main-m52-04-a1.json
+main-m44-04,m44,Claude Sonnet 5.5,modern,5-repeat,4,valid,False,47,3,data/modern/attempts/main-m44-04-a1.json
+main-m41-04,m41,GPT-6 Astra,modern,5-repeat,4,valid,False,26,24,data/modern/attempts/main-m41-04-a1.json
+main-m50-04,m50,Qwen3.8 Max Prime,modern,5-repeat,4,valid,False,50,0,data/modern/attempts/main-m50-04-a1.json
+main-m45-04,m45,Gemini 3.8 Flash,modern,5-repeat,4,valid,False,45,5,data/modern/attempts/main-m45-04-a2.json
+main-m45-05,m45,Gemini 3.8 Flash,modern,5-repeat,5,valid,False,44,6,data/modern/attempts/main-m45-05-a1.json
+main-m44-05,m44,Claude Sonnet 5.5,modern,5-repeat,5,valid,False,47,3,data/modern/attempts/main-m44-05-a1.json
+main-m42-05,m42,GPT-6 Luna,modern,5-repeat,5,valid,False,0,50,data/modern/attempts/main-m42-05-a1.json
+main-m48-05,m48,GLM 5.3 Prime,modern,5-repeat,5,valid,False,49,1,data/modern/attempts/main-m48-05-a1.json
+main-m43-05,m43,GPT-6.1 Sol,modern,5-repeat,5,valid,False,21,29,data/modern/attempts/main-m43-05-a1.json
+main-m46-05,m46,Gemini 3.5 Flash-Lite,modern,5-repeat,5,valid,False,50,0,data/modern/attempts/main-m46-05-a1.json
+main-m51-05,m51,Grok 4.7,modern,5-repeat,5,valid,False,33,17,data/modern/attempts/main-m51-05-a1.json
+main-m49-05,m49,DeepSeek V4.1 Flash,modern,5-repeat,5,valid,False,17,33,data/modern/attempts/main-m49-05-a1.json
+main-m52-05,m52,MiniMax M3,modern,5-repeat,5,valid,False,50,0,data/modern/attempts/main-m52-05-a1.json
+main-m50-05,m50,Qwen3.8 Max Prime,modern,5-repeat,5,valid,False,50,0,data/modern/attempts/main-m50-05-a1.json
+main-m41-05,m41,GPT-6 Astra,modern,5-repeat,5,valid,False,26,24,data/modern/attempts/main-m41-05-a1.json
+main-m53-01,m53,Claude Opus 5.5,frontier,3-repeat,1,valid,False,45,5,data/frontier/attempts/main-m53-01-a1.json
+main-m53-02,m53,Claude Opus 5.5,frontier,3-repeat,2,valid,False,45,5,data/frontier/attempts/main-m53-02-a1.json
+main-m53-03,m53,Claude Opus 5.5,frontier,3-repeat,3,valid,False,45,5,data/frontier/attempts/main-m53-03-a1.json
+main-m54-01,m54,MiMo-V2.6-Pro,frontier,3-repeat,1,valid,False,43,7,data/frontier/attempts/main-m54-01-a1.json
+main-m54-02,m54,MiMo-V2.6-Pro,frontier,3-repeat,2,valid,False,49,1,data/frontier/attempts/main-m54-02-a1.json
+main-m54-03,m54,MiMo-V2.6-Pro,frontier,3-repeat,3,valid,False,0,50,data/frontier/attempts/main-m54-03-a1.json
+main-m56-01,m56,Kimi K3,frontier,3-repeat,1,valid,False,32,18,data/frontier/attempts/main-m56-01-a1.json
+main-m56-02,m56,Kimi K3,frontier,3-repeat,2,valid,False,50,0,data/frontier/attempts/main-m56-02-a1.json
+main-m56-03,m56,Kimi K3,frontier,3-repeat,3,valid,False,48,2,data/frontier/attempts/main-m56-03-a1.json
+main-m57-01,m57,Mistral Large 4,affordable,3-repeat,1,valid,False,45,5,data/affordable_additions/attempts/main-m57-01-a1.json
+main-m57-02,m57,Mistral Large 4,affordable,3-repeat,2,valid,False,45,5,data/affordable_additions/attempts/main-m57-02-a1.json
+main-m57-03,m57,Mistral Large 4,affordable,3-repeat,3,valid,False,45,5,data/affordable_additions/attempts/main-m57-03-a1.json
+main-m58-01,m58,Llama 4 Maverick,affordable,3-repeat,1,valid,False,47,3,data/affordable_additions/attempts/main-m58-01-a1.json
+main-m58-02,m58,Llama 4 Maverick,affordable,3-repeat,2,valid,False,47,3,data/affordable_additions/attempts/main-m58-02-a1.json
+main-m58-03,m58,Llama 4 Maverick,affordable,3-repeat,3,valid,False,47,3,data/affordable_additions/attempts/main-m58-03-a1.json

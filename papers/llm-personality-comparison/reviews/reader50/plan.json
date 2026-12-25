@@ -1,0 +1,260 @@
+{
+  "prepared_at": "2026-10-06T09:40:19.031537+00:00",
+  "source": "archive/v3_pre_reader50/ipip50_comparison.md",
+  "source_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "roles": [
+    {
+      "id": "R01",
+      "reader": "Personality psychologist",
+      "focus": "Trait language versus elicited self-description; anthropomorphic interpretation."
+    },
+    {
+      "id": "R02",
+      "reader": "Psychometric validity specialist",
+      "focus": "Construct, convergent, discriminant, and criterion-validity claims."
+    },
+    {
+      "id": "R03",
+      "reader": "IPIP instrument specialist",
+      "focus": "Published wording, polarity, domain labels, and the assistant-oriented adaptation."
+    },
+    {
+      "id": "R04",
+      "reader": "Measurement-invariance researcher",
+      "focus": "Comparability of domain scores across models and across different traits."
+    },
+    {
+      "id": "R05",
+      "reader": "Cognitive survey researcher",
+      "focus": "How models interpret the instruction, response anchors, and null option."
+    },
+    {
+      "id": "R06",
+      "reader": "Clinical psychologist",
+      "focus": "Whether emotional and social scores invite unsupported clinical or human interpretations."
+    },
+    {
+      "id": "R07",
+      "reader": "Human-computer interaction researcher",
+      "focus": "The difference between questionnaire self-presentation and experienced interaction behavior."
+    },
+    {
+      "id": "R08",
+      "reader": "Philosopher of mind",
+      "focus": "Operational definitions and unjustified assumptions about experience, identity, or self-knowledge."
+    },
+    {
+      "id": "R09",
+      "reader": "Behavioral validation researcher",
+      "focus": "Whether downstream utility or behavior is actually observed; appropriate follow-up criteria."
+    },
+    {
+      "id": "R10",
+      "reader": "Response-style researcher",
+      "focus": "Acquiescence, reverse keying, social desirability, and boundary response patterns."
+    },
+    {
+      "id": "R11",
+      "reader": "Descriptive statistician",
+      "focus": "Units, denominators, mean/SD definitions, precision, and population-inference boundaries."
+    },
+    {
+      "id": "R12",
+      "reader": "Small-sample uncertainty specialist",
+      "focus": "What three-to-five observations can establish; interpretation of zero SD and observed ranges."
+    },
+    {
+      "id": "R13",
+      "reader": "Missing-data specialist",
+      "focus": "Structural non-applicability, failed administrations, complete-case conditioning, and selection."
+    },
+    {
+      "id": "R14",
+      "reader": "Survey sampling specialist",
+      "focus": "Purposive model selection, coverage, related developer variants, and representativeness."
+    },
+    {
+      "id": "R15",
+      "reader": "Ordinal measurement specialist",
+      "focus": "Arithmetic use of five ordered categories and assumptions behind cross-domain means."
+    },
+    {
+      "id": "R16",
+      "reader": "Reliability statistician",
+      "focus": "Pairwise agreement, chance correction, unequal numeric-item sets, and dependent pairs."
+    },
+    {
+      "id": "R17",
+      "reader": "Paired-comparison specialist",
+      "focus": "Matched supports and subsets; whether numerical contrasts compare like with like."
+    },
+    {
+      "id": "R18",
+      "reader": "Sensitivity analyst",
+      "focus": "Coverage thresholds, post-hoc contrasts, influential attempts, and conclusions that change."
+    },
+    {
+      "id": "R19",
+      "reader": "Bounded-scale analyst",
+      "focus": "Ceiling/floor compression, response distributions, and the meaning of high scores."
+    },
+    {
+      "id": "R20",
+      "reader": "Numerical fact checker",
+      "focus": "Arithmetic, rounding, counts, sample sizes, and agreement between abstract, tables, and conclusion."
+    },
+    {
+      "id": "R21",
+      "reader": "LLM benchmark designer",
+      "focus": "Fair configuration comparison, task scope, model selection, and appropriate baselines."
+    },
+    {
+      "id": "R22",
+      "reader": "Prompt engineer",
+      "focus": "Exact framing, JSON constraints, fixed order, persona assignment, and unexplored prompt effects."
+    },
+    {
+      "id": "R23",
+      "reader": "Decoding researcher",
+      "focus": "Native controls, reasoning settings, stochasticity, and unsupported minimum-setting claims."
+    },
+    {
+      "id": "R24",
+      "reader": "Benchmark-contamination researcher",
+      "focus": "Public instrument familiarity and what can or cannot be inferred about memorization."
+    },
+    {
+      "id": "R25",
+      "reader": "Model-version auditor",
+      "focus": "Version/alias identity, the meaning of current models, and retrievable configuration evidence."
+    },
+    {
+      "id": "R26",
+      "reader": "Longitudinal researcher",
+      "focus": "Short-run repetition versus time, updates, and cross-occasion stability."
+    },
+    {
+      "id": "R27",
+      "reader": "Experimental reproducibility reviewer",
+      "focus": "Exact prompts, schedules, controls, artifacts, and a feasible reproduction route."
+    },
+    {
+      "id": "R28",
+      "reader": "Data-extraction engineer",
+      "focus": "Parsing, format recovery, ambiguous values, exclusions, and silent data alteration."
+    },
+    {
+      "id": "R29",
+      "reader": "Scientific software reviewer",
+      "focus": "Whether source-to-figure checks cover numerical claims, tests, and stale exports."
+    },
+    {
+      "id": "R30",
+      "reader": "Metascience reviewer",
+      "focus": "Planning, prior exposure, outcome-dependent decisions, and separation of exploration from confirmation."
+    },
+    {
+      "id": "R31",
+      "reader": "Closest-work specialist",
+      "focus": "Specific overlap and differences with the closest questionnaire and psychometric studies."
+    },
+    {
+      "id": "R32",
+      "reader": "Evidence-synthesis specialist",
+      "focus": "Narrative-review selection, appraisal, omissions, and unsupported exhaustiveness."
+    },
+    {
+      "id": "R33",
+      "reader": "Citation librarian",
+      "focus": "Traceability, publication status, correct attribution, and claims needing source verification."
+    },
+    {
+      "id": "R34",
+      "reader": "Research historian",
+      "focus": "Historical versus current findings, publication chronology, and stale novelty/recency claims."
+    },
+    {
+      "id": "R35",
+      "reader": "Skeptical journal reviewer",
+      "focus": "The useful contribution, strongest objection, and whether the paper actually answers its questions."
+    },
+    {
+      "id": "R36",
+      "reader": "Applied AI product reader",
+      "focus": "What model-selection decisions these results do and do not support."
+    },
+    {
+      "id": "R37",
+      "reader": "Alignment researcher",
+      "focus": "Whether prosocial language is confused with aligned behavior or safety."
+    },
+    {
+      "id": "R38",
+      "reader": "Research ethics reader",
+      "focus": "Attribution, AI-assistance disclosure, participant claims, and fair treatment of missingness."
+    },
+    {
+      "id": "R39",
+      "reader": "Multilingual researcher",
+      "focus": "English-only limits, translation, cultural interpretation, and cross-language generalization."
+    },
+    {
+      "id": "R40",
+      "reader": "Accessible-document reader",
+      "focus": "Text equivalents for figures, unexplained codes, and accessible numerical results."
+    },
+    {
+      "id": "R41",
+      "reader": "Non-specialist reader",
+      "focus": "Whether the motivation, domain meanings, main finding, and terms are understandable."
+    },
+    {
+      "id": "R42",
+      "reader": "Graduate replication student",
+      "focus": "Whether scoring, null handling, agreement, and rounding can be independently implemented."
+    },
+    {
+      "id": "R43",
+      "reader": "Technical copy editor",
+      "focus": "Definitions, terminology, acronyms, tense, precision, and ambiguous comparisons."
+    },
+    {
+      "id": "R44",
+      "reader": "Developmental editor",
+      "focus": "Argument flow, balance of evidence and caveats, repetition, and section organization."
+    },
+    {
+      "id": "R45",
+      "reader": "Abstract-only reader",
+      "focus": "Whether the abstract alone conveys the right result, denominator, and inference boundary."
+    },
+    {
+      "id": "R46",
+      "reader": "Conclusion-only reader",
+      "focus": "Whether the conclusion answers the questions without new evidence, overreach, or empty caveats."
+    },
+    {
+      "id": "R47",
+      "reader": "Data-visualization specialist",
+      "focus": "What captions and source values imply about scales, ranking, ranges, and uncertainty."
+    },
+    {
+      "id": "R48",
+      "reader": "Grayscale and color-vision reader",
+      "focus": "Whether chart information depends on color and whether labeling supplies equivalent information."
+    },
+    {
+      "id": "R49",
+      "reader": "PDF production editor",
+      "focus": "Self-contained captions, table legends, paragraph breaks, figure placement, and output checks."
+    },
+    {
+      "id": "R50",
+      "reader": "Research-data archivist",
+      "focus": "Versioned artifacts, stable data definitions, portable materials, and honest availability statements."
+    }
+  ],
+  "method": "Ten five-lens AI calls, followed by evidence adjudication and revision by the coding assistant. Not fifty independent people.",
+  "budget_before_usd": 0.82372948881,
+  "maximum_review_calls": 10
+}

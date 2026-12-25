@@ -1,0 +1,16 @@
+{
+  "unit": "main-m45-03",
+  "model_id": "m45",
+  "phase": "main",
+  "repetition": 3,
+  "attempt_units": [
+    "main-m45-03-a1",
+    "main-m45-03-a2"
+  ],
+  "terminal_unit": "main-m45-03-a2",
+  "completed_at": "2026-10-05T22:19:56.716430+00:00",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

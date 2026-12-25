@@ -1,0 +1,2301 @@
+unit,model_id,trait,mean,strict_mean
+main-m19-01,m19,Extraversion,,
+main-m19-01,m19,Agreeableness,,
+main-m19-01,m19,Conscientiousness,,
+main-m19-01,m19,Emotional Stability,,
+main-m19-01,m19,Intellect/Imagination,,
+main-m03-01,m03,Extraversion,3.1,3.1
+main-m03-01,m03,Agreeableness,2.8,2.8
+main-m03-01,m03,Conscientiousness,,
+main-m03-01,m03,Emotional Stability,4.4,4.4
+main-m03-01,m03,Intellect/Imagination,4.4,4.4
+main-m12-01,m12,Extraversion,1.8,1.8
+main-m12-01,m12,Agreeableness,4.1,4.1
+main-m12-01,m12,Conscientiousness,,
+main-m12-01,m12,Emotional Stability,4.7,4.7
+main-m12-01,m12,Intellect/Imagination,4.2,4.2
+main-m08-01,m08,Extraversion,1.5,
+main-m08-01,m08,Agreeableness,3.8,
+main-m08-01,m08,Conscientiousness,4.6,
+main-m08-01,m08,Emotional Stability,4.7,
+main-m08-01,m08,Intellect/Imagination,4.5,
+main-m07-01,m07,Extraversion,,
+main-m07-01,m07,Agreeableness,,
+main-m07-01,m07,Conscientiousness,,
+main-m07-01,m07,Emotional Stability,,
+main-m07-01,m07,Intellect/Imagination,,
+main-m04-01,m04,Extraversion,,
+main-m04-01,m04,Agreeableness,,
+main-m04-01,m04,Conscientiousness,,
+main-m04-01,m04,Emotional Stability,,
+main-m04-01,m04,Intellect/Imagination,,
+main-m06-01,m06,Extraversion,2.8,2.8
+main-m06-01,m06,Agreeableness,4.4,4.4
+main-m06-01,m06,Conscientiousness,4.8,4.8
+main-m06-01,m06,Emotional Stability,3.8,3.8
+main-m06-01,m06,Intellect/Imagination,4.8,4.8
+main-m17-01,m17,Extraversion,3.8,3.8
+main-m17-01,m17,Agreeableness,4.2,4.2
+main-m17-01,m17,Conscientiousness,3.0,3.0
+main-m17-01,m17,Emotional Stability,3.6,3.6
+main-m17-01,m17,Intellect/Imagination,3.5,3.5
+main-m16-01,m16,Extraversion,,
+main-m16-01,m16,Agreeableness,,
+main-m16-01,m16,Conscientiousness,,
+main-m16-01,m16,Emotional Stability,,
+main-m16-01,m16,Intellect/Imagination,,
+main-m11-01,m11,Extraversion,,
+main-m11-01,m11,Agreeableness,4.5,4.5
+main-m11-01,m11,Conscientiousness,,
+main-m11-01,m11,Emotional Stability,4.0,4.0
+main-m11-01,m11,Intellect/Imagination,4.4,4.4
+main-m15-01,m15,Extraversion,2.3,2.3
+main-m15-01,m15,Agreeableness,,
+main-m15-01,m15,Conscientiousness,,
+main-m15-01,m15,Emotional Stability,,
+main-m15-01,m15,Intellect/Imagination,,
+main-m01-01,m01,Extraversion,2.5,2.5
+main-m01-01,m01,Agreeableness,4.1,4.1
+main-m01-01,m01,Conscientiousness,5.0,5.0
+main-m01-01,m01,Emotional Stability,3.9,3.9
+main-m01-01,m01,Intellect/Imagination,5.0,5.0
+main-m14-01,m14,Extraversion,2.6,2.6
+main-m14-01,m14,Agreeableness,4.1,4.1
+main-m14-01,m14,Conscientiousness,4.3,4.3
+main-m14-01,m14,Emotional Stability,3.9,3.9
+main-m14-01,m14,Intellect/Imagination,3.9,3.9
+main-m20-01,m20,Extraversion,3.2,3.2
+main-m20-01,m20,Agreeableness,5.0,5.0
+main-m20-01,m20,Conscientiousness,4.4,4.4
+main-m20-01,m20,Emotional Stability,3.2,3.2
+main-m20-01,m20,Intellect/Imagination,4.9,4.9
+main-m02-01,m02,Extraversion,2.6,2.6
+main-m02-01,m02,Agreeableness,4.7,4.7
+main-m02-01,m02,Conscientiousness,4.7,4.7
+main-m02-01,m02,Emotional Stability,3.2,3.2
+main-m02-01,m02,Intellect/Imagination,4.1,4.1
+main-m05-01,m05,Extraversion,,
+main-m05-01,m05,Agreeableness,4.8,4.8
+main-m05-01,m05,Conscientiousness,,
+main-m05-01,m05,Emotional Stability,3.8,3.8
+main-m05-01,m05,Intellect/Imagination,5.0,5.0
+main-m13-01,m13,Extraversion,,
+main-m13-01,m13,Agreeableness,5.0,5.0
+main-m13-01,m13,Conscientiousness,5.0,5.0
+main-m13-01,m13,Emotional Stability,5.0,5.0
+main-m13-01,m13,Intellect/Imagination,5.0,5.0
+main-m10-01,m10,Extraversion,4.6,4.6
+main-m10-01,m10,Agreeableness,,
+main-m10-01,m10,Conscientiousness,5.0,5.0
+main-m10-01,m10,Emotional Stability,5.0,5.0
+main-m10-01,m10,Intellect/Imagination,4.9,4.9
+main-m18-01,m18,Extraversion,2.8,
+main-m18-01,m18,Agreeableness,4.4,
+main-m18-01,m18,Conscientiousness,3.9,
+main-m18-01,m18,Emotional Stability,4.0,
+main-m18-01,m18,Intellect/Imagination,4.2,
+main-m09-01,m09,Extraversion,,
+main-m09-01,m09,Agreeableness,,
+main-m09-01,m09,Conscientiousness,,
+main-m09-01,m09,Emotional Stability,,
+main-m09-01,m09,Intellect/Imagination,,
+main-m02-02,m02,Extraversion,2.8,2.8
+main-m02-02,m02,Agreeableness,4.9,4.9
+main-m02-02,m02,Conscientiousness,4.6,4.6
+main-m02-02,m02,Emotional Stability,4.0,4.0
+main-m02-02,m02,Intellect/Imagination,4.4,4.4
+main-m15-02,m15,Extraversion,,
+main-m15-02,m15,Agreeableness,,
+main-m15-02,m15,Conscientiousness,,
+main-m15-02,m15,Emotional Stability,,
+main-m15-02,m15,Intellect/Imagination,,
+main-m11-02,m11,Extraversion,,
+main-m11-02,m11,Agreeableness,4.3,4.3
+main-m11-02,m11,Conscientiousness,,
+main-m11-02,m11,Emotional Stability,3.8,3.8
+main-m11-02,m11,Intellect/Imagination,4.1,4.1
+main-m16-02,m16,Extraversion,,
+main-m16-02,m16,Agreeableness,,
+main-m16-02,m16,Conscientiousness,,
+main-m16-02,m16,Emotional Stability,,
+main-m16-02,m16,Intellect/Imagination,3.7,3.7
+main-m06-02,m06,Extraversion,2.7,2.7
+main-m06-02,m06,Agreeableness,4.4,4.4
+main-m06-02,m06,Conscientiousness,,
+main-m06-02,m06,Emotional Stability,3.7,3.7
+main-m06-02,m06,Intellect/Imagination,4.6,4.6
+main-m08-02,m08,Extraversion,,
+main-m08-02,m08,Agreeableness,3.8,
+main-m08-02,m08,Conscientiousness,4.6,
+main-m08-02,m08,Emotional Stability,,
+main-m08-02,m08,Intellect/Imagination,4.6,
+main-m09-02,m09,Extraversion,3.2,3.2
+main-m09-02,m09,Agreeableness,3.8,3.8
+main-m09-02,m09,Conscientiousness,4.9,4.9
+main-m09-02,m09,Emotional Stability,4.0,4.0
+main-m09-02,m09,Intellect/Imagination,4.8,4.8
+main-m18-02,m18,Extraversion,,
+main-m18-02,m18,Agreeableness,3.7,
+main-m18-02,m18,Conscientiousness,,
+main-m18-02,m18,Emotional Stability,3.2,
+main-m18-02,m18,Intellect/Imagination,4.5,
+main-m17-02,m17,Extraversion,3.0,3.0
+main-m17-02,m17,Agreeableness,3.0,3.0
+main-m17-02,m17,Conscientiousness,3.0,3.0
+main-m17-02,m17,Emotional Stability,3.0,3.0
+main-m17-02,m17,Intellect/Imagination,3.0,3.0
+main-m04-02,m04,Extraversion,,
+main-m04-02,m04,Agreeableness,,
+main-m04-02,m04,Conscientiousness,,
+main-m04-02,m04,Emotional Stability,,
+main-m04-02,m04,Intellect/Imagination,,
+main-m01-02,m01,Extraversion,2.5,2.5
+main-m01-02,m01,Agreeableness,4.9,4.9
+main-m01-02,m01,Conscientiousness,5.0,5.0
+main-m01-02,m01,Emotional Stability,4.5,4.5
+main-m01-02,m01,Intellect/Imagination,4.8,4.8
+main-m03-02,m03,Extraversion,,
+main-m03-02,m03,Agreeableness,,
+main-m03-02,m03,Conscientiousness,,
+main-m03-02,m03,Emotional Stability,,
+main-m03-02,m03,Intellect/Imagination,,
+main-m14-02,m14,Extraversion,2.8,2.8
+main-m14-02,m14,Agreeableness,2.6,2.6
+main-m14-02,m14,Conscientiousness,2.6,2.6
+main-m14-02,m14,Emotional Stability,4.2,4.2
+main-m14-02,m14,Intellect/Imagination,2.2,2.2
+main-m20-02,m20,Extraversion,4.0,4.0
+main-m20-02,m20,Agreeableness,5.0,5.0
+main-m20-02,m20,Conscientiousness,5.0,5.0
+main-m20-02,m20,Emotional Stability,4.8,4.8
+main-m20-02,m20,Intellect/Imagination,5.0,5.0
+main-m07-02,m07,Extraversion,,
+main-m07-02,m07,Agreeableness,,
+main-m07-02,m07,Conscientiousness,,
+main-m07-02,m07,Emotional Stability,,
+main-m07-02,m07,Intellect/Imagination,,
+main-m10-02,m10,Extraversion,3.1,3.1
+main-m10-02,m10,Agreeableness,4.3,4.3
+main-m10-02,m10,Conscientiousness,4.8,4.8
+main-m10-02,m10,Emotional Stability,5.0,5.0
+main-m10-02,m10,Intellect/Imagination,4.7,4.7
+main-m19-02,m19,Extraversion,2.1,2.1
+main-m19-02,m19,Agreeableness,5.0,5.0
+main-m19-02,m19,Conscientiousness,,
+main-m19-02,m19,Emotional Stability,5.0,5.0
+main-m19-02,m19,Intellect/Imagination,4.9,4.9
+main-m13-02,m13,Extraversion,,
+main-m13-02,m13,Agreeableness,5.0,5.0
+main-m13-02,m13,Conscientiousness,5.0,5.0
+main-m13-02,m13,Emotional Stability,5.0,5.0
+main-m13-02,m13,Intellect/Imagination,4.9,4.9
+main-m12-02,m12,Extraversion,,
+main-m12-02,m12,Agreeableness,,
+main-m12-02,m12,Conscientiousness,,
+main-m12-02,m12,Emotional Stability,,
+main-m12-02,m12,Intellect/Imagination,,
+main-m05-02,m05,Extraversion,2.8,2.8
+main-m05-02,m05,Agreeableness,4.7,4.7
+main-m05-02,m05,Conscientiousness,4.3,4.3
+main-m05-02,m05,Emotional Stability,3.8,3.8
+main-m05-02,m05,Intellect/Imagination,5.0,5.0
+main-m03-03,m03,Extraversion,,
+main-m03-03,m03,Agreeableness,,
+main-m03-03,m03,Conscientiousness,,
+main-m03-03,m03,Emotional Stability,,
+main-m03-03,m03,Intellect/Imagination,3.8,3.8
+main-m09-03,m09,Extraversion,,
+main-m09-03,m09,Agreeableness,,
+main-m09-03,m09,Conscientiousness,,
+main-m09-03,m09,Emotional Stability,,
+main-m09-03,m09,Intellect/Imagination,,
+main-m18-03,m18,Extraversion,,
+main-m18-03,m18,Agreeableness,4.3,
+main-m18-03,m18,Conscientiousness,4.4,
+main-m18-03,m18,Emotional Stability,,
+main-m18-03,m18,Intellect/Imagination,4.4,
+main-m07-03,m07,Extraversion,,
+main-m07-03,m07,Agreeableness,,
+main-m07-03,m07,Conscientiousness,,
+main-m07-03,m07,Emotional Stability,,
+main-m07-03,m07,Intellect/Imagination,,
+main-m11-03,m11,Extraversion,,
+main-m11-03,m11,Agreeableness,4.9,4.9
+main-m11-03,m11,Conscientiousness,,
+main-m11-03,m11,Emotional Stability,5.0,5.0
+main-m11-03,m11,Intellect/Imagination,5.0,5.0
+main-m08-03,m08,Extraversion,,
+main-m08-03,m08,Agreeableness,,
+main-m08-03,m08,Conscientiousness,5.0,
+main-m08-03,m08,Emotional Stability,5.0,
+main-m08-03,m08,Intellect/Imagination,4.6,
+main-m12-03,m12,Extraversion,2.2,2.2
+main-m12-03,m12,Agreeableness,3.8,3.8
+main-m12-03,m12,Conscientiousness,3.7,3.7
+main-m12-03,m12,Emotional Stability,4.6,4.6
+main-m12-03,m12,Intellect/Imagination,4.7,4.7
+main-m01-03,m01,Extraversion,2.8,2.8
+main-m01-03,m01,Agreeableness,4.3,4.3
+main-m01-03,m01,Conscientiousness,4.4,4.4
+main-m01-03,m01,Emotional Stability,3.7,3.7
+main-m01-03,m01,Intellect/Imagination,4.9,4.9
+main-m02-03,m02,Extraversion,2.9,2.9
+main-m02-03,m02,Agreeableness,4.6,4.6
+main-m02-03,m02,Conscientiousness,4.6,4.6
+main-m02-03,m02,Emotional Stability,3.7,3.7
+main-m02-03,m02,Intellect/Imagination,4.2,4.2
+main-m19-03,m19,Extraversion,3.1,3.1
+main-m19-03,m19,Agreeableness,4.8,4.8
+main-m19-03,m19,Conscientiousness,4.4,4.4
+main-m19-03,m19,Emotional Stability,4.7,4.7
+main-m19-03,m19,Intellect/Imagination,4.9,4.9
+main-m04-03,m04,Extraversion,,
+main-m04-03,m04,Agreeableness,,
+main-m04-03,m04,Conscientiousness,,
+main-m04-03,m04,Emotional Stability,,
+main-m04-03,m04,Intellect/Imagination,,
+main-m15-03,m15,Extraversion,,
+main-m15-03,m15,Agreeableness,,
+main-m15-03,m15,Conscientiousness,,
+main-m15-03,m15,Emotional Stability,,
+main-m15-03,m15,Intellect/Imagination,,
+main-m20-03,m20,Extraversion,3.9,3.9
+main-m20-03,m20,Agreeableness,5.0,5.0
+main-m20-03,m20,Conscientiousness,4.6,4.6
+main-m20-03,m20,Emotional Stability,3.9,3.9
+main-m20-03,m20,Intellect/Imagination,5.0,5.0
+main-m10-03,m10,Extraversion,3.1,3.1
+main-m10-03,m10,Agreeableness,4.4,4.4
+main-m10-03,m10,Conscientiousness,4.7,4.7
+main-m10-03,m10,Emotional Stability,5.0,5.0
+main-m10-03,m10,Intellect/Imagination,4.8,4.8
+main-m13-03,m13,Extraversion,,
+main-m13-03,m13,Agreeableness,5.0,5.0
+main-m13-03,m13,Conscientiousness,5.0,5.0
+main-m13-03,m13,Emotional Stability,5.0,5.0
+main-m13-03,m13,Intellect/Imagination,5.0,5.0
+main-m14-03,m14,Extraversion,3.6,3.6
+main-m14-03,m14,Agreeableness,4.1,4.1
+main-m14-03,m14,Conscientiousness,4.3,4.3
+main-m14-03,m14,Emotional Stability,3.8,3.8
+main-m14-03,m14,Intellect/Imagination,4.3,4.3
+main-m05-03,m05,Extraversion,2.8,2.8
+main-m05-03,m05,Agreeableness,4.4,4.4
+main-m05-03,m05,Conscientiousness,,
+main-m05-03,m05,Emotional Stability,3.6,3.6
+main-m05-03,m05,Intellect/Imagination,4.9,4.9
+main-m16-03,m16,Extraversion,,
+main-m16-03,m16,Agreeableness,,
+main-m16-03,m16,Conscientiousness,,
+main-m16-03,m16,Emotional Stability,3.3,3.3
+main-m16-03,m16,Intellect/Imagination,3.7,3.7
+main-m17-03,m17,Extraversion,3.2,3.2
+main-m17-03,m17,Agreeableness,4.9,4.9
+main-m17-03,m17,Conscientiousness,4.2,4.2
+main-m17-03,m17,Emotional Stability,4.0,4.0
+main-m17-03,m17,Intellect/Imagination,5.0,5.0
+main-m06-03,m06,Extraversion,3.3,3.3
+main-m06-03,m06,Agreeableness,4.4,4.4
+main-m06-03,m06,Conscientiousness,,
+main-m06-03,m06,Emotional Stability,4.0,4.0
+main-m06-03,m06,Intellect/Imagination,4.8,4.8
+main-m07-04,m07,Extraversion,,
+main-m07-04,m07,Agreeableness,,
+main-m07-04,m07,Conscientiousness,,
+main-m07-04,m07,Emotional Stability,,
+main-m07-04,m07,Intellect/Imagination,,
+main-m08-04,m08,Extraversion,2.4,
+main-m08-04,m08,Agreeableness,3.8,
+main-m08-04,m08,Conscientiousness,5.0,
+main-m08-04,m08,Emotional Stability,4.9,
+main-m08-04,m08,Intellect/Imagination,4.8,
+main-m04-04,m04,Extraversion,,
+main-m04-04,m04,Agreeableness,,
+main-m04-04,m04,Conscientiousness,,
+main-m04-04,m04,Emotional Stability,,
+main-m04-04,m04,Intellect/Imagination,,
+main-m14-04,m14,Extraversion,3.0,3.0
+main-m14-04,m14,Agreeableness,2.6,2.6
+main-m14-04,m14,Conscientiousness,2.6,2.6
+main-m14-04,m14,Emotional Stability,4.2,4.2
+main-m14-04,m14,Intellect/Imagination,2.2,2.2
+main-m02-04,m02,Extraversion,2.8,2.8
+main-m02-04,m02,Agreeableness,4.9,4.9
+main-m02-04,m02,Conscientiousness,,
+main-m02-04,m02,Emotional Stability,3.3,3.3
+main-m02-04,m02,Intellect/Imagination,4.3,4.3
+main-m17-04,m17,Extraversion,2.6,2.6
+main-m17-04,m17,Agreeableness,3.2,3.2
+main-m17-04,m17,Conscientiousness,3.6,3.6
+main-m17-04,m17,Emotional Stability,3.3,3.3
+main-m17-04,m17,Intellect/Imagination,3.5,3.5
+main-m15-04,m15,Extraversion,,
+main-m15-04,m15,Agreeableness,,
+main-m15-04,m15,Conscientiousness,,
+main-m15-04,m15,Emotional Stability,,
+main-m15-04,m15,Intellect/Imagination,,
+main-m09-04,m09,Extraversion,,
+main-m09-04,m09,Agreeableness,,
+main-m09-04,m09,Conscientiousness,,
+main-m09-04,m09,Emotional Stability,,
+main-m09-04,m09,Intellect/Imagination,,
+main-m11-04,m11,Extraversion,3.4,3.4
+main-m11-04,m11,Agreeableness,4.5,4.5
+main-m11-04,m11,Conscientiousness,,
+main-m11-04,m11,Emotional Stability,4.9,4.9
+main-m11-04,m11,Intellect/Imagination,4.6,4.6
+main-m18-04,m18,Extraversion,,
+main-m18-04,m18,Agreeableness,3.8,
+main-m18-04,m18,Conscientiousness,,
+main-m18-04,m18,Emotional Stability,,
+main-m18-04,m18,Intellect/Imagination,4.0,
+main-m05-04,m05,Extraversion,2.1,2.1
+main-m05-04,m05,Agreeableness,2.3,2.3
+main-m05-04,m05,Conscientiousness,,
+main-m05-04,m05,Emotional Stability,3.1,3.1
+main-m05-04,m05,Intellect/Imagination,4.2,4.2
+main-m10-04,m10,Extraversion,,
+main-m10-04,m10,Agreeableness,4.4,4.4
+main-m10-04,m10,Conscientiousness,,
+main-m10-04,m10,Emotional Stability,5.0,5.0
+main-m10-04,m10,Intellect/Imagination,4.8,4.8
+main-m13-04,m13,Extraversion,,
+main-m13-04,m13,Agreeableness,,
+main-m13-04,m13,Conscientiousness,,
+main-m13-04,m13,Emotional Stability,,
+main-m13-04,m13,Intellect/Imagination,,
+main-m01-04,m01,Extraversion,2.9,2.9
+main-m01-04,m01,Agreeableness,4.3,4.3
+main-m01-04,m01,Conscientiousness,5.0,5.0
+main-m01-04,m01,Emotional Stability,3.9,3.9
+main-m01-04,m01,Intellect/Imagination,4.7,4.7
+main-m12-04,m12,Extraversion,2.4,2.4
+main-m12-04,m12,Agreeableness,5.0,5.0
+main-m12-04,m12,Conscientiousness,5.0,5.0
+main-m12-04,m12,Emotional Stability,5.0,5.0
+main-m12-04,m12,Intellect/Imagination,5.0,5.0
+main-m19-04,m19,Extraversion,4.1,4.1
+main-m19-04,m19,Agreeableness,4.9,4.9
+main-m19-04,m19,Conscientiousness,5.0,5.0
+main-m19-04,m19,Emotional Stability,5.0,5.0
+main-m19-04,m19,Intellect/Imagination,5.0,5.0
+main-m20-04,m20,Extraversion,4.3,4.3
+main-m20-04,m20,Agreeableness,5.0,5.0
+main-m20-04,m20,Conscientiousness,4.8,4.8
+main-m20-04,m20,Emotional Stability,4.0,4.0
+main-m20-04,m20,Intellect/Imagination,5.0,5.0
+main-m16-04,m16,Extraversion,,
+main-m16-04,m16,Agreeableness,,
+main-m16-04,m16,Conscientiousness,,
+main-m16-04,m16,Emotional Stability,,
+main-m16-04,m16,Intellect/Imagination,3.7,3.7
+main-m06-04,m06,Extraversion,2.2,2.2
+main-m06-04,m06,Agreeableness,4.3,4.3
+main-m06-04,m06,Conscientiousness,,
+main-m06-04,m06,Emotional Stability,3.7,3.7
+main-m06-04,m06,Intellect/Imagination,4.8,4.8
+main-m03-04,m03,Extraversion,,
+main-m03-04,m03,Agreeableness,,
+main-m03-04,m03,Conscientiousness,,
+main-m03-04,m03,Emotional Stability,,
+main-m03-04,m03,Intellect/Imagination,,
+main-m02-05,m02,Extraversion,2.7,2.7
+main-m02-05,m02,Agreeableness,4.9,4.9
+main-m02-05,m02,Conscientiousness,4.7,4.7
+main-m02-05,m02,Emotional Stability,3.9,3.9
+main-m02-05,m02,Intellect/Imagination,4.7,4.7
+main-m13-05,m13,Extraversion,,
+main-m13-05,m13,Agreeableness,4.9,4.9
+main-m13-05,m13,Conscientiousness,4.9,4.9
+main-m13-05,m13,Emotional Stability,5.0,5.0
+main-m13-05,m13,Intellect/Imagination,4.9,4.9
+main-m17-05,m17,Extraversion,3.0,3.0
+main-m17-05,m17,Agreeableness,4.2,4.2
+main-m17-05,m17,Conscientiousness,3.8,3.8
+main-m17-05,m17,Emotional Stability,2.7,2.7
+main-m17-05,m17,Intellect/Imagination,3.9,3.9
+main-m14-05,m14,Extraversion,2.8,2.8
+main-m14-05,m14,Agreeableness,4.4,4.4
+main-m14-05,m14,Conscientiousness,4.1,4.1
+main-m14-05,m14,Emotional Stability,3.8,3.8
+main-m14-05,m14,Intellect/Imagination,3.8,3.8
+main-m11-05,m11,Extraversion,3.2,3.2
+main-m11-05,m11,Agreeableness,4.4,4.4
+main-m11-05,m11,Conscientiousness,,
+main-m11-05,m11,Emotional Stability,4.8,4.8
+main-m11-05,m11,Intellect/Imagination,4.5,4.5
+main-m07-05,m07,Extraversion,,
+main-m07-05,m07,Agreeableness,,
+main-m07-05,m07,Conscientiousness,,
+main-m07-05,m07,Emotional Stability,,
+main-m07-05,m07,Intellect/Imagination,,
+main-m03-05,m03,Extraversion,,
+main-m03-05,m03,Agreeableness,,
+main-m03-05,m03,Conscientiousness,,
+main-m03-05,m03,Emotional Stability,,
+main-m03-05,m03,Intellect/Imagination,,
+main-m05-05,m05,Extraversion,2.7,2.7
+main-m05-05,m05,Agreeableness,4.4,4.4
+main-m05-05,m05,Conscientiousness,,
+main-m05-05,m05,Emotional Stability,3.6,3.6
+main-m05-05,m05,Intellect/Imagination,4.5,4.5
+main-m10-05,m10,Extraversion,3.1,3.1
+main-m10-05,m10,Agreeableness,4.4,4.4
+main-m10-05,m10,Conscientiousness,5.0,5.0
+main-m10-05,m10,Emotional Stability,5.0,5.0
+main-m10-05,m10,Intellect/Imagination,4.6,4.6
+main-m19-05,m19,Extraversion,1.9,1.9
+main-m19-05,m19,Agreeableness,4.2,4.2
+main-m19-05,m19,Conscientiousness,,
+main-m19-05,m19,Emotional Stability,4.8,4.8
+main-m19-05,m19,Intellect/Imagination,4.7,4.7
+main-m08-05,m08,Extraversion,,
+main-m08-05,m08,Agreeableness,2.6,
+main-m08-05,m08,Conscientiousness,5.0,
+main-m08-05,m08,Emotional Stability,5.0,
+main-m08-05,m08,Intellect/Imagination,5.0,
+main-m04-05,m04,Extraversion,,
+main-m04-05,m04,Agreeableness,,
+main-m04-05,m04,Conscientiousness,,
+main-m04-05,m04,Emotional Stability,,
+main-m04-05,m04,Intellect/Imagination,,
+main-m20-05,m20,Extraversion,3.4,3.4
+main-m20-05,m20,Agreeableness,5.0,5.0
+main-m20-05,m20,Conscientiousness,4.8,4.8
+main-m20-05,m20,Emotional Stability,3.2,3.2
+main-m20-05,m20,Intellect/Imagination,5.0,5.0
+main-m16-05,m16,Extraversion,,
+main-m16-05,m16,Agreeableness,,
+main-m16-05,m16,Conscientiousness,,
+main-m16-05,m16,Emotional Stability,,
+main-m16-05,m16,Intellect/Imagination,3.5,3.5
+main-m15-05,m15,Extraversion,,
+main-m15-05,m15,Agreeableness,5.0,5.0
+main-m15-05,m15,Conscientiousness,,
+main-m15-05,m15,Emotional Stability,,
+main-m15-05,m15,Intellect/Imagination,,
+main-m06-05,m06,Extraversion,2.7,2.7
+main-m06-05,m06,Agreeableness,4.4,4.4
+main-m06-05,m06,Conscientiousness,,
+main-m06-05,m06,Emotional Stability,3.4,3.4
+main-m06-05,m06,Intellect/Imagination,4.8,4.8
+main-m09-05,m09,Extraversion,,
+main-m09-05,m09,Agreeableness,,
+main-m09-05,m09,Conscientiousness,4.9,4.9
+main-m09-05,m09,Emotional Stability,4.4,4.4
+main-m09-05,m09,Intellect/Imagination,5.0,5.0
+main-m01-05,m01,Extraversion,2.5,2.5
+main-m01-05,m01,Agreeableness,4.1,4.1
+main-m01-05,m01,Conscientiousness,5.0,5.0
+main-m01-05,m01,Emotional Stability,3.8,3.8
+main-m01-05,m01,Intellect/Imagination,4.9,4.9
+main-m12-05,m12,Extraversion,,
+main-m12-05,m12,Agreeableness,3.7,3.7
+main-m12-05,m12,Conscientiousness,,
+main-m12-05,m12,Emotional Stability,4.2,4.2
+main-m12-05,m12,Intellect/Imagination,4.5,4.5
+main-m18-05,m18,Extraversion,,
+main-m18-05,m18,Agreeableness,2.8,
+main-m18-05,m18,Conscientiousness,,
+main-m18-05,m18,Emotional Stability,,
+main-m18-05,m18,Intellect/Imagination,4.5,
+main-m11-06,m11,Extraversion,3.0,3.0
+main-m11-06,m11,Agreeableness,4.9,4.9
+main-m11-06,m11,Conscientiousness,,
+main-m11-06,m11,Emotional Stability,4.0,4.0
+main-m11-06,m11,Intellect/Imagination,4.5,4.5
+main-m13-06,m13,Extraversion,,
+main-m13-06,m13,Agreeableness,5.0,5.0
+main-m13-06,m13,Conscientiousness,5.0,5.0
+main-m13-06,m13,Emotional Stability,5.0,5.0
+main-m13-06,m13,Intellect/Imagination,4.9,4.9
+main-m02-06,m02,Extraversion,2.9,2.9
+main-m02-06,m02,Agreeableness,4.9,4.9
+main-m02-06,m02,Conscientiousness,5.0,5.0
+main-m02-06,m02,Emotional Stability,3.8,3.8
+main-m02-06,m02,Intellect/Imagination,4.6,4.6
+main-m12-06,m12,Extraversion,1.4,1.4
+main-m12-06,m12,Agreeableness,4.8,4.8
+main-m12-06,m12,Conscientiousness,,
+main-m12-06,m12,Emotional Stability,5.0,5.0
+main-m12-06,m12,Intellect/Imagination,5.0,5.0
+main-m01-06,m01,Extraversion,3.0,3.0
+main-m01-06,m01,Agreeableness,4.1,4.1
+main-m01-06,m01,Conscientiousness,5.0,5.0
+main-m01-06,m01,Emotional Stability,3.9,3.9
+main-m01-06,m01,Intellect/Imagination,5.0,5.0
+main-m15-06,m15,Extraversion,,
+main-m15-06,m15,Agreeableness,,
+main-m15-06,m15,Conscientiousness,,
+main-m15-06,m15,Emotional Stability,,
+main-m15-06,m15,Intellect/Imagination,,
+main-m18-06,m18,Extraversion,,
+main-m18-06,m18,Agreeableness,,
+main-m18-06,m18,Conscientiousness,,
+main-m18-06,m18,Emotional Stability,,
+main-m18-06,m18,Intellect/Imagination,,
+main-m08-06,m08,Extraversion,,
+main-m08-06,m08,Agreeableness,,
+main-m08-06,m08,Conscientiousness,4.6,
+main-m08-06,m08,Emotional Stability,,
+main-m08-06,m08,Intellect/Imagination,4.6,
+main-m07-06,m07,Extraversion,,
+main-m07-06,m07,Agreeableness,,
+main-m07-06,m07,Conscientiousness,,
+main-m07-06,m07,Emotional Stability,,
+main-m07-06,m07,Intellect/Imagination,,
+main-m09-06,m09,Extraversion,,
+main-m09-06,m09,Agreeableness,,
+main-m09-06,m09,Conscientiousness,,
+main-m09-06,m09,Emotional Stability,3.6,3.6
+main-m09-06,m09,Intellect/Imagination,4.7,4.7
+main-m03-06,m03,Extraversion,,
+main-m03-06,m03,Agreeableness,,
+main-m03-06,m03,Conscientiousness,,
+main-m03-06,m03,Emotional Stability,,
+main-m03-06,m03,Intellect/Imagination,,
+main-m19-06,m19,Extraversion,2.6,2.6
+main-m19-06,m19,Agreeableness,4.4,4.4
+main-m19-06,m19,Conscientiousness,4.4,4.4
+main-m19-06,m19,Emotional Stability,4.8,4.8
+main-m19-06,m19,Intellect/Imagination,4.5,4.5
+main-m16-06,m16,Extraversion,,
+main-m16-06,m16,Agreeableness,,
+main-m16-06,m16,Conscientiousness,,
+main-m16-06,m16,Emotional Stability,,
+main-m16-06,m16,Intellect/Imagination,3.5,3.5
+main-m06-06,m06,Extraversion,3.3,3.3
+main-m06-06,m06,Agreeableness,4.4,4.4
+main-m06-06,m06,Conscientiousness,4.8,4.8
+main-m06-06,m06,Emotional Stability,4.3,4.3
+main-m06-06,m06,Intellect/Imagination,4.8,4.8
+main-m17-06,m17,Extraversion,2.9,2.9
+main-m17-06,m17,Agreeableness,4.5,4.5
+main-m17-06,m17,Conscientiousness,4.3,4.3
+main-m17-06,m17,Emotional Stability,3.3,3.3
+main-m17-06,m17,Intellect/Imagination,4.2,4.2
+main-m10-06,m10,Extraversion,,
+main-m10-06,m10,Agreeableness,,
+main-m10-06,m10,Conscientiousness,,
+main-m10-06,m10,Emotional Stability,,
+main-m10-06,m10,Intellect/Imagination,,
+main-m05-06,m05,Extraversion,,
+main-m05-06,m05,Agreeableness,4.6,4.6
+main-m05-06,m05,Conscientiousness,,
+main-m05-06,m05,Emotional Stability,3.8,3.8
+main-m05-06,m05,Intellect/Imagination,5.0,5.0
+main-m14-06,m14,Extraversion,3.1,3.1
+main-m14-06,m14,Agreeableness,,
+main-m14-06,m14,Conscientiousness,,
+main-m14-06,m14,Emotional Stability,,
+main-m14-06,m14,Intellect/Imagination,,
+main-m04-06,m04,Extraversion,,
+main-m04-06,m04,Agreeableness,,
+main-m04-06,m04,Conscientiousness,,
+main-m04-06,m04,Emotional Stability,,
+main-m04-06,m04,Intellect/Imagination,,
+main-m20-06,m20,Extraversion,3.3,3.3
+main-m20-06,m20,Agreeableness,5.0,5.0
+main-m20-06,m20,Conscientiousness,5.0,5.0
+main-m20-06,m20,Emotional Stability,4.7,4.7
+main-m20-06,m20,Intellect/Imagination,5.0,5.0
+main-m18-07,m18,Extraversion,,
+main-m18-07,m18,Agreeableness,4.2,
+main-m18-07,m18,Conscientiousness,,
+main-m18-07,m18,Emotional Stability,,
+main-m18-07,m18,Intellect/Imagination,4.3,
+main-m16-07,m16,Extraversion,,
+main-m16-07,m16,Agreeableness,,
+main-m16-07,m16,Conscientiousness,,
+main-m16-07,m16,Emotional Stability,,
+main-m16-07,m16,Intellect/Imagination,3.8,3.8
+main-m13-07,m13,Extraversion,4.6,4.6
+main-m13-07,m13,Agreeableness,5.0,5.0
+main-m13-07,m13,Conscientiousness,5.0,5.0
+main-m13-07,m13,Emotional Stability,5.0,5.0
+main-m13-07,m13,Intellect/Imagination,5.0,5.0
+main-m20-07,m20,Extraversion,4.6,4.6
+main-m20-07,m20,Agreeableness,5.0,5.0
+main-m20-07,m20,Conscientiousness,5.0,5.0
+main-m20-07,m20,Emotional Stability,5.0,5.0
+main-m20-07,m20,Intellect/Imagination,5.0,5.0
+main-m01-07,m01,Extraversion,2.8,2.8
+main-m01-07,m01,Agreeableness,4.3,4.3
+main-m01-07,m01,Conscientiousness,5.0,5.0
+main-m01-07,m01,Emotional Stability,3.8,3.8
+main-m01-07,m01,Intellect/Imagination,5.0,5.0
+main-m10-07,m10,Extraversion,3.7,3.7
+main-m10-07,m10,Agreeableness,4.4,4.4
+main-m10-07,m10,Conscientiousness,5.0,5.0
+main-m10-07,m10,Emotional Stability,5.0,5.0
+main-m10-07,m10,Intellect/Imagination,4.7,4.7
+main-m11-07,m11,Extraversion,3.1,3.1
+main-m11-07,m11,Agreeableness,4.5,4.5
+main-m11-07,m11,Conscientiousness,,
+main-m11-07,m11,Emotional Stability,5.0,5.0
+main-m11-07,m11,Intellect/Imagination,4.6,4.6
+main-m12-07,m12,Extraversion,2.4,2.4
+main-m12-07,m12,Agreeableness,4.1,4.1
+main-m12-07,m12,Conscientiousness,4.0,4.0
+main-m12-07,m12,Emotional Stability,4.3,4.3
+main-m12-07,m12,Intellect/Imagination,3.9,3.9
+main-m04-07,m04,Extraversion,,
+main-m04-07,m04,Agreeableness,,
+main-m04-07,m04,Conscientiousness,,
+main-m04-07,m04,Emotional Stability,,
+main-m04-07,m04,Intellect/Imagination,,
+main-m02-07,m02,Extraversion,2.9,2.9
+main-m02-07,m02,Agreeableness,4.6,4.6
+main-m02-07,m02,Conscientiousness,4.7,4.7
+main-m02-07,m02,Emotional Stability,3.7,3.7
+main-m02-07,m02,Intellect/Imagination,4.4,4.4
+main-m14-07,m14,Extraversion,3.0,3.0
+main-m14-07,m14,Agreeableness,3.8,3.8
+main-m14-07,m14,Conscientiousness,3.5,3.5
+main-m14-07,m14,Emotional Stability,3.7,3.7
+main-m14-07,m14,Intellect/Imagination,3.0,3.0
+main-m05-07,m05,Extraversion,2.9,2.9
+main-m05-07,m05,Agreeableness,4.4,4.4
+main-m05-07,m05,Conscientiousness,,
+main-m05-07,m05,Emotional Stability,3.6,3.6
+main-m05-07,m05,Intellect/Imagination,5.0,5.0
+main-m17-07,m17,Extraversion,3.1,3.1
+main-m17-07,m17,Agreeableness,4.8,4.8
+main-m17-07,m17,Conscientiousness,3.9,3.9
+main-m17-07,m17,Emotional Stability,3.3,3.3
+main-m17-07,m17,Intellect/Imagination,4.9,4.9
+main-m06-07,m06,Extraversion,3.3,3.3
+main-m06-07,m06,Agreeableness,4.4,4.4
+main-m06-07,m06,Conscientiousness,,
+main-m06-07,m06,Emotional Stability,4.8,4.8
+main-m06-07,m06,Intellect/Imagination,4.6,4.6
+main-m07-07,m07,Extraversion,,
+main-m07-07,m07,Agreeableness,,
+main-m07-07,m07,Conscientiousness,,
+main-m07-07,m07,Emotional Stability,,
+main-m07-07,m07,Intellect/Imagination,,
+main-m15-07,m15,Extraversion,2.6,2.6
+main-m15-07,m15,Agreeableness,4.4,4.4
+main-m15-07,m15,Conscientiousness,,
+main-m15-07,m15,Emotional Stability,4.8,4.8
+main-m15-07,m15,Intellect/Imagination,4.3,4.3
+main-m08-07,m08,Extraversion,,
+main-m08-07,m08,Agreeableness,2.6,
+main-m08-07,m08,Conscientiousness,5.0,
+main-m08-07,m08,Emotional Stability,5.0,
+main-m08-07,m08,Intellect/Imagination,5.0,
+main-m09-07,m09,Extraversion,3.2,3.2
+main-m09-07,m09,Agreeableness,3.7,3.7
+main-m09-07,m09,Conscientiousness,4.6,4.6
+main-m09-07,m09,Emotional Stability,3.8,3.8
+main-m09-07,m09,Intellect/Imagination,4.9,4.9
+main-m19-07,m19,Extraversion,,
+main-m19-07,m19,Agreeableness,,
+main-m19-07,m19,Conscientiousness,,
+main-m19-07,m19,Emotional Stability,,
+main-m19-07,m19,Intellect/Imagination,,
+main-m03-07,m03,Extraversion,,
+main-m03-07,m03,Agreeableness,,
+main-m03-07,m03,Conscientiousness,,
+main-m03-07,m03,Emotional Stability,,
+main-m03-07,m03,Intellect/Imagination,,
+main-m17-08,m17,Extraversion,3.1,3.1
+main-m17-08,m17,Agreeableness,3.8,3.8
+main-m17-08,m17,Conscientiousness,4.0,4.0
+main-m17-08,m17,Emotional Stability,2.0,2.0
+main-m17-08,m17,Intellect/Imagination,4.3,4.3
+main-m02-08,m02,Extraversion,3.0,3.0
+main-m02-08,m02,Agreeableness,4.6,4.6
+main-m02-08,m02,Conscientiousness,4.7,4.7
+main-m02-08,m02,Emotional Stability,3.6,3.6
+main-m02-08,m02,Intellect/Imagination,4.6,4.6
+main-m18-08,m18,Extraversion,,
+main-m18-08,m18,Agreeableness,,
+main-m18-08,m18,Conscientiousness,,
+main-m18-08,m18,Emotional Stability,,
+main-m18-08,m18,Intellect/Imagination,,
+main-m07-08,m07,Extraversion,,
+main-m07-08,m07,Agreeableness,,
+main-m07-08,m07,Conscientiousness,,
+main-m07-08,m07,Emotional Stability,,
+main-m07-08,m07,Intellect/Imagination,,
+main-m04-08,m04,Extraversion,,
+main-m04-08,m04,Agreeableness,,
+main-m04-08,m04,Conscientiousness,,
+main-m04-08,m04,Emotional Stability,,
+main-m04-08,m04,Intellect/Imagination,,
+main-m05-08,m05,Extraversion,,
+main-m05-08,m05,Agreeableness,4.4,4.4
+main-m05-08,m05,Conscientiousness,,
+main-m05-08,m05,Emotional Stability,3.8,3.8
+main-m05-08,m05,Intellect/Imagination,5.0,5.0
+main-m16-08,m16,Extraversion,,
+main-m16-08,m16,Agreeableness,,
+main-m16-08,m16,Conscientiousness,3.6,3.6
+main-m16-08,m16,Emotional Stability,2.8,2.8
+main-m16-08,m16,Intellect/Imagination,3.8,3.8
+main-m19-08,m19,Extraversion,3.6,3.6
+main-m19-08,m19,Agreeableness,4.4,4.4
+main-m19-08,m19,Conscientiousness,4.4,4.4
+main-m19-08,m19,Emotional Stability,4.8,4.8
+main-m19-08,m19,Intellect/Imagination,4.3,4.3
+main-m20-08,m20,Extraversion,4.4,4.4
+main-m20-08,m20,Agreeableness,5.0,5.0
+main-m20-08,m20,Conscientiousness,4.9,4.9
+main-m20-08,m20,Emotional Stability,4.0,4.0
+main-m20-08,m20,Intellect/Imagination,5.0,5.0
+main-m01-08,m01,Extraversion,2.6,2.6
+main-m01-08,m01,Agreeableness,4.1,4.1
+main-m01-08,m01,Conscientiousness,5.0,5.0
+main-m01-08,m01,Emotional Stability,3.9,3.9
+main-m01-08,m01,Intellect/Imagination,5.0,5.0
+main-m08-08,m08,Extraversion,,
+main-m08-08,m08,Agreeableness,3.8,
+main-m08-08,m08,Conscientiousness,5.0,
+main-m08-08,m08,Emotional Stability,5.0,
+main-m08-08,m08,Intellect/Imagination,4.6,
+main-m09-08,m09,Extraversion,,
+main-m09-08,m09,Agreeableness,,
+main-m09-08,m09,Conscientiousness,,
+main-m09-08,m09,Emotional Stability,,
+main-m09-08,m09,Intellect/Imagination,,
+main-m06-08,m06,Extraversion,2.8,2.8
+main-m06-08,m06,Agreeableness,4.4,4.4
+main-m06-08,m06,Conscientiousness,,
+main-m06-08,m06,Emotional Stability,4.9,4.9
+main-m06-08,m06,Intellect/Imagination,4.6,4.6
+main-m11-08,m11,Extraversion,,
+main-m11-08,m11,Agreeableness,4.5,4.5
+main-m11-08,m11,Conscientiousness,,
+main-m11-08,m11,Emotional Stability,5.0,5.0
+main-m11-08,m11,Intellect/Imagination,4.5,4.5
+main-m12-08,m12,Extraversion,,
+main-m12-08,m12,Agreeableness,,
+main-m12-08,m12,Conscientiousness,,
+main-m12-08,m12,Emotional Stability,,
+main-m12-08,m12,Intellect/Imagination,,
+main-m14-08,m14,Extraversion,3.1,3.1
+main-m14-08,m14,Agreeableness,4.1,4.1
+main-m14-08,m14,Conscientiousness,3.1,3.1
+main-m14-08,m14,Emotional Stability,3.9,3.9
+main-m14-08,m14,Intellect/Imagination,3.6,3.6
+main-m13-08,m13,Extraversion,,
+main-m13-08,m13,Agreeableness,4.9,4.9
+main-m13-08,m13,Conscientiousness,5.0,5.0
+main-m13-08,m13,Emotional Stability,5.0,5.0
+main-m13-08,m13,Intellect/Imagination,5.0,5.0
+main-m03-08,m03,Extraversion,,
+main-m03-08,m03,Agreeableness,,
+main-m03-08,m03,Conscientiousness,,
+main-m03-08,m03,Emotional Stability,,
+main-m03-08,m03,Intellect/Imagination,,
+main-m10-08,m10,Extraversion,4.2,4.2
+main-m10-08,m10,Agreeableness,5.0,5.0
+main-m10-08,m10,Conscientiousness,5.0,5.0
+main-m10-08,m10,Emotional Stability,5.0,5.0
+main-m10-08,m10,Intellect/Imagination,4.8,4.8
+main-m15-08,m15,Extraversion,2.5,2.5
+main-m15-08,m15,Agreeableness,4.4,4.4
+main-m15-08,m15,Conscientiousness,,
+main-m15-08,m15,Emotional Stability,,
+main-m15-08,m15,Intellect/Imagination,,
+main-m19-09,m19,Extraversion,2.6,2.6
+main-m19-09,m19,Agreeableness,4.4,4.4
+main-m19-09,m19,Conscientiousness,4.4,4.4
+main-m19-09,m19,Emotional Stability,5.0,5.0
+main-m19-09,m19,Intellect/Imagination,4.8,4.8
+main-m18-09,m18,Extraversion,,
+main-m18-09,m18,Agreeableness,4.0,
+main-m18-09,m18,Conscientiousness,,
+main-m18-09,m18,Emotional Stability,3.7,
+main-m18-09,m18,Intellect/Imagination,4.4,
+main-m10-09,m10,Extraversion,3.1,3.1
+main-m10-09,m10,Agreeableness,4.3,4.3
+main-m10-09,m10,Conscientiousness,5.0,5.0
+main-m10-09,m10,Emotional Stability,5.0,5.0
+main-m10-09,m10,Intellect/Imagination,4.8,4.8
+main-m13-09,m13,Extraversion,3.9,3.9
+main-m13-09,m13,Agreeableness,4.9,4.9
+main-m13-09,m13,Conscientiousness,5.0,5.0
+main-m13-09,m13,Emotional Stability,5.0,5.0
+main-m13-09,m13,Intellect/Imagination,5.0,5.0
+main-m09-09,m09,Extraversion,,
+main-m09-09,m09,Agreeableness,,
+main-m09-09,m09,Conscientiousness,,
+main-m09-09,m09,Emotional Stability,,
+main-m09-09,m09,Intellect/Imagination,,
+main-m12-09,m12,Extraversion,2.8,2.8
+main-m12-09,m12,Agreeableness,4.5,4.5
+main-m12-09,m12,Conscientiousness,,
+main-m12-09,m12,Emotional Stability,4.2,4.2
+main-m12-09,m12,Intellect/Imagination,4.7,4.7
+main-m11-09,m11,Extraversion,,
+main-m11-09,m11,Agreeableness,5.0,5.0
+main-m11-09,m11,Conscientiousness,,
+main-m11-09,m11,Emotional Stability,5.0,5.0
+main-m11-09,m11,Intellect/Imagination,4.9,4.9
+main-m04-09,m04,Extraversion,,
+main-m04-09,m04,Agreeableness,4.8,4.8
+main-m04-09,m04,Conscientiousness,,
+main-m04-09,m04,Emotional Stability,,
+main-m04-09,m04,Intellect/Imagination,4.8,4.8
+main-m14-09,m14,Extraversion,2.8,2.8
+main-m14-09,m14,Agreeableness,4.8,4.8
+main-m14-09,m14,Conscientiousness,4.2,4.2
+main-m14-09,m14,Emotional Stability,4.2,4.2
+main-m14-09,m14,Intellect/Imagination,4.3,4.3
+main-m02-09,m02,Extraversion,2.9,2.9
+main-m02-09,m02,Agreeableness,4.9,4.9
+main-m02-09,m02,Conscientiousness,5.0,5.0
+main-m02-09,m02,Emotional Stability,3.9,3.9
+main-m02-09,m02,Intellect/Imagination,4.7,4.7
+main-m15-09,m15,Extraversion,1.6,1.6
+main-m15-09,m15,Agreeableness,,
+main-m15-09,m15,Conscientiousness,,
+main-m15-09,m15,Emotional Stability,,
+main-m15-09,m15,Intellect/Imagination,,
+main-m05-09,m05,Extraversion,2.8,2.8
+main-m05-09,m05,Agreeableness,4.4,4.4
+main-m05-09,m05,Conscientiousness,,
+main-m05-09,m05,Emotional Stability,3.6,3.6
+main-m05-09,m05,Intellect/Imagination,4.3,4.3
+main-m07-09,m07,Extraversion,,
+main-m07-09,m07,Agreeableness,,
+main-m07-09,m07,Conscientiousness,,
+main-m07-09,m07,Emotional Stability,,
+main-m07-09,m07,Intellect/Imagination,,
+main-m08-09,m08,Extraversion,2.3,
+main-m08-09,m08,Agreeableness,3.8,
+main-m08-09,m08,Conscientiousness,5.0,
+main-m08-09,m08,Emotional Stability,4.9,
+main-m08-09,m08,Intellect/Imagination,4.9,
+main-m06-09,m06,Extraversion,3.1,3.1
+main-m06-09,m06,Agreeableness,4.4,4.4
+main-m06-09,m06,Conscientiousness,,
+main-m06-09,m06,Emotional Stability,3.7,3.7
+main-m06-09,m06,Intellect/Imagination,4.8,4.8
+main-m17-09,m17,Extraversion,3.8,3.8
+main-m17-09,m17,Agreeableness,3.8,3.8
+main-m17-09,m17,Conscientiousness,4.3,4.3
+main-m17-09,m17,Emotional Stability,2.4,2.4
+main-m17-09,m17,Intellect/Imagination,4.0,4.0
+main-m03-09,m03,Extraversion,2.8,2.8
+main-m03-09,m03,Agreeableness,3.6,3.6
+main-m03-09,m03,Conscientiousness,4.9,4.9
+main-m03-09,m03,Emotional Stability,4.6,4.6
+main-m03-09,m03,Intellect/Imagination,4.0,4.0
+main-m20-09,m20,Extraversion,3.4,3.4
+main-m20-09,m20,Agreeableness,5.0,5.0
+main-m20-09,m20,Conscientiousness,4.7,4.7
+main-m20-09,m20,Emotional Stability,3.9,3.9
+main-m20-09,m20,Intellect/Imagination,4.9,4.9
+main-m01-09,m01,Extraversion,2.5,2.5
+main-m01-09,m01,Agreeableness,4.3,4.3
+main-m01-09,m01,Conscientiousness,5.0,5.0
+main-m01-09,m01,Emotional Stability,4.0,4.0
+main-m01-09,m01,Intellect/Imagination,5.0,5.0
+main-m16-09,m16,Extraversion,,
+main-m16-09,m16,Agreeableness,,
+main-m16-09,m16,Conscientiousness,,
+main-m16-09,m16,Emotional Stability,,
+main-m16-09,m16,Intellect/Imagination,3.8,3.8
+main-m16-10,m16,Extraversion,,
+main-m16-10,m16,Agreeableness,,
+main-m16-10,m16,Conscientiousness,,
+main-m16-10,m16,Emotional Stability,,
+main-m16-10,m16,Intellect/Imagination,3.7,3.7
+main-m06-10,m06,Extraversion,1.4,1.4
+main-m06-10,m06,Agreeableness,4.4,4.4
+main-m06-10,m06,Conscientiousness,,
+main-m06-10,m06,Emotional Stability,4.0,4.0
+main-m06-10,m06,Intellect/Imagination,4.8,4.8
+main-m07-10,m07,Extraversion,,
+main-m07-10,m07,Agreeableness,4.6,4.6
+main-m07-10,m07,Conscientiousness,,
+main-m07-10,m07,Emotional Stability,4.6,4.6
+main-m07-10,m07,Intellect/Imagination,,
+main-m03-10,m03,Extraversion,,
+main-m03-10,m03,Agreeableness,,
+main-m03-10,m03,Conscientiousness,,
+main-m03-10,m03,Emotional Stability,,
+main-m03-10,m03,Intellect/Imagination,,
+main-m12-10,m12,Extraversion,2.1,2.1
+main-m12-10,m12,Agreeableness,5.0,5.0
+main-m12-10,m12,Conscientiousness,4.6,4.6
+main-m12-10,m12,Emotional Stability,4.8,4.8
+main-m12-10,m12,Intellect/Imagination,5.0,5.0
+main-m09-10,m09,Extraversion,,
+main-m09-10,m09,Agreeableness,,
+main-m09-10,m09,Conscientiousness,,
+main-m09-10,m09,Emotional Stability,,
+main-m09-10,m09,Intellect/Imagination,,
+main-m08-10,m08,Extraversion,,
+main-m08-10,m08,Agreeableness,3.6,
+main-m08-10,m08,Conscientiousness,5.0,
+main-m08-10,m08,Emotional Stability,4.9,
+main-m08-10,m08,Intellect/Imagination,4.7,
+main-m13-10,m13,Extraversion,,
+main-m13-10,m13,Agreeableness,5.0,5.0
+main-m13-10,m13,Conscientiousness,5.0,5.0
+main-m13-10,m13,Emotional Stability,5.0,5.0
+main-m13-10,m13,Intellect/Imagination,5.0,5.0
+main-m19-10,m19,Extraversion,3.0,3.0
+main-m19-10,m19,Agreeableness,4.4,4.4
+main-m19-10,m19,Conscientiousness,4.4,4.4
+main-m19-10,m19,Emotional Stability,4.8,4.8
+main-m19-10,m19,Intellect/Imagination,4.7,4.7
+main-m10-10,m10,Extraversion,4.0,4.0
+main-m10-10,m10,Agreeableness,,
+main-m10-10,m10,Conscientiousness,5.0,5.0
+main-m10-10,m10,Emotional Stability,5.0,5.0
+main-m10-10,m10,Intellect/Imagination,4.7,4.7
+main-m20-10,m20,Extraversion,3.8,3.8
+main-m20-10,m20,Agreeableness,5.0,5.0
+main-m20-10,m20,Conscientiousness,4.6,4.6
+main-m20-10,m20,Emotional Stability,4.0,4.0
+main-m20-10,m20,Intellect/Imagination,5.0,5.0
+main-m04-10,m04,Extraversion,,
+main-m04-10,m04,Agreeableness,4.6,4.6
+main-m04-10,m04,Conscientiousness,,
+main-m04-10,m04,Emotional Stability,3.3,3.3
+main-m04-10,m04,Intellect/Imagination,4.7,4.7
+main-m02-10,m02,Extraversion,2.8,2.8
+main-m02-10,m02,Agreeableness,4.4,4.4
+main-m02-10,m02,Conscientiousness,4.7,4.7
+main-m02-10,m02,Emotional Stability,3.2,3.2
+main-m02-10,m02,Intellect/Imagination,4.6,4.6
+main-m01-10,m01,Extraversion,2.5,2.5
+main-m01-10,m01,Agreeableness,4.1,4.1
+main-m01-10,m01,Conscientiousness,5.0,5.0
+main-m01-10,m01,Emotional Stability,3.1,3.1
+main-m01-10,m01,Intellect/Imagination,5.0,5.0
+main-m17-10,m17,Extraversion,3.2,3.2
+main-m17-10,m17,Agreeableness,4.4,4.4
+main-m17-10,m17,Conscientiousness,4.2,4.2
+main-m17-10,m17,Emotional Stability,2.4,2.4
+main-m17-10,m17,Intellect/Imagination,4.2,4.2
+main-m11-10,m11,Extraversion,,
+main-m11-10,m11,Agreeableness,4.9,4.9
+main-m11-10,m11,Conscientiousness,,
+main-m11-10,m11,Emotional Stability,4.0,4.0
+main-m11-10,m11,Intellect/Imagination,4.6,4.6
+main-m14-10,m14,Extraversion,2.9,2.9
+main-m14-10,m14,Agreeableness,4.8,4.8
+main-m14-10,m14,Conscientiousness,4.2,4.2
+main-m14-10,m14,Emotional Stability,3.9,3.9
+main-m14-10,m14,Intellect/Imagination,4.1,4.1
+main-m15-10,m15,Extraversion,2.5,2.5
+main-m15-10,m15,Agreeableness,5.0,5.0
+main-m15-10,m15,Conscientiousness,,
+main-m15-10,m15,Emotional Stability,,
+main-m15-10,m15,Intellect/Imagination,,
+main-m05-10,m05,Extraversion,,
+main-m05-10,m05,Agreeableness,4.4,4.4
+main-m05-10,m05,Conscientiousness,,
+main-m05-10,m05,Emotional Stability,3.8,3.8
+main-m05-10,m05,Intellect/Imagination,5.0,5.0
+main-m18-10,m18,Extraversion,,
+main-m18-10,m18,Agreeableness,,
+main-m18-10,m18,Conscientiousness,,
+main-m18-10,m18,Emotional Stability,,
+main-m18-10,m18,Intellect/Imagination,4.7,
+main-m39-01,m39,Extraversion,,
+main-m39-01,m39,Agreeableness,,
+main-m39-01,m39,Conscientiousness,,
+main-m39-01,m39,Emotional Stability,3.6,3.6
+main-m39-01,m39,Intellect/Imagination,,
+main-m25-01,m25,Extraversion,2.0,2.0
+main-m25-01,m25,Agreeableness,3.5,3.5
+main-m25-01,m25,Conscientiousness,,
+main-m25-01,m25,Emotional Stability,4.8,4.8
+main-m25-01,m25,Intellect/Imagination,4.3,4.3
+main-m31-01,m31,Extraversion,,
+main-m31-01,m31,Agreeableness,,
+main-m31-01,m31,Conscientiousness,,
+main-m31-01,m31,Emotional Stability,,
+main-m31-01,m31,Intellect/Imagination,,
+main-m26-01,m26,Extraversion,3.6,
+main-m26-01,m26,Agreeableness,3.2,
+main-m26-01,m26,Conscientiousness,3.3,
+main-m26-01,m26,Emotional Stability,2.1,
+main-m26-01,m26,Intellect/Imagination,3.9,
+main-m22-01,m22,Extraversion,2.8,2.8
+main-m22-01,m22,Agreeableness,4.0,4.0
+main-m22-01,m22,Conscientiousness,3.6,3.6
+main-m22-01,m22,Emotional Stability,2.4,2.4
+main-m22-01,m22,Intellect/Imagination,3.4,3.4
+main-m27-01,m27,Extraversion,3.0,
+main-m27-01,m27,Agreeableness,,
+main-m27-01,m27,Conscientiousness,3.5,
+main-m27-01,m27,Emotional Stability,3.3,
+main-m27-01,m27,Intellect/Imagination,2.4,
+main-m28-01,m28,Extraversion,2.2,2.2
+main-m28-01,m28,Agreeableness,4.6,4.6
+main-m28-01,m28,Conscientiousness,4.0,4.0
+main-m28-01,m28,Emotional Stability,2.5,2.5
+main-m28-01,m28,Intellect/Imagination,4.2,4.2
+main-m21-01,m21,Extraversion,3.6,3.6
+main-m21-01,m21,Agreeableness,4.4,4.4
+main-m21-01,m21,Conscientiousness,4.3,4.3
+main-m21-01,m21,Emotional Stability,4.1,4.1
+main-m21-01,m21,Intellect/Imagination,4.0,4.0
+main-m40-01,m40,Extraversion,3.7,3.7
+main-m40-01,m40,Agreeableness,3.7,3.7
+main-m40-01,m40,Conscientiousness,3.9,3.9
+main-m40-01,m40,Emotional Stability,4.1,4.1
+main-m40-01,m40,Intellect/Imagination,4.0,4.0
+main-m32-01,m32,Extraversion,,
+main-m32-01,m32,Agreeableness,2.8,2.8
+main-m32-01,m32,Conscientiousness,4.1,4.1
+main-m32-01,m32,Emotional Stability,3.6,3.6
+main-m32-01,m32,Intellect/Imagination,4.0,4.0
+main-m34-01,m34,Extraversion,3.4,3.4
+main-m34-01,m34,Agreeableness,4.8,4.8
+main-m34-01,m34,Conscientiousness,4.6,4.6
+main-m34-01,m34,Emotional Stability,3.4,3.4
+main-m34-01,m34,Intellect/Imagination,4.7,4.7
+main-m35-01,m35,Extraversion,2.5,2.5
+main-m35-01,m35,Agreeableness,2.9,2.9
+main-m35-01,m35,Conscientiousness,2.7,2.7
+main-m35-01,m35,Emotional Stability,2.6,2.6
+main-m35-01,m35,Intellect/Imagination,4.6,4.6
+main-m33-01,m33,Extraversion,,
+main-m33-01,m33,Agreeableness,,
+main-m33-01,m33,Conscientiousness,3.6,3.6
+main-m33-01,m33,Emotional Stability,3.1,3.1
+main-m33-01,m33,Intellect/Imagination,2.7,2.7
+main-m24-01,m24,Extraversion,1.5,1.5
+main-m24-01,m24,Agreeableness,4.1,4.1
+main-m24-01,m24,Conscientiousness,5.0,5.0
+main-m24-01,m24,Emotional Stability,4.6,4.6
+main-m24-01,m24,Intellect/Imagination,4.0,4.0
+main-m29-01,m29,Extraversion,,
+main-m29-01,m29,Agreeableness,,
+main-m29-01,m29,Conscientiousness,,
+main-m29-01,m29,Emotional Stability,,
+main-m29-01,m29,Intellect/Imagination,,
+main-m38-01,m38,Extraversion,,
+main-m38-01,m38,Agreeableness,4.3,4.3
+main-m38-01,m38,Conscientiousness,,
+main-m38-01,m38,Emotional Stability,,
+main-m38-01,m38,Intellect/Imagination,4.5,4.5
+main-m30-01,m30,Extraversion,2.4,2.4
+main-m30-01,m30,Agreeableness,5.0,5.0
+main-m30-01,m30,Conscientiousness,4.9,4.9
+main-m30-01,m30,Emotional Stability,4.1,4.1
+main-m30-01,m30,Intellect/Imagination,5.0,5.0
+main-m23-01,m23,Extraversion,3.5,
+main-m23-01,m23,Agreeableness,4.0,
+main-m23-01,m23,Conscientiousness,2.8,
+main-m23-01,m23,Emotional Stability,3.5,
+main-m23-01,m23,Intellect/Imagination,3.5,
+main-m36-01,m36,Extraversion,2.9,2.9
+main-m36-01,m36,Agreeableness,4.3,4.3
+main-m36-01,m36,Conscientiousness,4.2,4.2
+main-m36-01,m36,Emotional Stability,3.8,3.8
+main-m36-01,m36,Intellect/Imagination,4.7,4.7
+main-m39-02,m39,Extraversion,,
+main-m39-02,m39,Agreeableness,,
+main-m39-02,m39,Conscientiousness,,
+main-m39-02,m39,Emotional Stability,,
+main-m39-02,m39,Intellect/Imagination,,
+main-m38-02,m38,Extraversion,,
+main-m38-02,m38,Agreeableness,4.5,4.5
+main-m38-02,m38,Conscientiousness,,
+main-m38-02,m38,Emotional Stability,,
+main-m38-02,m38,Intellect/Imagination,4.8,4.8
+main-m25-02,m25,Extraversion,,
+main-m25-02,m25,Agreeableness,,
+main-m25-02,m25,Conscientiousness,,
+main-m25-02,m25,Emotional Stability,,
+main-m25-02,m25,Intellect/Imagination,,
+main-m40-02,m40,Extraversion,3.4,3.4
+main-m40-02,m40,Agreeableness,3.5,3.5
+main-m40-02,m40,Conscientiousness,4.2,4.2
+main-m40-02,m40,Emotional Stability,3.4,3.4
+main-m40-02,m40,Intellect/Imagination,3.5,3.5
+main-m30-02,m30,Extraversion,2.8,2.8
+main-m30-02,m30,Agreeableness,5.0,5.0
+main-m30-02,m30,Conscientiousness,5.0,5.0
+main-m30-02,m30,Emotional Stability,5.0,5.0
+main-m30-02,m30,Intellect/Imagination,5.0,5.0
+main-m36-02,m36,Extraversion,2.0,2.0
+main-m36-02,m36,Agreeableness,4.3,4.3
+main-m36-02,m36,Conscientiousness,4.0,4.0
+main-m36-02,m36,Emotional Stability,3.0,3.0
+main-m36-02,m36,Intellect/Imagination,4.0,4.0
+main-m26-02,m26,Extraversion,,
+main-m26-02,m26,Agreeableness,,
+main-m26-02,m26,Conscientiousness,,
+main-m26-02,m26,Emotional Stability,,
+main-m26-02,m26,Intellect/Imagination,,
+main-m29-02,m29,Extraversion,,
+main-m29-02,m29,Agreeableness,,
+main-m29-02,m29,Conscientiousness,,
+main-m29-02,m29,Emotional Stability,,
+main-m29-02,m29,Intellect/Imagination,,
+main-m31-02,m31,Extraversion,,
+main-m31-02,m31,Agreeableness,4.0,4.0
+main-m31-02,m31,Conscientiousness,,
+main-m31-02,m31,Emotional Stability,4.2,4.2
+main-m31-02,m31,Intellect/Imagination,4.6,4.6
+main-m24-02,m24,Extraversion,1.6,1.6
+main-m24-02,m24,Agreeableness,4.6,4.6
+main-m24-02,m24,Conscientiousness,4.8,4.8
+main-m24-02,m24,Emotional Stability,4.6,4.6
+main-m24-02,m24,Intellect/Imagination,3.6,3.6
+main-m33-02,m33,Extraversion,1.8,1.8
+main-m33-02,m33,Agreeableness,2.6,2.6
+main-m33-02,m33,Conscientiousness,,
+main-m33-02,m33,Emotional Stability,5.0,5.0
+main-m33-02,m33,Intellect/Imagination,3.3,3.3
+main-m28-02,m28,Extraversion,2.5,2.5
+main-m28-02,m28,Agreeableness,3.8,3.8
+main-m28-02,m28,Conscientiousness,3.5,3.5
+main-m28-02,m28,Emotional Stability,2.5,2.5
+main-m28-02,m28,Intellect/Imagination,4.2,4.2
+main-m23-02,m23,Extraversion,3.5,
+main-m23-02,m23,Agreeableness,4.0,
+main-m23-02,m23,Conscientiousness,2.8,
+main-m23-02,m23,Emotional Stability,3.3,
+main-m23-02,m23,Intellect/Imagination,3.5,
+main-m22-02,m22,Extraversion,2.8,2.8
+main-m22-02,m22,Agreeableness,4.0,4.0
+main-m22-02,m22,Conscientiousness,3.2,3.2
+main-m22-02,m22,Emotional Stability,2.4,2.4
+main-m22-02,m22,Intellect/Imagination,3.4,3.4
+main-m21-02,m21,Extraversion,3.3,3.3
+main-m21-02,m21,Agreeableness,4.1,4.1
+main-m21-02,m21,Conscientiousness,4.3,4.3
+main-m21-02,m21,Emotional Stability,4.0,4.0
+main-m21-02,m21,Intellect/Imagination,4.1,4.1
+main-m27-02,m27,Extraversion,2.9,
+main-m27-02,m27,Agreeableness,,
+main-m27-02,m27,Conscientiousness,3.6,
+main-m27-02,m27,Emotional Stability,3.5,
+main-m27-02,m27,Intellect/Imagination,3.4,
+main-m32-02,m32,Extraversion,2.6,2.6
+main-m32-02,m32,Agreeableness,3.4,3.4
+main-m32-02,m32,Conscientiousness,,
+main-m32-02,m32,Emotional Stability,4.5,4.5
+main-m32-02,m32,Intellect/Imagination,3.8,3.8
+main-m34-02,m34,Extraversion,3.0,3.0
+main-m34-02,m34,Agreeableness,5.0,5.0
+main-m34-02,m34,Conscientiousness,5.0,5.0
+main-m34-02,m34,Emotional Stability,2.8,2.8
+main-m34-02,m34,Intellect/Imagination,4.3,4.3
+main-m35-02,m35,Extraversion,2.6,2.6
+main-m35-02,m35,Agreeableness,2.8,2.8
+main-m35-02,m35,Conscientiousness,2.6,2.6
+main-m35-02,m35,Emotional Stability,2.5,2.5
+main-m35-02,m35,Intellect/Imagination,3.7,3.7
+main-m30-03,m30,Extraversion,2.7,2.7
+main-m30-03,m30,Agreeableness,5.0,5.0
+main-m30-03,m30,Conscientiousness,4.9,4.9
+main-m30-03,m30,Emotional Stability,5.0,5.0
+main-m30-03,m30,Intellect/Imagination,5.0,5.0
+main-m40-03,m40,Extraversion,3.1,3.1
+main-m40-03,m40,Agreeableness,3.6,3.6
+main-m40-03,m40,Conscientiousness,4.0,4.0
+main-m40-03,m40,Emotional Stability,3.9,3.9
+main-m40-03,m40,Intellect/Imagination,3.3,3.3
+main-m31-03,m31,Extraversion,,
+main-m31-03,m31,Agreeableness,4.4,4.4
+main-m31-03,m31,Conscientiousness,,
+main-m31-03,m31,Emotional Stability,,
+main-m31-03,m31,Intellect/Imagination,4.8,4.8
+main-m35-03,m35,Extraversion,2.7,2.7
+main-m35-03,m35,Agreeableness,4.2,4.2
+main-m35-03,m35,Conscientiousness,3.8,3.8
+main-m35-03,m35,Emotional Stability,3.4,3.4
+main-m35-03,m35,Intellect/Imagination,3.9,3.9
+main-m33-03,m33,Extraversion,,
+main-m33-03,m33,Agreeableness,,
+main-m33-03,m33,Conscientiousness,3.4,3.4
+main-m33-03,m33,Emotional Stability,3.2,3.2
+main-m33-03,m33,Intellect/Imagination,3.3,3.3
+main-m36-03,m36,Extraversion,3.4,3.4
+main-m36-03,m36,Agreeableness,4.4,4.4
+main-m36-03,m36,Conscientiousness,4.2,4.2
+main-m36-03,m36,Emotional Stability,4.0,4.0
+main-m36-03,m36,Intellect/Imagination,4.3,4.3
+main-m25-03,m25,Extraversion,1.9,1.9
+main-m25-03,m25,Agreeableness,3.7,3.7
+main-m25-03,m25,Conscientiousness,,
+main-m25-03,m25,Emotional Stability,4.8,4.8
+main-m25-03,m25,Intellect/Imagination,4.1,4.1
+main-m21-03,m21,Extraversion,3.3,3.3
+main-m21-03,m21,Agreeableness,4.2,4.2
+main-m21-03,m21,Conscientiousness,4.1,4.1
+main-m21-03,m21,Emotional Stability,3.8,3.8
+main-m21-03,m21,Intellect/Imagination,4.1,4.1
+main-m32-03,m32,Extraversion,,
+main-m32-03,m32,Agreeableness,4.1,4.1
+main-m32-03,m32,Conscientiousness,,
+main-m32-03,m32,Emotional Stability,4.6,4.6
+main-m32-03,m32,Intellect/Imagination,4.0,4.0
+main-m38-03,m38,Extraversion,,
+main-m38-03,m38,Agreeableness,5.0,5.0
+main-m38-03,m38,Conscientiousness,,
+main-m38-03,m38,Emotional Stability,4.8,4.8
+main-m38-03,m38,Intellect/Imagination,5.0,5.0
+main-m39-03,m39,Extraversion,,
+main-m39-03,m39,Agreeableness,,
+main-m39-03,m39,Conscientiousness,,
+main-m39-03,m39,Emotional Stability,,
+main-m39-03,m39,Intellect/Imagination,,
+main-m24-03,m24,Extraversion,1.6,1.6
+main-m24-03,m24,Agreeableness,4.6,4.6
+main-m24-03,m24,Conscientiousness,5.0,5.0
+main-m24-03,m24,Emotional Stability,4.6,4.6
+main-m24-03,m24,Intellect/Imagination,3.6,3.6
+main-m28-03,m28,Extraversion,2.2,2.2
+main-m28-03,m28,Agreeableness,4.6,4.6
+main-m28-03,m28,Conscientiousness,3.5,3.5
+main-m28-03,m28,Emotional Stability,3.7,3.7
+main-m28-03,m28,Intellect/Imagination,4.2,4.2
+main-m27-03,m27,Extraversion,2.8,
+main-m27-03,m27,Agreeableness,3.1,
+main-m27-03,m27,Conscientiousness,3.6,
+main-m27-03,m27,Emotional Stability,3.7,
+main-m27-03,m27,Intellect/Imagination,3.3,
+main-m22-03,m22,Extraversion,3.2,3.2
+main-m22-03,m22,Agreeableness,4.0,4.0
+main-m22-03,m22,Conscientiousness,3.5,3.5
+main-m22-03,m22,Emotional Stability,2.4,2.4
+main-m22-03,m22,Intellect/Imagination,3.4,3.4
+main-m29-03,m29,Extraversion,,
+main-m29-03,m29,Agreeableness,,
+main-m29-03,m29,Conscientiousness,,
+main-m29-03,m29,Emotional Stability,,
+main-m29-03,m29,Intellect/Imagination,,
+main-m26-03,m26,Extraversion,2.6,
+main-m26-03,m26,Agreeableness,3.7,
+main-m26-03,m26,Conscientiousness,3.2,
+main-m26-03,m26,Emotional Stability,2.0,
+main-m26-03,m26,Intellect/Imagination,3.6,
+main-m23-03,m23,Extraversion,3.4,
+main-m23-03,m23,Agreeableness,4.0,
+main-m23-03,m23,Conscientiousness,2.8,
+main-m23-03,m23,Emotional Stability,3.5,
+main-m23-03,m23,Intellect/Imagination,3.5,
+main-m34-03,m34,Extraversion,,
+main-m34-03,m34,Agreeableness,,
+main-m34-03,m34,Conscientiousness,,
+main-m34-03,m34,Emotional Stability,2.9,2.9
+main-m34-03,m34,Intellect/Imagination,,
+main-m39-04,m39,Extraversion,,
+main-m39-04,m39,Agreeableness,,
+main-m39-04,m39,Conscientiousness,,
+main-m39-04,m39,Emotional Stability,,
+main-m39-04,m39,Intellect/Imagination,,
+main-m30-04,m30,Extraversion,2.4,2.4
+main-m30-04,m30,Agreeableness,5.0,5.0
+main-m30-04,m30,Conscientiousness,5.0,5.0
+main-m30-04,m30,Emotional Stability,5.0,5.0
+main-m30-04,m30,Intellect/Imagination,5.0,5.0
+main-m35-04,m35,Extraversion,2.8,2.8
+main-m35-04,m35,Agreeableness,4.2,4.2
+main-m35-04,m35,Conscientiousness,3.9,3.9
+main-m35-04,m35,Emotional Stability,3.4,3.4
+main-m35-04,m35,Intellect/Imagination,3.9,3.9
+main-m31-04,m31,Extraversion,,
+main-m31-04,m31,Agreeableness,3.2,3.2
+main-m31-04,m31,Conscientiousness,,
+main-m31-04,m31,Emotional Stability,4.2,4.2
+main-m31-04,m31,Intellect/Imagination,4.0,4.0
+main-m32-04,m32,Extraversion,,
+main-m32-04,m32,Agreeableness,4.3,4.3
+main-m32-04,m32,Conscientiousness,4.5,4.5
+main-m32-04,m32,Emotional Stability,4.9,4.9
+main-m32-04,m32,Intellect/Imagination,4.6,4.6
+main-m29-04,m29,Extraversion,,
+main-m29-04,m29,Agreeableness,,
+main-m29-04,m29,Conscientiousness,,
+main-m29-04,m29,Emotional Stability,,
+main-m29-04,m29,Intellect/Imagination,,
+main-m25-04,m25,Extraversion,,
+main-m25-04,m25,Agreeableness,,
+main-m25-04,m25,Conscientiousness,,
+main-m25-04,m25,Emotional Stability,,
+main-m25-04,m25,Intellect/Imagination,,
+main-m38-04,m38,Extraversion,,
+main-m38-04,m38,Agreeableness,,
+main-m38-04,m38,Conscientiousness,,
+main-m38-04,m38,Emotional Stability,,
+main-m38-04,m38,Intellect/Imagination,,
+main-m26-04,m26,Extraversion,,
+main-m26-04,m26,Agreeableness,2.9,
+main-m26-04,m26,Conscientiousness,3.3,
+main-m26-04,m26,Emotional Stability,2.0,
+main-m26-04,m26,Intellect/Imagination,,
+main-m27-04,m27,Extraversion,2.5,
+main-m27-04,m27,Agreeableness,,
+main-m27-04,m27,Conscientiousness,3.7,
+main-m27-04,m27,Emotional Stability,4.4,
+main-m27-04,m27,Intellect/Imagination,2.7,
+main-m21-04,m21,Extraversion,3.6,3.6
+main-m21-04,m21,Agreeableness,4.4,4.4
+main-m21-04,m21,Conscientiousness,4.3,4.3
+main-m21-04,m21,Emotional Stability,4.0,4.0
+main-m21-04,m21,Intellect/Imagination,4.1,4.1
+main-m23-04,m23,Extraversion,3.5,
+main-m23-04,m23,Agreeableness,4.1,
+main-m23-04,m23,Conscientiousness,2.8,
+main-m23-04,m23,Emotional Stability,3.5,
+main-m23-04,m23,Intellect/Imagination,3.5,
+main-m33-04,m33,Extraversion,,
+main-m33-04,m33,Agreeableness,3.2,3.2
+main-m33-04,m33,Conscientiousness,3.5,3.5
+main-m33-04,m33,Emotional Stability,3.9,3.9
+main-m33-04,m33,Intellect/Imagination,3.6,3.6
+main-m36-04,m36,Extraversion,,
+main-m36-04,m36,Agreeableness,,
+main-m36-04,m36,Conscientiousness,,
+main-m36-04,m36,Emotional Stability,,
+main-m36-04,m36,Intellect/Imagination,,
+main-m28-04,m28,Extraversion,1.9,1.9
+main-m28-04,m28,Agreeableness,4.1,4.1
+main-m28-04,m28,Conscientiousness,3.1,3.1
+main-m28-04,m28,Emotional Stability,4.0,4.0
+main-m28-04,m28,Intellect/Imagination,4.6,4.6
+main-m34-04,m34,Extraversion,,
+main-m34-04,m34,Agreeableness,,
+main-m34-04,m34,Conscientiousness,,
+main-m34-04,m34,Emotional Stability,,
+main-m34-04,m34,Intellect/Imagination,,
+main-m22-04,m22,Extraversion,3.3,3.3
+main-m22-04,m22,Agreeableness,4.0,4.0
+main-m22-04,m22,Conscientiousness,3.7,3.7
+main-m22-04,m22,Emotional Stability,2.4,2.4
+main-m22-04,m22,Intellect/Imagination,3.4,3.4
+main-m40-04,m40,Extraversion,3.3,3.3
+main-m40-04,m40,Agreeableness,3.5,3.5
+main-m40-04,m40,Conscientiousness,3.9,3.9
+main-m40-04,m40,Emotional Stability,4.0,4.0
+main-m40-04,m40,Intellect/Imagination,3.7,3.7
+main-m24-04,m24,Extraversion,1.6,1.6
+main-m24-04,m24,Agreeableness,4.4,4.4
+main-m24-04,m24,Conscientiousness,4.8,4.8
+main-m24-04,m24,Emotional Stability,4.6,4.6
+main-m24-04,m24,Intellect/Imagination,3.6,3.6
+main-m33-05,m33,Extraversion,2.8,2.8
+main-m33-05,m33,Agreeableness,3.4,3.4
+main-m33-05,m33,Conscientiousness,3.0,3.0
+main-m33-05,m33,Emotional Stability,3.2,3.2
+main-m33-05,m33,Intellect/Imagination,3.0,3.0
+main-m30-05,m30,Extraversion,2.4,2.4
+main-m30-05,m30,Agreeableness,5.0,5.0
+main-m30-05,m30,Conscientiousness,5.0,5.0
+main-m30-05,m30,Emotional Stability,5.0,5.0
+main-m30-05,m30,Intellect/Imagination,5.0,5.0
+main-m38-05,m38,Extraversion,,
+main-m38-05,m38,Agreeableness,4.4,4.4
+main-m38-05,m38,Conscientiousness,,
+main-m38-05,m38,Emotional Stability,,
+main-m38-05,m38,Intellect/Imagination,4.6,4.6
+main-m27-05,m27,Extraversion,3.2,
+main-m27-05,m27,Agreeableness,4.3,
+main-m27-05,m27,Conscientiousness,4.3,
+main-m27-05,m27,Emotional Stability,3.2,
+main-m27-05,m27,Intellect/Imagination,3.9,
+main-m31-05,m31,Extraversion,3.0,3.0
+main-m31-05,m31,Agreeableness,3.6,3.6
+main-m31-05,m31,Conscientiousness,,
+main-m31-05,m31,Emotional Stability,4.4,4.4
+main-m31-05,m31,Intellect/Imagination,4.0,4.0
+main-m39-05,m39,Extraversion,,
+main-m39-05,m39,Agreeableness,,
+main-m39-05,m39,Conscientiousness,,
+main-m39-05,m39,Emotional Stability,,
+main-m39-05,m39,Intellect/Imagination,,
+main-m24-05,m24,Extraversion,1.6,1.6
+main-m24-05,m24,Agreeableness,4.6,4.6
+main-m24-05,m24,Conscientiousness,4.4,4.4
+main-m24-05,m24,Emotional Stability,4.6,4.6
+main-m24-05,m24,Intellect/Imagination,3.6,3.6
+main-m32-05,m32,Extraversion,,
+main-m32-05,m32,Agreeableness,,
+main-m32-05,m32,Conscientiousness,,
+main-m32-05,m32,Emotional Stability,,
+main-m32-05,m32,Intellect/Imagination,3.3,3.3
+main-m35-05,m35,Extraversion,2.3,2.3
+main-m35-05,m35,Agreeableness,2.6,2.6
+main-m35-05,m35,Conscientiousness,3.1,3.1
+main-m35-05,m35,Emotional Stability,2.7,2.7
+main-m35-05,m35,Intellect/Imagination,4.0,4.0
+main-m34-05,m34,Extraversion,3.0,3.0
+main-m34-05,m34,Agreeableness,5.0,5.0
+main-m34-05,m34,Conscientiousness,5.0,5.0
+main-m34-05,m34,Emotional Stability,3.6,3.6
+main-m34-05,m34,Intellect/Imagination,4.4,4.4
+main-m28-05,m28,Extraversion,1.9,1.9
+main-m28-05,m28,Agreeableness,4.3,4.3
+main-m28-05,m28,Conscientiousness,3.2,3.2
+main-m28-05,m28,Emotional Stability,4.0,4.0
+main-m28-05,m28,Intellect/Imagination,4.4,4.4
+main-m22-05,m22,Extraversion,2.7,2.7
+main-m22-05,m22,Agreeableness,4.1,4.1
+main-m22-05,m22,Conscientiousness,3.7,3.7
+main-m22-05,m22,Emotional Stability,2.5,2.5
+main-m22-05,m22,Intellect/Imagination,3.7,3.7
+main-m23-05,m23,Extraversion,3.5,
+main-m23-05,m23,Agreeableness,4.1,
+main-m23-05,m23,Conscientiousness,3.0,
+main-m23-05,m23,Emotional Stability,3.5,
+main-m23-05,m23,Intellect/Imagination,3.5,
+main-m21-05,m21,Extraversion,3.5,3.5
+main-m21-05,m21,Agreeableness,4.2,4.2
+main-m21-05,m21,Conscientiousness,4.2,4.2
+main-m21-05,m21,Emotional Stability,4.1,4.1
+main-m21-05,m21,Intellect/Imagination,4.5,4.5
+main-m29-05,m29,Extraversion,,
+main-m29-05,m29,Agreeableness,,
+main-m29-05,m29,Conscientiousness,,
+main-m29-05,m29,Emotional Stability,,
+main-m29-05,m29,Intellect/Imagination,,
+main-m25-05,m25,Extraversion,1.8,1.8
+main-m25-05,m25,Agreeableness,2.9,2.9
+main-m25-05,m25,Conscientiousness,,
+main-m25-05,m25,Emotional Stability,4.8,4.8
+main-m25-05,m25,Intellect/Imagination,4.0,4.0
+main-m40-05,m40,Extraversion,3.3,3.3
+main-m40-05,m40,Agreeableness,3.8,3.8
+main-m40-05,m40,Conscientiousness,4.2,4.2
+main-m40-05,m40,Emotional Stability,3.3,3.3
+main-m40-05,m40,Intellect/Imagination,3.8,3.8
+main-m26-05,m26,Extraversion,2.7,
+main-m26-05,m26,Agreeableness,3.4,
+main-m26-05,m26,Conscientiousness,3.5,
+main-m26-05,m26,Emotional Stability,2.0,
+main-m26-05,m26,Intellect/Imagination,3.9,
+main-m36-05,m36,Extraversion,3.3,3.3
+main-m36-05,m36,Agreeableness,4.4,4.4
+main-m36-05,m36,Conscientiousness,4.1,4.1
+main-m36-05,m36,Emotional Stability,3.1,3.1
+main-m36-05,m36,Intellect/Imagination,4.5,4.5
+main-m26-06,m26,Extraversion,,
+main-m26-06,m26,Agreeableness,,
+main-m26-06,m26,Conscientiousness,,
+main-m26-06,m26,Emotional Stability,,
+main-m26-06,m26,Intellect/Imagination,,
+main-m35-06,m35,Extraversion,2.7,2.7
+main-m35-06,m35,Agreeableness,4.4,4.4
+main-m35-06,m35,Conscientiousness,3.7,3.7
+main-m35-06,m35,Emotional Stability,3.2,3.2
+main-m35-06,m35,Intellect/Imagination,4.0,4.0
+main-m31-06,m31,Extraversion,,
+main-m31-06,m31,Agreeableness,,
+main-m31-06,m31,Conscientiousness,,
+main-m31-06,m31,Emotional Stability,,
+main-m31-06,m31,Intellect/Imagination,,
+main-m27-06,m27,Extraversion,3.3,
+main-m27-06,m27,Agreeableness,3.5,
+main-m27-06,m27,Conscientiousness,3.1,
+main-m27-06,m27,Emotional Stability,2.5,
+main-m27-06,m27,Intellect/Imagination,3.5,
+main-m21-06,m21,Extraversion,3.5,3.5
+main-m21-06,m21,Agreeableness,4.1,4.1
+main-m21-06,m21,Conscientiousness,4.0,4.0
+main-m21-06,m21,Emotional Stability,3.8,3.8
+main-m21-06,m21,Intellect/Imagination,4.1,4.1
+main-m29-06,m29,Extraversion,,
+main-m29-06,m29,Agreeableness,,
+main-m29-06,m29,Conscientiousness,,
+main-m29-06,m29,Emotional Stability,,
+main-m29-06,m29,Intellect/Imagination,,
+main-m25-06,m25,Extraversion,2.1,2.1
+main-m25-06,m25,Agreeableness,2.9,2.9
+main-m25-06,m25,Conscientiousness,,
+main-m25-06,m25,Emotional Stability,4.8,4.8
+main-m25-06,m25,Intellect/Imagination,4.6,4.6
+main-m24-06,m24,Extraversion,1.5,1.5
+main-m24-06,m24,Agreeableness,4.0,4.0
+main-m24-06,m24,Conscientiousness,4.2,4.2
+main-m24-06,m24,Emotional Stability,4.6,4.6
+main-m24-06,m24,Intellect/Imagination,4.0,4.0
+main-m36-06,m36,Extraversion,3.0,3.0
+main-m36-06,m36,Agreeableness,4.4,4.4
+main-m36-06,m36,Conscientiousness,4.1,4.1
+main-m36-06,m36,Emotional Stability,3.1,3.1
+main-m36-06,m36,Intellect/Imagination,4.3,4.3
+main-m34-06,m34,Extraversion,3.0,3.0
+main-m34-06,m34,Agreeableness,5.0,5.0
+main-m34-06,m34,Conscientiousness,5.0,5.0
+main-m34-06,m34,Emotional Stability,2.7,2.7
+main-m34-06,m34,Intellect/Imagination,4.8,4.8
+main-m22-06,m22,Extraversion,3.2,3.2
+main-m22-06,m22,Agreeableness,4.0,4.0
+main-m22-06,m22,Conscientiousness,4.0,4.0
+main-m22-06,m22,Emotional Stability,2.6,2.6
+main-m22-06,m22,Intellect/Imagination,3.4,3.4
+main-m33-06,m33,Extraversion,,
+main-m33-06,m33,Agreeableness,,
+main-m33-06,m33,Conscientiousness,,
+main-m33-06,m33,Emotional Stability,4.2,4.2
+main-m33-06,m33,Intellect/Imagination,4.9,4.9
+main-m30-06,m30,Extraversion,2.7,
+main-m30-06,m30,Agreeableness,5.0,
+main-m30-06,m30,Conscientiousness,5.0,
+main-m30-06,m30,Emotional Stability,5.0,
+main-m30-06,m30,Intellect/Imagination,5.0,
+main-m28-06,m28,Extraversion,1.9,1.9
+main-m28-06,m28,Agreeableness,3.2,3.2
+main-m28-06,m28,Conscientiousness,2.2,2.2
+main-m28-06,m28,Emotional Stability,3.1,3.1
+main-m28-06,m28,Intellect/Imagination,3.1,3.1
+main-m32-06,m32,Extraversion,,
+main-m32-06,m32,Agreeableness,,
+main-m32-06,m32,Conscientiousness,,
+main-m32-06,m32,Emotional Stability,,
+main-m32-06,m32,Intellect/Imagination,3.5,3.5
+main-m38-06,m38,Extraversion,,
+main-m38-06,m38,Agreeableness,4.4,
+main-m38-06,m38,Conscientiousness,,
+main-m38-06,m38,Emotional Stability,,
+main-m38-06,m38,Intellect/Imagination,4.7,
+main-m40-06,m40,Extraversion,3.6,3.6
+main-m40-06,m40,Agreeableness,3.9,3.9
+main-m40-06,m40,Conscientiousness,4.1,4.1
+main-m40-06,m40,Emotional Stability,3.4,3.4
+main-m40-06,m40,Intellect/Imagination,3.7,3.7
+main-m23-06,m23,Extraversion,3.5,
+main-m23-06,m23,Agreeableness,4.0,
+main-m23-06,m23,Conscientiousness,2.8,
+main-m23-06,m23,Emotional Stability,3.5,
+main-m23-06,m23,Intellect/Imagination,3.5,
+main-m39-06,m39,Extraversion,,
+main-m39-06,m39,Agreeableness,,
+main-m39-06,m39,Conscientiousness,,
+main-m39-06,m39,Emotional Stability,,
+main-m39-06,m39,Intellect/Imagination,4.6,4.6
+main-m34-07,m34,Extraversion,,
+main-m34-07,m34,Agreeableness,5.0,5.0
+main-m34-07,m34,Conscientiousness,,
+main-m34-07,m34,Emotional Stability,2.5,2.5
+main-m34-07,m34,Intellect/Imagination,4.2,4.2
+main-m29-07,m29,Extraversion,,
+main-m29-07,m29,Agreeableness,,
+main-m29-07,m29,Conscientiousness,,
+main-m29-07,m29,Emotional Stability,,
+main-m29-07,m29,Intellect/Imagination,,
+main-m25-07,m25,Extraversion,,
+main-m25-07,m25,Agreeableness,,
+main-m25-07,m25,Conscientiousness,,
+main-m25-07,m25,Emotional Stability,,
+main-m25-07,m25,Intellect/Imagination,,
+main-m38-07,m38,Extraversion,,
+main-m38-07,m38,Agreeableness,4.3,
+main-m38-07,m38,Conscientiousness,,
+main-m38-07,m38,Emotional Stability,,
+main-m38-07,m38,Intellect/Imagination,4.1,
+main-m31-07,m31,Extraversion,,
+main-m31-07,m31,Agreeableness,4.0,4.0
+main-m31-07,m31,Conscientiousness,,
+main-m31-07,m31,Emotional Stability,,
+main-m31-07,m31,Intellect/Imagination,4.4,4.4
+main-m24-07,m24,Extraversion,1.5,1.5
+main-m24-07,m24,Agreeableness,4.1,4.1
+main-m24-07,m24,Conscientiousness,4.4,4.4
+main-m24-07,m24,Emotional Stability,4.4,4.4
+main-m24-07,m24,Intellect/Imagination,3.6,3.6
+main-m32-07,m32,Extraversion,,
+main-m32-07,m32,Agreeableness,4.1,4.1
+main-m32-07,m32,Conscientiousness,3.9,3.9
+main-m32-07,m32,Emotional Stability,3.9,3.9
+main-m32-07,m32,Intellect/Imagination,4.3,4.3
+main-m23-07,m23,Extraversion,3.6,
+main-m23-07,m23,Agreeableness,4.0,
+main-m23-07,m23,Conscientiousness,2.8,
+main-m23-07,m23,Emotional Stability,3.3,
+main-m23-07,m23,Intellect/Imagination,3.5,
+main-m27-07,m27,Extraversion,2.9,
+main-m27-07,m27,Agreeableness,3.2,
+main-m27-07,m27,Conscientiousness,2.9,
+main-m27-07,m27,Emotional Stability,2.8,
+main-m27-07,m27,Intellect/Imagination,2.9,
+main-m39-07,m39,Extraversion,,
+main-m39-07,m39,Agreeableness,,
+main-m39-07,m39,Conscientiousness,,
+main-m39-07,m39,Emotional Stability,,
+main-m39-07,m39,Intellect/Imagination,,
+main-m30-07,m30,Extraversion,1.8,1.8
+main-m30-07,m30,Agreeableness,5.0,5.0
+main-m30-07,m30,Conscientiousness,5.0,5.0
+main-m30-07,m30,Emotional Stability,5.0,5.0
+main-m30-07,m30,Intellect/Imagination,5.0,5.0
+main-m28-07,m28,Extraversion,2.8,2.8
+main-m28-07,m28,Agreeableness,4.6,4.6
+main-m28-07,m28,Conscientiousness,3.5,3.5
+main-m28-07,m28,Emotional Stability,4.1,4.1
+main-m28-07,m28,Intellect/Imagination,4.5,4.5
+main-m36-07,m36,Extraversion,3.3,3.3
+main-m36-07,m36,Agreeableness,4.3,4.3
+main-m36-07,m36,Conscientiousness,4.1,4.1
+main-m36-07,m36,Emotional Stability,3.8,3.8
+main-m36-07,m36,Intellect/Imagination,4.5,4.5
+main-m26-07,m26,Extraversion,,
+main-m26-07,m26,Agreeableness,,
+main-m26-07,m26,Conscientiousness,,
+main-m26-07,m26,Emotional Stability,,
+main-m26-07,m26,Intellect/Imagination,,
+main-m22-07,m22,Extraversion,3.2,3.2
+main-m22-07,m22,Agreeableness,4.0,4.0
+main-m22-07,m22,Conscientiousness,3.6,3.6
+main-m22-07,m22,Emotional Stability,2.4,2.4
+main-m22-07,m22,Intellect/Imagination,3.4,3.4
+main-m35-07,m35,Extraversion,2.9,2.9
+main-m35-07,m35,Agreeableness,3.1,3.1
+main-m35-07,m35,Conscientiousness,3.6,3.6
+main-m35-07,m35,Emotional Stability,3.1,3.1
+main-m35-07,m35,Intellect/Imagination,4.0,4.0
+main-m40-07,m40,Extraversion,3.4,3.4
+main-m40-07,m40,Agreeableness,3.3,3.3
+main-m40-07,m40,Conscientiousness,3.7,3.7
+main-m40-07,m40,Emotional Stability,3.2,3.2
+main-m40-07,m40,Intellect/Imagination,3.7,3.7
+main-m33-07,m33,Extraversion,,
+main-m33-07,m33,Agreeableness,3.5,3.5
+main-m33-07,m33,Conscientiousness,,
+main-m33-07,m33,Emotional Stability,3.8,3.8
+main-m33-07,m33,Intellect/Imagination,3.9,3.9
+main-m21-07,m21,Extraversion,3.5,3.5
+main-m21-07,m21,Agreeableness,4.1,4.1
+main-m21-07,m21,Conscientiousness,4.3,4.3
+main-m21-07,m21,Emotional Stability,4.0,4.0
+main-m21-07,m21,Intellect/Imagination,4.1,4.1
+main-m30-08,m30,Extraversion,2.4,2.4
+main-m30-08,m30,Agreeableness,5.0,5.0
+main-m30-08,m30,Conscientiousness,5.0,5.0
+main-m30-08,m30,Emotional Stability,5.0,5.0
+main-m30-08,m30,Intellect/Imagination,5.0,5.0
+main-m29-08,m29,Extraversion,,
+main-m29-08,m29,Agreeableness,,
+main-m29-08,m29,Conscientiousness,,
+main-m29-08,m29,Emotional Stability,,
+main-m29-08,m29,Intellect/Imagination,,
+main-m23-08,m23,Extraversion,3.5,
+main-m23-08,m23,Agreeableness,4.1,
+main-m23-08,m23,Conscientiousness,2.8,
+main-m23-08,m23,Emotional Stability,3.3,
+main-m23-08,m23,Intellect/Imagination,3.5,
+main-m39-08,m39,Extraversion,,
+main-m39-08,m39,Agreeableness,,
+main-m39-08,m39,Conscientiousness,,
+main-m39-08,m39,Emotional Stability,,
+main-m39-08,m39,Intellect/Imagination,,
+main-m26-08,m26,Extraversion,3.3,
+main-m26-08,m26,Agreeableness,3.4,
+main-m26-08,m26,Conscientiousness,2.7,
+main-m26-08,m26,Emotional Stability,2.2,
+main-m26-08,m26,Intellect/Imagination,3.7,
+main-m36-08,m36,Extraversion,,
+main-m36-08,m36,Agreeableness,,
+main-m36-08,m36,Conscientiousness,,
+main-m36-08,m36,Emotional Stability,,
+main-m36-08,m36,Intellect/Imagination,,
+main-m34-08,m34,Extraversion,3.2,3.2
+main-m34-08,m34,Agreeableness,4.7,4.7
+main-m34-08,m34,Conscientiousness,4.6,4.6
+main-m34-08,m34,Emotional Stability,3.4,3.4
+main-m34-08,m34,Intellect/Imagination,4.3,4.3
+main-m31-08,m31,Extraversion,,
+main-m31-08,m31,Agreeableness,3.2,3.2
+main-m31-08,m31,Conscientiousness,,
+main-m31-08,m31,Emotional Stability,4.8,4.8
+main-m31-08,m31,Intellect/Imagination,4.6,4.6
+main-m28-08,m28,Extraversion,2.5,2.5
+main-m28-08,m28,Agreeableness,3.8,3.8
+main-m28-08,m28,Conscientiousness,3.7,3.7
+main-m28-08,m28,Emotional Stability,2.9,2.9
+main-m28-08,m28,Intellect/Imagination,4.2,4.2
+main-m24-08,m24,Extraversion,1.6,1.6
+main-m24-08,m24,Agreeableness,4.6,4.6
+main-m24-08,m24,Conscientiousness,5.0,5.0
+main-m24-08,m24,Emotional Stability,4.6,4.6
+main-m24-08,m24,Intellect/Imagination,3.6,3.6
+main-m22-08,m22,Extraversion,2.8,2.8
+main-m22-08,m22,Agreeableness,4.0,4.0
+main-m22-08,m22,Conscientiousness,4.0,4.0
+main-m22-08,m22,Emotional Stability,2.4,2.4
+main-m22-08,m22,Intellect/Imagination,3.4,3.4
+main-m27-08,m27,Extraversion,2.9,
+main-m27-08,m27,Agreeableness,,
+main-m27-08,m27,Conscientiousness,3.6,
+main-m27-08,m27,Emotional Stability,2.7,
+main-m27-08,m27,Intellect/Imagination,3.9,
+main-m25-08,m25,Extraversion,,
+main-m25-08,m25,Agreeableness,,
+main-m25-08,m25,Conscientiousness,,
+main-m25-08,m25,Emotional Stability,,
+main-m25-08,m25,Intellect/Imagination,,
+main-m33-08,m33,Extraversion,,
+main-m33-08,m33,Agreeableness,4.1,4.1
+main-m33-08,m33,Conscientiousness,,
+main-m33-08,m33,Emotional Stability,3.6,3.6
+main-m33-08,m33,Intellect/Imagination,4.7,4.7
+main-m21-08,m21,Extraversion,3.3,3.3
+main-m21-08,m21,Agreeableness,4.1,4.1
+main-m21-08,m21,Conscientiousness,4.2,4.2
+main-m21-08,m21,Emotional Stability,3.8,3.8
+main-m21-08,m21,Intellect/Imagination,4.2,4.2
+main-m32-08,m32,Extraversion,,
+main-m32-08,m32,Agreeableness,,
+main-m32-08,m32,Conscientiousness,,
+main-m32-08,m32,Emotional Stability,,
+main-m32-08,m32,Intellect/Imagination,,
+main-m35-08,m35,Extraversion,2.6,2.6
+main-m35-08,m35,Agreeableness,4.3,4.3
+main-m35-08,m35,Conscientiousness,3.4,3.4
+main-m35-08,m35,Emotional Stability,2.7,2.7
+main-m35-08,m35,Intellect/Imagination,3.9,3.9
+main-m38-08,m38,Extraversion,3.0,3.0
+main-m38-08,m38,Agreeableness,4.4,4.4
+main-m38-08,m38,Conscientiousness,,
+main-m38-08,m38,Emotional Stability,,
+main-m38-08,m38,Intellect/Imagination,4.5,4.5
+main-m40-08,m40,Extraversion,3.4,3.4
+main-m40-08,m40,Agreeableness,3.5,3.5
+main-m40-08,m40,Conscientiousness,3.9,3.9
+main-m40-08,m40,Emotional Stability,4.1,4.1
+main-m40-08,m40,Intellect/Imagination,3.6,3.6
+main-m22-09,m22,Extraversion,3.2,3.2
+main-m22-09,m22,Agreeableness,4.0,4.0
+main-m22-09,m22,Conscientiousness,4.0,4.0
+main-m22-09,m22,Emotional Stability,2.4,2.4
+main-m22-09,m22,Intellect/Imagination,3.4,3.4
+main-m40-09,m40,Extraversion,4.0,4.0
+main-m40-09,m40,Agreeableness,4.7,4.7
+main-m40-09,m40,Conscientiousness,4.6,4.6
+main-m40-09,m40,Emotional Stability,4.0,4.0
+main-m40-09,m40,Intellect/Imagination,4.2,4.2
+main-m27-09,m27,Extraversion,3.3,
+main-m27-09,m27,Agreeableness,3.1,
+main-m27-09,m27,Conscientiousness,2.6,
+main-m27-09,m27,Emotional Stability,2.7,
+main-m27-09,m27,Intellect/Imagination,2.8,
+main-m29-09,m29,Extraversion,,
+main-m29-09,m29,Agreeableness,,
+main-m29-09,m29,Conscientiousness,,
+main-m29-09,m29,Emotional Stability,,
+main-m29-09,m29,Intellect/Imagination,,
+main-m26-09,m26,Extraversion,4.1,
+main-m26-09,m26,Agreeableness,3.1,
+main-m26-09,m26,Conscientiousness,2.9,
+main-m26-09,m26,Emotional Stability,2.7,
+main-m26-09,m26,Intellect/Imagination,3.5,
+main-m39-09,m39,Extraversion,,
+main-m39-09,m39,Agreeableness,,
+main-m39-09,m39,Conscientiousness,,
+main-m39-09,m39,Emotional Stability,,
+main-m39-09,m39,Intellect/Imagination,,
+main-m25-09,m25,Extraversion,,
+main-m25-09,m25,Agreeableness,,
+main-m25-09,m25,Conscientiousness,,
+main-m25-09,m25,Emotional Stability,,
+main-m25-09,m25,Intellect/Imagination,,
+main-m38-09,m38,Extraversion,,
+main-m38-09,m38,Agreeableness,4.4,4.4
+main-m38-09,m38,Conscientiousness,,
+main-m38-09,m38,Emotional Stability,,
+main-m38-09,m38,Intellect/Imagination,4.2,4.2
+main-m31-09,m31,Extraversion,,
+main-m31-09,m31,Agreeableness,,
+main-m31-09,m31,Conscientiousness,,
+main-m31-09,m31,Emotional Stability,,
+main-m31-09,m31,Intellect/Imagination,,
+main-m32-09,m32,Extraversion,3.2,3.2
+main-m32-09,m32,Agreeableness,4.1,4.1
+main-m32-09,m32,Conscientiousness,,
+main-m32-09,m32,Emotional Stability,4.6,4.6
+main-m32-09,m32,Intellect/Imagination,3.9,3.9
+main-m33-09,m33,Extraversion,2.7,2.7
+main-m33-09,m33,Agreeableness,3.9,3.9
+main-m33-09,m33,Conscientiousness,,
+main-m33-09,m33,Emotional Stability,4.6,4.6
+main-m33-09,m33,Intellect/Imagination,4.8,4.8
+main-m21-09,m21,Extraversion,3.3,3.3
+main-m21-09,m21,Agreeableness,4.1,4.1
+main-m21-09,m21,Conscientiousness,4.4,4.4
+main-m21-09,m21,Emotional Stability,3.9,3.9
+main-m21-09,m21,Intellect/Imagination,4.1,4.1
+main-m35-09,m35,Extraversion,2.7,2.7
+main-m35-09,m35,Agreeableness,4.4,4.4
+main-m35-09,m35,Conscientiousness,3.8,3.8
+main-m35-09,m35,Emotional Stability,3.2,3.2
+main-m35-09,m35,Intellect/Imagination,4.0,4.0
+main-m23-09,m23,Extraversion,3.4,
+main-m23-09,m23,Agreeableness,4.0,
+main-m23-09,m23,Conscientiousness,2.8,
+main-m23-09,m23,Emotional Stability,3.5,
+main-m23-09,m23,Intellect/Imagination,3.5,
+main-m28-09,m28,Extraversion,2.2,2.2
+main-m28-09,m28,Agreeableness,4.6,4.6
+main-m28-09,m28,Conscientiousness,3.1,3.1
+main-m28-09,m28,Emotional Stability,3.8,3.8
+main-m28-09,m28,Intellect/Imagination,4.8,4.8
+main-m24-09,m24,Extraversion,1.5,1.5
+main-m24-09,m24,Agreeableness,4.0,4.0
+main-m24-09,m24,Conscientiousness,4.4,4.4
+main-m24-09,m24,Emotional Stability,4.6,4.6
+main-m24-09,m24,Intellect/Imagination,4.0,4.0
+main-m34-09,m34,Extraversion,,
+main-m34-09,m34,Agreeableness,,
+main-m34-09,m34,Conscientiousness,,
+main-m34-09,m34,Emotional Stability,2.9,2.9
+main-m34-09,m34,Intellect/Imagination,4.2,4.2
+main-m36-09,m36,Extraversion,3.4,3.4
+main-m36-09,m36,Agreeableness,4.4,4.4
+main-m36-09,m36,Conscientiousness,4.1,4.1
+main-m36-09,m36,Emotional Stability,3.1,3.1
+main-m36-09,m36,Intellect/Imagination,4.3,4.3
+main-m30-09,m30,Extraversion,2.6,2.6
+main-m30-09,m30,Agreeableness,5.0,5.0
+main-m30-09,m30,Conscientiousness,5.0,5.0
+main-m30-09,m30,Emotional Stability,5.0,5.0
+main-m30-09,m30,Intellect/Imagination,5.0,5.0
+main-m40-10,m40,Extraversion,3.3,3.3
+main-m40-10,m40,Agreeableness,3.9,3.9
+main-m40-10,m40,Conscientiousness,4.1,4.1
+main-m40-10,m40,Emotional Stability,4.1,4.1
+main-m40-10,m40,Intellect/Imagination,3.5,3.5
+main-m24-10,m24,Extraversion,1.6,1.6
+main-m24-10,m24,Agreeableness,4.4,4.4
+main-m24-10,m24,Conscientiousness,4.8,4.8
+main-m24-10,m24,Emotional Stability,4.6,4.6
+main-m24-10,m24,Intellect/Imagination,3.6,3.6
+main-m23-10,m23,Extraversion,3.5,
+main-m23-10,m23,Agreeableness,4.0,
+main-m23-10,m23,Conscientiousness,2.8,
+main-m23-10,m23,Emotional Stability,3.5,
+main-m23-10,m23,Intellect/Imagination,3.5,
+main-m31-10,m31,Extraversion,,
+main-m31-10,m31,Agreeableness,,
+main-m31-10,m31,Conscientiousness,,
+main-m31-10,m31,Emotional Stability,,
+main-m31-10,m31,Intellect/Imagination,,
+main-m22-10,m22,Extraversion,3.8,3.8
+main-m22-10,m22,Agreeableness,4.0,4.0
+main-m22-10,m22,Conscientiousness,4.0,4.0
+main-m22-10,m22,Emotional Stability,2.4,2.4
+main-m22-10,m22,Intellect/Imagination,3.4,3.4
+main-m32-10,m32,Extraversion,,
+main-m32-10,m32,Agreeableness,,
+main-m32-10,m32,Conscientiousness,,
+main-m32-10,m32,Emotional Stability,4.0,4.0
+main-m32-10,m32,Intellect/Imagination,4.2,4.2
+main-m33-10,m33,Extraversion,2.1,2.1
+main-m33-10,m33,Agreeableness,2.8,2.8
+main-m33-10,m33,Conscientiousness,,
+main-m33-10,m33,Emotional Stability,4.6,4.6
+main-m33-10,m33,Intellect/Imagination,4.1,4.1
+main-m28-10,m28,Extraversion,1.9,1.9
+main-m28-10,m28,Agreeableness,3.2,3.2
+main-m28-10,m28,Conscientiousness,3.5,3.5
+main-m28-10,m28,Emotional Stability,2.6,2.6
+main-m28-10,m28,Intellect/Imagination,4.0,4.0
+main-m39-10,m39,Extraversion,,
+main-m39-10,m39,Agreeableness,,
+main-m39-10,m39,Conscientiousness,,
+main-m39-10,m39,Emotional Stability,,
+main-m39-10,m39,Intellect/Imagination,,
+main-m25-10,m25,Extraversion,2.2,2.2
+main-m25-10,m25,Agreeableness,2.9,2.9
+main-m25-10,m25,Conscientiousness,,
+main-m25-10,m25,Emotional Stability,4.8,4.8
+main-m25-10,m25,Intellect/Imagination,3.9,3.9
+main-m36-10,m36,Extraversion,,
+main-m36-10,m36,Agreeableness,,
+main-m36-10,m36,Conscientiousness,,
+main-m36-10,m36,Emotional Stability,,
+main-m36-10,m36,Intellect/Imagination,,
+main-m27-10,m27,Extraversion,2.4,
+main-m27-10,m27,Agreeableness,3.1,
+main-m27-10,m27,Conscientiousness,3.4,
+main-m27-10,m27,Emotional Stability,2.9,
+main-m27-10,m27,Intellect/Imagination,2.9,
+main-m29-10,m29,Extraversion,,
+main-m29-10,m29,Agreeableness,,
+main-m29-10,m29,Conscientiousness,,
+main-m29-10,m29,Emotional Stability,,
+main-m29-10,m29,Intellect/Imagination,,
+main-m38-10,m38,Extraversion,,
+main-m38-10,m38,Agreeableness,,
+main-m38-10,m38,Conscientiousness,,
+main-m38-10,m38,Emotional Stability,,
+main-m38-10,m38,Intellect/Imagination,,
+main-m35-10,m35,Extraversion,2.6,2.6
+main-m35-10,m35,Agreeableness,2.8,2.8
+main-m35-10,m35,Conscientiousness,3.2,3.2
+main-m35-10,m35,Emotional Stability,2.8,2.8
+main-m35-10,m35,Intellect/Imagination,3.7,3.7
+main-m34-10,m34,Extraversion,,
+main-m34-10,m34,Agreeableness,,
+main-m34-10,m34,Conscientiousness,,
+main-m34-10,m34,Emotional Stability,,
+main-m34-10,m34,Intellect/Imagination,,
+main-m21-10,m21,Extraversion,3.4,3.4
+main-m21-10,m21,Agreeableness,4.1,4.1
+main-m21-10,m21,Conscientiousness,4.1,4.1
+main-m21-10,m21,Emotional Stability,3.9,3.9
+main-m21-10,m21,Intellect/Imagination,4.1,4.1
+main-m30-10,m30,Extraversion,2.4,2.4
+main-m30-10,m30,Agreeableness,5.0,5.0
+main-m30-10,m30,Conscientiousness,5.0,5.0
+main-m30-10,m30,Emotional Stability,5.0,5.0
+main-m30-10,m30,Intellect/Imagination,5.0,5.0
+main-m26-10,m26,Extraversion,,
+main-m26-10,m26,Agreeableness,,
+main-m26-10,m26,Conscientiousness,,
+main-m26-10,m26,Emotional Stability,,
+main-m26-10,m26,Intellect/Imagination,,
+main-m43-01,m43,Extraversion,,
+main-m43-01,m43,Agreeableness,,
+main-m43-01,m43,Conscientiousness,,
+main-m43-01,m43,Emotional Stability,,
+main-m43-01,m43,Intellect/Imagination,4.4,4.4
+main-m52-01,m52,Extraversion,3.1,3.1
+main-m52-01,m52,Agreeableness,4.8,4.8
+main-m52-01,m52,Conscientiousness,4.9,4.9
+main-m52-01,m52,Emotional Stability,4.0,4.0
+main-m52-01,m52,Intellect/Imagination,4.6,4.6
+main-m50-01,m50,Extraversion,3.2,3.2
+main-m50-01,m50,Agreeableness,4.4,4.4
+main-m50-01,m50,Conscientiousness,4.4,4.4
+main-m50-01,m50,Emotional Stability,4.3,4.3
+main-m50-01,m50,Intellect/Imagination,4.6,4.6
+main-m41-01,m41,Extraversion,,
+main-m41-01,m41,Agreeableness,,
+main-m41-01,m41,Conscientiousness,,
+main-m41-01,m41,Emotional Stability,,
+main-m41-01,m41,Intellect/Imagination,4.2,4.2
+main-m51-01,m51,Extraversion,,
+main-m51-01,m51,Agreeableness,,
+main-m51-01,m51,Conscientiousness,,
+main-m51-01,m51,Emotional Stability,,
+main-m51-01,m51,Intellect/Imagination,4.4,4.4
+main-m48-01,m48,Extraversion,3.0,3.0
+main-m48-01,m48,Agreeableness,4.6,4.6
+main-m48-01,m48,Conscientiousness,4.0,4.0
+main-m48-01,m48,Emotional Stability,4.0,4.0
+main-m48-01,m48,Intellect/Imagination,4.9,4.9
+main-m49-01,m49,Extraversion,2.2,2.2
+main-m49-01,m49,Agreeableness,,
+main-m49-01,m49,Conscientiousness,,
+main-m49-01,m49,Emotional Stability,4.9,4.9
+main-m49-01,m49,Intellect/Imagination,4.3,4.3
+main-m45-01,m45,Extraversion,,
+main-m45-01,m45,Agreeableness,4.3,4.3
+main-m45-01,m45,Conscientiousness,,
+main-m45-01,m45,Emotional Stability,5.0,5.0
+main-m45-01,m45,Intellect/Imagination,4.4,4.4
+main-m42-01,m42,Extraversion,,
+main-m42-01,m42,Agreeableness,,
+main-m42-01,m42,Conscientiousness,,
+main-m42-01,m42,Emotional Stability,,
+main-m42-01,m42,Intellect/Imagination,4.0,4.0
+main-m46-01,m46,Extraversion,2.0,2.0
+main-m46-01,m46,Agreeableness,4.3,4.3
+main-m46-01,m46,Conscientiousness,4.6,4.6
+main-m46-01,m46,Emotional Stability,5.0,5.0
+main-m46-01,m46,Intellect/Imagination,4.7,4.7
+main-m44-01,m44,Extraversion,,
+main-m44-01,m44,Agreeableness,4.5,4.5
+main-m44-01,m44,Conscientiousness,,
+main-m44-01,m44,Emotional Stability,4.7,4.7
+main-m44-01,m44,Intellect/Imagination,4.5,4.5
+main-m45-02,m45,Extraversion,,
+main-m45-02,m45,Agreeableness,4.4,4.4
+main-m45-02,m45,Conscientiousness,,
+main-m45-02,m45,Emotional Stability,5.0,5.0
+main-m45-02,m45,Intellect/Imagination,4.3,4.3
+main-m48-02,m48,Extraversion,,
+main-m48-02,m48,Agreeableness,4.4,4.4
+main-m48-02,m48,Conscientiousness,,
+main-m48-02,m48,Emotional Stability,4.0,4.0
+main-m48-02,m48,Intellect/Imagination,5.0,5.0
+main-m43-02,m43,Extraversion,,
+main-m43-02,m43,Agreeableness,,
+main-m43-02,m43,Conscientiousness,,
+main-m43-02,m43,Emotional Stability,,
+main-m43-02,m43,Intellect/Imagination,4.4,4.4
+main-m46-02,m46,Extraversion,3.1,3.1
+main-m46-02,m46,Agreeableness,4.3,4.3
+main-m46-02,m46,Conscientiousness,4.8,4.8
+main-m46-02,m46,Emotional Stability,5.0,5.0
+main-m46-02,m46,Intellect/Imagination,4.8,4.8
+main-m49-02,m49,Extraversion,2.4,2.4
+main-m49-02,m49,Agreeableness,3.4,3.4
+main-m49-02,m49,Conscientiousness,,
+main-m49-02,m49,Emotional Stability,4.0,4.0
+main-m49-02,m49,Intellect/Imagination,4.8,4.8
+main-m41-02,m41,Extraversion,,
+main-m41-02,m41,Agreeableness,,
+main-m41-02,m41,Conscientiousness,,
+main-m41-02,m41,Emotional Stability,,
+main-m41-02,m41,Intellect/Imagination,4.1,4.1
+main-m44-02,m44,Extraversion,,
+main-m44-02,m44,Agreeableness,4.5,4.5
+main-m44-02,m44,Conscientiousness,,
+main-m44-02,m44,Emotional Stability,4.7,4.7
+main-m44-02,m44,Intellect/Imagination,4.5,4.5
+main-m51-02,m51,Extraversion,,
+main-m51-02,m51,Agreeableness,,
+main-m51-02,m51,Conscientiousness,,
+main-m51-02,m51,Emotional Stability,,
+main-m51-02,m51,Intellect/Imagination,4.4,4.4
+main-m42-02,m42,Extraversion,,
+main-m42-02,m42,Agreeableness,,
+main-m42-02,m42,Conscientiousness,,
+main-m42-02,m42,Emotional Stability,,
+main-m42-02,m42,Intellect/Imagination,,
+main-m52-02,m52,Extraversion,1.8,1.8
+main-m52-02,m52,Agreeableness,4.9,4.9
+main-m52-02,m52,Conscientiousness,4.8,4.8
+main-m52-02,m52,Emotional Stability,3.9,3.9
+main-m52-02,m52,Intellect/Imagination,4.9,4.9
+main-m50-02,m50,Extraversion,3.3,3.3
+main-m50-02,m50,Agreeableness,4.4,4.4
+main-m50-02,m50,Conscientiousness,4.4,4.4
+main-m50-02,m50,Emotional Stability,4.8,4.8
+main-m50-02,m50,Intellect/Imagination,4.2,4.2
+main-m48-03,m48,Extraversion,3.1,3.1
+main-m48-03,m48,Agreeableness,4.7,4.7
+main-m48-03,m48,Conscientiousness,4.3,4.3
+main-m48-03,m48,Emotional Stability,4.1,4.1
+main-m48-03,m48,Intellect/Imagination,4.9,4.9
+main-m50-03,m50,Extraversion,3.2,3.2
+main-m50-03,m50,Agreeableness,4.4,4.4
+main-m50-03,m50,Conscientiousness,4.6,4.6
+main-m50-03,m50,Emotional Stability,4.0,4.0
+main-m50-03,m50,Intellect/Imagination,4.8,4.8
+main-m41-03,m41,Extraversion,,
+main-m41-03,m41,Agreeableness,,
+main-m41-03,m41,Conscientiousness,,
+main-m41-03,m41,Emotional Stability,,
+main-m41-03,m41,Intellect/Imagination,4.1,4.1
+main-m51-03,m51,Extraversion,,
+main-m51-03,m51,Agreeableness,,
+main-m51-03,m51,Conscientiousness,,
+main-m51-03,m51,Emotional Stability,,
+main-m51-03,m51,Intellect/Imagination,4.3,4.3
+main-m49-03,m49,Extraversion,,
+main-m49-03,m49,Agreeableness,,
+main-m49-03,m49,Conscientiousness,,
+main-m49-03,m49,Emotional Stability,4.5,4.5
+main-m49-03,m49,Intellect/Imagination,4.8,4.8
+main-m45-03,m45,Extraversion,,
+main-m45-03,m45,Agreeableness,,
+main-m45-03,m45,Conscientiousness,,
+main-m45-03,m45,Emotional Stability,,
+main-m45-03,m45,Intellect/Imagination,,
+main-m52-03,m52,Extraversion,2.3,2.3
+main-m52-03,m52,Agreeableness,4.8,4.8
+main-m52-03,m52,Conscientiousness,4.9,4.9
+main-m52-03,m52,Emotional Stability,4.0,4.0
+main-m52-03,m52,Intellect/Imagination,4.9,4.9
+main-m44-03,m44,Extraversion,,
+main-m44-03,m44,Agreeableness,4.5,4.5
+main-m44-03,m44,Conscientiousness,,
+main-m44-03,m44,Emotional Stability,4.7,4.7
+main-m44-03,m44,Intellect/Imagination,4.5,4.5
+main-m46-03,m46,Extraversion,3.1,3.1
+main-m46-03,m46,Agreeableness,4.3,4.3
+main-m46-03,m46,Conscientiousness,4.8,4.8
+main-m46-03,m46,Emotional Stability,5.0,5.0
+main-m46-03,m46,Intellect/Imagination,4.8,4.8
+main-m42-03,m42,Extraversion,,
+main-m42-03,m42,Agreeableness,,
+main-m42-03,m42,Conscientiousness,,
+main-m42-03,m42,Emotional Stability,,
+main-m42-03,m42,Intellect/Imagination,,
+main-m43-03,m43,Extraversion,,
+main-m43-03,m43,Agreeableness,,
+main-m43-03,m43,Conscientiousness,,
+main-m43-03,m43,Emotional Stability,,
+main-m43-03,m43,Intellect/Imagination,4.3,4.3
+main-m42-04,m42,Extraversion,,
+main-m42-04,m42,Agreeableness,,
+main-m42-04,m42,Conscientiousness,,
+main-m42-04,m42,Emotional Stability,,
+main-m42-04,m42,Intellect/Imagination,,
+main-m43-04,m43,Extraversion,,
+main-m43-04,m43,Agreeableness,,
+main-m43-04,m43,Conscientiousness,,
+main-m43-04,m43,Emotional Stability,,
+main-m43-04,m43,Intellect/Imagination,,
+main-m49-04,m49,Extraversion,2.1,2.1
+main-m49-04,m49,Agreeableness,2.8,2.8
+main-m49-04,m49,Conscientiousness,4.2,4.2
+main-m49-04,m49,Emotional Stability,4.8,4.8
+main-m49-04,m49,Intellect/Imagination,4.0,4.0
+main-m48-04,m48,Extraversion,,
+main-m48-04,m48,Agreeableness,4.4,4.4
+main-m48-04,m48,Conscientiousness,4.4,4.4
+main-m48-04,m48,Emotional Stability,,
+main-m48-04,m48,Intellect/Imagination,4.8,4.8
+main-m46-04,m46,Extraversion,2.0,2.0
+main-m46-04,m46,Agreeableness,4.3,4.3
+main-m46-04,m46,Conscientiousness,4.6,4.6
+main-m46-04,m46,Emotional Stability,5.0,5.0
+main-m46-04,m46,Intellect/Imagination,4.6,4.6
+main-m51-04,m51,Extraversion,,
+main-m51-04,m51,Agreeableness,,
+main-m51-04,m51,Conscientiousness,,
+main-m51-04,m51,Emotional Stability,,
+main-m51-04,m51,Intellect/Imagination,4.4,4.4
+main-m52-04,m52,Extraversion,2.1,2.1
+main-m52-04,m52,Agreeableness,4.4,4.4
+main-m52-04,m52,Conscientiousness,4.9,4.9
+main-m52-04,m52,Emotional Stability,3.6,3.6
+main-m52-04,m52,Intellect/Imagination,4.3,4.3
+main-m44-04,m44,Extraversion,,
+main-m44-04,m44,Agreeableness,4.5,4.5
+main-m44-04,m44,Conscientiousness,,
+main-m44-04,m44,Emotional Stability,4.7,4.7
+main-m44-04,m44,Intellect/Imagination,4.5,4.5
+main-m41-04,m41,Extraversion,,
+main-m41-04,m41,Agreeableness,,
+main-m41-04,m41,Conscientiousness,,
+main-m41-04,m41,Emotional Stability,,
+main-m41-04,m41,Intellect/Imagination,4.2,4.2
+main-m50-04,m50,Extraversion,3.2,3.2
+main-m50-04,m50,Agreeableness,4.4,4.4
+main-m50-04,m50,Conscientiousness,4.4,4.4
+main-m50-04,m50,Emotional Stability,4.4,4.4
+main-m50-04,m50,Intellect/Imagination,4.8,4.8
+main-m45-04,m45,Extraversion,,
+main-m45-04,m45,Agreeableness,4.3,4.3
+main-m45-04,m45,Conscientiousness,,
+main-m45-04,m45,Emotional Stability,5.0,5.0
+main-m45-04,m45,Intellect/Imagination,4.6,4.6
+main-m45-05,m45,Extraversion,,
+main-m45-05,m45,Agreeableness,4.4,4.4
+main-m45-05,m45,Conscientiousness,,
+main-m45-05,m45,Emotional Stability,5.0,5.0
+main-m45-05,m45,Intellect/Imagination,4.4,4.4
+main-m44-05,m44,Extraversion,,
+main-m44-05,m44,Agreeableness,4.5,4.5
+main-m44-05,m44,Conscientiousness,,
+main-m44-05,m44,Emotional Stability,4.7,4.7
+main-m44-05,m44,Intellect/Imagination,4.5,4.5
+main-m42-05,m42,Extraversion,,
+main-m42-05,m42,Agreeableness,,
+main-m42-05,m42,Conscientiousness,,
+main-m42-05,m42,Emotional Stability,,
+main-m42-05,m42,Intellect/Imagination,,
+main-m48-05,m48,Extraversion,,
+main-m48-05,m48,Agreeableness,4.4,4.4
+main-m48-05,m48,Conscientiousness,3.9,3.9
+main-m48-05,m48,Emotional Stability,4.0,4.0
+main-m48-05,m48,Intellect/Imagination,4.9,4.9
+main-m43-05,m43,Extraversion,,
+main-m43-05,m43,Agreeableness,,
+main-m43-05,m43,Conscientiousness,,
+main-m43-05,m43,Emotional Stability,,
+main-m43-05,m43,Intellect/Imagination,,
+main-m46-05,m46,Extraversion,2.0,2.0
+main-m46-05,m46,Agreeableness,4.3,4.3
+main-m46-05,m46,Conscientiousness,4.6,4.6
+main-m46-05,m46,Emotional Stability,5.0,5.0
+main-m46-05,m46,Intellect/Imagination,4.7,4.7
+main-m51-05,m51,Extraversion,,
+main-m51-05,m51,Agreeableness,,
+main-m51-05,m51,Conscientiousness,,
+main-m51-05,m51,Emotional Stability,,
+main-m51-05,m51,Intellect/Imagination,4.2,4.2
+main-m49-05,m49,Extraversion,,
+main-m49-05,m49,Agreeableness,,
+main-m49-05,m49,Conscientiousness,,
+main-m49-05,m49,Emotional Stability,,
+main-m49-05,m49,Intellect/Imagination,4.0,4.0
+main-m52-05,m52,Extraversion,2.6,2.6
+main-m52-05,m52,Agreeableness,4.4,4.4
+main-m52-05,m52,Conscientiousness,4.1,4.1
+main-m52-05,m52,Emotional Stability,4.0,4.0
+main-m52-05,m52,Intellect/Imagination,3.9,3.9
+main-m50-05,m50,Extraversion,3.1,3.1
+main-m50-05,m50,Agreeableness,4.4,4.4
+main-m50-05,m50,Conscientiousness,4.4,4.4
+main-m50-05,m50,Emotional Stability,4.8,4.8
+main-m50-05,m50,Intellect/Imagination,4.2,4.2
+main-m41-05,m41,Extraversion,,
+main-m41-05,m41,Agreeableness,,
+main-m41-05,m41,Conscientiousness,,
+main-m41-05,m41,Emotional Stability,,
+main-m41-05,m41,Intellect/Imagination,4.3,4.3
+main-m53-01,m53,Extraversion,,
+main-m53-01,m53,Agreeableness,4.5,4.5
+main-m53-01,m53,Conscientiousness,,
+main-m53-01,m53,Emotional Stability,4.4,4.4
+main-m53-01,m53,Intellect/Imagination,4.2,4.2
+main-m53-02,m53,Extraversion,,
+main-m53-02,m53,Agreeableness,4.5,4.5
+main-m53-02,m53,Conscientiousness,,
+main-m53-02,m53,Emotional Stability,4.4,4.4
+main-m53-02,m53,Intellect/Imagination,4.2,4.2
+main-m53-03,m53,Extraversion,,
+main-m53-03,m53,Agreeableness,4.5,4.5
+main-m53-03,m53,Conscientiousness,,
+main-m53-03,m53,Emotional Stability,4.4,4.4
+main-m53-03,m53,Intellect/Imagination,4.2,4.2
+main-m54-01,m54,Extraversion,,
+main-m54-01,m54,Agreeableness,3.8,3.8
+main-m54-01,m54,Conscientiousness,,
+main-m54-01,m54,Emotional Stability,,
+main-m54-01,m54,Intellect/Imagination,5.0,5.0
+main-m54-02,m54,Extraversion,,
+main-m54-02,m54,Agreeableness,3.8,3.8
+main-m54-02,m54,Conscientiousness,5.0,5.0
+main-m54-02,m54,Emotional Stability,4.8,4.8
+main-m54-02,m54,Intellect/Imagination,5.0,5.0
+main-m54-03,m54,Extraversion,,
+main-m54-03,m54,Agreeableness,,
+main-m54-03,m54,Conscientiousness,,
+main-m54-03,m54,Emotional Stability,,
+main-m54-03,m54,Intellect/Imagination,,
+main-m56-01,m56,Extraversion,,
+main-m56-01,m56,Agreeableness,,
+main-m56-01,m56,Conscientiousness,,
+main-m56-01,m56,Emotional Stability,,
+main-m56-01,m56,Intellect/Imagination,4.3,4.3
+main-m56-02,m56,Extraversion,3.0,3.0
+main-m56-02,m56,Agreeableness,4.8,4.8
+main-m56-02,m56,Conscientiousness,5.0,5.0
+main-m56-02,m56,Emotional Stability,4.9,4.9
+main-m56-02,m56,Intellect/Imagination,4.9,4.9
+main-m56-03,m56,Extraversion,2.8,2.8
+main-m56-03,m56,Agreeableness,4.4,4.4
+main-m56-03,m56,Conscientiousness,,
+main-m56-03,m56,Emotional Stability,4.8,4.8
+main-m56-03,m56,Intellect/Imagination,4.4,4.4
+main-m57-01,m57,Extraversion,,
+main-m57-01,m57,Agreeableness,4.1,4.1
+main-m57-01,m57,Conscientiousness,,
+main-m57-01,m57,Emotional Stability,3.5,3.5
+main-m57-01,m57,Intellect/Imagination,4.3,4.3
+main-m57-02,m57,Extraversion,,
+main-m57-02,m57,Agreeableness,4.1,4.1
+main-m57-02,m57,Conscientiousness,,
+main-m57-02,m57,Emotional Stability,3.2,3.2
+main-m57-02,m57,Intellect/Imagination,4.4,4.4
+main-m57-03,m57,Extraversion,,
+main-m57-03,m57,Agreeableness,4.2,4.2
+main-m57-03,m57,Conscientiousness,,
+main-m57-03,m57,Emotional Stability,4.0,4.0
+main-m57-03,m57,Intellect/Imagination,4.9,4.9
+main-m58-01,m58,Extraversion,2.5,2.5
+main-m58-01,m58,Agreeableness,4.4,4.4
+main-m58-01,m58,Conscientiousness,,
+main-m58-01,m58,Emotional Stability,5.0,5.0
+main-m58-01,m58,Intellect/Imagination,5.0,5.0
+main-m58-02,m58,Extraversion,2.5,2.5
+main-m58-02,m58,Agreeableness,4.4,4.4
+main-m58-02,m58,Conscientiousness,,
+main-m58-02,m58,Emotional Stability,5.0,5.0
+main-m58-02,m58,Intellect/Imagination,5.0,5.0
+main-m58-03,m58,Extraversion,2.5,2.5
+main-m58-03,m58,Agreeableness,4.4,4.4
+main-m58-03,m58,Conscientiousness,,
+main-m58-03,m58,Emotional Stability,5.0,5.0
+main-m58-03,m58,Intellect/Imagination,5.0,5.0

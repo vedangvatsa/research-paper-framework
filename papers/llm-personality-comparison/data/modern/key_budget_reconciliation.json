@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-05T22:28:45.721314+00:00",
+  "previous_conservative_key_baseline_usd": 0.18618882381,
+  "reconciled_historical_key_usage_usd": 0.147837985,
+  "current_key_usage_usd": 0.446881375,
+  "current_key_remaining_usd": 0.053118624999999975,
+  "new_captured_receipts_usd": 0.29904339,
+  "previous_global_baseline_usd": 0.22658041131,
+  "historical_direct_api_valuation_usd": 0.04039158749999999,
+  "reconciled_global_baseline_usd": 0.1882295725,
+  "released_historical_uncertainty_reserve_usd": 0.03835083881000001,
+  "basis": "Current account usage equals historical account usage plus every new receipt. Replace resolved historical reservation estimates with that confirmed historical usage. Retain direct-provider valuations and every unknown new-generation reservation. The $0.98 operating and $1 authorization ceilings stay fixed.",
+  "execution": "Remaining scheduled units executed sequentially to avoid temporary concurrent-reservation blockage"
+}

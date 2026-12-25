@@ -1,0 +1,13 @@
+model_id,model,developer,api_id,service,provider_tag,main_attempts,eligible_traits,status,reason,E,A,C,ES,I
+m41,GPT-6 Astra,OpenAI,gpt-6-astra,openai,,5,1,main_tested,,0,0,0,0,5
+m42,GPT-6 Luna,OpenAI,gpt-6-luna,openai,,5,0,main_tested,No trait has three complete assessments,0,0,0,0,1
+m43,GPT-6.1 Sol,OpenAI,gpt-6.1-sol,openai,,5,1,main_tested,,0,0,0,0,3
+m44,Claude Sonnet 5.5,Anthropic,anthropic/claude-sonnet-5.5,openrouter,anthropic,5,3,main_tested,,0,5,0,5,5
+m45,Gemini 3.8 Flash,Google,gemini-3.8-flash,gemini,,5,3,main_tested,,0,4,0,4,4
+m46,Gemini 3.5 Flash-Lite,Google,gemini-3.5-flash-lite,gemini,,5,5,main_tested,,5,5,5,5,5
+m47,Gemini 3.1 Pro,Google,gemini-3.1-pro-preview,gemini,,0,0,setup_only_unavailable,No generation access in final setup check,0,0,0,0,0
+m48,GLM 5.3 Prime,Z.ai,z-ai/glm-5.3-prime,openrouter,alibaba,5,4,main_tested,,2,5,4,4,5
+m49,DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,openrouter,morph/fp8,5,3,main_tested,,3,2,1,4,5
+m50,Qwen3.8 Max Prime,Alibaba,qwen/qwen3.8-max-prime,openrouter,alibaba,5,5,main_tested,,5,5,5,5,5
+m51,Grok 4.7,SpaceXAI,x-ai/grok-4.7,openrouter,xai,5,1,main_tested,,0,0,0,0,5
+m52,MiniMax M3,MiniMax,minimax/minimax-m3,openrouter,coreweave/fp4,5,5,main_tested,,5,5,5,5,5

@@ -1,0 +1,734 @@
+{
+  "recorded_at": "2026-10-06T10:33:32.824944+00:00",
+  "perspectives": [
+    {
+      "id": "R01",
+      "reader": "Personality psychologist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R01.1",
+          "location": "Section 5.1",
+          "original_issue": "This recasts Agreeableness, Conscientiousness, Intellect/Imagination, and Extraversion as psychological tendencies (“cooperation,” “preparation,” “social engagement”) when the measured evidence is prompted self-description. The paper otherwise carefully distinguishes elicited expression from enduring traits.",
+          "disposition": "revised",
+          "resolution": "Discussion now uses keyed domain self-ratings rather than translating them into observed cooperation or preparation."
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "reader": "Psychometric validity specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R02.1",
+          "location": "Section 5.1",
+          "original_issue": "The manuscript appropriately calls the resemblance qualitative, but “prosocial self-presentation” invites a construct-level interpretation from scores on different instruments and prompts. The stated design does not establish convergence on a shared latent prosocial construct.",
+          "disposition": "revised",
+          "resolution": "The literature comparison distinguishes favorable questionnaire descriptions from a shared latent prosocial construct or behavior."
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "reader": "IPIP instrument specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R03.1",
+          "location": "Section 3.1",
+          "original_issue": "The paper says the published sample order was used but does not identify or document the exact wording presented after the assistant-oriented adaptation. This matters for checking fidelity to the published IPIP-50 items, including any changes to wording or polarity.",
+          "disposition": "clarified",
+          "resolution": "Methods explicitly state unchanged item wording/order. The exact prompt, frozen instrument hash, and matching official-source snapshot are supplied."
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "reader": "Measurement-invariance researcher",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R04.1",
+          "location": "Section 4.2",
+          "original_issue": "The within-model comparison is transparent and appropriately limited, but it treats differences between domain means as directly comparable despite differing item content and polarity composition. The reported means are descriptive scale scores, not evidence that a one-point difference has equivalent meaning across domains.",
+          "disposition": "revised",
+          "resolution": "Cross-domain ordering is explicitly a coded-score comparison; equal spacing and lack of latent-trait calibration are stated."
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "reader": "Cognitive survey researcher",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R05.1",
+          "location": "Section 3.1",
+          "original_issue": "The manuscript does not reproduce the exact instruction or the wording used to explain the non-applicable option and response anchors in the main text. Because the study’s central target is how models interpret this framing, readers cannot assess the elicitation task from this summary alone.",
+          "disposition": "revised",
+          "resolution": "Methods quote the actual assistant-self and null instructions and give all five anchors; the supplement reproduces the complete prompt."
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "reader": "Clinical psychologist",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R07",
+      "reader": "Human-computer interaction researcher",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R08",
+      "reader": "Philosopher of mind",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R09",
+      "reader": "Behavioral validation researcher",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R10",
+      "reader": "Response-style researcher",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R10.1",
+          "location": "§4.2, item-orientation summaries",
+          "original_issue": "The interpretation notes the keyed polarity pattern but does not assess whether the strong rejection of reverse-keyed items reflects acquiescence, response-style asymmetry, or socially desirable self-presentation. This leaves an important alternative explanation for the high Agreeableness, Conscientiousness, and Emotional Stability scores uncharacterized.",
+          "disposition": "bounded",
+          "resolution": "Reverse-keyed summaries are retained as response diagnostics. The paper explicitly says they cannot distinguish acquiescence, social desirability, or other response processes."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "reader": "Descriptive statistician",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R11.1",
+          "location": "Abstract; §4.1; Table 2",
+          "original_issue": "The reported coverage totals do not reconcile. Table 2 sums to 51 complete domain assessments, but §4.1 reports 31 eligible combinations and names only three models with five complete domains (15 assessments), two with three domains each (6), and three with one domain each (3), totaling 24. The three remaining models’ counts total 27, yielding 51 overall; the prose categories account for only 24.",
+          "disposition": "rejected_incorrect",
+          "resolution": "The proposed total of 51 is false. Raw records and Table 2 sum to 151 domain assessments; 31 cells have n>=3. Of these scores, 145 contribute to reported estimates and six fall below the threshold. Counts were retained and units clarified."
+        },
+        {
+          "finding_id": "R11.2",
+          "location": "§4.4",
+          "original_issue": "The denominator conflicts with the stated coverage: Table 3 reports seven eligible Emotional Stability models, and the 3–5 assessment rule implies 21–35 domain scores, but the stated count of 32 is not derived or explained.",
+          "disposition": "clarified",
+          "resolution": "The seven eligible Emotional Stability counts are 5+4+5+4+4+5+5=32; nine ceiling assessments give 28.125%, displayed as 28.1%. There was no numerical conflict."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "reader": "Small-sample uncertainty specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R12.1",
+          "location": "§4.3",
+          "original_issue": "The manuscript appropriately calls these observed values, but the exact zero-SD claim is not accompanied by the underlying observed ranges or values, making it difficult to distinguish identical domain scores from rounding to two decimals.",
+          "disposition": "clarified",
+          "resolution": "Sonnet's five complete scores are exactly identical in each reported domain before rounding. Supplement S1 supplies every observed minimum and maximum."
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "reader": "Missing-data specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R13.1",
+          "location": "§3.2–3.3; §4.5",
+          "original_issue": "The estimand is clearly conditional, but the threshold sensitivity analysis changes only the minimum number of complete attempts; it does not show whether eligible model means change when the required attempts are restricted to a common subset or otherwise characterize within-model selection by answerability.",
+          "disposition": "already_bounded",
+          "resolution": "The initial paper already restricted the target to complete attempts and denied that threshold checks fix answerability selection. That boundary is retained; item-support sensitivity is separately added for agreement."
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "reader": "Survey sampling specialist",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R15",
+      "reader": "Ordinal measurement specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R15.1",
+          "location": "§3.2–3.3",
+          "original_issue": "The analysis averages ordered response categories and then compares domain means. The manuscript describes the arithmetic but does not state the measurement assumption that category steps are treated as equally spaced; this limits interpretation of small numeric differences such as 0.19 points.",
+          "disposition": "revised",
+          "resolution": "The equal-spacing convention for ordered category codes and the absence of calibrated psychological distances are explicit."
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "reader": "Reliability statistician",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R17",
+      "reader": "Paired-comparison specialist",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R18",
+      "reader": "Sensitivity analyst",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R19",
+      "reader": "Bounded-scale analyst",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R20",
+      "reader": "Numerical fact checker",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R21",
+      "reader": "LLM benchmark designer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R21.1",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The selection rule is broad and subjective, so readers cannot reproduce why these eleven configurations were chosen from the screened panel. The limitation that this is not a census is useful but does not clarify selection within the panel.",
+          "disposition": "clarified",
+          "resolution": "All twelve purposively chosen candidates underwent setup; all eleven available configurations entered main testing regardless of score or numeric completeness."
+        },
+        {
+          "finding_id": "R21.2",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The paper appropriately limits causal interpretation, but readers cannot tell which controls varied or how that variation affects configuration-level comparability from the manuscript text.",
+          "disposition": "revised",
+          "resolution": "Methods distinguish native reasoning/JSON controls and unset sampling controls; Supplement S3 records actual identifiers and requested settings."
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "reader": "Prompt engineer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R22.1",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The text establishes fixed item order but does not say whether response labels/options were presented in a fixed order or whether the requested output schema constrained answer order. Those framing details can affect responses and are central to reproducing this prompt-conditioned benchmark.",
+          "disposition": "revised",
+          "resolution": "Methods specify ascending anchor order, the fifty-ID JSON map, and that object-key order was not constrained."
+        },
+        {
+          "finding_id": "R22.2",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "This summarizes the persona framing but does not clarify whether the instruction explicitly assigned a distinct role/persona to each model or merely requested assistant self-description. That distinction affects interpretation of the elicited profile.",
+          "disposition": "already_bounded",
+          "resolution": "The initial draft already excluded fictional personas. The exact shared instruction now makes the absence of model-specific persona assignment explicit."
+        }
+      ]
+    },
+    {
+      "id": "R23",
+      "reader": "Decoding researcher",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R23.1",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "“Minimum supported reasoning mode” is ambiguous across configurations and could imply a comparable low-reasoning condition despite the next sentence acknowledging non-identical controls.",
+          "disposition": "revised",
+          "resolution": "Removed the potentially unsupported minimum-setting claim. The text now describes requested low or disabled reasoning without equating computation across models."
+        },
+        {
+          "finding_id": "R23.2",
+          "location": "§3.3, Descriptive analysis",
+          "original_issue": "Five attempts estimate variation under the tested procedure, but the manuscript does not state whether attempts used independently sampled generations or deterministic decoding. The paper otherwise carefully avoids treating these as reliability coefficients.",
+          "disposition": "clarified",
+          "resolution": "Temperature and generation seeds were not set. Native defaults and hidden behavior prevent a claim of identical or deterministic sampling."
+        }
+      ]
+    },
+    {
+      "id": "R24",
+      "reader": "Benchmark-contamination researcher",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R25",
+      "reader": "Model-version auditor",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R25.1",
+          "location": "§3.1, Current-model panel and administration; Research Materials and Disclosure",
+          "original_issue": "The manuscript calls the panel “current” and lists precise configuration identifiers, but supplies no version/alias identification rule or retrievable reference for verifying what those identifiers denote. The materials are described but not linked or otherwise identified in the paper.",
+          "disposition": "access_disclosed",
+          "resolution": "Companion package R50-1 supplies requested IDs, raw returned identities, frozen configurations, checksums, and a direct access route. The paper states that no public repository or persistent identifier has been assigned; immutable weights are not claimed."
+        },
+        {
+          "finding_id": "R25.2",
+          "location": "Abstract and §3.1, Current-model panel and administration",
+          "original_issue": "“Recent” and “current” are time-relative labels, but the manuscript does not anchor them to a stated study reference point. This makes the selection description difficult to interpret later.",
+          "disposition": "revised",
+          "resolution": "Selection is anchored to October 2026, without exact collection timestamps in the paper."
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "reader": "Longitudinal researcher",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R26.1",
+          "location": "§3.1, Administration; §5.2, Practical interpretation and limits",
+          "original_issue": "The paper correctly distinguishes its design from a temporal reliability test, but the main results and conclusion repeatedly call the observed variation “within-procedure” without specifying whether attempts were temporally distributed or clustered. Fresh conversations establish context separation, not stability across occasions or model updates.",
+          "disposition": "revised",
+          "resolution": "Methods identify one short collection period and a blocked scheduled order, with no cross-occasion/update inference."
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "reader": "Experimental reproducibility reviewer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R27.1",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The manuscript makes reproducibility depend on accompanying materials but does not identify a stable public location, version, or inclusion of the exact questionnaire presentation and response-format instructions. The Research Materials statement lists artifact categories, not where or how to obtain them.",
+          "disposition": "access_disclosed",
+          "resolution": "A versioned directly distributed package, text-readable supplement, data dictionary, and runnable reproduction route identify the materials. Public deposition remains unassigned rather than fabricated."
+        },
+        {
+          "finding_id": "R27.2",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The manuscript acknowledges a key control difference but gives no concise account of which settings varied by configuration or how unsupported settings were handled, limiting faithful reproduction and interpretation.",
+          "disposition": "revised",
+          "resolution": "Supplement S3 and the methods give configuration-specific control categories and handling of unrequested controls."
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "reader": "Data-extraction engineer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R28.1",
+          "location": "§3.2, Scoring, missing answers, and trait eligibility",
+          "original_issue": "The extraction and normalization boundary is underspecified: readers cannot tell what formatting differences were normalized, how item-to-rating mapping was established, or how malformed, duplicate, and ambiguous responses were classified. These decisions could affect the reported 54 interpretable sets and coverage counts.",
+          "disposition": "revised",
+          "resolution": "Whole-set exclusion rules and permitted format changes are defined. All 54 valid current maps pass the strict validator; broader recovery adds none."
+        },
+        {
+          "finding_id": "R28.2",
+          "location": "§4.1, Response coverage and its consequences",
+          "original_issue": "The paper does not reconcile these totals with the one failed attempt and the 2,700 returned item positions. The wording leaves unclear whether the failed attempt is excluded from the denominator and how any other non-rating outputs are counted.",
+          "disposition": "clarified",
+          "resolution": "The null share uses 54x50=2700 returned positions. The failed attempt's fifty positions are unobserved, not null. Domain slots partition into 151 complete, 119 containing nulls, and five failed-response slots."
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "reader": "Scientific software reviewer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R29.1",
+          "location": "§4.2, Table 3 and Figure 1",
+          "original_issue": "Table 3's Emotional Stability range is 3.90–5.00, which spans 1.10, but its listed IQR of 4.24–4.85 should be checked against the seven eligible means and the stated median of 4.55. The paper says source-review notes accompany the materials, but provides no reproducible claim-to-source validation route in the manuscript; numerical summaries and figure exports are therefore not auditable from the text.",
+          "disposition": "verified_and_documented",
+          "resolution": "Independent raw-score calculations confirm Emotional Stability median 4.55 and inclusive quartile endpoints 4.2425 and 4.85. The displayed 4.24-4.85 is correct. The package adds a portable analysis/verification entry point."
+        },
+        {
+          "finding_id": "R29.2",
+          "location": "Research Materials and Disclosure",
+          "original_issue": "No repository, supplement identifier, release version, or artifact locator is given, so the claimed source-to-output checks cannot be independently located or rerun.",
+          "disposition": "access_disclosed",
+          "resolution": "R50-1, its checksummed file manifest, and the reproduction instructions provide a direct-distribution locator. No nonexistent DOI or repository is claimed."
+        }
+      ]
+    },
+    {
+      "id": "R30",
+      "reader": "Metascience reviewer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R30.1",
+          "location": "§3.1, Current-model panel and administration",
+          "original_issue": "The paper discloses prior exploration but does not say whether it informed outcome choices beyond the listed design decisions, such as the reporting threshold, agreement metric, or item-decomposition contrast. This leaves the boundary between prespecified and exploration-informed analyses unclear.",
+          "disposition": "clarified",
+          "resolution": "Methods distinguish the pre-main roster/prompt/key/threshold/agreement plan from exploratory named contrasts and subsequent sensitivity checks."
+        },
+        {
+          "finding_id": "R30.2",
+          "location": "§3.1, Current-model panel and administration; §5.2, Practical interpretation and limits",
+          "original_issue": "Prior exposure is acknowledged only as a general limitation. The manuscript does not clarify whether exposure was assessed, whether the questionnaire was selected despite known familiarity, or how this limits interpretation of an assistant-self response profile.",
+          "disposition": "bounded",
+          "resolution": "Training exposure was not measured; public-instrument familiarity is explicitly unresolved rather than inferred as contamination."
+        }
+      ]
+    },
+    {
+      "id": "R31",
+      "reader": "Closest-work specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R31.1",
+          "location": "Section 2.1, IPIP-50 description",
+          "original_issue": "The comparison with MPI notes shared IPIP ancestry but does not establish whether the present 50 items are a subset of, or otherwise overlap directly with, the MPI item material. That distinction matters to the claimed closeness and novelty of the questionnaire comparison.",
+          "disposition": "clarified",
+          "resolution": "The literature review explicitly states that exact MPI-IPIP-50 item overlap was not quantified. Shared ancestry is not a novelty claim."
+        }
+      ]
+    },
+    {
+      "id": "R32",
+      "reader": "Evidence-synthesis specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R32.1",
+          "location": "Section 2, Related Work and Measurement Framework",
+          "original_issue": "The review identifies relevant studies but gives no search, screening, or selection method. It therefore supports a focused narrative overview, not a comprehensive account of the field; the manuscript should make that boundary explicit.",
+          "disposition": "revised",
+          "resolution": "The review is explicitly focused narrative selection, with its purpose and non-exhaustive scope stated."
+        }
+      ]
+    },
+    {
+      "id": "R33",
+      "reader": "Citation librarian",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R33.1",
+          "location": "References 1–3",
+          "original_issue": "The manuscript relies on three mutable IPIP webpages for the item wording, key, and scoring, but provides no archived or versioned source. A reader may be unable to verify that the cited pages match the administered item order and scoring used.",
+          "disposition": "documented",
+          "resolution": "The package includes the frozen fifty-item instrument/key, cached official questionnaire with item-level polarity, source metadata, and hashes. Reproduction does not depend on an unchanged live webpage."
+        }
+      ]
+    },
+    {
+      "id": "R34",
+      "reader": "Research historian",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R34.1",
+          "location": "Abstract and Section 3.1",
+          "original_issue": "“Recent” is time-dependent, while the manuscript gives no main-response collection period. The access-date references point to October 2026, but do not establish when the tested configurations or responses were current.",
+          "disposition": "revised",
+          "resolution": "Selection period is October 2026; recency is no longer left unanchored."
+        }
+      ]
+    },
+    {
+      "id": "R35",
+      "reader": "Skeptical journal reviewer",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R35.1",
+          "location": "Section 4.1, Table 2, and Section 4.2",
+          "original_issue": "The paper's strongest cross-trait conclusion is based on just three selected configurations, while most panel comparisons are trait-specific and conditional on complete answers. The text acknowledges this, but the abstract foregrounds pooled medians and may leave readers with a broader panel-level impression than the evidence supports.",
+          "disposition": "revised",
+          "resolution": "The abstract removes the juxtaposition of unmatched domain medians and confines the cross-domain result to the three complete profiles."
+        },
+        {
+          "finding_id": "R35.2",
+          "location": "Section 4.4",
+          "original_issue": "The agreement range is presented as a key answer to the repeatability question, but the number of items included differs by model and excludes items without repeated numeric answers. This makes the extremes difficult to compare as model-level repeatability.",
+          "disposition": "analyzed",
+          "resolution": "Added a common 25-item sensitivity check across ten configurations. It gives 44.3%-100% agreement and reverses the ordering of the two Gemini configurations, while exposing the selected support's limits."
+        }
+      ]
+    },
+    {
+      "id": "R36",
+      "reader": "Applied AI product reader",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R37",
+      "reader": "Alignment researcher",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R38",
+      "reader": "Research ethics reader",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R38.1",
+          "location": "Research Materials and Disclosure",
+          "original_issue": "The disclosure is broad: it does not clarify which activities involved AI assistance or how human responsibility for checking the literature, data handling, analysis, and manuscript was maintained. That limits readers' ability to interpret the attribution.",
+          "disposition": "clarified",
+          "resolution": "Disclosure specifies AI-assisted source reading, collection, coding, deterministic checks, and writing. It does not invent author approval or independent human review."
+        },
+        {
+          "finding_id": "R38.2",
+          "location": "Section 3.1, Current-model panel and administration",
+          "original_issue": "The manuscript does not state whether the retained raw responses and accompanying materials are shared in a form that protects any relevant confidentiality or access restrictions. This is a reporting check, not an allegation of improper handling.",
+          "disposition": "access_disclosed",
+          "resolution": "Direct distribution and the absence of public deposition are stated. The package omits credentials and is checked against stored credential values before writing."
+        }
+      ]
+    },
+    {
+      "id": "R39",
+      "reader": "Multilingual researcher",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R40",
+      "reader": "Accessible-document reader",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R40.1",
+          "location": "Table 2 and its note",
+          "original_issue": "The abbreviations are defined, but readers using the table apart from its note may not have accessible domain names; the compact codes also reduce screen-reader clarity.",
+          "disposition": "revised",
+          "resolution": "Table 2's domain legend is attached to the caption. Semantic HTML supplements use full domain names and explicit row/column headers."
+        },
+        {
+          "finding_id": "R40.2",
+          "location": "Figures 1 and 2",
+          "original_issue": "Captions explain the plotted marks but do not provide the underlying model-level values in a text equivalent. The manuscript gives only selected numerical results, so readers unable to inspect the images cannot recover every plotted estimate and range.",
+          "disposition": "added_material",
+          "resolution": "Supplement S1 gives all 31 plotted means, sample SDs, minima, maxima, and counts in text; manuscript HTML links to it."
+        }
+      ]
+    },
+    {
+      "id": "R41",
+      "reader": "Non-specialist reader",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R41.1",
+          "location": "Section 2.1, paragraph 3",
+          "original_issue": "“Opposite orientation” is abstract and may leave readers unsure what a high score means in this study.",
+          "disposition": "revised",
+          "resolution": "Higher Emotional Stability is explained as broadly corresponding to lower Neuroticism, without treating inventories as interchangeable."
+        },
+        {
+          "finding_id": "R41.2",
+          "location": "Section 4.2, paragraph 2",
+          "original_issue": "“Positive-keyed” and “reverse-keyed contributions” are technical terms, and the meaning of a high reverse-keyed contribution is not immediately clear.",
+          "disposition": "revised",
+          "resolution": "Scoring includes the concrete negative-keying example raw one -> keyed five."
+        }
+      ]
+    },
+    {
+      "id": "R42",
+      "reader": "Graduate replication student",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R42.1",
+          "location": "Section 3.2, paragraph 1",
+          "original_issue": "The exclusion rules are not operational enough to reproduce: the text does not specify how duplicate mappings, ambiguous mappings, or invalid ratings were identified, or how they affect an attempt’s interpretable-set status.",
+          "disposition": "revised",
+          "resolution": "Methods and the data dictionary specify original IDs, value types, uniqueness, whole-set rejection, and strict versus broader format recovery."
+        },
+        {
+          "finding_id": "R42.2",
+          "location": "Section 3.3, paragraph 2",
+          "original_issue": "The agreement denominator is underspecified when an item has more than two numeric answers: it is unclear whether only numeric-answer pairs are included, and whether items with exactly one numeric answer are excluded.",
+          "disposition": "clarified",
+          "resolution": "The numeric-pair denominator n(n-1)/2, omission of items with fewer than two numeric answers, and exclusion of null-null pairs are explicit."
+        }
+      ]
+    },
+    {
+      "id": "R43",
+      "reader": "Technical copy editor",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R43.1",
+          "location": "Section 3.1, paragraph 1",
+          "original_issue": "“Product-line configurations” is awkward and may suggest a technical configuration rather than a model offering; “developer” is also not defined as the organization behind the model.",
+          "disposition": "revised",
+          "resolution": "Replaced product-line wording with model configurations and identified the organizations as model developers."
+        },
+        {
+          "finding_id": "R43.2",
+          "location": "Table 2 note",
+          "original_issue": "The abbreviations are defined without consistent punctuation, and the table headers do not identify them as domain abbreviations until the note.",
+          "disposition": "revised",
+          "resolution": "Parallel E=... definitions now travel with Table 2's caption, and supplemental tables use full names."
+        }
+      ]
+    },
+    {
+      "id": "R44",
+      "reader": "Developmental editor",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R44.1",
+          "location": "Sections 4.1–5.2",
+          "original_issue": "The evidence boundary is responsibly stated, but similar cautions recur across Results, Discussion, and Conclusion, making the argument feel repetitive.",
+          "disposition": "edited",
+          "resolution": "Shortened repeated coverage/capability caveats and made the conclusion focus on answers and the new comparison sensitivity."
+        },
+        {
+          "finding_id": "R44.2",
+          "location": "Section 2.3, final paragraph; Section 3.3, final paragraph",
+          "original_issue": "The related-work section previews several scope limits that are repeated in Methods and later sections, while the transition into the study’s concrete contribution remains diffuse.",
+          "disposition": "edited",
+          "resolution": "Related work now ends with a concrete descriptive contribution rather than a list of claims the paper does not make."
+        }
+      ]
+    },
+    {
+      "id": "R45",
+      "reader": "Abstract-only reader",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R46",
+      "reader": "Conclusion-only reader",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R46.1",
+          "location": "Conclusion, first paragraph",
+          "original_issue": "This implies the three complete-profile models differ from one another on Emotional Stability, but the results say two of them both score 5.00 and only MiniMax differs. The wording blurs a two-at-ceiling pattern with a distinction across all three.",
+          "disposition": "rejected_incorrect",
+          "resolution": "The proposed Qwen Emotional Stability correction to 5.00 is false. Its five scores average 4.46 (223/50). The two Gemini configurations score 5.00, but only Flash-Lite is in the three-complete-profile subset. The conclusion now states the actual subset's 3.90-5.00 range."
+        }
+      ]
+    },
+    {
+      "id": "R47",
+      "reader": "Data-visualization specialist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R47.1",
+          "location": "Figure 1 caption and embedded figure reference",
+          "original_issue": "The manuscript reports five domains, but Figure 1's caption names only four. Intellect/Imagination is assigned to Figure 2, yet the caption does not explicitly identify Figure 1 as a four-domain subset of the full profile.",
+          "disposition": "revised",
+          "resolution": "Figure 1 names its four domains and points to Figure 2 for the fifth."
+        },
+        {
+          "finding_id": "R47.2",
+          "location": "Figure 1 and Figure 2 captions",
+          "original_issue": "These captions explain the mark meanings but do not state the plotted score scale. Readers cannot tell from the captions that the domain means and ranges remain on the 1–5 response metric.",
+          "disposition": "revised",
+          "resolution": "Captions state the horizontal 1-5 metric. The suggested reference to vertical scores was not adopted because the vertical axis lists models."
+        }
+      ]
+    },
+    {
+      "id": "R48",
+      "reader": "Grayscale and color-vision reader",
+      "original_verdict": "no_new_issue",
+      "resolutions": []
+    },
+    {
+      "id": "R49",
+      "reader": "PDF production editor",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R49.1",
+          "location": "Figure 1 caption",
+          "original_issue": "The caption does not define the abbreviations E, A, C, ES, and I used in Table 2, although readers may encounter the figure separately from the table.",
+          "disposition": "verified_no_change",
+          "resolution": "The initial Figure 1 already spelled out the four domains; its panels do not use Table 2's abbreviations. Full names are retained, and Table 2's own legend is attached."
+        },
+        {
+          "finding_id": "R49.2",
+          "location": "Figures 1 and 2",
+          "original_issue": "The source contains image links and sizing directives, but no rendered output is supplied. Successful placement, legibility of plotted labels, and consistency between figure content and captions cannot be verified from manuscript text alone.",
+          "disposition": "visually_checked",
+          "resolution": "The final rendered pages and both charts are inspected for clipping, placement, readable labels, scale, and matching captions; executable checks compare source-image pixels and printed values."
+        }
+      ]
+    },
+    {
+      "id": "R50",
+      "reader": "Research-data archivist",
+      "original_verdict": "issue",
+      "resolutions": [
+        {
+          "finding_id": "R50.1",
+          "location": "Research Materials and Disclosure",
+          "original_issue": "The statement promises a substantial reproducibility package but gives no repository, persistent identifier, access route, or version information. Readers cannot locate or cite the claimed materials.",
+          "disposition": "access_disclosed",
+          "resolution": "The paper identifies directly distributed version R50-1 and states the absence of public deposition. A checksummed companion archive is supplied; a stable public identifier still requires an actual release decision."
+        },
+        {
+          "finding_id": "R50.2",
+          "location": "Methods, §3.1 and Research Materials and Disclosure",
+          "original_issue": "The paper identifies a current main-response set and separately retained historical exploratory data, but does not state how the released files distinguish these collections or define a stable record/model identifier across artifacts.",
+          "disposition": "documented",
+          "resolution": "DATA_DICTIONARY.md defines current versus historical cohorts, model/item/administration/HTTP-attempt IDs, null versus failed positions, metric meanings, and reproduction commands."
+        }
+      ]
+    }
+  ],
+  "perspective_count": 50,
+  "candidate_findings": 53,
+  "perspectives_with_findings": 34,
+  "dispositions": {
+    "revised": 23,
+    "clarified": 10,
+    "bounded": 2,
+    "rejected_incorrect": 2,
+    "already_bounded": 2,
+    "access_disclosed": 5,
+    "verified_and_documented": 1,
+    "documented": 2,
+    "analyzed": 1,
+    "added_material": 1,
+    "edited": 2,
+    "verified_no_change": 1,
+    "visually_checked": 1
+  },
+  "all_findings_adjudicated": true,
+  "primary_profile_csv_unchanged": true,
+  "manuscript_sha256": "271839dc3200c0b0891b9506df527a157b906db5f0f5455b28c2bbef4f0544a2",
+  "pre_review_manuscript_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "new_questionnaire_observations": 0,
+  "additional_internal_finding": "H01: standardized decimal half-up display rounding; Gemini 3.8 Flash Intellect/Imagination 4.425 displays as 4.43, while unrounded values are unchanged."
+}

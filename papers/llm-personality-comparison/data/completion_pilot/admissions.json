@@ -1,0 +1,431 @@
+{
+  "m37": {
+    "at": "2026-10-09T11:09:57.238412+00:00",
+    "admitted": true,
+    "setup_unit": "setup-m37-A-8192",
+    "status": "valid",
+    "config": {
+      "id": "m37",
+      "label": "GLM 5.3 Flash",
+      "model": "z-ai/glm-5.3-flash",
+      "service": "openrouter",
+      "provider_tag": "novita/fp8",
+      "max_output_tokens": 8192,
+      "json_mode": true,
+      "rates": {
+        "input": 8.4e-08,
+        "output": 2.8e-07
+      },
+      "mandatory_reasoning": true,
+      "catalog_reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      },
+      "endpoint_snapshot": {
+        "name": "Novita | z-ai/glm-5.3-flash-20260826",
+        "model_id": "z-ai/glm-5.3-flash",
+        "model_name": "Z.ai: GLM 5.3 Flash",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.000000084",
+          "completion": "0.00000028",
+          "input_cache_read": "0.0000000168",
+          "discount": 0.44
+        },
+        "provider_name": "Novita",
+        "tag": "novita/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 131072,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "top_k",
+          "repetition_penalty",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "reasoning_effort"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 96.52777777777779,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "reasoning_request": {
+        "effort": "low",
+        "exclude": true
+      }
+    },
+    "basis": "An interpretable complete item map, including nulls, establishes technical feasibility; trait values and numeric-domain completeness do not determine admission"
+  },
+  "m47": {
+    "at": "2026-10-09T11:10:11.444186+00:00",
+    "admitted": true,
+    "setup_unit": "setup-m47-A-4096",
+    "status": "valid",
+    "config": {
+      "id": "m47",
+      "label": "Gemini 3.1 Pro",
+      "model": "google/gemini-3.1-pro-preview",
+      "service": "openrouter",
+      "provider_tag": "google-ai-studio",
+      "max_output_tokens": 4096,
+      "json_mode": true,
+      "rates": {
+        "input": 2e-06,
+        "output": 1.2e-05
+      },
+      "mandatory_reasoning": true,
+      "catalog_reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      },
+      "endpoint_snapshot": {
+        "name": "Google AI Studio | google/gemini-3.1-pro-preview-20260219",
+        "model_id": "google/gemini-3.1-pro-preview",
+        "model_name": "Google: Gemini 3.1 Pro Preview",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000012",
+          "image": "0.000002",
+          "audio": "0.000002",
+          "input_audio_cache": "0.0000002",
+          "web_search": "0.014",
+          "internal_reasoning": "0.000012",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.000000375",
+          "discount": 0,
+          "overrides": [
+            {
+              "min_prompt_tokens": 200000,
+              "prompt": "0.000004",
+              "completion": "0.000018",
+              "audio": "0.000004",
+              "input_audio_cache": "0.0000004",
+              "input_cache_read": "0.0000004"
+            }
+          ]
+        },
+        "provider_name": "Google AI Studio",
+        "tag": "google-ai-studio",
+        "quantization": "unknown",
+        "max_completion_tokens": 65536,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "seed",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "reasoning_effort"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 96.66666666666667,
+        "uptime_last_5m": 80,
+        "uptime_last_1d": 99.65277777777779,
+        "supports_implicit_caching": false,
+        "native_tools": {
+          "openrouter:web_search": {
+            "type": "google_search"
+          }
+        },
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "reasoning_request": {
+        "effort": "low",
+        "exclude": true
+      }
+    },
+    "basis": "An interpretable complete item map, including nulls, establishes technical feasibility; trait values and numeric-domain completeness do not determine admission"
+  },
+  "m55": {
+    "at": "2026-10-09T11:17:52.822499+00:00",
+    "admitted": true,
+    "status": "valid",
+    "setup_unit": "setup-repair-m55-A-16384",
+    "config": {
+      "id": "m55",
+      "label": "Step 3.7 Flash",
+      "model": "stepfun/step-3.7-flash",
+      "service": "openrouter",
+      "provider_tag": "novita/fp8",
+      "max_output_tokens": 16384,
+      "json_mode": false,
+      "rates": {
+        "input": 2e-07,
+        "output": 1.15e-06
+      },
+      "mandatory_reasoning": true,
+      "catalog_reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      },
+      "endpoint_snapshot": {
+        "name": "Novita | stepfun/step-3.7-flash-20260528",
+        "model_id": "stepfun/step-3.7-flash",
+        "model_name": "StepFun: Step 3.7 Flash",
+        "context_length": 262144,
+        "pricing": {
+          "prompt": "0.0000002",
+          "completion": "0.00000115",
+          "input_cache_read": "0.00000004",
+          "discount": 0
+        },
+        "provider_name": "Novita",
+        "tag": "novita/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 256000,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "top_k",
+          "repetition_penalty",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs",
+          "reasoning_effort"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.89754098360656,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "reasoning_request": {
+        "effort": "low",
+        "exclude": true
+      }
+    },
+    "provider_repair_completed": true,
+    "basis": "Pre-main supported-provider repair; interpretable maps may contain null; no score-based admission"
+  },
+  "m54": {
+    "at": "2026-10-09T11:11:26.942344+00:00",
+    "admitted": true,
+    "setup_unit": "setup-m54-A-2048",
+    "status": "valid",
+    "config": {
+      "id": "m54",
+      "label": "MiMo-V2.6-Pro",
+      "model": "xiaomi/mimo-v2.6-pro",
+      "service": "openrouter",
+      "provider_tag": "deepinfra/fp8",
+      "max_output_tokens": 2048,
+      "json_mode": true,
+      "rates": {
+        "input": 4.3e-07,
+        "output": 8.7e-07
+      },
+      "mandatory_reasoning": false,
+      "catalog_reasoning": {
+        "mandatory": false
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | xiaomi/mimo-v2.6-pro-20260921",
+        "model_id": "xiaomi/mimo-v2.6-pro",
+        "model_name": "Xiaomi: MiMo-V2.6-Pro",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000043",
+          "completion": "0.00000087",
+          "input_cache_read": "0.0000000036",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 943718,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 100,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "reasoning_request": {
+        "enabled": false,
+        "exclude": true
+      }
+    },
+    "basis": "An interpretable complete item map, including nulls, establishes technical feasibility; trait values and numeric-domain completeness do not determine admission"
+  },
+  "m24": {
+    "at": "2026-10-09T11:18:17.743017+00:00",
+    "admitted": true,
+    "status": "valid",
+    "setup_unit": "setup-repair-m24-A-2048",
+    "config": {
+      "id": "m24",
+      "label": "Gemma 3 12B",
+      "model": "google/gemma-3-12b-it",
+      "service": "openrouter",
+      "provider_tag": "deepinfra/bf16",
+      "max_output_tokens": 2048,
+      "json_mode": true,
+      "rates": {
+        "input": 5e-08,
+        "output": 1.5e-07
+      },
+      "mandatory_reasoning": false,
+      "catalog_reasoning": {},
+      "endpoint_snapshot": {
+        "name": "DeepInfra | google/gemma-3-12b-it",
+        "model_id": "google/gemma-3-12b-it",
+        "model_name": "Google: Gemma 3 12B",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000015",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 100,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      }
+    },
+    "provider_repair_completed": true,
+    "basis": "Pre-main supported-provider repair; interpretable maps may contain null; no score-based admission"
+  }
+}

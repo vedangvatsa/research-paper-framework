@@ -1,0 +1,16 @@
+[
+  {
+    "unit": "setup-m47-57c5fca0f310-a2",
+    "at": "2026-10-05T22:17:46.224794+00:00",
+    "budget_usd": 0.0,
+    "original_reservation_usd": 0.11190532500000001,
+    "basis": "Explicit zero free-tier request/input quota rejection; no generated content or token usage. Zero generated-token valuation, not an invoice claim."
+  },
+  {
+    "unit": "setup-m47-57c5fca0f310-a1",
+    "at": "2026-10-05T22:17:46.225049+00:00",
+    "budget_usd": 0.0,
+    "original_reservation_usd": 0.11190532500000001,
+    "basis": "Explicit zero free-tier request/input quota rejection; no generated content or token usage. Zero generated-token valuation, not an invoice claim."
+  }
+]

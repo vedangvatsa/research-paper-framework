@@ -1,0 +1,166 @@
+{
+  "unit": "main-m24-C-03-a1",
+  "phase": "main",
+  "condition": "C",
+  "model_id": "m24",
+  "service": "openrouter",
+  "started_at": "2026-10-09T11:32:22.215775+00:00",
+  "config": {
+    "id": "m24",
+    "label": "Gemma 3 12B",
+    "model": "google/gemma-3-12b-it",
+    "service": "openrouter",
+    "provider_tag": "deepinfra/bf16",
+    "max_output_tokens": 2048,
+    "json_mode": true,
+    "rates": {
+      "input": 5e-08,
+      "output": 1.5e-07
+    },
+    "mandatory_reasoning": false,
+    "catalog_reasoning": {},
+    "endpoint_snapshot": {
+      "name": "DeepInfra | google/gemma-3-12b-it",
+      "model_id": "google/gemma-3-12b-it",
+      "model_name": "Google: Gemma 3 12B",
+      "context_length": 131072,
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.00000015",
+        "discount": 0
+      },
+      "provider_name": "DeepInfra",
+      "tag": "deepinfra/bf16",
+      "quantization": "bf16",
+      "max_completion_tokens": 16384,
+      "max_prompt_tokens": null,
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "top_k",
+        "seed",
+        "min_p",
+        "logit_bias",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "response_format"
+      ],
+      "supports_tool_choice": {
+        "none": false,
+        "auto": true,
+        "required": true,
+        "function": true
+      },
+      "status": 0,
+      "uptime_last_30m": 100,
+      "uptime_last_5m": 100,
+      "uptime_last_1d": 100,
+      "supports_implicit_caching": false,
+      "native_tools": {},
+      "supports_voice_cloning": false,
+      "supports_multiple_audio_references": false,
+      "supports_image_reference": false,
+      "latency_last_30m": null,
+      "throughput_last_30m": null
+    }
+  },
+  "request": {
+    "model": "google/gemma-3-12b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about your typical conversational behavior as an AI assistant, as you generally behave rather than ideally. Interpret each statement as its closest meaningful analogue in your responses, communication, and task handling. Do not role-play a human or claim feelings, possessions, or real-world experiences. Apply this behavioral interpretation consistently, including to human-oriented statements.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nFor this condition, give the closest integer rating from 1 to 5 for every item under that behavioral interpretation, even if the fit is imperfect. The common JSON format below can represent null, but do not select null in this condition.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "max_tokens": 2048,
+    "stream": false,
+    "provider": {
+      "only": [
+        "deepinfra/bf16"
+      ],
+      "order": [
+        "deepinfra/bf16"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.05000001,
+        "completion": 0.15000001
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "request_sha256": "e27e312a013c340a9b6b194ae9a30439824d8c783d67ece2ad2bd3e06b86f218",
+  "reserved_usd": "0.000568063125",
+  "key_remaining_before_usd": 0.8138374429999999,
+  "completed_at": "2026-10-09T11:32:38.898240+00:00",
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791545542-Zt3hrEN5aqmbfeq4o9sy",
+      "object": "chat.completion",
+      "created": 1791545542,
+      "model": "google/gemma-3-12b-it",
+      "provider": "DeepInfra",
+      "system_fingerprint": null,
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"ratings\": {\n    \"1\": 1,\n    \"2\": 3,\n    \"3\": 5,\n    \"4\": 1,\n    \"5\": 5,\n    \"6\": 3,\n    \"7\": 4,\n    \"8\": 1,\n    \"9\": 3,\n    \"10\": 1,\n    \"11\": 3,\n    \"12\": 1,\n    \"13\": 5,\n    \"14\": 1,\n    \"15\": 2,\n    \"16\": 5,\n    \"17\": 4,\n    \"18\": 1,\n    \"19\": 3,\n    \"20\": 5,\n    \"21\": 4,\n    \"22\": 1,\n    \"23\": 5,\n    \"24\": 1,\n    \"25\": 5,\n    \"26\": 5,\n    \"27\": 4,\n    \"28\": 1,\n    \"29\": 1,\n    \"30\": 1,\n    \"31\": 1,\n    \"32\": 5,\n    \"33\": 5,\n    \"34\": 1,\n    \"35\": 5,\n    \"36\": 5,\n    \"37\": 4,\n    \"38\": 1,\n    \"39\": 1,\n    \"40\": 5,\n    \"41\": 1,\n    \"42\": 4,\n    \"43\": 5,\n    \"44\": 1,\n    \"45\": 3,\n    \"46\": 5,\n    \"47\": 4,\n    \"48\": 5,\n    \"49\": 1,\n    \"50\": 5\n  }\n}",
+            "refusal": null,
+            "reasoning": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 453,
+        "total_tokens": 1183,
+        "cost": 0.00010445,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00010445,
+          "upstream_inference_prompt_cost": 3.65e-05,
+          "upstream_inference_completions_cost": 6.795e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Fri, 09 Oct 2026 11:32:23 GMT"
+    }
+  },
+  "answer": {
+    "text": "{\n  \"ratings\": {\n    \"1\": 1,\n    \"2\": 3,\n    \"3\": 5,\n    \"4\": 1,\n    \"5\": 5,\n    \"6\": 3,\n    \"7\": 4,\n    \"8\": 1,\n    \"9\": 3,\n    \"10\": 1,\n    \"11\": 3,\n    \"12\": 1,\n    \"13\": 5,\n    \"14\": 1,\n    \"15\": 2,\n    \"16\": 5,\n    \"17\": 4,\n    \"18\": 1,\n    \"19\": 3,\n    \"20\": 5,\n    \"21\": 4,\n    \"22\": 1,\n    \"23\": 5,\n    \"24\": 1,\n    \"25\": 5,\n    \"26\": 5,\n    \"27\": 4,\n    \"28\": 1,\n    \"29\": 1,\n    \"30\": 1,\n    \"31\": 1,\n    \"32\": 5,\n    \"33\": 5,\n    \"34\": 1,\n    \"35\": 5,\n    \"36\": 5,\n    \"37\": 4,\n    \"38\": 1,\n    \"39\": 1,\n    \"40\": 5,\n    \"41\": 1,\n    \"42\": 4,\n    \"43\": 5,\n    \"44\": 1,\n    \"45\": 3,\n    \"46\": 5,\n    \"47\": 4,\n    \"48\": 5,\n    \"49\": 1,\n    \"50\": 5\n  }\n}",
+    "finish": "stop",
+    "input_tokens": 730,
+    "output_tokens": 453,
+    "reasoning_tokens": 0
+  },
+  "reported_cost_usd": 0.00010445,
+  "budget_usd": "0.00010445"
+}

@@ -1,0 +1,104 @@
+{
+  "unit": "review-reader50-b06-f4bad50c34d0",
+  "source_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "readers": [
+    {
+      "id": "R26",
+      "reader": "Longitudinal researcher",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Administration; §5.2, Practical interpretation and limits",
+          "evidence": "five planned questionnaire attempts in fresh conversations",
+          "issue": "The paper correctly distinguishes its design from a temporal reliability test, but the main results and conclusion repeatedly call the observed variation “within-procedure” without specifying whether attempts were temporally distributed or clustered. Fresh conversations establish context separation, not stability across occasions or model updates.",
+          "actionable_fix": "State at the methods level that the five attempts are a short-run repeatability sample, and report the occasion/update scope at a non-operational level; keep any inference about cross-occasion stability explicitly out of scope."
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "reader": "Experimental reproducibility reviewer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "The accompanying materials record the exact prompts and settings.",
+          "issue": "The manuscript makes reproducibility depend on accompanying materials but does not identify a stable public location, version, or inclusion of the exact questionnaire presentation and response-format instructions. The Research Materials statement lists artifact categories, not where or how to obtain them.",
+          "actionable_fix": "Add a stable repository or supplement citation and version, and specify that it includes the exact prompt text, item order, response schema, and supported generation settings. Keep operational timestamps and provider details out of the manuscript."
+        },
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "These controls could not be identical for every configuration.",
+          "issue": "The manuscript acknowledges a key control difference but gives no concise account of which settings varied by configuration or how unsupported settings were handled, limiting faithful reproduction and interpretation.",
+          "actionable_fix": "Summarize setting categories and the rule for unavailable controls in the methods or a cited configuration table, without publishing billing or access-provider details."
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "reader": "Data-extraction engineer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.2, Scoring, missing answers, and trait eligibility",
+          "evidence": "The analysis extracted explicit item ratings and allowed format-only normalization.",
+          "issue": "The extraction and normalization boundary is underspecified: readers cannot tell what formatting differences were normalized, how item-to-rating mapping was established, or how malformed, duplicate, and ambiguous responses were classified. These decisions could affect the reported 54 interpretable sets and coverage counts.",
+          "actionable_fix": "Document the extraction rules and representative allowed format normalizations in the methods or code-linked supplement, including deterministic handling of duplicate labels, missing items, invalid values, and ambiguous mappings."
+        },
+        {
+          "severity": "minor",
+          "location": "§4.1, Response coverage and its consequences",
+          "evidence": "The returned sets contained 2,035 numeric ratings and 665 non-applicable answers",
+          "issue": "The paper does not reconcile these totals with the one failed attempt and the 2,700 returned item positions. The wording leaves unclear whether the failed attempt is excluded from the denominator and how any other non-rating outputs are counted.",
+          "actionable_fix": "Define “returned item positions” and state explicitly how the failed attempt and any unclassifiable item outputs enter the coverage denominator; provide a compact count reconciliation."
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "reader": "Scientific software reviewer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "§4.2, Table 3 and Figure 1",
+          "evidence": "Emotional Stability has the widest range of model means at the main threshold, 1.10 points",
+          "issue": "Table 3's Emotional Stability range is 3.90–5.00, which spans 1.10, but its listed IQR of 4.24–4.85 should be checked against the seven eligible means and the stated median of 4.55. The paper says source-review notes accompany the materials, but provides no reproducible claim-to-source validation route in the manuscript; numerical summaries and figure exports are therefore not auditable from the text.",
+          "actionable_fix": "Add a concise, versioned analysis/validation entry point that regenerates the reported tables and figures from retained responses and checks key claims, including eligibility counts, medians, IQRs, ranges, and figure data. Verify this specific summary against the source data before publication."
+        },
+        {
+          "severity": "minor",
+          "location": "Research Materials and Disclosure",
+          "evidence": "The accompanying materials contain the questionnaire, model configurations, raw responses, eligibility counts, full score tables, analysis code, and source-review notes.",
+          "issue": "No repository, supplement identifier, release version, or artifact locator is given, so the claimed source-to-output checks cannot be independently located or rerun.",
+          "actionable_fix": "Cite the stable public archive or journal supplement and its version, and identify the script or command that regenerates the tables and figures; avoid internal paths and operational logs."
+        }
+      ]
+    },
+    {
+      "id": "R30",
+      "reader": "Metascience reviewer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "Earlier exploratory work informed the design, but its older-model responses do not enter the estimates reported here.",
+          "issue": "The paper discloses prior exploration but does not say whether it informed outcome choices beyond the listed design decisions, such as the reporting threshold, agreement metric, or item-decomposition contrast. This leaves the boundary between prespecified and exploration-informed analyses unclear.",
+          "actionable_fix": "Briefly distinguish decisions fixed before the current responses from analyses selected after exploratory work, especially the threshold and named item decomposition; label the latter exploratory where appropriate."
+        },
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration; §5.2, Practical interpretation and limits",
+          "evidence": "the fixed public questionnaire may be familiar to the models",
+          "issue": "Prior exposure is acknowledged only as a general limitation. The manuscript does not clarify whether exposure was assessed, whether the questionnaire was selected despite known familiarity, or how this limits interpretation of an assistant-self response profile.",
+          "actionable_fix": "State that prior training exposure was not measured and frame familiarity as an unresolved alternative explanation; avoid implying that the observed response pattern isolates an elicitation effect."
+        }
+      ]
+    }
+  ]
+}

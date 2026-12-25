@@ -1,0 +1,18 @@
+{
+  "unit": "setup-m37-bfaaf01af3",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m37",
+  "request_sha256": "bfaaf01af3d8ba3cfe32806d91518e9ea0ccebdc4b8632ab1ab9402cac62b3d8",
+  "finished_at": "2026-10-05T13:12:02.115033+00:00",
+  "attempt_ids": [
+    "be0a4522a0e94d1192f4f18bc1f2b749",
+    "50caec1d19f047ce85aa033177f5e862"
+  ],
+  "terminal_attempt_id": "50caec1d19f047ce85aa033177f5e862",
+  "validation": {
+    "status": "http_error",
+    "ratings": null,
+    "recovered": false
+  }
+}

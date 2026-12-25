@@ -1,0 +1,44 @@
+[
+  {
+    "name": "miotto_2022",
+    "url": "https://aclanthology.org/2022.nlpcss-1.24.pdf",
+    "retrieved_at": "2026-10-05T22:08:41.485021+00:00",
+    "pages": 10,
+    "sha256": "9b00e4f9d07124d0380be0bbadcb467346658b7eda489e166cdf40ef2b04ece3"
+  },
+  {
+    "name": "jiang_2023",
+    "url": "https://arxiv.org/pdf/2206.07550",
+    "retrieved_at": "2026-10-05T22:08:41.605717+00:00",
+    "pages": 22,
+    "sha256": "2d6f8aa8d10d17610e28dc6ac0c7895ddf06b1ff840315ef933ac71c7b4aae10"
+  },
+  {
+    "name": "shu_2024",
+    "url": "https://arxiv.org/pdf/2311.09718",
+    "retrieved_at": "2026-10-05T22:08:41.701321+00:00",
+    "pages": 19,
+    "sha256": "770e8e6b9e0bea75e27cefc8157cd6a9ea8add1982dda7d5cc7a6abbb1467ee9"
+  },
+  {
+    "name": "trait_2025",
+    "url": "https://arxiv.org/pdf/2406.14703",
+    "retrieved_at": "2026-10-05T22:08:41.985505+00:00",
+    "pages": 41,
+    "sha256": "ad32729b79207d0251735759da13c66cbc96ba4baa4cbd965734a1e4affcc4de"
+  },
+  {
+    "name": "incharacter_2024",
+    "url": "https://arxiv.org/pdf/2310.17976",
+    "retrieved_at": "2026-10-05T22:08:42.147100+00:00",
+    "pages": 34,
+    "sha256": "355db1bebdf3be55533edd516582ed9a6e5bf8101669b9927ae0d171a6492c71"
+  },
+  {
+    "name": "csi_2025",
+    "url": "https://arxiv.org/pdf/2503.20182",
+    "retrieved_at": "2026-10-05T22:08:42.256544+00:00",
+    "pages": 25,
+    "sha256": "39ae3dcbc236ae9015c04a2816c6a76f4c5083bec18293b83792f141097e912b"
+  }
+]

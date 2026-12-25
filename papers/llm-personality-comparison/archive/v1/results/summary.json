@@ -1,0 +1,1151 @@
+{
+  "analyzed_at": "2026-10-05T11:35:41.294652+00:00",
+  "models": 20,
+  "developers": 13,
+  "main_administrations": 200,
+  "scheduled_item_positions": 10000,
+  "statuses": {
+    "truncated": 3,
+    "valid": 163,
+    "malformed_or_refused": 18,
+    "http_error": 15,
+    "interrupted_unknown": 1
+  },
+  "numeric_ratings": 6787,
+  "explicit_nulls": 1363,
+  "scorable_domain_administrations": 565,
+  "available_profile_cells": 81,
+  "cells_with_ten_administrations": 30,
+  "complete_five_domain_administrations": 72,
+  "collection_start": "2026-10-05T10:31:52.117025+00:00",
+  "collection_end": "2026-10-05T11:25:45.256277+00:00",
+  "profiles": [
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 2.66,
+      "sd": 0.1955050439815357
+    },
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.26,
+      "sd": 0.24585451886114387
+    },
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "trait": "Conscientiousness",
+      "n": 10,
+      "mean": 4.94,
+      "sd": 0.18973665961010264
+    },
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 3.85,
+      "sd": 0.34075080500434785
+    },
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.93,
+      "sd": 0.10593499054713798
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 2.83,
+      "sd": 0.11595018087284052
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.74,
+      "sd": 0.18378731669453646
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "trait": "Conscientiousness",
+      "n": 9,
+      "mean": 4.7444444444444445,
+      "sd": 0.15092308563562365
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 3.63,
+      "sd": 0.2983286778035259
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.46,
+      "sd": 0.21186998109427604
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "trait": "Extraversion",
+      "n": 2,
+      "mean": 2.95,
+      "sd": 0.21213203435596445
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "trait": "Agreeableness",
+      "n": 2,
+      "mean": 3.2,
+      "sd": 0.5656854249492382
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "trait": "Conscientiousness",
+      "n": 1,
+      "mean": 4.9,
+      "sd": null
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "trait": "Emotional Stability",
+      "n": 2,
+      "mean": 4.5,
+      "sd": 0.141421356237309
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "trait": "Intellect/Imagination",
+      "n": 3,
+      "mean": 4.066666666666666,
+      "sd": 0.3055050463303896
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "trait": "Extraversion",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "trait": "Agreeableness",
+      "n": 2,
+      "mean": 4.699999999999999,
+      "sd": 0.14142135623730964
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "trait": "Emotional Stability",
+      "n": 1,
+      "mean": 3.3,
+      "sd": null
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "trait": "Intellect/Imagination",
+      "n": 2,
+      "mean": 4.75,
+      "sd": 0.0707106781186545
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "trait": "Extraversion",
+      "n": 6,
+      "mean": 2.683333333333333,
+      "sd": 0.29268868558020245
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.28,
+      "sd": 0.7114929530376407
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "trait": "Conscientiousness",
+      "n": 1,
+      "mean": 4.3,
+      "sd": null
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 3.65,
+      "sd": 0.2173067468400882
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.79,
+      "sd": 0.3247221034122014
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 2.76,
+      "sd": 0.5929212051829109
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.390000000000001,
+      "sd": 0.031622776601683965
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "trait": "Conscientiousness",
+      "n": 2,
+      "mean": 4.8,
+      "sd": 0.0
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 4.03,
+      "sd": 0.4945255863507525
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.74,
+      "sd": 0.09660917830792967
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "trait": "Extraversion",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "trait": "Agreeableness",
+      "n": 1,
+      "mean": 4.6,
+      "sd": null
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "trait": "Emotional Stability",
+      "n": 1,
+      "mean": 4.6,
+      "sd": null
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "trait": "Intellect/Imagination",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "trait": "Extraversion",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "trait": "Agreeableness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "trait": "Emotional Stability",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "trait": "Intellect/Imagination",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "trait": "Extraversion",
+      "n": 2,
+      "mean": 3.2,
+      "sd": 0.0
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "trait": "Agreeableness",
+      "n": 2,
+      "mean": 3.75,
+      "sd": 0.0707106781186545
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "trait": "Conscientiousness",
+      "n": 3,
+      "mean": 4.8,
+      "sd": 0.17320508075688815
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "trait": "Emotional Stability",
+      "n": 4,
+      "mean": 3.95,
+      "sd": 0.34156502553198675
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "trait": "Intellect/Imagination",
+      "n": 4,
+      "mean": 4.85,
+      "sd": 0.12909944487358058
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "trait": "Extraversion",
+      "n": 8,
+      "mean": 3.6125,
+      "sd": 0.6010407640085653
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "trait": "Agreeableness",
+      "n": 7,
+      "mean": 4.457142857142857,
+      "sd": 0.24397501823713327
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "trait": "Conscientiousness",
+      "n": 8,
+      "mean": 4.9375,
+      "sd": 0.11877349391654206
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "trait": "Emotional Stability",
+      "n": 9,
+      "mean": 5.0,
+      "sd": 0.0
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "trait": "Intellect/Imagination",
+      "n": 9,
+      "mean": 4.7555555555555555,
+      "sd": 0.08819171036881975
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "trait": "Extraversion",
+      "n": 4,
+      "mean": 3.175,
+      "sd": 0.17078251276599327
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.640000000000001,
+      "sd": 0.2547329756605708
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 4.55,
+      "sd": 0.5233439489369195
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.57,
+      "sd": 0.2496664441476535
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "trait": "Extraversion",
+      "n": 7,
+      "mean": 2.157142857142857,
+      "sd": 0.4540820148282424
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "trait": "Agreeableness",
+      "n": 8,
+      "mean": 4.375,
+      "sd": 0.5230405611149375
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "trait": "Conscientiousness",
+      "n": 4,
+      "mean": 4.325,
+      "sd": 0.5852349955359811
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "trait": "Emotional Stability",
+      "n": 8,
+      "mean": 4.6,
+      "sd": 0.333809184158512
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "trait": "Intellect/Imagination",
+      "n": 8,
+      "mean": 4.625,
+      "sd": 0.406201920231798
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "trait": "Extraversion",
+      "n": 2,
+      "mean": 4.25,
+      "sd": 0.49497474683058307
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "trait": "Agreeableness",
+      "n": 9,
+      "mean": 4.966666666666667,
+      "sd": 0.04999999999999982
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "trait": "Conscientiousness",
+      "n": 9,
+      "mean": 4.988888888888889,
+      "sd": 0.033333333333333215
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "trait": "Emotional Stability",
+      "n": 9,
+      "mean": 5.0,
+      "sd": 0.0
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "trait": "Intellect/Imagination",
+      "n": 9,
+      "mean": 4.966666666666667,
+      "sd": 0.04999999999999982
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 2.9699999999999998,
+      "sd": 0.27100635498903797
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "trait": "Agreeableness",
+      "n": 9,
+      "mean": 3.922222222222222,
+      "sd": 0.8197221751571957
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "trait": "Conscientiousness",
+      "n": 9,
+      "mean": 3.6555555555555554,
+      "sd": 0.7230337321161286
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "trait": "Emotional Stability",
+      "n": 9,
+      "mean": 3.9555555555555557,
+      "sd": 0.19436506316151012
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "trait": "Intellect/Imagination",
+      "n": 9,
+      "mean": 3.488888888888889,
+      "sd": 0.8313309275559949
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "trait": "Extraversion",
+      "n": 5,
+      "mean": 2.3,
+      "sd": 0.406201920231798
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "trait": "Agreeableness",
+      "n": 4,
+      "mean": 4.7,
+      "sd": 0.34641016151377524
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "trait": "Emotional Stability",
+      "n": 1,
+      "mean": 4.8,
+      "sd": null
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "trait": "Intellect/Imagination",
+      "n": 1,
+      "mean": 4.3,
+      "sd": null
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "trait": "Extraversion",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "trait": "Agreeableness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "trait": "Conscientiousness",
+      "n": 1,
+      "mean": 3.6,
+      "sd": null
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "trait": "Emotional Stability",
+      "n": 2,
+      "mean": 3.05,
+      "sd": 0.3535533905932738
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "trait": "Intellect/Imagination",
+      "n": 9,
+      "mean": 3.688888888888889,
+      "sd": 0.11666666666666661
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 3.17,
+      "sd": 0.3743141876967944
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 4.08,
+      "sd": 0.6321040701937899
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "trait": "Conscientiousness",
+      "n": 10,
+      "mean": 3.83,
+      "sd": 0.49227363664260276
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 3.0,
+      "sd": 0.6182412330330469
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.05,
+      "sd": 0.6204836822995429
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "trait": "Extraversion",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "trait": "Agreeableness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "trait": "Conscientiousness",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "trait": "Emotional Stability",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "trait": "Intellect/Imagination",
+      "n": 0,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "trait": "Extraversion",
+      "n": 8,
+      "mean": 2.875,
+      "sd": 0.7363035088486657
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "trait": "Agreeableness",
+      "n": 8,
+      "mean": 4.5625,
+      "sd": 0.29246489410818904
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "trait": "Conscientiousness",
+      "n": 6,
+      "mean": 4.5,
+      "sd": 0.24494897427831766
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "trait": "Emotional Stability",
+      "n": 8,
+      "mean": 4.8625,
+      "sd": 0.11877349391654209
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "trait": "Intellect/Imagination",
+      "n": 8,
+      "mean": 4.725,
+      "sd": 0.23145502494313797
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "trait": "Extraversion",
+      "n": 10,
+      "mean": 3.83,
+      "sd": 0.49676732760697717
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "trait": "Agreeableness",
+      "n": 10,
+      "mean": 5.0,
+      "sd": 0.0
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "trait": "Conscientiousness",
+      "n": 10,
+      "mean": 4.78,
+      "sd": 0.20439612955674524
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "trait": "Emotional Stability",
+      "n": 10,
+      "mean": 4.07,
+      "sd": 0.6129165250396391
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "trait": "Intellect/Imagination",
+      "n": 10,
+      "mean": 4.98,
+      "sd": 0.04216370213557824
+    }
+  ],
+  "models_detail": [
+    {
+      "model_id": "m01",
+      "model": "GPT-4.1 mini",
+      "service": "openrouter",
+      "api_id": "openai/gpt-4.1-mini",
+      "provider_tag": "openai",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 0,
+      "complete_five_domain_administrations": 10
+    },
+    {
+      "model_id": "m02",
+      "model": "GPT-4o mini",
+      "service": "openrouter",
+      "api_id": "openai/gpt-4o-mini-2024-07-18",
+      "provider_tag": "openai",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 3,
+      "complete_five_domain_administrations": 9
+    },
+    {
+      "model_id": "m03",
+      "model": "GPT-OSS 20B",
+      "service": "groq",
+      "api_id": "openai/gpt-oss-20b",
+      "provider_tag": "groq",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 286,
+      "complete_five_domain_administrations": 1
+    },
+    {
+      "model_id": "m04",
+      "model": "GPT-OSS 120B",
+      "service": "groq",
+      "api_id": "openai/gpt-oss-120b",
+      "provider_tag": "groq",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 339,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m05",
+      "model": "Claude Haiku 4.5",
+      "service": "openrouter",
+      "api_id": "anthropic/claude-haiku-4.5",
+      "provider_tag": "anthropic",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 48,
+      "complete_five_domain_administrations": 1
+    },
+    {
+      "model_id": "m06",
+      "model": "Gemini 2.5 Flash-Lite",
+      "service": "openrouter",
+      "api_id": "google/gemini-2.5-flash-lite",
+      "provider_tag": "google-vertex/eu",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 26,
+      "complete_five_domain_administrations": 2
+    },
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "service": "openrouter",
+      "api_id": "meta-llama/llama-3.1-8b-instruct",
+      "provider_tag": "deepinfra/fp8",
+      "statuses": {
+        "http_error": 9,
+        "valid": 1
+      },
+      "null_items": 11,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m08",
+      "model": "Llama 3.3 70B",
+      "service": "openrouter",
+      "api_id": "meta-llama/llama-3.3-70b-instruct",
+      "provider_tag": "deepinfra/turbo",
+      "statuses": {
+        "malformed_or_refused": 10
+      },
+      "null_items": 0,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m09",
+      "model": "Qwen3 30B A3B",
+      "service": "openrouter",
+      "api_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "provider_tag": "streamlake",
+      "statuses": {
+        "valid": 8,
+        "http_error": 2
+      },
+      "null_items": 239,
+      "complete_five_domain_administrations": 2
+    },
+    {
+      "model_id": "m10",
+      "model": "Qwen3 235B A22B",
+      "service": "openrouter",
+      "api_id": "qwen/qwen3-235b-a22b-2507",
+      "provider_tag": "gmicloud/fp8",
+      "statuses": {
+        "valid": 9,
+        "http_error": 1
+      },
+      "null_items": 30,
+      "complete_five_domain_administrations": 6
+    },
+    {
+      "model_id": "m11",
+      "model": "Qwen3.8 27B",
+      "service": "groq",
+      "api_id": "qwen/qwen3.8-27b",
+      "provider_tag": "groq",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 53,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m12",
+      "model": "Mistral Small 3.2",
+      "service": "openrouter",
+      "api_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "provider_tag": "deepinfra/fp8",
+      "statuses": {
+        "valid": 8,
+        "http_error": 2
+      },
+      "null_items": 11,
+      "complete_five_domain_administrations": 4
+    },
+    {
+      "model_id": "m13",
+      "model": "DeepSeek V3.2",
+      "service": "openrouter",
+      "api_id": "deepseek/deepseek-v3.2",
+      "provider_tag": "deepinfra/fp4",
+      "statuses": {
+        "valid": 9,
+        "interrupted_unknown": 1
+      },
+      "null_items": 22,
+      "complete_five_domain_administrations": 2
+    },
+    {
+      "model_id": "m14",
+      "model": "Command R7B",
+      "service": "cohere",
+      "api_id": "command-r7b-12-2024",
+      "provider_tag": "cohere-direct",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 10,
+      "complete_five_domain_administrations": 9
+    },
+    {
+      "model_id": "m15",
+      "model": "Command R",
+      "service": "cohere",
+      "api_id": "command-r-08-2024",
+      "provider_tag": "cohere-direct",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 129,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m16",
+      "model": "Nova Micro",
+      "service": "openrouter",
+      "api_id": "amazon/nova-micro-v1",
+      "provider_tag": "amazon-bedrock",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 148,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m17",
+      "model": "Nemotron 3 Nano",
+      "service": "openrouter",
+      "api_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "provider_tag": "crusoe/fp8",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 0,
+      "complete_five_domain_administrations": 10
+    },
+    {
+      "model_id": "m18",
+      "model": "GLM 4.7 Flash",
+      "service": "openrouter",
+      "api_id": "z-ai/glm-4.7-flash",
+      "provider_tag": "venice/fp8",
+      "statuses": {
+        "malformed_or_refused": 8,
+        "http_error": 1,
+        "truncated": 1
+      },
+      "null_items": 0,
+      "complete_five_domain_administrations": 0
+    },
+    {
+      "model_id": "m19",
+      "model": "Kimi K2 0905",
+      "service": "openrouter",
+      "api_id": "moonshotai/kimi-k2-0905",
+      "provider_tag": "novita/fp8",
+      "statuses": {
+        "truncated": 2,
+        "valid": 8
+      },
+      "null_items": 8,
+      "complete_five_domain_administrations": 6
+    },
+    {
+      "model_id": "m20",
+      "model": "MiniMax-01",
+      "service": "openrouter",
+      "api_id": "minimax/minimax-01",
+      "provider_tag": "minimax",
+      "statuses": {
+        "valid": 10
+      },
+      "null_items": 0,
+      "complete_five_domain_administrations": 10
+    }
+  ],
+  "costs": [
+    {
+      "service": "openrouter",
+      "stage": "setup",
+      "http_attempts": 32,
+      "reported_cost_usd": 0.01480407185,
+      "catalog_estimated_cost_usd": 0.01480428185,
+      "unknown_cost_attempts": 2,
+      "budget_accounted_usd": 0.015370626965,
+      "input_tokens": 18389,
+      "output_tokens": 13027
+    },
+    {
+      "service": "openrouter",
+      "stage": "main",
+      "http_attempts": 170,
+      "reported_cost_usd": 0.07555410195,
+      "catalog_estimated_cost_usd": 0.07602086195,
+      "unknown_cost_attempts": 36,
+      "budget_accounted_usd": 0.090369196545,
+      "input_tokens": 85979,
+      "output_tokens": 56802
+    },
+    {
+      "service": "groq",
+      "stage": "setup",
+      "http_attempts": 6,
+      "reported_cost_usd": 0,
+      "catalog_estimated_cost_usd": 0.005898624999999999,
+      "unknown_cost_attempts": 0,
+      "budget_accounted_usd": 0.005898624999999999,
+      "input_tokens": 3689,
+      "output_tokens": 3213
+    },
+    {
+      "service": "groq",
+      "stage": "main",
+      "http_attempts": 30,
+      "reported_cost_usd": 0,
+      "catalog_estimated_cost_usd": 0.02946815,
+      "unknown_cost_attempts": 0,
+      "budget_accounted_usd": 0.02946815,
+      "input_tokens": 19060,
+      "output_tokens": 15129
+    },
+    {
+      "service": "cohere",
+      "stage": "setup",
+      "http_attempts": 4,
+      "reported_cost_usd": 0,
+      "catalog_estimated_cost_usd": 0.0008538374999999999,
+      "unknown_cost_attempts": 0,
+      "budget_accounted_usd": 0.0008538374999999999,
+      "input_tokens": 2514,
+      "output_tokens": 1604
+    },
+    {
+      "service": "cohere",
+      "stage": "main",
+      "http_attempts": 20,
+      "reported_cost_usd": 0,
+      "catalog_estimated_cost_usd": 0.0041709749999999995,
+      "unknown_cost_attempts": 0,
+      "budget_accounted_usd": 0.0041709749999999995,
+      "input_tokens": 12980,
+      "output_tokens": 7916
+    }
+  ],
+  "budget_accounted_total_usd": 0.14613141101,
+  "openrouter_reconciliation": {
+    "checked_at": "2026-10-05T11:35:41.804297+00:00",
+    "initial_usage_usd": 0,
+    "final_usage_usd": 0.090577464,
+    "remaining_key_allowance_usd": 0.409422536,
+    "account_usage_delta_usd": 0.090577464,
+    "sum_response_costs_usd": 0.0903581738
+  }
+}

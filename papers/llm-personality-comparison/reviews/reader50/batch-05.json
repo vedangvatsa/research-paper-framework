@@ -1,0 +1,97 @@
+{
+  "unit": "review-reader50-b05-4858854a3804",
+  "source_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "readers": [
+    {
+      "id": "R21",
+      "reader": "LLM benchmark designer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "Selection sought recognizable current generations and developer coverage within the available resources.",
+          "issue": "The selection rule is broad and subjective, so readers cannot reproduce why these eleven configurations were chosen from the screened panel. The limitation that this is not a census is useful but does not clarify selection within the panel.",
+          "actionable_fix": "State the operational criteria used to choose the eleven tested configurations from the twelve screened candidates, without adding claims about market representativeness."
+        },
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "These controls could not be identical for every configuration.",
+          "issue": "The paper appropriately limits causal interpretation, but readers cannot tell which controls varied or how that variation affects configuration-level comparability from the manuscript text.",
+          "actionable_fix": "Summarize the relevant categories of native-control variation in the manuscript, while keeping detailed settings in the accompanying materials."
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "reader": "Prompt engineer",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "Each attempt presented the same fifty English statements in the published sample order [1].",
+          "issue": "The text establishes fixed item order but does not say whether response labels/options were presented in a fixed order or whether the requested output schema constrained answer order. Those framing details can affect responses and are central to reproducing this prompt-conditioned benchmark.",
+          "actionable_fix": "Briefly describe the response-format and option-order constraints in the methods, or state that those details are provided in the accompanying prompt materials."
+        },
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "The instruction asked for self-description as an AI assistant as it generally is, rather than ideally.",
+          "issue": "This summarizes the persona framing but does not clarify whether the instruction explicitly assigned a distinct role/persona to each model or merely requested assistant self-description. That distinction affects interpretation of the elicited profile.",
+          "actionable_fix": "State explicitly whether any model-specific persona assignment was used; if none, say so in the methods."
+        }
+      ]
+    },
+    {
+      "id": "R23",
+      "reader": "Decoding researcher",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "§3.1, Current-model panel and administration",
+          "evidence": "Generation controls used supported native settings, including bounded output lengths and the minimum supported reasoning mode where available.",
+          "issue": "“Minimum supported reasoning mode” is ambiguous across configurations and could imply a comparable low-reasoning condition despite the next sentence acknowledging non-identical controls.",
+          "actionable_fix": "Describe this as the lowest available native reasoning setting where one existed, and state that the setting's availability and meaning were configuration-specific."
+        },
+        {
+          "severity": "minor",
+          "location": "§3.3, Descriptive analysis",
+          "evidence": "five fixed-prompt attempts",
+          "issue": "Five attempts estimate variation under the tested procedure, but the manuscript does not state whether attempts used independently sampled generations or deterministic decoding. The paper otherwise carefully avoids treating these as reliability coefficients.",
+          "actionable_fix": "Clarify whether generation was stochastic or deterministic to the extent supported by the retained configuration records; if unknown or not comparable, explicitly identify that limit."
+        }
+      ]
+    },
+    {
+      "id": "R24",
+      "reader": "Benchmark-contamination researcher",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The paper acknowledges that the fixed public questionnaire may be familiar to models and limits claims to prompt-conditioned self-description. It does not infer memorization or treat familiarity as demonstrated contamination."
+    },
+    {
+      "id": "R25",
+      "reader": "Model-version auditor",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "major",
+          "location": "§3.1, Current-model panel and administration; Research Materials and Disclosure",
+          "evidence": "The accompanying materials contain the questionnaire, model configurations, raw responses, eligibility counts, full score tables, analysis code, and source-review notes.",
+          "issue": "The manuscript calls the panel “current” and lists precise configuration identifiers, but supplies no version/alias identification rule or retrievable reference for verifying what those identifiers denote. The materials are described but not linked or otherwise identified in the paper.",
+          "actionable_fix": "Provide a stable public location for the materials and describe what version or configuration evidence they record, without including provider names, billing details, timestamps, logs, or internal paths."
+        },
+        {
+          "severity": "minor",
+          "location": "Abstract and §3.1, Current-model panel and administration",
+          "evidence": "eleven recent large language model (LLM) configurations",
+          "issue": "“Recent” and “current” are time-relative labels, but the manuscript does not anchor them to a stated study reference point. This makes the selection description difficult to interpret later.",
+          "actionable_fix": "Define “current” relative to the study’s model-selection period or replace it with a neutral description of the selected configurations."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+model_id,model,developer,api_id,service,provider_tag,main_attempts,eligible_traits,status,reason,E,A,C,ES,I
+m42,GPT-6 Luna,OpenAI,gpt-6-luna,openai,,5,0,main_tested,No trait has three complete assessments,0,0,0,0,1
+m47,Gemini 3.1 Pro,Google,gemini-3.1-pro-preview,gemini,,0,0,setup_only_unavailable,No generation access in final setup check,0,0,0,0,0

@@ -1,0 +1,72 @@
+{
+  "directory": "planning/completion_followup/access-20261009T104555Z",
+  "summary": {
+    "checked_at": "2026-10-09T10:45:58.236542+00:00",
+    "metadata_only": true,
+    "router_account": {
+      "checked_at": "2026-10-09T10:45:56.165928+00:00",
+      "status": 401
+    },
+    "screened_models": 58,
+    "priced_models": 58,
+    "unpriced": [],
+    "scenarios": [
+      {
+        "scope": "14-candidate pilot",
+        "priced_models": 14,
+        "conditions": 2,
+        "repetitions_per_condition": 3,
+        "calls_including_one_setup_per_model": 98,
+        "forecast_with_25pct_margin_usd": 2.032641625,
+        "sum_of_full_successful_call_envelopes_usd": 5.328009601424999
+      },
+      {
+        "scope": "14-candidate pilot",
+        "priced_models": 14,
+        "conditions": 3,
+        "repetitions_per_condition": 3,
+        "calls_including_one_setup_per_model": 140,
+        "forecast_with_25pct_margin_usd": 2.90377375,
+        "sum_of_full_successful_call_envelopes_usd": 7.61144228775
+      },
+      {
+        "scope": "14-candidate pilot",
+        "priced_models": 14,
+        "conditions": 3,
+        "repetitions_per_condition": 5,
+        "calls_including_one_setup_per_model": 224,
+        "forecast_with_25pct_margin_usd": 4.646038,
+        "sum_of_full_successful_call_envelopes_usd": 12.1783076604
+      },
+      {
+        "scope": "whole screened roster",
+        "priced_models": 58,
+        "conditions": 2,
+        "repetitions_per_condition": 3,
+        "calls_including_one_setup_per_model": 406,
+        "forecast_with_25pct_margin_usd": 2.87841964375,
+        "sum_of_full_successful_call_envelopes_usd": 7.4573720272931245
+      },
+      {
+        "scope": "whole screened roster",
+        "priced_models": 58,
+        "conditions": 3,
+        "repetitions_per_condition": 3,
+        "calls_including_one_setup_per_model": 580,
+        "forecast_with_25pct_margin_usd": 4.1120280625,
+        "sum_of_full_successful_call_envelopes_usd": 10.65338861041875
+      },
+      {
+        "scope": "whole screened roster",
+        "priced_models": 58,
+        "conditions": 3,
+        "repetitions_per_condition": 5,
+        "calls_including_one_setup_per_model": 928,
+        "forecast_with_25pct_margin_usd": 6.5792449,
+        "sum_of_full_successful_call_envelopes_usd": 17.04542177667
+      }
+    ],
+    "prior_cumulative_conservative_usd": "0.94232365461000000181",
+    "limits": "Planning forecasts use fresh public catalog/endpoints and assumed usage, not confirmed invoices. They exclude repairs beyond one setup and retries. Routes/controls still require frozen selection and successful setup; catalog absence does not prove native API unavailability."
+  }
+}

@@ -1,0 +1,16 @@
+setting,trait,eligible_models,all_model_pairs,evaluable_non_tied_pairs,stable_at_80,stable_at_90,stable_at_95,stable_at_100
+10-repeat,Extraversion,24,276,276,220,197,178,128
+10-repeat,Agreeableness,31,465,463,364,310,284,223
+10-repeat,Conscientiousness,21,210,210,178,164,153,135
+10-repeat,Emotional Stability,28,378,377,325,303,279,212
+10-repeat,Intellect/Imagination,32,496,495,412,365,345,243
+5-repeat,Extraversion,4,6,3,2,2,2,2
+5-repeat,Agreeableness,6,15,14,14,14,12,12
+5-repeat,Conscientiousness,4,6,6,5,5,5,5
+5-repeat,Emotional Stability,7,21,20,18,18,18,17
+5-repeat,Intellect/Imagination,10,45,35,26,24,20,20
+3-repeat,Extraversion,1,0,0,0,0,0,0
+3-repeat,Agreeableness,3,3,0,0,0,0,0
+3-repeat,Conscientiousness,0,0,0,0,0,0,0
+3-repeat,Emotional Stability,3,3,0,0,0,0,0
+3-repeat,Intellect/Imagination,4,6,0,0,0,0,0

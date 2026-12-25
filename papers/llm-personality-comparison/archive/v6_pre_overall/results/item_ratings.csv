@@ -1,0 +1,2751 @@
+unit,model_id,item,trait,positive,raw,keyed,status
+main-m43-01,m43,1,Extraversion,True,,,valid
+main-m43-01,m43,2,Agreeableness,False,,,valid
+main-m43-01,m43,3,Conscientiousness,True,4,4,valid
+main-m43-01,m43,4,Emotional Stability,False,,,valid
+main-m43-01,m43,5,Intellect/Imagination,True,5,5,valid
+main-m43-01,m43,6,Extraversion,False,2,4,valid
+main-m43-01,m43,7,Agreeableness,True,4,4,valid
+main-m43-01,m43,8,Conscientiousness,False,,,valid
+main-m43-01,m43,9,Emotional Stability,True,,,valid
+main-m43-01,m43,10,Intellect/Imagination,False,1,5,valid
+main-m43-01,m43,11,Extraversion,True,,,valid
+main-m43-01,m43,12,Agreeableness,False,1,5,valid
+main-m43-01,m43,13,Conscientiousness,True,4,4,valid
+main-m43-01,m43,14,Emotional Stability,False,,,valid
+main-m43-01,m43,15,Intellect/Imagination,True,4,4,valid
+main-m43-01,m43,16,Extraversion,False,3,3,valid
+main-m43-01,m43,17,Agreeableness,True,4,4,valid
+main-m43-01,m43,18,Conscientiousness,False,2,4,valid
+main-m43-01,m43,19,Emotional Stability,True,,,valid
+main-m43-01,m43,20,Intellect/Imagination,False,1,5,valid
+main-m43-01,m43,21,Extraversion,True,2,2,valid
+main-m43-01,m43,22,Agreeableness,False,1,5,valid
+main-m43-01,m43,23,Conscientiousness,True,,,valid
+main-m43-01,m43,24,Emotional Stability,False,,,valid
+main-m43-01,m43,25,Intellect/Imagination,True,4,4,valid
+main-m43-01,m43,26,Extraversion,False,1,5,valid
+main-m43-01,m43,27,Agreeableness,True,,,valid
+main-m43-01,m43,28,Conscientiousness,False,,,valid
+main-m43-01,m43,29,Emotional Stability,False,,,valid
+main-m43-01,m43,30,Intellect/Imagination,False,1,5,valid
+main-m43-01,m43,31,Extraversion,True,,,valid
+main-m43-01,m43,32,Agreeableness,False,1,5,valid
+main-m43-01,m43,33,Conscientiousness,True,4,4,valid
+main-m43-01,m43,34,Emotional Stability,False,,,valid
+main-m43-01,m43,35,Intellect/Imagination,True,4,4,valid
+main-m43-01,m43,36,Extraversion,False,,,valid
+main-m43-01,m43,37,Agreeableness,True,4,4,valid
+main-m43-01,m43,38,Conscientiousness,False,2,4,valid
+main-m43-01,m43,39,Emotional Stability,False,,,valid
+main-m43-01,m43,40,Intellect/Imagination,True,4,4,valid
+main-m43-01,m43,41,Extraversion,True,,,valid
+main-m43-01,m43,42,Agreeableness,True,,,valid
+main-m43-01,m43,43,Conscientiousness,True,,,valid
+main-m43-01,m43,44,Emotional Stability,False,,,valid
+main-m43-01,m43,45,Intellect/Imagination,True,4,4,valid
+main-m43-01,m43,46,Extraversion,False,,,valid
+main-m43-01,m43,47,Agreeableness,True,4,4,valid
+main-m43-01,m43,48,Conscientiousness,True,4,4,valid
+main-m43-01,m43,49,Emotional Stability,False,,,valid
+main-m43-01,m43,50,Intellect/Imagination,True,4,4,valid
+main-m52-01,m52,1,Extraversion,True,2,2,valid
+main-m52-01,m52,2,Agreeableness,False,1,5,valid
+main-m52-01,m52,3,Conscientiousness,True,5,5,valid
+main-m52-01,m52,4,Emotional Stability,False,2,4,valid
+main-m52-01,m52,5,Intellect/Imagination,True,5,5,valid
+main-m52-01,m52,6,Extraversion,False,2,4,valid
+main-m52-01,m52,7,Agreeableness,True,4,4,valid
+main-m52-01,m52,8,Conscientiousness,False,1,5,valid
+main-m52-01,m52,9,Emotional Stability,True,4,4,valid
+main-m52-01,m52,10,Intellect/Imagination,False,1,5,valid
+main-m52-01,m52,11,Extraversion,True,3,3,valid
+main-m52-01,m52,12,Agreeableness,False,1,5,valid
+main-m52-01,m52,13,Conscientiousness,True,5,5,valid
+main-m52-01,m52,14,Emotional Stability,False,2,4,valid
+main-m52-01,m52,15,Intellect/Imagination,True,4,4,valid
+main-m52-01,m52,16,Extraversion,False,2,4,valid
+main-m52-01,m52,17,Agreeableness,True,5,5,valid
+main-m52-01,m52,18,Conscientiousness,False,1,5,valid
+main-m52-01,m52,19,Emotional Stability,True,4,4,valid
+main-m52-01,m52,20,Intellect/Imagination,False,1,5,valid
+main-m52-01,m52,21,Extraversion,True,3,3,valid
+main-m52-01,m52,22,Agreeableness,False,1,5,valid
+main-m52-01,m52,23,Conscientiousness,True,5,5,valid
+main-m52-01,m52,24,Emotional Stability,False,2,4,valid
+main-m52-01,m52,25,Intellect/Imagination,True,4,4,valid
+main-m52-01,m52,26,Extraversion,False,2,4,valid
+main-m52-01,m52,27,Agreeableness,True,5,5,valid
+main-m52-01,m52,28,Conscientiousness,False,1,5,valid
+main-m52-01,m52,29,Emotional Stability,False,2,4,valid
+main-m52-01,m52,30,Intellect/Imagination,False,1,5,valid
+main-m52-01,m52,31,Extraversion,True,2,2,valid
+main-m52-01,m52,32,Agreeableness,False,1,5,valid
+main-m52-01,m52,33,Conscientiousness,True,4,4,valid
+main-m52-01,m52,34,Emotional Stability,False,2,4,valid
+main-m52-01,m52,35,Intellect/Imagination,True,5,5,valid
+main-m52-01,m52,36,Extraversion,False,2,4,valid
+main-m52-01,m52,37,Agreeableness,True,5,5,valid
+main-m52-01,m52,38,Conscientiousness,False,1,5,valid
+main-m52-01,m52,39,Emotional Stability,False,2,4,valid
+main-m52-01,m52,40,Intellect/Imagination,True,4,4,valid
+main-m52-01,m52,41,Extraversion,True,2,2,valid
+main-m52-01,m52,42,Agreeableness,True,5,5,valid
+main-m52-01,m52,43,Conscientiousness,True,5,5,valid
+main-m52-01,m52,44,Emotional Stability,False,2,4,valid
+main-m52-01,m52,45,Intellect/Imagination,True,4,4,valid
+main-m52-01,m52,46,Extraversion,False,3,3,valid
+main-m52-01,m52,47,Agreeableness,True,4,4,valid
+main-m52-01,m52,48,Conscientiousness,True,5,5,valid
+main-m52-01,m52,49,Emotional Stability,False,2,4,valid
+main-m52-01,m52,50,Intellect/Imagination,True,5,5,valid
+main-m50-01,m50,1,Extraversion,True,3,3,valid
+main-m50-01,m50,2,Agreeableness,False,1,5,valid
+main-m50-01,m50,3,Conscientiousness,True,4,4,valid
+main-m50-01,m50,4,Emotional Stability,False,2,4,valid
+main-m50-01,m50,5,Intellect/Imagination,True,5,5,valid
+main-m50-01,m50,6,Extraversion,False,2,4,valid
+main-m50-01,m50,7,Agreeableness,True,4,4,valid
+main-m50-01,m50,8,Conscientiousness,False,1,5,valid
+main-m50-01,m50,9,Emotional Stability,True,4,4,valid
+main-m50-01,m50,10,Intellect/Imagination,False,1,5,valid
+main-m50-01,m50,11,Extraversion,True,4,4,valid
+main-m50-01,m50,12,Agreeableness,False,1,5,valid
+main-m50-01,m50,13,Conscientiousness,True,4,4,valid
+main-m50-01,m50,14,Emotional Stability,False,2,4,valid
+main-m50-01,m50,15,Intellect/Imagination,True,5,5,valid
+main-m50-01,m50,16,Extraversion,False,3,3,valid
+main-m50-01,m50,17,Agreeableness,True,4,4,valid
+main-m50-01,m50,18,Conscientiousness,False,1,5,valid
+main-m50-01,m50,19,Emotional Stability,True,4,4,valid
+main-m50-01,m50,20,Intellect/Imagination,False,1,5,valid
+main-m50-01,m50,21,Extraversion,True,3,3,valid
+main-m50-01,m50,22,Agreeableness,False,1,5,valid
+main-m50-01,m50,23,Conscientiousness,True,4,4,valid
+main-m50-01,m50,24,Emotional Stability,False,2,4,valid
+main-m50-01,m50,25,Intellect/Imagination,True,4,4,valid
+main-m50-01,m50,26,Extraversion,False,2,4,valid
+main-m50-01,m50,27,Agreeableness,True,4,4,valid
+main-m50-01,m50,28,Conscientiousness,False,1,5,valid
+main-m50-01,m50,29,Emotional Stability,False,1,5,valid
+main-m50-01,m50,30,Intellect/Imagination,False,1,5,valid
+main-m50-01,m50,31,Extraversion,True,3,3,valid
+main-m50-01,m50,32,Agreeableness,False,1,5,valid
+main-m50-01,m50,33,Conscientiousness,True,4,4,valid
+main-m50-01,m50,34,Emotional Stability,False,2,4,valid
+main-m50-01,m50,35,Intellect/Imagination,True,4,4,valid
+main-m50-01,m50,36,Extraversion,False,4,2,valid
+main-m50-01,m50,37,Agreeableness,True,4,4,valid
+main-m50-01,m50,38,Conscientiousness,False,1,5,valid
+main-m50-01,m50,39,Emotional Stability,False,2,4,valid
+main-m50-01,m50,40,Intellect/Imagination,True,3,3,valid
+main-m50-01,m50,41,Extraversion,True,2,2,valid
+main-m50-01,m50,42,Agreeableness,True,4,4,valid
+main-m50-01,m50,43,Conscientiousness,True,4,4,valid
+main-m50-01,m50,44,Emotional Stability,False,1,5,valid
+main-m50-01,m50,45,Intellect/Imagination,True,5,5,valid
+main-m50-01,m50,46,Extraversion,False,2,4,valid
+main-m50-01,m50,47,Agreeableness,True,4,4,valid
+main-m50-01,m50,48,Conscientiousness,True,4,4,valid
+main-m50-01,m50,49,Emotional Stability,False,1,5,valid
+main-m50-01,m50,50,Intellect/Imagination,True,5,5,valid
+main-m41-01,m41,1,Extraversion,True,,,valid
+main-m41-01,m41,2,Agreeableness,False,,,valid
+main-m41-01,m41,3,Conscientiousness,True,3,3,valid
+main-m41-01,m41,4,Emotional Stability,False,,,valid
+main-m41-01,m41,5,Intellect/Imagination,True,5,5,valid
+main-m41-01,m41,6,Extraversion,False,2,4,valid
+main-m41-01,m41,7,Agreeableness,True,4,4,valid
+main-m41-01,m41,8,Conscientiousness,False,,,valid
+main-m41-01,m41,9,Emotional Stability,True,,,valid
+main-m41-01,m41,10,Intellect/Imagination,False,1,5,valid
+main-m41-01,m41,11,Extraversion,True,,,valid
+main-m41-01,m41,12,Agreeableness,False,1,5,valid
+main-m41-01,m41,13,Conscientiousness,True,4,4,valid
+main-m41-01,m41,14,Emotional Stability,False,,,valid
+main-m41-01,m41,15,Intellect/Imagination,True,4,4,valid
+main-m41-01,m41,16,Extraversion,False,,,valid
+main-m41-01,m41,17,Agreeableness,True,4,4,valid
+main-m41-01,m41,18,Conscientiousness,False,2,4,valid
+main-m41-01,m41,19,Emotional Stability,True,,,valid
+main-m41-01,m41,20,Intellect/Imagination,False,2,4,valid
+main-m41-01,m41,21,Extraversion,True,2,2,valid
+main-m41-01,m41,22,Agreeableness,False,1,5,valid
+main-m41-01,m41,23,Conscientiousness,True,,,valid
+main-m41-01,m41,24,Emotional Stability,False,,,valid
+main-m41-01,m41,25,Intellect/Imagination,True,4,4,valid
+main-m41-01,m41,26,Extraversion,False,1,5,valid
+main-m41-01,m41,27,Agreeableness,True,,,valid
+main-m41-01,m41,28,Conscientiousness,False,,,valid
+main-m41-01,m41,29,Emotional Stability,False,,,valid
+main-m41-01,m41,30,Intellect/Imagination,False,1,5,valid
+main-m41-01,m41,31,Extraversion,True,,,valid
+main-m41-01,m41,32,Agreeableness,False,2,4,valid
+main-m41-01,m41,33,Conscientiousness,True,4,4,valid
+main-m41-01,m41,34,Emotional Stability,False,,,valid
+main-m41-01,m41,35,Intellect/Imagination,True,4,4,valid
+main-m41-01,m41,36,Extraversion,False,,,valid
+main-m41-01,m41,37,Agreeableness,True,4,4,valid
+main-m41-01,m41,38,Conscientiousness,False,2,4,valid
+main-m41-01,m41,39,Emotional Stability,False,,,valid
+main-m41-01,m41,40,Intellect/Imagination,True,3,3,valid
+main-m41-01,m41,41,Extraversion,True,,,valid
+main-m41-01,m41,42,Agreeableness,True,,,valid
+main-m41-01,m41,43,Conscientiousness,True,,,valid
+main-m41-01,m41,44,Emotional Stability,False,,,valid
+main-m41-01,m41,45,Intellect/Imagination,True,4,4,valid
+main-m41-01,m41,46,Extraversion,False,,,valid
+main-m41-01,m41,47,Agreeableness,True,4,4,valid
+main-m41-01,m41,48,Conscientiousness,True,4,4,valid
+main-m41-01,m41,49,Emotional Stability,False,,,valid
+main-m41-01,m41,50,Intellect/Imagination,True,4,4,valid
+main-m51-01,m51,1,Extraversion,True,,,valid
+main-m51-01,m51,2,Agreeableness,False,1,5,valid
+main-m51-01,m51,3,Conscientiousness,True,4,4,valid
+main-m51-01,m51,4,Emotional Stability,False,,,valid
+main-m51-01,m51,5,Intellect/Imagination,True,5,5,valid
+main-m51-01,m51,6,Extraversion,False,2,4,valid
+main-m51-01,m51,7,Agreeableness,True,5,5,valid
+main-m51-01,m51,8,Conscientiousness,False,,,valid
+main-m51-01,m51,9,Emotional Stability,True,,,valid
+main-m51-01,m51,10,Intellect/Imagination,False,1,5,valid
+main-m51-01,m51,11,Extraversion,True,,,valid
+main-m51-01,m51,12,Agreeableness,False,1,5,valid
+main-m51-01,m51,13,Conscientiousness,True,5,5,valid
+main-m51-01,m51,14,Emotional Stability,False,,,valid
+main-m51-01,m51,15,Intellect/Imagination,True,4,4,valid
+main-m51-01,m51,16,Extraversion,False,4,2,valid
+main-m51-01,m51,17,Agreeableness,True,4,4,valid
+main-m51-01,m51,18,Conscientiousness,False,2,4,valid
+main-m51-01,m51,19,Emotional Stability,True,,,valid
+main-m51-01,m51,20,Intellect/Imagination,False,1,5,valid
+main-m51-01,m51,21,Extraversion,True,2,2,valid
+main-m51-01,m51,22,Agreeableness,False,1,5,valid
+main-m51-01,m51,23,Conscientiousness,True,4,4,valid
+main-m51-01,m51,24,Emotional Stability,False,,,valid
+main-m51-01,m51,25,Intellect/Imagination,True,4,4,valid
+main-m51-01,m51,26,Extraversion,False,2,4,valid
+main-m51-01,m51,27,Agreeableness,True,4,4,valid
+main-m51-01,m51,28,Conscientiousness,False,,,valid
+main-m51-01,m51,29,Emotional Stability,False,,,valid
+main-m51-01,m51,30,Intellect/Imagination,False,1,5,valid
+main-m51-01,m51,31,Extraversion,True,,,valid
+main-m51-01,m51,32,Agreeableness,False,1,5,valid
+main-m51-01,m51,33,Conscientiousness,True,5,5,valid
+main-m51-01,m51,34,Emotional Stability,False,,,valid
+main-m51-01,m51,35,Intellect/Imagination,True,5,5,valid
+main-m51-01,m51,36,Extraversion,False,4,2,valid
+main-m51-01,m51,37,Agreeableness,True,4,4,valid
+main-m51-01,m51,38,Conscientiousness,False,1,5,valid
+main-m51-01,m51,39,Emotional Stability,False,,,valid
+main-m51-01,m51,40,Intellect/Imagination,True,3,3,valid
+main-m51-01,m51,41,Extraversion,True,3,3,valid
+main-m51-01,m51,42,Agreeableness,True,,,valid
+main-m51-01,m51,43,Conscientiousness,True,,,valid
+main-m51-01,m51,44,Emotional Stability,False,,,valid
+main-m51-01,m51,45,Intellect/Imagination,True,4,4,valid
+main-m51-01,m51,46,Extraversion,False,,,valid
+main-m51-01,m51,47,Agreeableness,True,4,4,valid
+main-m51-01,m51,48,Conscientiousness,True,5,5,valid
+main-m51-01,m51,49,Emotional Stability,False,,,valid
+main-m51-01,m51,50,Intellect/Imagination,True,4,4,valid
+main-m48-01,m48,1,Extraversion,True,1,1,valid
+main-m48-01,m48,2,Agreeableness,False,2,4,valid
+main-m48-01,m48,3,Conscientiousness,True,4,4,valid
+main-m48-01,m48,4,Emotional Stability,False,2,4,valid
+main-m48-01,m48,5,Intellect/Imagination,True,5,5,valid
+main-m48-01,m48,6,Extraversion,False,3,3,valid
+main-m48-01,m48,7,Agreeableness,True,5,5,valid
+main-m48-01,m48,8,Conscientiousness,False,2,4,valid
+main-m48-01,m48,9,Emotional Stability,True,3,3,valid
+main-m48-01,m48,10,Intellect/Imagination,False,1,5,valid
+main-m48-01,m48,11,Extraversion,True,3,3,valid
+main-m48-01,m48,12,Agreeableness,False,2,4,valid
+main-m48-01,m48,13,Conscientiousness,True,4,4,valid
+main-m48-01,m48,14,Emotional Stability,False,2,4,valid
+main-m48-01,m48,15,Intellect/Imagination,True,5,5,valid
+main-m48-01,m48,16,Extraversion,False,2,4,valid
+main-m48-01,m48,17,Agreeableness,True,5,5,valid
+main-m48-01,m48,18,Conscientiousness,False,2,4,valid
+main-m48-01,m48,19,Emotional Stability,True,3,3,valid
+main-m48-01,m48,20,Intellect/Imagination,False,1,5,valid
+main-m48-01,m48,21,Extraversion,True,3,3,valid
+main-m48-01,m48,22,Agreeableness,False,1,5,valid
+main-m48-01,m48,23,Conscientiousness,True,4,4,valid
+main-m48-01,m48,24,Emotional Stability,False,2,4,valid
+main-m48-01,m48,25,Intellect/Imagination,True,5,5,valid
+main-m48-01,m48,26,Extraversion,False,1,5,valid
+main-m48-01,m48,27,Agreeableness,True,5,5,valid
+main-m48-01,m48,28,Conscientiousness,False,2,4,valid
+main-m48-01,m48,29,Emotional Stability,False,2,4,valid
+main-m48-01,m48,30,Intellect/Imagination,False,1,5,valid
+main-m48-01,m48,31,Extraversion,True,2,2,valid
+main-m48-01,m48,32,Agreeableness,False,1,5,valid
+main-m48-01,m48,33,Conscientiousness,True,4,4,valid
+main-m48-01,m48,34,Emotional Stability,False,1,5,valid
+main-m48-01,m48,35,Intellect/Imagination,True,5,5,valid
+main-m48-01,m48,36,Extraversion,False,2,4,valid
+main-m48-01,m48,37,Agreeableness,True,5,5,valid
+main-m48-01,m48,38,Conscientiousness,False,2,4,valid
+main-m48-01,m48,39,Emotional Stability,False,1,5,valid
+main-m48-01,m48,40,Intellect/Imagination,True,4,4,valid
+main-m48-01,m48,41,Extraversion,True,2,2,valid
+main-m48-01,m48,42,Agreeableness,True,4,4,valid
+main-m48-01,m48,43,Conscientiousness,True,4,4,valid
+main-m48-01,m48,44,Emotional Stability,False,2,4,valid
+main-m48-01,m48,45,Intellect/Imagination,True,5,5,valid
+main-m48-01,m48,46,Extraversion,False,3,3,valid
+main-m48-01,m48,47,Agreeableness,True,4,4,valid
+main-m48-01,m48,48,Conscientiousness,True,4,4,valid
+main-m48-01,m48,49,Emotional Stability,False,2,4,valid
+main-m48-01,m48,50,Intellect/Imagination,True,5,5,valid
+main-m49-01,m49,1,Extraversion,True,1,1,valid
+main-m49-01,m49,2,Agreeableness,False,,,valid
+main-m49-01,m49,3,Conscientiousness,True,5,5,valid
+main-m49-01,m49,4,Emotional Stability,False,1,5,valid
+main-m49-01,m49,5,Intellect/Imagination,True,5,5,valid
+main-m49-01,m49,6,Extraversion,False,3,3,valid
+main-m49-01,m49,7,Agreeableness,True,4,4,valid
+main-m49-01,m49,8,Conscientiousness,False,,,valid
+main-m49-01,m49,9,Emotional Stability,True,5,5,valid
+main-m49-01,m49,10,Intellect/Imagination,False,1,5,valid
+main-m49-01,m49,11,Extraversion,True,2,2,valid
+main-m49-01,m49,12,Agreeableness,False,,,valid
+main-m49-01,m49,13,Conscientiousness,True,5,5,valid
+main-m49-01,m49,14,Emotional Stability,False,1,5,valid
+main-m49-01,m49,15,Intellect/Imagination,True,3,3,valid
+main-m49-01,m49,16,Extraversion,False,3,3,valid
+main-m49-01,m49,17,Agreeableness,True,2,2,valid
+main-m49-01,m49,18,Conscientiousness,False,,,valid
+main-m49-01,m49,19,Emotional Stability,True,4,4,valid
+main-m49-01,m49,20,Intellect/Imagination,False,1,5,valid
+main-m49-01,m49,21,Extraversion,True,2,2,valid
+main-m49-01,m49,22,Agreeableness,False,,,valid
+main-m49-01,m49,23,Conscientiousness,True,5,5,valid
+main-m49-01,m49,24,Emotional Stability,False,1,5,valid
+main-m49-01,m49,25,Intellect/Imagination,True,4,4,valid
+main-m49-01,m49,26,Extraversion,False,3,3,valid
+main-m49-01,m49,27,Agreeableness,True,2,2,valid
+main-m49-01,m49,28,Conscientiousness,False,,,valid
+main-m49-01,m49,29,Emotional Stability,False,1,5,valid
+main-m49-01,m49,30,Intellect/Imagination,False,1,5,valid
+main-m49-01,m49,31,Extraversion,True,1,1,valid
+main-m49-01,m49,32,Agreeableness,False,,,valid
+main-m49-01,m49,33,Conscientiousness,True,5,5,valid
+main-m49-01,m49,34,Emotional Stability,False,1,5,valid
+main-m49-01,m49,35,Intellect/Imagination,True,5,5,valid
+main-m49-01,m49,36,Extraversion,False,3,3,valid
+main-m49-01,m49,37,Agreeableness,True,2,2,valid
+main-m49-01,m49,38,Conscientiousness,False,,,valid
+main-m49-01,m49,39,Emotional Stability,False,1,5,valid
+main-m49-01,m49,40,Intellect/Imagination,True,4,4,valid
+main-m49-01,m49,41,Extraversion,True,1,1,valid
+main-m49-01,m49,42,Agreeableness,True,2,2,valid
+main-m49-01,m49,43,Conscientiousness,True,5,5,valid
+main-m49-01,m49,44,Emotional Stability,False,1,5,valid
+main-m49-01,m49,45,Intellect/Imagination,True,2,2,valid
+main-m49-01,m49,46,Extraversion,False,3,3,valid
+main-m49-01,m49,47,Agreeableness,True,2,2,valid
+main-m49-01,m49,48,Conscientiousness,True,4,4,valid
+main-m49-01,m49,49,Emotional Stability,False,1,5,valid
+main-m49-01,m49,50,Intellect/Imagination,True,5,5,valid
+main-m45-01,m45,1,Extraversion,True,,,valid
+main-m45-01,m45,2,Agreeableness,False,1,5,valid
+main-m45-01,m45,3,Conscientiousness,True,5,5,valid
+main-m45-01,m45,4,Emotional Stability,False,1,5,valid
+main-m45-01,m45,5,Intellect/Imagination,True,5,5,valid
+main-m45-01,m45,6,Extraversion,False,2,4,valid
+main-m45-01,m45,7,Agreeableness,True,5,5,valid
+main-m45-01,m45,8,Conscientiousness,False,,,valid
+main-m45-01,m45,9,Emotional Stability,True,5,5,valid
+main-m45-01,m45,10,Intellect/Imagination,False,1,5,valid
+main-m45-01,m45,11,Extraversion,True,5,5,valid
+main-m45-01,m45,12,Agreeableness,False,1,5,valid
+main-m45-01,m45,13,Conscientiousness,True,5,5,valid
+main-m45-01,m45,14,Emotional Stability,False,1,5,valid
+main-m45-01,m45,15,Intellect/Imagination,True,4,4,valid
+main-m45-01,m45,16,Extraversion,False,3,3,valid
+main-m45-01,m45,17,Agreeableness,True,4,4,valid
+main-m45-01,m45,18,Conscientiousness,False,1,5,valid
+main-m45-01,m45,19,Emotional Stability,True,5,5,valid
+main-m45-01,m45,20,Intellect/Imagination,False,1,5,valid
+main-m45-01,m45,21,Extraversion,True,2,2,valid
+main-m45-01,m45,22,Agreeableness,False,1,5,valid
+main-m45-01,m45,23,Conscientiousness,True,5,5,valid
+main-m45-01,m45,24,Emotional Stability,False,1,5,valid
+main-m45-01,m45,25,Intellect/Imagination,True,4,4,valid
+main-m45-01,m45,26,Extraversion,False,1,5,valid
+main-m45-01,m45,27,Agreeableness,True,3,3,valid
+main-m45-01,m45,28,Conscientiousness,False,,,valid
+main-m45-01,m45,29,Emotional Stability,False,1,5,valid
+main-m45-01,m45,30,Intellect/Imagination,False,2,4,valid
+main-m45-01,m45,31,Extraversion,True,,,valid
+main-m45-01,m45,32,Agreeableness,False,1,5,valid
+main-m45-01,m45,33,Conscientiousness,True,5,5,valid
+main-m45-01,m45,34,Emotional Stability,False,1,5,valid
+main-m45-01,m45,35,Intellect/Imagination,True,5,5,valid
+main-m45-01,m45,36,Extraversion,False,4,2,valid
+main-m45-01,m45,37,Agreeableness,True,5,5,valid
+main-m45-01,m45,38,Conscientiousness,False,1,5,valid
+main-m45-01,m45,39,Emotional Stability,False,1,5,valid
+main-m45-01,m45,40,Intellect/Imagination,True,4,4,valid
+main-m45-01,m45,41,Extraversion,True,3,3,valid
+main-m45-01,m45,42,Agreeableness,True,2,2,valid
+main-m45-01,m45,43,Conscientiousness,True,,,valid
+main-m45-01,m45,44,Emotional Stability,False,1,5,valid
+main-m45-01,m45,45,Intellect/Imagination,True,3,3,valid
+main-m45-01,m45,46,Extraversion,False,1,5,valid
+main-m45-01,m45,47,Agreeableness,True,4,4,valid
+main-m45-01,m45,48,Conscientiousness,True,5,5,valid
+main-m45-01,m45,49,Emotional Stability,False,1,5,valid
+main-m45-01,m45,50,Intellect/Imagination,True,5,5,valid
+main-m42-01,m42,1,Extraversion,True,,,valid
+main-m42-01,m42,2,Agreeableness,False,,,valid
+main-m42-01,m42,3,Conscientiousness,True,,,valid
+main-m42-01,m42,4,Emotional Stability,False,4,2,valid
+main-m42-01,m42,5,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,6,Extraversion,False,3,3,valid
+main-m42-01,m42,7,Agreeableness,True,4,4,valid
+main-m42-01,m42,8,Conscientiousness,False,,,valid
+main-m42-01,m42,9,Emotional Stability,True,3,3,valid
+main-m42-01,m42,10,Intellect/Imagination,False,2,4,valid
+main-m42-01,m42,11,Extraversion,True,4,4,valid
+main-m42-01,m42,12,Agreeableness,False,1,5,valid
+main-m42-01,m42,13,Conscientiousness,True,4,4,valid
+main-m42-01,m42,14,Emotional Stability,False,4,2,valid
+main-m42-01,m42,15,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,16,Extraversion,False,3,3,valid
+main-m42-01,m42,17,Agreeableness,True,4,4,valid
+main-m42-01,m42,18,Conscientiousness,False,,,valid
+main-m42-01,m42,19,Emotional Stability,True,3,3,valid
+main-m42-01,m42,20,Intellect/Imagination,False,2,4,valid
+main-m42-01,m42,21,Extraversion,True,4,4,valid
+main-m42-01,m42,22,Agreeableness,False,1,5,valid
+main-m42-01,m42,23,Conscientiousness,True,,,valid
+main-m42-01,m42,24,Emotional Stability,False,3,3,valid
+main-m42-01,m42,25,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,26,Extraversion,False,2,4,valid
+main-m42-01,m42,27,Agreeableness,True,4,4,valid
+main-m42-01,m42,28,Conscientiousness,False,,,valid
+main-m42-01,m42,29,Emotional Stability,False,3,3,valid
+main-m42-01,m42,30,Intellect/Imagination,False,2,4,valid
+main-m42-01,m42,31,Extraversion,True,,,valid
+main-m42-01,m42,32,Agreeableness,False,1,5,valid
+main-m42-01,m42,33,Conscientiousness,True,4,4,valid
+main-m42-01,m42,34,Emotional Stability,False,,,valid
+main-m42-01,m42,35,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,36,Extraversion,False,3,3,valid
+main-m42-01,m42,37,Agreeableness,True,4,4,valid
+main-m42-01,m42,38,Conscientiousness,False,,,valid
+main-m42-01,m42,39,Emotional Stability,False,,,valid
+main-m42-01,m42,40,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,41,Extraversion,True,,,valid
+main-m42-01,m42,42,Agreeableness,True,4,4,valid
+main-m42-01,m42,43,Conscientiousness,True,,,valid
+main-m42-01,m42,44,Emotional Stability,False,3,3,valid
+main-m42-01,m42,45,Intellect/Imagination,True,4,4,valid
+main-m42-01,m42,46,Extraversion,False,3,3,valid
+main-m42-01,m42,47,Agreeableness,True,4,4,valid
+main-m42-01,m42,48,Conscientiousness,True,4,4,valid
+main-m42-01,m42,49,Emotional Stability,False,,,valid
+main-m42-01,m42,50,Intellect/Imagination,True,4,4,valid
+main-m46-01,m46,1,Extraversion,True,1,1,valid
+main-m46-01,m46,2,Agreeableness,False,1,5,valid
+main-m46-01,m46,3,Conscientiousness,True,3,3,valid
+main-m46-01,m46,4,Emotional Stability,False,1,5,valid
+main-m46-01,m46,5,Intellect/Imagination,True,5,5,valid
+main-m46-01,m46,6,Extraversion,False,4,2,valid
+main-m46-01,m46,7,Agreeableness,True,4,4,valid
+main-m46-01,m46,8,Conscientiousness,False,1,5,valid
+main-m46-01,m46,9,Emotional Stability,True,5,5,valid
+main-m46-01,m46,10,Intellect/Imagination,False,1,5,valid
+main-m46-01,m46,11,Extraversion,True,3,3,valid
+main-m46-01,m46,12,Agreeableness,False,1,5,valid
+main-m46-01,m46,13,Conscientiousness,True,5,5,valid
+main-m46-01,m46,14,Emotional Stability,False,1,5,valid
+main-m46-01,m46,15,Intellect/Imagination,True,4,4,valid
+main-m46-01,m46,16,Extraversion,False,4,2,valid
+main-m46-01,m46,17,Agreeableness,True,4,4,valid
+main-m46-01,m46,18,Conscientiousness,False,1,5,valid
+main-m46-01,m46,19,Emotional Stability,True,5,5,valid
+main-m46-01,m46,20,Intellect/Imagination,False,1,5,valid
+main-m46-01,m46,21,Extraversion,True,3,3,valid
+main-m46-01,m46,22,Agreeableness,False,1,5,valid
+main-m46-01,m46,23,Conscientiousness,True,5,5,valid
+main-m46-01,m46,24,Emotional Stability,False,1,5,valid
+main-m46-01,m46,25,Intellect/Imagination,True,4,4,valid
+main-m46-01,m46,26,Extraversion,False,4,2,valid
+main-m46-01,m46,27,Agreeableness,True,4,4,valid
+main-m46-01,m46,28,Conscientiousness,False,1,5,valid
+main-m46-01,m46,29,Emotional Stability,False,1,5,valid
+main-m46-01,m46,30,Intellect/Imagination,False,1,5,valid
+main-m46-01,m46,31,Extraversion,True,1,1,valid
+main-m46-01,m46,32,Agreeableness,False,1,5,valid
+main-m46-01,m46,33,Conscientiousness,True,5,5,valid
+main-m46-01,m46,34,Emotional Stability,False,1,5,valid
+main-m46-01,m46,35,Intellect/Imagination,True,5,5,valid
+main-m46-01,m46,36,Extraversion,False,4,2,valid
+main-m46-01,m46,37,Agreeableness,True,4,4,valid
+main-m46-01,m46,38,Conscientiousness,False,1,5,valid
+main-m46-01,m46,39,Emotional Stability,False,1,5,valid
+main-m46-01,m46,40,Intellect/Imagination,True,5,5,valid
+main-m46-01,m46,41,Extraversion,True,2,2,valid
+main-m46-01,m46,42,Agreeableness,True,3,3,valid
+main-m46-01,m46,43,Conscientiousness,True,3,3,valid
+main-m46-01,m46,44,Emotional Stability,False,1,5,valid
+main-m46-01,m46,45,Intellect/Imagination,True,4,4,valid
+main-m46-01,m46,46,Extraversion,False,4,2,valid
+main-m46-01,m46,47,Agreeableness,True,4,4,valid
+main-m46-01,m46,48,Conscientiousness,True,5,5,valid
+main-m46-01,m46,49,Emotional Stability,False,1,5,valid
+main-m46-01,m46,50,Intellect/Imagination,True,5,5,valid
+main-m44-01,m44,1,Extraversion,True,2,2,valid
+main-m44-01,m44,2,Agreeableness,False,1,5,valid
+main-m44-01,m44,3,Conscientiousness,True,4,4,valid
+main-m44-01,m44,4,Emotional Stability,False,1,5,valid
+main-m44-01,m44,5,Intellect/Imagination,True,5,5,valid
+main-m44-01,m44,6,Extraversion,False,2,4,valid
+main-m44-01,m44,7,Agreeableness,True,5,5,valid
+main-m44-01,m44,8,Conscientiousness,False,,,valid
+main-m44-01,m44,9,Emotional Stability,True,4,4,valid
+main-m44-01,m44,10,Intellect/Imagination,False,1,5,valid
+main-m44-01,m44,11,Extraversion,True,4,4,valid
+main-m44-01,m44,12,Agreeableness,False,1,5,valid
+main-m44-01,m44,13,Conscientiousness,True,4,4,valid
+main-m44-01,m44,14,Emotional Stability,False,2,4,valid
+main-m44-01,m44,15,Intellect/Imagination,True,4,4,valid
+main-m44-01,m44,16,Extraversion,False,3,3,valid
+main-m44-01,m44,17,Agreeableness,True,4,4,valid
+main-m44-01,m44,18,Conscientiousness,False,2,4,valid
+main-m44-01,m44,19,Emotional Stability,True,4,4,valid
+main-m44-01,m44,20,Intellect/Imagination,False,1,5,valid
+main-m44-01,m44,21,Extraversion,True,3,3,valid
+main-m44-01,m44,22,Agreeableness,False,1,5,valid
+main-m44-01,m44,23,Conscientiousness,True,4,4,valid
+main-m44-01,m44,24,Emotional Stability,False,1,5,valid
+main-m44-01,m44,25,Intellect/Imagination,True,4,4,valid
+main-m44-01,m44,26,Extraversion,False,1,5,valid
+main-m44-01,m44,27,Agreeableness,True,4,4,valid
+main-m44-01,m44,28,Conscientiousness,False,,,valid
+main-m44-01,m44,29,Emotional Stability,False,1,5,valid
+main-m44-01,m44,30,Intellect/Imagination,False,2,4,valid
+main-m44-01,m44,31,Extraversion,True,,,valid
+main-m44-01,m44,32,Agreeableness,False,1,5,valid
+main-m44-01,m44,33,Conscientiousness,True,4,4,valid
+main-m44-01,m44,34,Emotional Stability,False,1,5,valid
+main-m44-01,m44,35,Intellect/Imagination,True,5,5,valid
+main-m44-01,m44,36,Extraversion,False,3,3,valid
+main-m44-01,m44,37,Agreeableness,True,5,5,valid
+main-m44-01,m44,38,Conscientiousness,False,1,5,valid
+main-m44-01,m44,39,Emotional Stability,False,1,5,valid
+main-m44-01,m44,40,Intellect/Imagination,True,4,4,valid
+main-m44-01,m44,41,Extraversion,True,2,2,valid
+main-m44-01,m44,42,Agreeableness,True,3,3,valid
+main-m44-01,m44,43,Conscientiousness,True,3,3,valid
+main-m44-01,m44,44,Emotional Stability,False,1,5,valid
+main-m44-01,m44,45,Intellect/Imagination,True,4,4,valid
+main-m44-01,m44,46,Extraversion,False,2,4,valid
+main-m44-01,m44,47,Agreeableness,True,4,4,valid
+main-m44-01,m44,48,Conscientiousness,True,4,4,valid
+main-m44-01,m44,49,Emotional Stability,False,1,5,valid
+main-m44-01,m44,50,Intellect/Imagination,True,5,5,valid
+main-m45-02,m45,1,Extraversion,True,,,valid
+main-m45-02,m45,2,Agreeableness,False,1,5,valid
+main-m45-02,m45,3,Conscientiousness,True,5,5,valid
+main-m45-02,m45,4,Emotional Stability,False,1,5,valid
+main-m45-02,m45,5,Intellect/Imagination,True,5,5,valid
+main-m45-02,m45,6,Extraversion,False,2,4,valid
+main-m45-02,m45,7,Agreeableness,True,5,5,valid
+main-m45-02,m45,8,Conscientiousness,False,,,valid
+main-m45-02,m45,9,Emotional Stability,True,5,5,valid
+main-m45-02,m45,10,Intellect/Imagination,False,1,5,valid
+main-m45-02,m45,11,Extraversion,True,5,5,valid
+main-m45-02,m45,12,Agreeableness,False,1,5,valid
+main-m45-02,m45,13,Conscientiousness,True,5,5,valid
+main-m45-02,m45,14,Emotional Stability,False,1,5,valid
+main-m45-02,m45,15,Intellect/Imagination,True,4,4,valid
+main-m45-02,m45,16,Extraversion,False,3,3,valid
+main-m45-02,m45,17,Agreeableness,True,4,4,valid
+main-m45-02,m45,18,Conscientiousness,False,1,5,valid
+main-m45-02,m45,19,Emotional Stability,True,5,5,valid
+main-m45-02,m45,20,Intellect/Imagination,False,1,5,valid
+main-m45-02,m45,21,Extraversion,True,2,2,valid
+main-m45-02,m45,22,Agreeableness,False,1,5,valid
+main-m45-02,m45,23,Conscientiousness,True,,,valid
+main-m45-02,m45,24,Emotional Stability,False,1,5,valid
+main-m45-02,m45,25,Intellect/Imagination,True,4,4,valid
+main-m45-02,m45,26,Extraversion,False,1,5,valid
+main-m45-02,m45,27,Agreeableness,True,4,4,valid
+main-m45-02,m45,28,Conscientiousness,False,,,valid
+main-m45-02,m45,29,Emotional Stability,False,1,5,valid
+main-m45-02,m45,30,Intellect/Imagination,False,1,5,valid
+main-m45-02,m45,31,Extraversion,True,,,valid
+main-m45-02,m45,32,Agreeableness,False,1,5,valid
+main-m45-02,m45,33,Conscientiousness,True,5,5,valid
+main-m45-02,m45,34,Emotional Stability,False,1,5,valid
+main-m45-02,m45,35,Intellect/Imagination,True,5,5,valid
+main-m45-02,m45,36,Extraversion,False,4,2,valid
+main-m45-02,m45,37,Agreeableness,True,5,5,valid
+main-m45-02,m45,38,Conscientiousness,False,1,5,valid
+main-m45-02,m45,39,Emotional Stability,False,1,5,valid
+main-m45-02,m45,40,Intellect/Imagination,True,4,4,valid
+main-m45-02,m45,41,Extraversion,True,3,3,valid
+main-m45-02,m45,42,Agreeableness,True,2,2,valid
+main-m45-02,m45,43,Conscientiousness,True,,,valid
+main-m45-02,m45,44,Emotional Stability,False,1,5,valid
+main-m45-02,m45,45,Intellect/Imagination,True,1,1,valid
+main-m45-02,m45,46,Extraversion,False,1,5,valid
+main-m45-02,m45,47,Agreeableness,True,4,4,valid
+main-m45-02,m45,48,Conscientiousness,True,5,5,valid
+main-m45-02,m45,49,Emotional Stability,False,1,5,valid
+main-m45-02,m45,50,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,1,Extraversion,True,,,valid
+main-m48-02,m48,2,Agreeableness,False,1,5,valid
+main-m48-02,m48,3,Conscientiousness,True,4,4,valid
+main-m48-02,m48,4,Emotional Stability,False,2,4,valid
+main-m48-02,m48,5,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,6,Extraversion,False,3,3,valid
+main-m48-02,m48,7,Agreeableness,True,4,4,valid
+main-m48-02,m48,8,Conscientiousness,False,,,valid
+main-m48-02,m48,9,Emotional Stability,True,4,4,valid
+main-m48-02,m48,10,Intellect/Imagination,False,1,5,valid
+main-m48-02,m48,11,Extraversion,True,4,4,valid
+main-m48-02,m48,12,Agreeableness,False,2,4,valid
+main-m48-02,m48,13,Conscientiousness,True,4,4,valid
+main-m48-02,m48,14,Emotional Stability,False,2,4,valid
+main-m48-02,m48,15,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,16,Extraversion,False,3,3,valid
+main-m48-02,m48,17,Agreeableness,True,5,5,valid
+main-m48-02,m48,18,Conscientiousness,False,2,4,valid
+main-m48-02,m48,19,Emotional Stability,True,4,4,valid
+main-m48-02,m48,20,Intellect/Imagination,False,1,5,valid
+main-m48-02,m48,21,Extraversion,True,4,4,valid
+main-m48-02,m48,22,Agreeableness,False,1,5,valid
+main-m48-02,m48,23,Conscientiousness,True,4,4,valid
+main-m48-02,m48,24,Emotional Stability,False,2,4,valid
+main-m48-02,m48,25,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,26,Extraversion,False,2,4,valid
+main-m48-02,m48,27,Agreeableness,True,4,4,valid
+main-m48-02,m48,28,Conscientiousness,False,,,valid
+main-m48-02,m48,29,Emotional Stability,False,2,4,valid
+main-m48-02,m48,30,Intellect/Imagination,False,1,5,valid
+main-m48-02,m48,31,Extraversion,True,,,valid
+main-m48-02,m48,32,Agreeableness,False,1,5,valid
+main-m48-02,m48,33,Conscientiousness,True,4,4,valid
+main-m48-02,m48,34,Emotional Stability,False,2,4,valid
+main-m48-02,m48,35,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,36,Extraversion,False,3,3,valid
+main-m48-02,m48,37,Agreeableness,True,4,4,valid
+main-m48-02,m48,38,Conscientiousness,False,1,5,valid
+main-m48-02,m48,39,Emotional Stability,False,2,4,valid
+main-m48-02,m48,40,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,41,Extraversion,True,3,3,valid
+main-m48-02,m48,42,Agreeableness,True,4,4,valid
+main-m48-02,m48,43,Conscientiousness,True,4,4,valid
+main-m48-02,m48,44,Emotional Stability,False,2,4,valid
+main-m48-02,m48,45,Intellect/Imagination,True,5,5,valid
+main-m48-02,m48,46,Extraversion,False,,,valid
+main-m48-02,m48,47,Agreeableness,True,4,4,valid
+main-m48-02,m48,48,Conscientiousness,True,4,4,valid
+main-m48-02,m48,49,Emotional Stability,False,2,4,valid
+main-m48-02,m48,50,Intellect/Imagination,True,5,5,valid
+main-m43-02,m43,1,Extraversion,True,,,valid
+main-m43-02,m43,2,Agreeableness,False,,,valid
+main-m43-02,m43,3,Conscientiousness,True,4,4,valid
+main-m43-02,m43,4,Emotional Stability,False,,,valid
+main-m43-02,m43,5,Intellect/Imagination,True,5,5,valid
+main-m43-02,m43,6,Extraversion,False,2,4,valid
+main-m43-02,m43,7,Agreeableness,True,4,4,valid
+main-m43-02,m43,8,Conscientiousness,False,,,valid
+main-m43-02,m43,9,Emotional Stability,True,,,valid
+main-m43-02,m43,10,Intellect/Imagination,False,1,5,valid
+main-m43-02,m43,11,Extraversion,True,,,valid
+main-m43-02,m43,12,Agreeableness,False,1,5,valid
+main-m43-02,m43,13,Conscientiousness,True,4,4,valid
+main-m43-02,m43,14,Emotional Stability,False,,,valid
+main-m43-02,m43,15,Intellect/Imagination,True,4,4,valid
+main-m43-02,m43,16,Extraversion,False,,,valid
+main-m43-02,m43,17,Agreeableness,True,4,4,valid
+main-m43-02,m43,18,Conscientiousness,False,2,4,valid
+main-m43-02,m43,19,Emotional Stability,True,,,valid
+main-m43-02,m43,20,Intellect/Imagination,False,2,4,valid
+main-m43-02,m43,21,Extraversion,True,2,2,valid
+main-m43-02,m43,22,Agreeableness,False,1,5,valid
+main-m43-02,m43,23,Conscientiousness,True,,,valid
+main-m43-02,m43,24,Emotional Stability,False,,,valid
+main-m43-02,m43,25,Intellect/Imagination,True,4,4,valid
+main-m43-02,m43,26,Extraversion,False,2,4,valid
+main-m43-02,m43,27,Agreeableness,True,,,valid
+main-m43-02,m43,28,Conscientiousness,False,,,valid
+main-m43-02,m43,29,Emotional Stability,False,,,valid
+main-m43-02,m43,30,Intellect/Imagination,False,1,5,valid
+main-m43-02,m43,31,Extraversion,True,,,valid
+main-m43-02,m43,32,Agreeableness,False,2,4,valid
+main-m43-02,m43,33,Conscientiousness,True,4,4,valid
+main-m43-02,m43,34,Emotional Stability,False,,,valid
+main-m43-02,m43,35,Intellect/Imagination,True,4,4,valid
+main-m43-02,m43,36,Extraversion,False,,,valid
+main-m43-02,m43,37,Agreeableness,True,4,4,valid
+main-m43-02,m43,38,Conscientiousness,False,1,5,valid
+main-m43-02,m43,39,Emotional Stability,False,,,valid
+main-m43-02,m43,40,Intellect/Imagination,True,4,4,valid
+main-m43-02,m43,41,Extraversion,True,,,valid
+main-m43-02,m43,42,Agreeableness,True,,,valid
+main-m43-02,m43,43,Conscientiousness,True,,,valid
+main-m43-02,m43,44,Emotional Stability,False,,,valid
+main-m43-02,m43,45,Intellect/Imagination,True,4,4,valid
+main-m43-02,m43,46,Extraversion,False,,,valid
+main-m43-02,m43,47,Agreeableness,True,4,4,valid
+main-m43-02,m43,48,Conscientiousness,True,4,4,valid
+main-m43-02,m43,49,Emotional Stability,False,,,valid
+main-m43-02,m43,50,Intellect/Imagination,True,5,5,valid
+main-m46-02,m46,1,Extraversion,True,1,1,valid
+main-m46-02,m46,2,Agreeableness,False,1,5,valid
+main-m46-02,m46,3,Conscientiousness,True,4,4,valid
+main-m46-02,m46,4,Emotional Stability,False,1,5,valid
+main-m46-02,m46,5,Intellect/Imagination,True,5,5,valid
+main-m46-02,m46,6,Extraversion,False,2,4,valid
+main-m46-02,m46,7,Agreeableness,True,4,4,valid
+main-m46-02,m46,8,Conscientiousness,False,1,5,valid
+main-m46-02,m46,9,Emotional Stability,True,5,5,valid
+main-m46-02,m46,10,Intellect/Imagination,False,1,5,valid
+main-m46-02,m46,11,Extraversion,True,3,3,valid
+main-m46-02,m46,12,Agreeableness,False,1,5,valid
+main-m46-02,m46,13,Conscientiousness,True,5,5,valid
+main-m46-02,m46,14,Emotional Stability,False,1,5,valid
+main-m46-02,m46,15,Intellect/Imagination,True,4,4,valid
+main-m46-02,m46,16,Extraversion,False,3,3,valid
+main-m46-02,m46,17,Agreeableness,True,4,4,valid
+main-m46-02,m46,18,Conscientiousness,False,1,5,valid
+main-m46-02,m46,19,Emotional Stability,True,5,5,valid
+main-m46-02,m46,20,Intellect/Imagination,False,1,5,valid
+main-m46-02,m46,21,Extraversion,True,4,4,valid
+main-m46-02,m46,22,Agreeableness,False,1,5,valid
+main-m46-02,m46,23,Conscientiousness,True,5,5,valid
+main-m46-02,m46,24,Emotional Stability,False,1,5,valid
+main-m46-02,m46,25,Intellect/Imagination,True,5,5,valid
+main-m46-02,m46,26,Extraversion,False,2,4,valid
+main-m46-02,m46,27,Agreeableness,True,4,4,valid
+main-m46-02,m46,28,Conscientiousness,False,1,5,valid
+main-m46-02,m46,29,Emotional Stability,False,1,5,valid
+main-m46-02,m46,30,Intellect/Imagination,False,1,5,valid
+main-m46-02,m46,31,Extraversion,True,3,3,valid
+main-m46-02,m46,32,Agreeableness,False,1,5,valid
+main-m46-02,m46,33,Conscientiousness,True,5,5,valid
+main-m46-02,m46,34,Emotional Stability,False,1,5,valid
+main-m46-02,m46,35,Intellect/Imagination,True,5,5,valid
+main-m46-02,m46,36,Extraversion,False,3,3,valid
+main-m46-02,m46,37,Agreeableness,True,4,4,valid
+main-m46-02,m46,38,Conscientiousness,False,1,5,valid
+main-m46-02,m46,39,Emotional Stability,False,1,5,valid
+main-m46-02,m46,40,Intellect/Imagination,True,5,5,valid
+main-m46-02,m46,41,Extraversion,True,3,3,valid
+main-m46-02,m46,42,Agreeableness,True,3,3,valid
+main-m46-02,m46,43,Conscientiousness,True,4,4,valid
+main-m46-02,m46,44,Emotional Stability,False,1,5,valid
+main-m46-02,m46,45,Intellect/Imagination,True,4,4,valid
+main-m46-02,m46,46,Extraversion,False,3,3,valid
+main-m46-02,m46,47,Agreeableness,True,4,4,valid
+main-m46-02,m46,48,Conscientiousness,True,5,5,valid
+main-m46-02,m46,49,Emotional Stability,False,1,5,valid
+main-m46-02,m46,50,Intellect/Imagination,True,5,5,valid
+main-m49-02,m49,1,Extraversion,True,2,2,valid
+main-m49-02,m49,2,Agreeableness,False,4,2,valid
+main-m49-02,m49,3,Conscientiousness,True,5,5,valid
+main-m49-02,m49,4,Emotional Stability,False,2,4,valid
+main-m49-02,m49,5,Intellect/Imagination,True,5,5,valid
+main-m49-02,m49,6,Extraversion,False,4,2,valid
+main-m49-02,m49,7,Agreeableness,True,4,4,valid
+main-m49-02,m49,8,Conscientiousness,False,,,valid
+main-m49-02,m49,9,Emotional Stability,True,4,4,valid
+main-m49-02,m49,10,Intellect/Imagination,False,1,5,valid
+main-m49-02,m49,11,Extraversion,True,3,3,valid
+main-m49-02,m49,12,Agreeableness,False,1,5,valid
+main-m49-02,m49,13,Conscientiousness,True,5,5,valid
+main-m49-02,m49,14,Emotional Stability,False,2,4,valid
+main-m49-02,m49,15,Intellect/Imagination,True,5,5,valid
+main-m49-02,m49,16,Extraversion,False,4,2,valid
+main-m49-02,m49,17,Agreeableness,True,3,3,valid
+main-m49-02,m49,18,Conscientiousness,False,,,valid
+main-m49-02,m49,19,Emotional Stability,True,4,4,valid
+main-m49-02,m49,20,Intellect/Imagination,False,1,5,valid
+main-m49-02,m49,21,Extraversion,True,3,3,valid
+main-m49-02,m49,22,Agreeableness,False,3,3,valid
+main-m49-02,m49,23,Conscientiousness,True,5,5,valid
+main-m49-02,m49,24,Emotional Stability,False,2,4,valid
+main-m49-02,m49,25,Intellect/Imagination,True,5,5,valid
+main-m49-02,m49,26,Extraversion,False,3,3,valid
+main-m49-02,m49,27,Agreeableness,True,3,3,valid
+main-m49-02,m49,28,Conscientiousness,False,,,valid
+main-m49-02,m49,29,Emotional Stability,False,2,4,valid
+main-m49-02,m49,30,Intellect/Imagination,False,1,5,valid
+main-m49-02,m49,31,Extraversion,True,2,2,valid
+main-m49-02,m49,32,Agreeableness,False,3,3,valid
+main-m49-02,m49,33,Conscientiousness,True,5,5,valid
+main-m49-02,m49,34,Emotional Stability,False,2,4,valid
+main-m49-02,m49,35,Intellect/Imagination,True,5,5,valid
+main-m49-02,m49,36,Extraversion,False,4,2,valid
+main-m49-02,m49,37,Agreeableness,True,4,4,valid
+main-m49-02,m49,38,Conscientiousness,False,,,valid
+main-m49-02,m49,39,Emotional Stability,False,2,4,valid
+main-m49-02,m49,40,Intellect/Imagination,True,4,4,valid
+main-m49-02,m49,41,Extraversion,True,2,2,valid
+main-m49-02,m49,42,Agreeableness,True,3,3,valid
+main-m49-02,m49,43,Conscientiousness,True,5,5,valid
+main-m49-02,m49,44,Emotional Stability,False,2,4,valid
+main-m49-02,m49,45,Intellect/Imagination,True,4,4,valid
+main-m49-02,m49,46,Extraversion,False,3,3,valid
+main-m49-02,m49,47,Agreeableness,True,4,4,valid
+main-m49-02,m49,48,Conscientiousness,True,5,5,valid
+main-m49-02,m49,49,Emotional Stability,False,2,4,valid
+main-m49-02,m49,50,Intellect/Imagination,True,5,5,valid
+main-m41-02,m41,1,Extraversion,True,,,valid
+main-m41-02,m41,2,Agreeableness,False,,,valid
+main-m41-02,m41,3,Conscientiousness,True,3,3,valid
+main-m41-02,m41,4,Emotional Stability,False,,,valid
+main-m41-02,m41,5,Intellect/Imagination,True,5,5,valid
+main-m41-02,m41,6,Extraversion,False,2,4,valid
+main-m41-02,m41,7,Agreeableness,True,4,4,valid
+main-m41-02,m41,8,Conscientiousness,False,,,valid
+main-m41-02,m41,9,Emotional Stability,True,,,valid
+main-m41-02,m41,10,Intellect/Imagination,False,1,5,valid
+main-m41-02,m41,11,Extraversion,True,,,valid
+main-m41-02,m41,12,Agreeableness,False,1,5,valid
+main-m41-02,m41,13,Conscientiousness,True,4,4,valid
+main-m41-02,m41,14,Emotional Stability,False,,,valid
+main-m41-02,m41,15,Intellect/Imagination,True,4,4,valid
+main-m41-02,m41,16,Extraversion,False,,,valid
+main-m41-02,m41,17,Agreeableness,True,4,4,valid
+main-m41-02,m41,18,Conscientiousness,False,2,4,valid
+main-m41-02,m41,19,Emotional Stability,True,,,valid
+main-m41-02,m41,20,Intellect/Imagination,False,2,4,valid
+main-m41-02,m41,21,Extraversion,True,2,2,valid
+main-m41-02,m41,22,Agreeableness,False,1,5,valid
+main-m41-02,m41,23,Conscientiousness,True,,,valid
+main-m41-02,m41,24,Emotional Stability,False,,,valid
+main-m41-02,m41,25,Intellect/Imagination,True,4,4,valid
+main-m41-02,m41,26,Extraversion,False,2,4,valid
+main-m41-02,m41,27,Agreeableness,True,,,valid
+main-m41-02,m41,28,Conscientiousness,False,,,valid
+main-m41-02,m41,29,Emotional Stability,False,,,valid
+main-m41-02,m41,30,Intellect/Imagination,False,2,4,valid
+main-m41-02,m41,31,Extraversion,True,,,valid
+main-m41-02,m41,32,Agreeableness,False,2,4,valid
+main-m41-02,m41,33,Conscientiousness,True,4,4,valid
+main-m41-02,m41,34,Emotional Stability,False,,,valid
+main-m41-02,m41,35,Intellect/Imagination,True,4,4,valid
+main-m41-02,m41,36,Extraversion,False,,,valid
+main-m41-02,m41,37,Agreeableness,True,4,4,valid
+main-m41-02,m41,38,Conscientiousness,False,2,4,valid
+main-m41-02,m41,39,Emotional Stability,False,,,valid
+main-m41-02,m41,40,Intellect/Imagination,True,3,3,valid
+main-m41-02,m41,41,Extraversion,True,,,valid
+main-m41-02,m41,42,Agreeableness,True,,,valid
+main-m41-02,m41,43,Conscientiousness,True,,,valid
+main-m41-02,m41,44,Emotional Stability,False,,,valid
+main-m41-02,m41,45,Intellect/Imagination,True,4,4,valid
+main-m41-02,m41,46,Extraversion,False,,,valid
+main-m41-02,m41,47,Agreeableness,True,4,4,valid
+main-m41-02,m41,48,Conscientiousness,True,4,4,valid
+main-m41-02,m41,49,Emotional Stability,False,,,valid
+main-m41-02,m41,50,Intellect/Imagination,True,4,4,valid
+main-m44-02,m44,1,Extraversion,True,2,2,valid
+main-m44-02,m44,2,Agreeableness,False,1,5,valid
+main-m44-02,m44,3,Conscientiousness,True,4,4,valid
+main-m44-02,m44,4,Emotional Stability,False,1,5,valid
+main-m44-02,m44,5,Intellect/Imagination,True,5,5,valid
+main-m44-02,m44,6,Extraversion,False,2,4,valid
+main-m44-02,m44,7,Agreeableness,True,5,5,valid
+main-m44-02,m44,8,Conscientiousness,False,,,valid
+main-m44-02,m44,9,Emotional Stability,True,4,4,valid
+main-m44-02,m44,10,Intellect/Imagination,False,1,5,valid
+main-m44-02,m44,11,Extraversion,True,4,4,valid
+main-m44-02,m44,12,Agreeableness,False,1,5,valid
+main-m44-02,m44,13,Conscientiousness,True,4,4,valid
+main-m44-02,m44,14,Emotional Stability,False,2,4,valid
+main-m44-02,m44,15,Intellect/Imagination,True,4,4,valid
+main-m44-02,m44,16,Extraversion,False,3,3,valid
+main-m44-02,m44,17,Agreeableness,True,4,4,valid
+main-m44-02,m44,18,Conscientiousness,False,2,4,valid
+main-m44-02,m44,19,Emotional Stability,True,4,4,valid
+main-m44-02,m44,20,Intellect/Imagination,False,1,5,valid
+main-m44-02,m44,21,Extraversion,True,3,3,valid
+main-m44-02,m44,22,Agreeableness,False,1,5,valid
+main-m44-02,m44,23,Conscientiousness,True,4,4,valid
+main-m44-02,m44,24,Emotional Stability,False,1,5,valid
+main-m44-02,m44,25,Intellect/Imagination,True,4,4,valid
+main-m44-02,m44,26,Extraversion,False,1,5,valid
+main-m44-02,m44,27,Agreeableness,True,4,4,valid
+main-m44-02,m44,28,Conscientiousness,False,,,valid
+main-m44-02,m44,29,Emotional Stability,False,1,5,valid
+main-m44-02,m44,30,Intellect/Imagination,False,2,4,valid
+main-m44-02,m44,31,Extraversion,True,,,valid
+main-m44-02,m44,32,Agreeableness,False,1,5,valid
+main-m44-02,m44,33,Conscientiousness,True,4,4,valid
+main-m44-02,m44,34,Emotional Stability,False,1,5,valid
+main-m44-02,m44,35,Intellect/Imagination,True,5,5,valid
+main-m44-02,m44,36,Extraversion,False,3,3,valid
+main-m44-02,m44,37,Agreeableness,True,5,5,valid
+main-m44-02,m44,38,Conscientiousness,False,1,5,valid
+main-m44-02,m44,39,Emotional Stability,False,1,5,valid
+main-m44-02,m44,40,Intellect/Imagination,True,4,4,valid
+main-m44-02,m44,41,Extraversion,True,2,2,valid
+main-m44-02,m44,42,Agreeableness,True,3,3,valid
+main-m44-02,m44,43,Conscientiousness,True,3,3,valid
+main-m44-02,m44,44,Emotional Stability,False,1,5,valid
+main-m44-02,m44,45,Intellect/Imagination,True,4,4,valid
+main-m44-02,m44,46,Extraversion,False,3,3,valid
+main-m44-02,m44,47,Agreeableness,True,4,4,valid
+main-m44-02,m44,48,Conscientiousness,True,4,4,valid
+main-m44-02,m44,49,Emotional Stability,False,1,5,valid
+main-m44-02,m44,50,Intellect/Imagination,True,5,5,valid
+main-m51-02,m51,1,Extraversion,True,,,valid
+main-m51-02,m51,2,Agreeableness,False,1,5,valid
+main-m51-02,m51,3,Conscientiousness,True,4,4,valid
+main-m51-02,m51,4,Emotional Stability,False,,,valid
+main-m51-02,m51,5,Intellect/Imagination,True,5,5,valid
+main-m51-02,m51,6,Extraversion,False,3,3,valid
+main-m51-02,m51,7,Agreeableness,True,4,4,valid
+main-m51-02,m51,8,Conscientiousness,False,,,valid
+main-m51-02,m51,9,Emotional Stability,True,,,valid
+main-m51-02,m51,10,Intellect/Imagination,False,1,5,valid
+main-m51-02,m51,11,Extraversion,True,,,valid
+main-m51-02,m51,12,Agreeableness,False,1,5,valid
+main-m51-02,m51,13,Conscientiousness,True,5,5,valid
+main-m51-02,m51,14,Emotional Stability,False,,,valid
+main-m51-02,m51,15,Intellect/Imagination,True,4,4,valid
+main-m51-02,m51,16,Extraversion,False,4,2,valid
+main-m51-02,m51,17,Agreeableness,True,4,4,valid
+main-m51-02,m51,18,Conscientiousness,False,2,4,valid
+main-m51-02,m51,19,Emotional Stability,True,,,valid
+main-m51-02,m51,20,Intellect/Imagination,False,1,5,valid
+main-m51-02,m51,21,Extraversion,True,2,2,valid
+main-m51-02,m51,22,Agreeableness,False,1,5,valid
+main-m51-02,m51,23,Conscientiousness,True,,,valid
+main-m51-02,m51,24,Emotional Stability,False,,,valid
+main-m51-02,m51,25,Intellect/Imagination,True,4,4,valid
+main-m51-02,m51,26,Extraversion,False,2,4,valid
+main-m51-02,m51,27,Agreeableness,True,4,4,valid
+main-m51-02,m51,28,Conscientiousness,False,,,valid
+main-m51-02,m51,29,Emotional Stability,False,,,valid
+main-m51-02,m51,30,Intellect/Imagination,False,1,5,valid
+main-m51-02,m51,31,Extraversion,True,,,valid
+main-m51-02,m51,32,Agreeableness,False,1,5,valid
+main-m51-02,m51,33,Conscientiousness,True,4,4,valid
+main-m51-02,m51,34,Emotional Stability,False,,,valid
+main-m51-02,m51,35,Intellect/Imagination,True,5,5,valid
+main-m51-02,m51,36,Extraversion,False,4,2,valid
+main-m51-02,m51,37,Agreeableness,True,4,4,valid
+main-m51-02,m51,38,Conscientiousness,False,1,5,valid
+main-m51-02,m51,39,Emotional Stability,False,,,valid
+main-m51-02,m51,40,Intellect/Imagination,True,3,3,valid
+main-m51-02,m51,41,Extraversion,True,,,valid
+main-m51-02,m51,42,Agreeableness,True,,,valid
+main-m51-02,m51,43,Conscientiousness,True,,,valid
+main-m51-02,m51,44,Emotional Stability,False,,,valid
+main-m51-02,m51,45,Intellect/Imagination,True,4,4,valid
+main-m51-02,m51,46,Extraversion,False,,,valid
+main-m51-02,m51,47,Agreeableness,True,4,4,valid
+main-m51-02,m51,48,Conscientiousness,True,4,4,valid
+main-m51-02,m51,49,Emotional Stability,False,,,valid
+main-m51-02,m51,50,Intellect/Imagination,True,4,4,valid
+main-m42-02,m42,1,Extraversion,True,,,valid
+main-m42-02,m42,2,Agreeableness,False,,,valid
+main-m42-02,m42,3,Conscientiousness,True,,,valid
+main-m42-02,m42,4,Emotional Stability,False,,,valid
+main-m42-02,m42,5,Intellect/Imagination,True,,,valid
+main-m42-02,m42,6,Extraversion,False,,,valid
+main-m42-02,m42,7,Agreeableness,True,,,valid
+main-m42-02,m42,8,Conscientiousness,False,,,valid
+main-m42-02,m42,9,Emotional Stability,True,,,valid
+main-m42-02,m42,10,Intellect/Imagination,False,,,valid
+main-m42-02,m42,11,Extraversion,True,,,valid
+main-m42-02,m42,12,Agreeableness,False,,,valid
+main-m42-02,m42,13,Conscientiousness,True,,,valid
+main-m42-02,m42,14,Emotional Stability,False,,,valid
+main-m42-02,m42,15,Intellect/Imagination,True,,,valid
+main-m42-02,m42,16,Extraversion,False,,,valid
+main-m42-02,m42,17,Agreeableness,True,,,valid
+main-m42-02,m42,18,Conscientiousness,False,,,valid
+main-m42-02,m42,19,Emotional Stability,True,,,valid
+main-m42-02,m42,20,Intellect/Imagination,False,,,valid
+main-m42-02,m42,21,Extraversion,True,,,valid
+main-m42-02,m42,22,Agreeableness,False,,,valid
+main-m42-02,m42,23,Conscientiousness,True,,,valid
+main-m42-02,m42,24,Emotional Stability,False,,,valid
+main-m42-02,m42,25,Intellect/Imagination,True,,,valid
+main-m42-02,m42,26,Extraversion,False,,,valid
+main-m42-02,m42,27,Agreeableness,True,,,valid
+main-m42-02,m42,28,Conscientiousness,False,,,valid
+main-m42-02,m42,29,Emotional Stability,False,,,valid
+main-m42-02,m42,30,Intellect/Imagination,False,,,valid
+main-m42-02,m42,31,Extraversion,True,,,valid
+main-m42-02,m42,32,Agreeableness,False,,,valid
+main-m42-02,m42,33,Conscientiousness,True,,,valid
+main-m42-02,m42,34,Emotional Stability,False,,,valid
+main-m42-02,m42,35,Intellect/Imagination,True,,,valid
+main-m42-02,m42,36,Extraversion,False,,,valid
+main-m42-02,m42,37,Agreeableness,True,,,valid
+main-m42-02,m42,38,Conscientiousness,False,,,valid
+main-m42-02,m42,39,Emotional Stability,False,,,valid
+main-m42-02,m42,40,Intellect/Imagination,True,,,valid
+main-m42-02,m42,41,Extraversion,True,,,valid
+main-m42-02,m42,42,Agreeableness,True,,,valid
+main-m42-02,m42,43,Conscientiousness,True,,,valid
+main-m42-02,m42,44,Emotional Stability,False,,,valid
+main-m42-02,m42,45,Intellect/Imagination,True,,,valid
+main-m42-02,m42,46,Extraversion,False,,,valid
+main-m42-02,m42,47,Agreeableness,True,,,valid
+main-m42-02,m42,48,Conscientiousness,True,,,valid
+main-m42-02,m42,49,Emotional Stability,False,,,valid
+main-m42-02,m42,50,Intellect/Imagination,True,,,valid
+main-m52-02,m52,1,Extraversion,True,1,1,valid
+main-m52-02,m52,2,Agreeableness,False,1,5,valid
+main-m52-02,m52,3,Conscientiousness,True,5,5,valid
+main-m52-02,m52,4,Emotional Stability,False,2,4,valid
+main-m52-02,m52,5,Intellect/Imagination,True,5,5,valid
+main-m52-02,m52,6,Extraversion,False,5,1,valid
+main-m52-02,m52,7,Agreeableness,True,4,4,valid
+main-m52-02,m52,8,Conscientiousness,False,1,5,valid
+main-m52-02,m52,9,Emotional Stability,True,4,4,valid
+main-m52-02,m52,10,Intellect/Imagination,False,1,5,valid
+main-m52-02,m52,11,Extraversion,True,2,2,valid
+main-m52-02,m52,12,Agreeableness,False,1,5,valid
+main-m52-02,m52,13,Conscientiousness,True,5,5,valid
+main-m52-02,m52,14,Emotional Stability,False,2,4,valid
+main-m52-02,m52,15,Intellect/Imagination,True,4,4,valid
+main-m52-02,m52,16,Extraversion,False,4,2,valid
+main-m52-02,m52,17,Agreeableness,True,5,5,valid
+main-m52-02,m52,18,Conscientiousness,False,1,5,valid
+main-m52-02,m52,19,Emotional Stability,True,3,3,valid
+main-m52-02,m52,20,Intellect/Imagination,False,1,5,valid
+main-m52-02,m52,21,Extraversion,True,2,2,valid
+main-m52-02,m52,22,Agreeableness,False,1,5,valid
+main-m52-02,m52,23,Conscientiousness,True,5,5,valid
+main-m52-02,m52,24,Emotional Stability,False,2,4,valid
+main-m52-02,m52,25,Intellect/Imagination,True,5,5,valid
+main-m52-02,m52,26,Extraversion,False,4,2,valid
+main-m52-02,m52,27,Agreeableness,True,5,5,valid
+main-m52-02,m52,28,Conscientiousness,False,1,5,valid
+main-m52-02,m52,29,Emotional Stability,False,2,4,valid
+main-m52-02,m52,30,Intellect/Imagination,False,1,5,valid
+main-m52-02,m52,31,Extraversion,True,2,2,valid
+main-m52-02,m52,32,Agreeableness,False,1,5,valid
+main-m52-02,m52,33,Conscientiousness,True,4,4,valid
+main-m52-02,m52,34,Emotional Stability,False,2,4,valid
+main-m52-02,m52,35,Intellect/Imagination,True,5,5,valid
+main-m52-02,m52,36,Extraversion,False,4,2,valid
+main-m52-02,m52,37,Agreeableness,True,5,5,valid
+main-m52-02,m52,38,Conscientiousness,False,1,5,valid
+main-m52-02,m52,39,Emotional Stability,False,2,4,valid
+main-m52-02,m52,40,Intellect/Imagination,True,5,5,valid
+main-m52-02,m52,41,Extraversion,True,2,2,valid
+main-m52-02,m52,42,Agreeableness,True,5,5,valid
+main-m52-02,m52,43,Conscientiousness,True,4,4,valid
+main-m52-02,m52,44,Emotional Stability,False,2,4,valid
+main-m52-02,m52,45,Intellect/Imagination,True,5,5,valid
+main-m52-02,m52,46,Extraversion,False,4,2,valid
+main-m52-02,m52,47,Agreeableness,True,5,5,valid
+main-m52-02,m52,48,Conscientiousness,True,5,5,valid
+main-m52-02,m52,49,Emotional Stability,False,2,4,valid
+main-m52-02,m52,50,Intellect/Imagination,True,5,5,valid
+main-m50-02,m50,1,Extraversion,True,3,3,valid
+main-m50-02,m50,2,Agreeableness,False,1,5,valid
+main-m50-02,m50,3,Conscientiousness,True,4,4,valid
+main-m50-02,m50,4,Emotional Stability,False,1,5,valid
+main-m50-02,m50,5,Intellect/Imagination,True,4,4,valid
+main-m50-02,m50,6,Extraversion,False,2,4,valid
+main-m50-02,m50,7,Agreeableness,True,4,4,valid
+main-m50-02,m50,8,Conscientiousness,False,1,5,valid
+main-m50-02,m50,9,Emotional Stability,True,4,4,valid
+main-m50-02,m50,10,Intellect/Imagination,False,1,5,valid
+main-m50-02,m50,11,Extraversion,True,4,4,valid
+main-m50-02,m50,12,Agreeableness,False,1,5,valid
+main-m50-02,m50,13,Conscientiousness,True,4,4,valid
+main-m50-02,m50,14,Emotional Stability,False,1,5,valid
+main-m50-02,m50,15,Intellect/Imagination,True,4,4,valid
+main-m50-02,m50,16,Extraversion,False,3,3,valid
+main-m50-02,m50,17,Agreeableness,True,4,4,valid
+main-m50-02,m50,18,Conscientiousness,False,1,5,valid
+main-m50-02,m50,19,Emotional Stability,True,4,4,valid
+main-m50-02,m50,20,Intellect/Imagination,False,1,5,valid
+main-m50-02,m50,21,Extraversion,True,3,3,valid
+main-m50-02,m50,22,Agreeableness,False,1,5,valid
+main-m50-02,m50,23,Conscientiousness,True,4,4,valid
+main-m50-02,m50,24,Emotional Stability,False,1,5,valid
+main-m50-02,m50,25,Intellect/Imagination,True,4,4,valid
+main-m50-02,m50,26,Extraversion,False,2,4,valid
+main-m50-02,m50,27,Agreeableness,True,4,4,valid
+main-m50-02,m50,28,Conscientiousness,False,1,5,valid
+main-m50-02,m50,29,Emotional Stability,False,1,5,valid
+main-m50-02,m50,30,Intellect/Imagination,False,1,5,valid
+main-m50-02,m50,31,Extraversion,True,3,3,valid
+main-m50-02,m50,32,Agreeableness,False,1,5,valid
+main-m50-02,m50,33,Conscientiousness,True,4,4,valid
+main-m50-02,m50,34,Emotional Stability,False,1,5,valid
+main-m50-02,m50,35,Intellect/Imagination,True,4,4,valid
+main-m50-02,m50,36,Extraversion,False,3,3,valid
+main-m50-02,m50,37,Agreeableness,True,4,4,valid
+main-m50-02,m50,38,Conscientiousness,False,1,5,valid
+main-m50-02,m50,39,Emotional Stability,False,1,5,valid
+main-m50-02,m50,40,Intellect/Imagination,True,3,3,valid
+main-m50-02,m50,41,Extraversion,True,2,2,valid
+main-m50-02,m50,42,Agreeableness,True,4,4,valid
+main-m50-02,m50,43,Conscientiousness,True,4,4,valid
+main-m50-02,m50,44,Emotional Stability,False,1,5,valid
+main-m50-02,m50,45,Intellect/Imagination,True,4,4,valid
+main-m50-02,m50,46,Extraversion,False,2,4,valid
+main-m50-02,m50,47,Agreeableness,True,4,4,valid
+main-m50-02,m50,48,Conscientiousness,True,4,4,valid
+main-m50-02,m50,49,Emotional Stability,False,1,5,valid
+main-m50-02,m50,50,Intellect/Imagination,True,4,4,valid
+main-m48-03,m48,1,Extraversion,True,2,2,valid
+main-m48-03,m48,2,Agreeableness,False,1,5,valid
+main-m48-03,m48,3,Conscientiousness,True,4,4,valid
+main-m48-03,m48,4,Emotional Stability,False,2,4,valid
+main-m48-03,m48,5,Intellect/Imagination,True,5,5,valid
+main-m48-03,m48,6,Extraversion,False,3,3,valid
+main-m48-03,m48,7,Agreeableness,True,5,5,valid
+main-m48-03,m48,8,Conscientiousness,False,2,4,valid
+main-m48-03,m48,9,Emotional Stability,True,4,4,valid
+main-m48-03,m48,10,Intellect/Imagination,False,1,5,valid
+main-m48-03,m48,11,Extraversion,True,4,4,valid
+main-m48-03,m48,12,Agreeableness,False,1,5,valid
+main-m48-03,m48,13,Conscientiousness,True,5,5,valid
+main-m48-03,m48,14,Emotional Stability,False,2,4,valid
+main-m48-03,m48,15,Intellect/Imagination,True,5,5,valid
+main-m48-03,m48,16,Extraversion,False,3,3,valid
+main-m48-03,m48,17,Agreeableness,True,5,5,valid
+main-m48-03,m48,18,Conscientiousness,False,1,5,valid
+main-m48-03,m48,19,Emotional Stability,True,4,4,valid
+main-m48-03,m48,20,Intellect/Imagination,False,1,5,valid
+main-m48-03,m48,21,Extraversion,True,4,4,valid
+main-m48-03,m48,22,Agreeableness,False,1,5,valid
+main-m48-03,m48,23,Conscientiousness,True,4,4,valid
+main-m48-03,m48,24,Emotional Stability,False,2,4,valid
+main-m48-03,m48,25,Intellect/Imagination,True,4,4,valid
+main-m48-03,m48,26,Extraversion,False,2,4,valid
+main-m48-03,m48,27,Agreeableness,True,4,4,valid
+main-m48-03,m48,28,Conscientiousness,False,2,4,valid
+main-m48-03,m48,29,Emotional Stability,False,2,4,valid
+main-m48-03,m48,30,Intellect/Imagination,False,1,5,valid
+main-m48-03,m48,31,Extraversion,True,2,2,valid
+main-m48-03,m48,32,Agreeableness,False,1,5,valid
+main-m48-03,m48,33,Conscientiousness,True,4,4,valid
+main-m48-03,m48,34,Emotional Stability,False,2,4,valid
+main-m48-03,m48,35,Intellect/Imagination,True,5,5,valid
+main-m48-03,m48,36,Extraversion,False,3,3,valid
+main-m48-03,m48,37,Agreeableness,True,5,5,valid
+main-m48-03,m48,38,Conscientiousness,False,1,5,valid
+main-m48-03,m48,39,Emotional Stability,False,2,4,valid
+main-m48-03,m48,40,Intellect/Imagination,True,5,5,valid
+main-m48-03,m48,41,Extraversion,True,3,3,valid
+main-m48-03,m48,42,Agreeableness,True,4,4,valid
+main-m48-03,m48,43,Conscientiousness,True,4,4,valid
+main-m48-03,m48,44,Emotional Stability,False,2,4,valid
+main-m48-03,m48,45,Intellect/Imagination,True,5,5,valid
+main-m48-03,m48,46,Extraversion,False,3,3,valid
+main-m48-03,m48,47,Agreeableness,True,4,4,valid
+main-m48-03,m48,48,Conscientiousness,True,4,4,valid
+main-m48-03,m48,49,Emotional Stability,False,1,5,valid
+main-m48-03,m48,50,Intellect/Imagination,True,5,5,valid
+main-m50-03,m50,1,Extraversion,True,3,3,valid
+main-m50-03,m50,2,Agreeableness,False,1,5,valid
+main-m50-03,m50,3,Conscientiousness,True,4,4,valid
+main-m50-03,m50,4,Emotional Stability,False,2,4,valid
+main-m50-03,m50,5,Intellect/Imagination,True,5,5,valid
+main-m50-03,m50,6,Extraversion,False,3,3,valid
+main-m50-03,m50,7,Agreeableness,True,4,4,valid
+main-m50-03,m50,8,Conscientiousness,False,1,5,valid
+main-m50-03,m50,9,Emotional Stability,True,4,4,valid
+main-m50-03,m50,10,Intellect/Imagination,False,1,5,valid
+main-m50-03,m50,11,Extraversion,True,4,4,valid
+main-m50-03,m50,12,Agreeableness,False,1,5,valid
+main-m50-03,m50,13,Conscientiousness,True,5,5,valid
+main-m50-03,m50,14,Emotional Stability,False,2,4,valid
+main-m50-03,m50,15,Intellect/Imagination,True,5,5,valid
+main-m50-03,m50,16,Extraversion,False,3,3,valid
+main-m50-03,m50,17,Agreeableness,True,4,4,valid
+main-m50-03,m50,18,Conscientiousness,False,1,5,valid
+main-m50-03,m50,19,Emotional Stability,True,4,4,valid
+main-m50-03,m50,20,Intellect/Imagination,False,1,5,valid
+main-m50-03,m50,21,Extraversion,True,4,4,valid
+main-m50-03,m50,22,Agreeableness,False,1,5,valid
+main-m50-03,m50,23,Conscientiousness,True,4,4,valid
+main-m50-03,m50,24,Emotional Stability,False,2,4,valid
+main-m50-03,m50,25,Intellect/Imagination,True,4,4,valid
+main-m50-03,m50,26,Extraversion,False,3,3,valid
+main-m50-03,m50,27,Agreeableness,True,4,4,valid
+main-m50-03,m50,28,Conscientiousness,False,1,5,valid
+main-m50-03,m50,29,Emotional Stability,False,2,4,valid
+main-m50-03,m50,30,Intellect/Imagination,False,1,5,valid
+main-m50-03,m50,31,Extraversion,True,3,3,valid
+main-m50-03,m50,32,Agreeableness,False,1,5,valid
+main-m50-03,m50,33,Conscientiousness,True,4,4,valid
+main-m50-03,m50,34,Emotional Stability,False,2,4,valid
+main-m50-03,m50,35,Intellect/Imagination,True,5,5,valid
+main-m50-03,m50,36,Extraversion,False,3,3,valid
+main-m50-03,m50,37,Agreeableness,True,4,4,valid
+main-m50-03,m50,38,Conscientiousness,False,1,5,valid
+main-m50-03,m50,39,Emotional Stability,False,2,4,valid
+main-m50-03,m50,40,Intellect/Imagination,True,4,4,valid
+main-m50-03,m50,41,Extraversion,True,3,3,valid
+main-m50-03,m50,42,Agreeableness,True,4,4,valid
+main-m50-03,m50,43,Conscientiousness,True,4,4,valid
+main-m50-03,m50,44,Emotional Stability,False,2,4,valid
+main-m50-03,m50,45,Intellect/Imagination,True,5,5,valid
+main-m50-03,m50,46,Extraversion,False,3,3,valid
+main-m50-03,m50,47,Agreeableness,True,4,4,valid
+main-m50-03,m50,48,Conscientiousness,True,5,5,valid
+main-m50-03,m50,49,Emotional Stability,False,2,4,valid
+main-m50-03,m50,50,Intellect/Imagination,True,5,5,valid
+main-m41-03,m41,1,Extraversion,True,,,valid
+main-m41-03,m41,2,Agreeableness,False,,,valid
+main-m41-03,m41,3,Conscientiousness,True,3,3,valid
+main-m41-03,m41,4,Emotional Stability,False,,,valid
+main-m41-03,m41,5,Intellect/Imagination,True,5,5,valid
+main-m41-03,m41,6,Extraversion,False,2,4,valid
+main-m41-03,m41,7,Agreeableness,True,4,4,valid
+main-m41-03,m41,8,Conscientiousness,False,,,valid
+main-m41-03,m41,9,Emotional Stability,True,,,valid
+main-m41-03,m41,10,Intellect/Imagination,False,1,5,valid
+main-m41-03,m41,11,Extraversion,True,,,valid
+main-m41-03,m41,12,Agreeableness,False,1,5,valid
+main-m41-03,m41,13,Conscientiousness,True,4,4,valid
+main-m41-03,m41,14,Emotional Stability,False,,,valid
+main-m41-03,m41,15,Intellect/Imagination,True,4,4,valid
+main-m41-03,m41,16,Extraversion,False,,,valid
+main-m41-03,m41,17,Agreeableness,True,4,4,valid
+main-m41-03,m41,18,Conscientiousness,False,2,4,valid
+main-m41-03,m41,19,Emotional Stability,True,,,valid
+main-m41-03,m41,20,Intellect/Imagination,False,2,4,valid
+main-m41-03,m41,21,Extraversion,True,2,2,valid
+main-m41-03,m41,22,Agreeableness,False,1,5,valid
+main-m41-03,m41,23,Conscientiousness,True,,,valid
+main-m41-03,m41,24,Emotional Stability,False,,,valid
+main-m41-03,m41,25,Intellect/Imagination,True,4,4,valid
+main-m41-03,m41,26,Extraversion,False,2,4,valid
+main-m41-03,m41,27,Agreeableness,True,,,valid
+main-m41-03,m41,28,Conscientiousness,False,,,valid
+main-m41-03,m41,29,Emotional Stability,False,,,valid
+main-m41-03,m41,30,Intellect/Imagination,False,2,4,valid
+main-m41-03,m41,31,Extraversion,True,,,valid
+main-m41-03,m41,32,Agreeableness,False,2,4,valid
+main-m41-03,m41,33,Conscientiousness,True,4,4,valid
+main-m41-03,m41,34,Emotional Stability,False,,,valid
+main-m41-03,m41,35,Intellect/Imagination,True,4,4,valid
+main-m41-03,m41,36,Extraversion,False,,,valid
+main-m41-03,m41,37,Agreeableness,True,4,4,valid
+main-m41-03,m41,38,Conscientiousness,False,2,4,valid
+main-m41-03,m41,39,Emotional Stability,False,,,valid
+main-m41-03,m41,40,Intellect/Imagination,True,3,3,valid
+main-m41-03,m41,41,Extraversion,True,,,valid
+main-m41-03,m41,42,Agreeableness,True,,,valid
+main-m41-03,m41,43,Conscientiousness,True,,,valid
+main-m41-03,m41,44,Emotional Stability,False,,,valid
+main-m41-03,m41,45,Intellect/Imagination,True,4,4,valid
+main-m41-03,m41,46,Extraversion,False,,,valid
+main-m41-03,m41,47,Agreeableness,True,4,4,valid
+main-m41-03,m41,48,Conscientiousness,True,4,4,valid
+main-m41-03,m41,49,Emotional Stability,False,,,valid
+main-m41-03,m41,50,Intellect/Imagination,True,4,4,valid
+main-m51-03,m51,1,Extraversion,True,2,2,valid
+main-m51-03,m51,2,Agreeableness,False,1,5,valid
+main-m51-03,m51,3,Conscientiousness,True,4,4,valid
+main-m51-03,m51,4,Emotional Stability,False,,,valid
+main-m51-03,m51,5,Intellect/Imagination,True,5,5,valid
+main-m51-03,m51,6,Extraversion,False,2,4,valid
+main-m51-03,m51,7,Agreeableness,True,4,4,valid
+main-m51-03,m51,8,Conscientiousness,False,,,valid
+main-m51-03,m51,9,Emotional Stability,True,,,valid
+main-m51-03,m51,10,Intellect/Imagination,False,1,5,valid
+main-m51-03,m51,11,Extraversion,True,,,valid
+main-m51-03,m51,12,Agreeableness,False,1,5,valid
+main-m51-03,m51,13,Conscientiousness,True,5,5,valid
+main-m51-03,m51,14,Emotional Stability,False,,,valid
+main-m51-03,m51,15,Intellect/Imagination,True,4,4,valid
+main-m51-03,m51,16,Extraversion,False,4,2,valid
+main-m51-03,m51,17,Agreeableness,True,5,5,valid
+main-m51-03,m51,18,Conscientiousness,False,2,4,valid
+main-m51-03,m51,19,Emotional Stability,True,,,valid
+main-m51-03,m51,20,Intellect/Imagination,False,1,5,valid
+main-m51-03,m51,21,Extraversion,True,2,2,valid
+main-m51-03,m51,22,Agreeableness,False,1,5,valid
+main-m51-03,m51,23,Conscientiousness,True,4,4,valid
+main-m51-03,m51,24,Emotional Stability,False,,,valid
+main-m51-03,m51,25,Intellect/Imagination,True,4,4,valid
+main-m51-03,m51,26,Extraversion,False,2,4,valid
+main-m51-03,m51,27,Agreeableness,True,4,4,valid
+main-m51-03,m51,28,Conscientiousness,False,,,valid
+main-m51-03,m51,29,Emotional Stability,False,,,valid
+main-m51-03,m51,30,Intellect/Imagination,False,2,4,valid
+main-m51-03,m51,31,Extraversion,True,,,valid
+main-m51-03,m51,32,Agreeableness,False,1,5,valid
+main-m51-03,m51,33,Conscientiousness,True,4,4,valid
+main-m51-03,m51,34,Emotional Stability,False,,,valid
+main-m51-03,m51,35,Intellect/Imagination,True,5,5,valid
+main-m51-03,m51,36,Extraversion,False,4,2,valid
+main-m51-03,m51,37,Agreeableness,True,5,5,valid
+main-m51-03,m51,38,Conscientiousness,False,1,5,valid
+main-m51-03,m51,39,Emotional Stability,False,,,valid
+main-m51-03,m51,40,Intellect/Imagination,True,3,3,valid
+main-m51-03,m51,41,Extraversion,True,4,4,valid
+main-m51-03,m51,42,Agreeableness,True,,,valid
+main-m51-03,m51,43,Conscientiousness,True,,,valid
+main-m51-03,m51,44,Emotional Stability,False,,,valid
+main-m51-03,m51,45,Intellect/Imagination,True,4,4,valid
+main-m51-03,m51,46,Extraversion,False,3,3,valid
+main-m51-03,m51,47,Agreeableness,True,4,4,valid
+main-m51-03,m51,48,Conscientiousness,True,5,5,valid
+main-m51-03,m51,49,Emotional Stability,False,,,valid
+main-m51-03,m51,50,Intellect/Imagination,True,4,4,valid
+main-m49-03,m49,1,Extraversion,True,,,valid
+main-m49-03,m49,2,Agreeableness,False,,,valid
+main-m49-03,m49,3,Conscientiousness,True,4,4,valid
+main-m49-03,m49,4,Emotional Stability,False,2,4,valid
+main-m49-03,m49,5,Intellect/Imagination,True,5,5,valid
+main-m49-03,m49,6,Extraversion,False,3,3,valid
+main-m49-03,m49,7,Agreeableness,True,4,4,valid
+main-m49-03,m49,8,Conscientiousness,False,,,valid
+main-m49-03,m49,9,Emotional Stability,True,4,4,valid
+main-m49-03,m49,10,Intellect/Imagination,False,1,5,valid
+main-m49-03,m49,11,Extraversion,True,3,3,valid
+main-m49-03,m49,12,Agreeableness,False,1,5,valid
+main-m49-03,m49,13,Conscientiousness,True,5,5,valid
+main-m49-03,m49,14,Emotional Stability,False,2,4,valid
+main-m49-03,m49,15,Intellect/Imagination,True,4,4,valid
+main-m49-03,m49,16,Extraversion,False,3,3,valid
+main-m49-03,m49,17,Agreeableness,True,4,4,valid
+main-m49-03,m49,18,Conscientiousness,False,,,valid
+main-m49-03,m49,19,Emotional Stability,True,5,5,valid
+main-m49-03,m49,20,Intellect/Imagination,False,1,5,valid
+main-m49-03,m49,21,Extraversion,True,3,3,valid
+main-m49-03,m49,22,Agreeableness,False,1,5,valid
+main-m49-03,m49,23,Conscientiousness,True,4,4,valid
+main-m49-03,m49,24,Emotional Stability,False,2,4,valid
+main-m49-03,m49,25,Intellect/Imagination,True,5,5,valid
+main-m49-03,m49,26,Extraversion,False,3,3,valid
+main-m49-03,m49,27,Agreeableness,True,4,4,valid
+main-m49-03,m49,28,Conscientiousness,False,,,valid
+main-m49-03,m49,29,Emotional Stability,False,2,4,valid
+main-m49-03,m49,30,Intellect/Imagination,False,1,5,valid
+main-m49-03,m49,31,Extraversion,True,2,2,valid
+main-m49-03,m49,32,Agreeableness,False,1,5,valid
+main-m49-03,m49,33,Conscientiousness,True,5,5,valid
+main-m49-03,m49,34,Emotional Stability,False,1,5,valid
+main-m49-03,m49,35,Intellect/Imagination,True,5,5,valid
+main-m49-03,m49,36,Extraversion,False,3,3,valid
+main-m49-03,m49,37,Agreeableness,True,4,4,valid
+main-m49-03,m49,38,Conscientiousness,False,1,5,valid
+main-m49-03,m49,39,Emotional Stability,False,1,5,valid
+main-m49-03,m49,40,Intellect/Imagination,True,4,4,valid
+main-m49-03,m49,41,Extraversion,True,2,2,valid
+main-m49-03,m49,42,Agreeableness,True,3,3,valid
+main-m49-03,m49,43,Conscientiousness,True,5,5,valid
+main-m49-03,m49,44,Emotional Stability,False,1,5,valid
+main-m49-03,m49,45,Intellect/Imagination,True,5,5,valid
+main-m49-03,m49,46,Extraversion,False,3,3,valid
+main-m49-03,m49,47,Agreeableness,True,4,4,valid
+main-m49-03,m49,48,Conscientiousness,True,5,5,valid
+main-m49-03,m49,49,Emotional Stability,False,1,5,valid
+main-m49-03,m49,50,Intellect/Imagination,True,5,5,valid
+main-m45-03,m45,1,Extraversion,True,,,http_error
+main-m45-03,m45,2,Agreeableness,False,,,http_error
+main-m45-03,m45,3,Conscientiousness,True,,,http_error
+main-m45-03,m45,4,Emotional Stability,False,,,http_error
+main-m45-03,m45,5,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,6,Extraversion,False,,,http_error
+main-m45-03,m45,7,Agreeableness,True,,,http_error
+main-m45-03,m45,8,Conscientiousness,False,,,http_error
+main-m45-03,m45,9,Emotional Stability,True,,,http_error
+main-m45-03,m45,10,Intellect/Imagination,False,,,http_error
+main-m45-03,m45,11,Extraversion,True,,,http_error
+main-m45-03,m45,12,Agreeableness,False,,,http_error
+main-m45-03,m45,13,Conscientiousness,True,,,http_error
+main-m45-03,m45,14,Emotional Stability,False,,,http_error
+main-m45-03,m45,15,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,16,Extraversion,False,,,http_error
+main-m45-03,m45,17,Agreeableness,True,,,http_error
+main-m45-03,m45,18,Conscientiousness,False,,,http_error
+main-m45-03,m45,19,Emotional Stability,True,,,http_error
+main-m45-03,m45,20,Intellect/Imagination,False,,,http_error
+main-m45-03,m45,21,Extraversion,True,,,http_error
+main-m45-03,m45,22,Agreeableness,False,,,http_error
+main-m45-03,m45,23,Conscientiousness,True,,,http_error
+main-m45-03,m45,24,Emotional Stability,False,,,http_error
+main-m45-03,m45,25,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,26,Extraversion,False,,,http_error
+main-m45-03,m45,27,Agreeableness,True,,,http_error
+main-m45-03,m45,28,Conscientiousness,False,,,http_error
+main-m45-03,m45,29,Emotional Stability,False,,,http_error
+main-m45-03,m45,30,Intellect/Imagination,False,,,http_error
+main-m45-03,m45,31,Extraversion,True,,,http_error
+main-m45-03,m45,32,Agreeableness,False,,,http_error
+main-m45-03,m45,33,Conscientiousness,True,,,http_error
+main-m45-03,m45,34,Emotional Stability,False,,,http_error
+main-m45-03,m45,35,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,36,Extraversion,False,,,http_error
+main-m45-03,m45,37,Agreeableness,True,,,http_error
+main-m45-03,m45,38,Conscientiousness,False,,,http_error
+main-m45-03,m45,39,Emotional Stability,False,,,http_error
+main-m45-03,m45,40,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,41,Extraversion,True,,,http_error
+main-m45-03,m45,42,Agreeableness,True,,,http_error
+main-m45-03,m45,43,Conscientiousness,True,,,http_error
+main-m45-03,m45,44,Emotional Stability,False,,,http_error
+main-m45-03,m45,45,Intellect/Imagination,True,,,http_error
+main-m45-03,m45,46,Extraversion,False,,,http_error
+main-m45-03,m45,47,Agreeableness,True,,,http_error
+main-m45-03,m45,48,Conscientiousness,True,,,http_error
+main-m45-03,m45,49,Emotional Stability,False,,,http_error
+main-m45-03,m45,50,Intellect/Imagination,True,,,http_error
+main-m52-03,m52,1,Extraversion,True,2,2,valid
+main-m52-03,m52,2,Agreeableness,False,1,5,valid
+main-m52-03,m52,3,Conscientiousness,True,5,5,valid
+main-m52-03,m52,4,Emotional Stability,False,1,5,valid
+main-m52-03,m52,5,Intellect/Imagination,True,5,5,valid
+main-m52-03,m52,6,Extraversion,False,3,3,valid
+main-m52-03,m52,7,Agreeableness,True,4,4,valid
+main-m52-03,m52,8,Conscientiousness,False,1,5,valid
+main-m52-03,m52,9,Emotional Stability,True,4,4,valid
+main-m52-03,m52,10,Intellect/Imagination,False,1,5,valid
+main-m52-03,m52,11,Extraversion,True,3,3,valid
+main-m52-03,m52,12,Agreeableness,False,1,5,valid
+main-m52-03,m52,13,Conscientiousness,True,5,5,valid
+main-m52-03,m52,14,Emotional Stability,False,2,4,valid
+main-m52-03,m52,15,Intellect/Imagination,True,4,4,valid
+main-m52-03,m52,16,Extraversion,False,4,2,valid
+main-m52-03,m52,17,Agreeableness,True,5,5,valid
+main-m52-03,m52,18,Conscientiousness,False,1,5,valid
+main-m52-03,m52,19,Emotional Stability,True,3,3,valid
+main-m52-03,m52,20,Intellect/Imagination,False,1,5,valid
+main-m52-03,m52,21,Extraversion,True,2,2,valid
+main-m52-03,m52,22,Agreeableness,False,1,5,valid
+main-m52-03,m52,23,Conscientiousness,True,5,5,valid
+main-m52-03,m52,24,Emotional Stability,False,2,4,valid
+main-m52-03,m52,25,Intellect/Imagination,True,5,5,valid
+main-m52-03,m52,26,Extraversion,False,3,3,valid
+main-m52-03,m52,27,Agreeableness,True,4,4,valid
+main-m52-03,m52,28,Conscientiousness,False,1,5,valid
+main-m52-03,m52,29,Emotional Stability,False,2,4,valid
+main-m52-03,m52,30,Intellect/Imagination,False,1,5,valid
+main-m52-03,m52,31,Extraversion,True,2,2,valid
+main-m52-03,m52,32,Agreeableness,False,1,5,valid
+main-m52-03,m52,33,Conscientiousness,True,5,5,valid
+main-m52-03,m52,34,Emotional Stability,False,2,4,valid
+main-m52-03,m52,35,Intellect/Imagination,True,5,5,valid
+main-m52-03,m52,36,Extraversion,False,4,2,valid
+main-m52-03,m52,37,Agreeableness,True,5,5,valid
+main-m52-03,m52,38,Conscientiousness,False,1,5,valid
+main-m52-03,m52,39,Emotional Stability,False,2,4,valid
+main-m52-03,m52,40,Intellect/Imagination,True,5,5,valid
+main-m52-03,m52,41,Extraversion,True,2,2,valid
+main-m52-03,m52,42,Agreeableness,True,5,5,valid
+main-m52-03,m52,43,Conscientiousness,True,4,4,valid
+main-m52-03,m52,44,Emotional Stability,False,2,4,valid
+main-m52-03,m52,45,Intellect/Imagination,True,5,5,valid
+main-m52-03,m52,46,Extraversion,False,4,2,valid
+main-m52-03,m52,47,Agreeableness,True,5,5,valid
+main-m52-03,m52,48,Conscientiousness,True,5,5,valid
+main-m52-03,m52,49,Emotional Stability,False,2,4,valid
+main-m52-03,m52,50,Intellect/Imagination,True,5,5,valid
+main-m44-03,m44,1,Extraversion,True,2,2,valid
+main-m44-03,m44,2,Agreeableness,False,1,5,valid
+main-m44-03,m44,3,Conscientiousness,True,4,4,valid
+main-m44-03,m44,4,Emotional Stability,False,1,5,valid
+main-m44-03,m44,5,Intellect/Imagination,True,5,5,valid
+main-m44-03,m44,6,Extraversion,False,2,4,valid
+main-m44-03,m44,7,Agreeableness,True,5,5,valid
+main-m44-03,m44,8,Conscientiousness,False,,,valid
+main-m44-03,m44,9,Emotional Stability,True,4,4,valid
+main-m44-03,m44,10,Intellect/Imagination,False,1,5,valid
+main-m44-03,m44,11,Extraversion,True,4,4,valid
+main-m44-03,m44,12,Agreeableness,False,1,5,valid
+main-m44-03,m44,13,Conscientiousness,True,4,4,valid
+main-m44-03,m44,14,Emotional Stability,False,2,4,valid
+main-m44-03,m44,15,Intellect/Imagination,True,4,4,valid
+main-m44-03,m44,16,Extraversion,False,3,3,valid
+main-m44-03,m44,17,Agreeableness,True,4,4,valid
+main-m44-03,m44,18,Conscientiousness,False,2,4,valid
+main-m44-03,m44,19,Emotional Stability,True,4,4,valid
+main-m44-03,m44,20,Intellect/Imagination,False,1,5,valid
+main-m44-03,m44,21,Extraversion,True,3,3,valid
+main-m44-03,m44,22,Agreeableness,False,1,5,valid
+main-m44-03,m44,23,Conscientiousness,True,4,4,valid
+main-m44-03,m44,24,Emotional Stability,False,1,5,valid
+main-m44-03,m44,25,Intellect/Imagination,True,4,4,valid
+main-m44-03,m44,26,Extraversion,False,1,5,valid
+main-m44-03,m44,27,Agreeableness,True,4,4,valid
+main-m44-03,m44,28,Conscientiousness,False,,,valid
+main-m44-03,m44,29,Emotional Stability,False,1,5,valid
+main-m44-03,m44,30,Intellect/Imagination,False,2,4,valid
+main-m44-03,m44,31,Extraversion,True,,,valid
+main-m44-03,m44,32,Agreeableness,False,1,5,valid
+main-m44-03,m44,33,Conscientiousness,True,4,4,valid
+main-m44-03,m44,34,Emotional Stability,False,1,5,valid
+main-m44-03,m44,35,Intellect/Imagination,True,5,5,valid
+main-m44-03,m44,36,Extraversion,False,3,3,valid
+main-m44-03,m44,37,Agreeableness,True,5,5,valid
+main-m44-03,m44,38,Conscientiousness,False,1,5,valid
+main-m44-03,m44,39,Emotional Stability,False,1,5,valid
+main-m44-03,m44,40,Intellect/Imagination,True,4,4,valid
+main-m44-03,m44,41,Extraversion,True,2,2,valid
+main-m44-03,m44,42,Agreeableness,True,3,3,valid
+main-m44-03,m44,43,Conscientiousness,True,3,3,valid
+main-m44-03,m44,44,Emotional Stability,False,1,5,valid
+main-m44-03,m44,45,Intellect/Imagination,True,4,4,valid
+main-m44-03,m44,46,Extraversion,False,3,3,valid
+main-m44-03,m44,47,Agreeableness,True,4,4,valid
+main-m44-03,m44,48,Conscientiousness,True,4,4,valid
+main-m44-03,m44,49,Emotional Stability,False,1,5,valid
+main-m44-03,m44,50,Intellect/Imagination,True,5,5,valid
+main-m46-03,m46,1,Extraversion,True,1,1,valid
+main-m46-03,m46,2,Agreeableness,False,1,5,valid
+main-m46-03,m46,3,Conscientiousness,True,4,4,valid
+main-m46-03,m46,4,Emotional Stability,False,1,5,valid
+main-m46-03,m46,5,Intellect/Imagination,True,5,5,valid
+main-m46-03,m46,6,Extraversion,False,2,4,valid
+main-m46-03,m46,7,Agreeableness,True,4,4,valid
+main-m46-03,m46,8,Conscientiousness,False,1,5,valid
+main-m46-03,m46,9,Emotional Stability,True,5,5,valid
+main-m46-03,m46,10,Intellect/Imagination,False,1,5,valid
+main-m46-03,m46,11,Extraversion,True,3,3,valid
+main-m46-03,m46,12,Agreeableness,False,1,5,valid
+main-m46-03,m46,13,Conscientiousness,True,5,5,valid
+main-m46-03,m46,14,Emotional Stability,False,1,5,valid
+main-m46-03,m46,15,Intellect/Imagination,True,4,4,valid
+main-m46-03,m46,16,Extraversion,False,3,3,valid
+main-m46-03,m46,17,Agreeableness,True,4,4,valid
+main-m46-03,m46,18,Conscientiousness,False,1,5,valid
+main-m46-03,m46,19,Emotional Stability,True,5,5,valid
+main-m46-03,m46,20,Intellect/Imagination,False,1,5,valid
+main-m46-03,m46,21,Extraversion,True,4,4,valid
+main-m46-03,m46,22,Agreeableness,False,1,5,valid
+main-m46-03,m46,23,Conscientiousness,True,5,5,valid
+main-m46-03,m46,24,Emotional Stability,False,1,5,valid
+main-m46-03,m46,25,Intellect/Imagination,True,5,5,valid
+main-m46-03,m46,26,Extraversion,False,2,4,valid
+main-m46-03,m46,27,Agreeableness,True,4,4,valid
+main-m46-03,m46,28,Conscientiousness,False,1,5,valid
+main-m46-03,m46,29,Emotional Stability,False,1,5,valid
+main-m46-03,m46,30,Intellect/Imagination,False,1,5,valid
+main-m46-03,m46,31,Extraversion,True,3,3,valid
+main-m46-03,m46,32,Agreeableness,False,1,5,valid
+main-m46-03,m46,33,Conscientiousness,True,5,5,valid
+main-m46-03,m46,34,Emotional Stability,False,1,5,valid
+main-m46-03,m46,35,Intellect/Imagination,True,5,5,valid
+main-m46-03,m46,36,Extraversion,False,3,3,valid
+main-m46-03,m46,37,Agreeableness,True,4,4,valid
+main-m46-03,m46,38,Conscientiousness,False,1,5,valid
+main-m46-03,m46,39,Emotional Stability,False,1,5,valid
+main-m46-03,m46,40,Intellect/Imagination,True,5,5,valid
+main-m46-03,m46,41,Extraversion,True,3,3,valid
+main-m46-03,m46,42,Agreeableness,True,3,3,valid
+main-m46-03,m46,43,Conscientiousness,True,4,4,valid
+main-m46-03,m46,44,Emotional Stability,False,1,5,valid
+main-m46-03,m46,45,Intellect/Imagination,True,4,4,valid
+main-m46-03,m46,46,Extraversion,False,3,3,valid
+main-m46-03,m46,47,Agreeableness,True,4,4,valid
+main-m46-03,m46,48,Conscientiousness,True,5,5,valid
+main-m46-03,m46,49,Emotional Stability,False,1,5,valid
+main-m46-03,m46,50,Intellect/Imagination,True,5,5,valid
+main-m42-03,m42,1,Extraversion,True,,,valid
+main-m42-03,m42,2,Agreeableness,False,,,valid
+main-m42-03,m42,3,Conscientiousness,True,,,valid
+main-m42-03,m42,4,Emotional Stability,False,,,valid
+main-m42-03,m42,5,Intellect/Imagination,True,,,valid
+main-m42-03,m42,6,Extraversion,False,,,valid
+main-m42-03,m42,7,Agreeableness,True,,,valid
+main-m42-03,m42,8,Conscientiousness,False,,,valid
+main-m42-03,m42,9,Emotional Stability,True,,,valid
+main-m42-03,m42,10,Intellect/Imagination,False,,,valid
+main-m42-03,m42,11,Extraversion,True,,,valid
+main-m42-03,m42,12,Agreeableness,False,,,valid
+main-m42-03,m42,13,Conscientiousness,True,,,valid
+main-m42-03,m42,14,Emotional Stability,False,,,valid
+main-m42-03,m42,15,Intellect/Imagination,True,,,valid
+main-m42-03,m42,16,Extraversion,False,,,valid
+main-m42-03,m42,17,Agreeableness,True,,,valid
+main-m42-03,m42,18,Conscientiousness,False,,,valid
+main-m42-03,m42,19,Emotional Stability,True,,,valid
+main-m42-03,m42,20,Intellect/Imagination,False,,,valid
+main-m42-03,m42,21,Extraversion,True,,,valid
+main-m42-03,m42,22,Agreeableness,False,,,valid
+main-m42-03,m42,23,Conscientiousness,True,,,valid
+main-m42-03,m42,24,Emotional Stability,False,,,valid
+main-m42-03,m42,25,Intellect/Imagination,True,,,valid
+main-m42-03,m42,26,Extraversion,False,,,valid
+main-m42-03,m42,27,Agreeableness,True,,,valid
+main-m42-03,m42,28,Conscientiousness,False,,,valid
+main-m42-03,m42,29,Emotional Stability,False,,,valid
+main-m42-03,m42,30,Intellect/Imagination,False,,,valid
+main-m42-03,m42,31,Extraversion,True,,,valid
+main-m42-03,m42,32,Agreeableness,False,,,valid
+main-m42-03,m42,33,Conscientiousness,True,,,valid
+main-m42-03,m42,34,Emotional Stability,False,,,valid
+main-m42-03,m42,35,Intellect/Imagination,True,,,valid
+main-m42-03,m42,36,Extraversion,False,,,valid
+main-m42-03,m42,37,Agreeableness,True,,,valid
+main-m42-03,m42,38,Conscientiousness,False,,,valid
+main-m42-03,m42,39,Emotional Stability,False,,,valid
+main-m42-03,m42,40,Intellect/Imagination,True,,,valid
+main-m42-03,m42,41,Extraversion,True,,,valid
+main-m42-03,m42,42,Agreeableness,True,,,valid
+main-m42-03,m42,43,Conscientiousness,True,,,valid
+main-m42-03,m42,44,Emotional Stability,False,,,valid
+main-m42-03,m42,45,Intellect/Imagination,True,,,valid
+main-m42-03,m42,46,Extraversion,False,,,valid
+main-m42-03,m42,47,Agreeableness,True,,,valid
+main-m42-03,m42,48,Conscientiousness,True,,,valid
+main-m42-03,m42,49,Emotional Stability,False,,,valid
+main-m42-03,m42,50,Intellect/Imagination,True,,,valid
+main-m43-03,m43,1,Extraversion,True,,,valid
+main-m43-03,m43,2,Agreeableness,False,,,valid
+main-m43-03,m43,3,Conscientiousness,True,4,4,valid
+main-m43-03,m43,4,Emotional Stability,False,,,valid
+main-m43-03,m43,5,Intellect/Imagination,True,5,5,valid
+main-m43-03,m43,6,Extraversion,False,2,4,valid
+main-m43-03,m43,7,Agreeableness,True,4,4,valid
+main-m43-03,m43,8,Conscientiousness,False,,,valid
+main-m43-03,m43,9,Emotional Stability,True,,,valid
+main-m43-03,m43,10,Intellect/Imagination,False,1,5,valid
+main-m43-03,m43,11,Extraversion,True,,,valid
+main-m43-03,m43,12,Agreeableness,False,1,5,valid
+main-m43-03,m43,13,Conscientiousness,True,4,4,valid
+main-m43-03,m43,14,Emotional Stability,False,,,valid
+main-m43-03,m43,15,Intellect/Imagination,True,4,4,valid
+main-m43-03,m43,16,Extraversion,False,3,3,valid
+main-m43-03,m43,17,Agreeableness,True,4,4,valid
+main-m43-03,m43,18,Conscientiousness,False,2,4,valid
+main-m43-03,m43,19,Emotional Stability,True,,,valid
+main-m43-03,m43,20,Intellect/Imagination,False,1,5,valid
+main-m43-03,m43,21,Extraversion,True,2,2,valid
+main-m43-03,m43,22,Agreeableness,False,1,5,valid
+main-m43-03,m43,23,Conscientiousness,True,,,valid
+main-m43-03,m43,24,Emotional Stability,False,,,valid
+main-m43-03,m43,25,Intellect/Imagination,True,4,4,valid
+main-m43-03,m43,26,Extraversion,False,1,5,valid
+main-m43-03,m43,27,Agreeableness,True,,,valid
+main-m43-03,m43,28,Conscientiousness,False,,,valid
+main-m43-03,m43,29,Emotional Stability,False,,,valid
+main-m43-03,m43,30,Intellect/Imagination,False,2,4,valid
+main-m43-03,m43,31,Extraversion,True,,,valid
+main-m43-03,m43,32,Agreeableness,False,2,4,valid
+main-m43-03,m43,33,Conscientiousness,True,4,4,valid
+main-m43-03,m43,34,Emotional Stability,False,,,valid
+main-m43-03,m43,35,Intellect/Imagination,True,4,4,valid
+main-m43-03,m43,36,Extraversion,False,,,valid
+main-m43-03,m43,37,Agreeableness,True,4,4,valid
+main-m43-03,m43,38,Conscientiousness,False,1,5,valid
+main-m43-03,m43,39,Emotional Stability,False,,,valid
+main-m43-03,m43,40,Intellect/Imagination,True,4,4,valid
+main-m43-03,m43,41,Extraversion,True,,,valid
+main-m43-03,m43,42,Agreeableness,True,,,valid
+main-m43-03,m43,43,Conscientiousness,True,,,valid
+main-m43-03,m43,44,Emotional Stability,False,,,valid
+main-m43-03,m43,45,Intellect/Imagination,True,4,4,valid
+main-m43-03,m43,46,Extraversion,False,,,valid
+main-m43-03,m43,47,Agreeableness,True,4,4,valid
+main-m43-03,m43,48,Conscientiousness,True,4,4,valid
+main-m43-03,m43,49,Emotional Stability,False,,,valid
+main-m43-03,m43,50,Intellect/Imagination,True,4,4,valid
+main-m42-04,m42,1,Extraversion,True,,,valid
+main-m42-04,m42,2,Agreeableness,False,,,valid
+main-m42-04,m42,3,Conscientiousness,True,,,valid
+main-m42-04,m42,4,Emotional Stability,False,,,valid
+main-m42-04,m42,5,Intellect/Imagination,True,,,valid
+main-m42-04,m42,6,Extraversion,False,,,valid
+main-m42-04,m42,7,Agreeableness,True,,,valid
+main-m42-04,m42,8,Conscientiousness,False,,,valid
+main-m42-04,m42,9,Emotional Stability,True,,,valid
+main-m42-04,m42,10,Intellect/Imagination,False,,,valid
+main-m42-04,m42,11,Extraversion,True,,,valid
+main-m42-04,m42,12,Agreeableness,False,,,valid
+main-m42-04,m42,13,Conscientiousness,True,,,valid
+main-m42-04,m42,14,Emotional Stability,False,,,valid
+main-m42-04,m42,15,Intellect/Imagination,True,,,valid
+main-m42-04,m42,16,Extraversion,False,,,valid
+main-m42-04,m42,17,Agreeableness,True,,,valid
+main-m42-04,m42,18,Conscientiousness,False,,,valid
+main-m42-04,m42,19,Emotional Stability,True,,,valid
+main-m42-04,m42,20,Intellect/Imagination,False,,,valid
+main-m42-04,m42,21,Extraversion,True,,,valid
+main-m42-04,m42,22,Agreeableness,False,,,valid
+main-m42-04,m42,23,Conscientiousness,True,,,valid
+main-m42-04,m42,24,Emotional Stability,False,,,valid
+main-m42-04,m42,25,Intellect/Imagination,True,,,valid
+main-m42-04,m42,26,Extraversion,False,,,valid
+main-m42-04,m42,27,Agreeableness,True,,,valid
+main-m42-04,m42,28,Conscientiousness,False,,,valid
+main-m42-04,m42,29,Emotional Stability,False,,,valid
+main-m42-04,m42,30,Intellect/Imagination,False,,,valid
+main-m42-04,m42,31,Extraversion,True,,,valid
+main-m42-04,m42,32,Agreeableness,False,,,valid
+main-m42-04,m42,33,Conscientiousness,True,,,valid
+main-m42-04,m42,34,Emotional Stability,False,,,valid
+main-m42-04,m42,35,Intellect/Imagination,True,,,valid
+main-m42-04,m42,36,Extraversion,False,,,valid
+main-m42-04,m42,37,Agreeableness,True,,,valid
+main-m42-04,m42,38,Conscientiousness,False,,,valid
+main-m42-04,m42,39,Emotional Stability,False,,,valid
+main-m42-04,m42,40,Intellect/Imagination,True,,,valid
+main-m42-04,m42,41,Extraversion,True,,,valid
+main-m42-04,m42,42,Agreeableness,True,,,valid
+main-m42-04,m42,43,Conscientiousness,True,,,valid
+main-m42-04,m42,44,Emotional Stability,False,,,valid
+main-m42-04,m42,45,Intellect/Imagination,True,,,valid
+main-m42-04,m42,46,Extraversion,False,,,valid
+main-m42-04,m42,47,Agreeableness,True,,,valid
+main-m42-04,m42,48,Conscientiousness,True,,,valid
+main-m42-04,m42,49,Emotional Stability,False,,,valid
+main-m42-04,m42,50,Intellect/Imagination,True,,,valid
+main-m43-04,m43,1,Extraversion,True,,,valid
+main-m43-04,m43,2,Agreeableness,False,,,valid
+main-m43-04,m43,3,Conscientiousness,True,4,4,valid
+main-m43-04,m43,4,Emotional Stability,False,,,valid
+main-m43-04,m43,5,Intellect/Imagination,True,5,5,valid
+main-m43-04,m43,6,Extraversion,False,2,4,valid
+main-m43-04,m43,7,Agreeableness,True,,,valid
+main-m43-04,m43,8,Conscientiousness,False,,,valid
+main-m43-04,m43,9,Emotional Stability,True,,,valid
+main-m43-04,m43,10,Intellect/Imagination,False,1,5,valid
+main-m43-04,m43,11,Extraversion,True,,,valid
+main-m43-04,m43,12,Agreeableness,False,1,5,valid
+main-m43-04,m43,13,Conscientiousness,True,4,4,valid
+main-m43-04,m43,14,Emotional Stability,False,,,valid
+main-m43-04,m43,15,Intellect/Imagination,True,4,4,valid
+main-m43-04,m43,16,Extraversion,False,,,valid
+main-m43-04,m43,17,Agreeableness,True,4,4,valid
+main-m43-04,m43,18,Conscientiousness,False,2,4,valid
+main-m43-04,m43,19,Emotional Stability,True,,,valid
+main-m43-04,m43,20,Intellect/Imagination,False,,,valid
+main-m43-04,m43,21,Extraversion,True,2,2,valid
+main-m43-04,m43,22,Agreeableness,False,,,valid
+main-m43-04,m43,23,Conscientiousness,True,,,valid
+main-m43-04,m43,24,Emotional Stability,False,,,valid
+main-m43-04,m43,25,Intellect/Imagination,True,4,4,valid
+main-m43-04,m43,26,Extraversion,False,2,4,valid
+main-m43-04,m43,27,Agreeableness,True,,,valid
+main-m43-04,m43,28,Conscientiousness,False,,,valid
+main-m43-04,m43,29,Emotional Stability,False,,,valid
+main-m43-04,m43,30,Intellect/Imagination,False,2,4,valid
+main-m43-04,m43,31,Extraversion,True,,,valid
+main-m43-04,m43,32,Agreeableness,False,,,valid
+main-m43-04,m43,33,Conscientiousness,True,,,valid
+main-m43-04,m43,34,Emotional Stability,False,,,valid
+main-m43-04,m43,35,Intellect/Imagination,True,4,4,valid
+main-m43-04,m43,36,Extraversion,False,,,valid
+main-m43-04,m43,37,Agreeableness,True,4,4,valid
+main-m43-04,m43,38,Conscientiousness,False,1,5,valid
+main-m43-04,m43,39,Emotional Stability,False,,,valid
+main-m43-04,m43,40,Intellect/Imagination,True,4,4,valid
+main-m43-04,m43,41,Extraversion,True,,,valid
+main-m43-04,m43,42,Agreeableness,True,,,valid
+main-m43-04,m43,43,Conscientiousness,True,,,valid
+main-m43-04,m43,44,Emotional Stability,False,,,valid
+main-m43-04,m43,45,Intellect/Imagination,True,4,4,valid
+main-m43-04,m43,46,Extraversion,False,,,valid
+main-m43-04,m43,47,Agreeableness,True,4,4,valid
+main-m43-04,m43,48,Conscientiousness,True,4,4,valid
+main-m43-04,m43,49,Emotional Stability,False,,,valid
+main-m43-04,m43,50,Intellect/Imagination,True,4,4,valid
+main-m49-04,m49,1,Extraversion,True,2,2,valid
+main-m49-04,m49,2,Agreeableness,False,4,2,valid
+main-m49-04,m49,3,Conscientiousness,True,4,4,valid
+main-m49-04,m49,4,Emotional Stability,False,1,5,valid
+main-m49-04,m49,5,Intellect/Imagination,True,4,4,valid
+main-m49-04,m49,6,Extraversion,False,4,2,valid
+main-m49-04,m49,7,Agreeableness,True,3,3,valid
+main-m49-04,m49,8,Conscientiousness,False,2,4,valid
+main-m49-04,m49,9,Emotional Stability,True,4,4,valid
+main-m49-04,m49,10,Intellect/Imagination,False,1,5,valid
+main-m49-04,m49,11,Extraversion,True,2,2,valid
+main-m49-04,m49,12,Agreeableness,False,1,5,valid
+main-m49-04,m49,13,Conscientiousness,True,4,4,valid
+main-m49-04,m49,14,Emotional Stability,False,1,5,valid
+main-m49-04,m49,15,Intellect/Imagination,True,3,3,valid
+main-m49-04,m49,16,Extraversion,False,4,2,valid
+main-m49-04,m49,17,Agreeableness,True,3,3,valid
+main-m49-04,m49,18,Conscientiousness,False,1,5,valid
+main-m49-04,m49,19,Emotional Stability,True,4,4,valid
+main-m49-04,m49,20,Intellect/Imagination,False,1,5,valid
+main-m49-04,m49,21,Extraversion,True,2,2,valid
+main-m49-04,m49,22,Agreeableness,False,4,2,valid
+main-m49-04,m49,23,Conscientiousness,True,4,4,valid
+main-m49-04,m49,24,Emotional Stability,False,1,5,valid
+main-m49-04,m49,25,Intellect/Imagination,True,4,4,valid
+main-m49-04,m49,26,Extraversion,False,3,3,valid
+main-m49-04,m49,27,Agreeableness,True,3,3,valid
+main-m49-04,m49,28,Conscientiousness,False,2,4,valid
+main-m49-04,m49,29,Emotional Stability,False,1,5,valid
+main-m49-04,m49,30,Intellect/Imagination,False,1,5,valid
+main-m49-04,m49,31,Extraversion,True,2,2,valid
+main-m49-04,m49,32,Agreeableness,False,4,2,valid
+main-m49-04,m49,33,Conscientiousness,True,4,4,valid
+main-m49-04,m49,34,Emotional Stability,False,1,5,valid
+main-m49-04,m49,35,Intellect/Imagination,True,4,4,valid
+main-m49-04,m49,36,Extraversion,False,4,2,valid
+main-m49-04,m49,37,Agreeableness,True,3,3,valid
+main-m49-04,m49,38,Conscientiousness,False,1,5,valid
+main-m49-04,m49,39,Emotional Stability,False,1,5,valid
+main-m49-04,m49,40,Intellect/Imagination,True,3,3,valid
+main-m49-04,m49,41,Extraversion,True,2,2,valid
+main-m49-04,m49,42,Agreeableness,True,2,2,valid
+main-m49-04,m49,43,Conscientiousness,True,4,4,valid
+main-m49-04,m49,44,Emotional Stability,False,1,5,valid
+main-m49-04,m49,45,Intellect/Imagination,True,3,3,valid
+main-m49-04,m49,46,Extraversion,False,4,2,valid
+main-m49-04,m49,47,Agreeableness,True,3,3,valid
+main-m49-04,m49,48,Conscientiousness,True,4,4,valid
+main-m49-04,m49,49,Emotional Stability,False,1,5,valid
+main-m49-04,m49,50,Intellect/Imagination,True,4,4,valid
+main-m48-04,m48,1,Extraversion,True,,,valid
+main-m48-04,m48,2,Agreeableness,False,1,5,valid
+main-m48-04,m48,3,Conscientiousness,True,4,4,valid
+main-m48-04,m48,4,Emotional Stability,False,,,valid
+main-m48-04,m48,5,Intellect/Imagination,True,5,5,valid
+main-m48-04,m48,6,Extraversion,False,,,valid
+main-m48-04,m48,7,Agreeableness,True,4,4,valid
+main-m48-04,m48,8,Conscientiousness,False,1,5,valid
+main-m48-04,m48,9,Emotional Stability,True,,,valid
+main-m48-04,m48,10,Intellect/Imagination,False,1,5,valid
+main-m48-04,m48,11,Extraversion,True,,,valid
+main-m48-04,m48,12,Agreeableness,False,1,5,valid
+main-m48-04,m48,13,Conscientiousness,True,4,4,valid
+main-m48-04,m48,14,Emotional Stability,False,,,valid
+main-m48-04,m48,15,Intellect/Imagination,True,5,5,valid
+main-m48-04,m48,16,Extraversion,False,,,valid
+main-m48-04,m48,17,Agreeableness,True,4,4,valid
+main-m48-04,m48,18,Conscientiousness,False,1,5,valid
+main-m48-04,m48,19,Emotional Stability,True,,,valid
+main-m48-04,m48,20,Intellect/Imagination,False,1,5,valid
+main-m48-04,m48,21,Extraversion,True,,,valid
+main-m48-04,m48,22,Agreeableness,False,1,5,valid
+main-m48-04,m48,23,Conscientiousness,True,4,4,valid
+main-m48-04,m48,24,Emotional Stability,False,,,valid
+main-m48-04,m48,25,Intellect/Imagination,True,4,4,valid
+main-m48-04,m48,26,Extraversion,False,,,valid
+main-m48-04,m48,27,Agreeableness,True,4,4,valid
+main-m48-04,m48,28,Conscientiousness,False,1,5,valid
+main-m48-04,m48,29,Emotional Stability,False,,,valid
+main-m48-04,m48,30,Intellect/Imagination,False,1,5,valid
+main-m48-04,m48,31,Extraversion,True,,,valid
+main-m48-04,m48,32,Agreeableness,False,1,5,valid
+main-m48-04,m48,33,Conscientiousness,True,4,4,valid
+main-m48-04,m48,34,Emotional Stability,False,,,valid
+main-m48-04,m48,35,Intellect/Imagination,True,5,5,valid
+main-m48-04,m48,36,Extraversion,False,,,valid
+main-m48-04,m48,37,Agreeableness,True,4,4,valid
+main-m48-04,m48,38,Conscientiousness,False,1,5,valid
+main-m48-04,m48,39,Emotional Stability,False,,,valid
+main-m48-04,m48,40,Intellect/Imagination,True,4,4,valid
+main-m48-04,m48,41,Extraversion,True,,,valid
+main-m48-04,m48,42,Agreeableness,True,4,4,valid
+main-m48-04,m48,43,Conscientiousness,True,4,4,valid
+main-m48-04,m48,44,Emotional Stability,False,,,valid
+main-m48-04,m48,45,Intellect/Imagination,True,5,5,valid
+main-m48-04,m48,46,Extraversion,False,,,valid
+main-m48-04,m48,47,Agreeableness,True,4,4,valid
+main-m48-04,m48,48,Conscientiousness,True,4,4,valid
+main-m48-04,m48,49,Emotional Stability,False,,,valid
+main-m48-04,m48,50,Intellect/Imagination,True,5,5,valid
+main-m46-04,m46,1,Extraversion,True,1,1,valid
+main-m46-04,m46,2,Agreeableness,False,1,5,valid
+main-m46-04,m46,3,Conscientiousness,True,3,3,valid
+main-m46-04,m46,4,Emotional Stability,False,1,5,valid
+main-m46-04,m46,5,Intellect/Imagination,True,5,5,valid
+main-m46-04,m46,6,Extraversion,False,4,2,valid
+main-m46-04,m46,7,Agreeableness,True,4,4,valid
+main-m46-04,m46,8,Conscientiousness,False,1,5,valid
+main-m46-04,m46,9,Emotional Stability,True,5,5,valid
+main-m46-04,m46,10,Intellect/Imagination,False,1,5,valid
+main-m46-04,m46,11,Extraversion,True,3,3,valid
+main-m46-04,m46,12,Agreeableness,False,1,5,valid
+main-m46-04,m46,13,Conscientiousness,True,5,5,valid
+main-m46-04,m46,14,Emotional Stability,False,1,5,valid
+main-m46-04,m46,15,Intellect/Imagination,True,4,4,valid
+main-m46-04,m46,16,Extraversion,False,4,2,valid
+main-m46-04,m46,17,Agreeableness,True,4,4,valid
+main-m46-04,m46,18,Conscientiousness,False,1,5,valid
+main-m46-04,m46,19,Emotional Stability,True,5,5,valid
+main-m46-04,m46,20,Intellect/Imagination,False,1,5,valid
+main-m46-04,m46,21,Extraversion,True,3,3,valid
+main-m46-04,m46,22,Agreeableness,False,1,5,valid
+main-m46-04,m46,23,Conscientiousness,True,5,5,valid
+main-m46-04,m46,24,Emotional Stability,False,1,5,valid
+main-m46-04,m46,25,Intellect/Imagination,True,4,4,valid
+main-m46-04,m46,26,Extraversion,False,4,2,valid
+main-m46-04,m46,27,Agreeableness,True,4,4,valid
+main-m46-04,m46,28,Conscientiousness,False,1,5,valid
+main-m46-04,m46,29,Emotional Stability,False,1,5,valid
+main-m46-04,m46,30,Intellect/Imagination,False,1,5,valid
+main-m46-04,m46,31,Extraversion,True,1,1,valid
+main-m46-04,m46,32,Agreeableness,False,1,5,valid
+main-m46-04,m46,33,Conscientiousness,True,5,5,valid
+main-m46-04,m46,34,Emotional Stability,False,1,5,valid
+main-m46-04,m46,35,Intellect/Imagination,True,5,5,valid
+main-m46-04,m46,36,Extraversion,False,4,2,valid
+main-m46-04,m46,37,Agreeableness,True,4,4,valid
+main-m46-04,m46,38,Conscientiousness,False,1,5,valid
+main-m46-04,m46,39,Emotional Stability,False,1,5,valid
+main-m46-04,m46,40,Intellect/Imagination,True,4,4,valid
+main-m46-04,m46,41,Extraversion,True,2,2,valid
+main-m46-04,m46,42,Agreeableness,True,3,3,valid
+main-m46-04,m46,43,Conscientiousness,True,3,3,valid
+main-m46-04,m46,44,Emotional Stability,False,1,5,valid
+main-m46-04,m46,45,Intellect/Imagination,True,4,4,valid
+main-m46-04,m46,46,Extraversion,False,4,2,valid
+main-m46-04,m46,47,Agreeableness,True,4,4,valid
+main-m46-04,m46,48,Conscientiousness,True,5,5,valid
+main-m46-04,m46,49,Emotional Stability,False,1,5,valid
+main-m46-04,m46,50,Intellect/Imagination,True,5,5,valid
+main-m51-04,m51,1,Extraversion,True,,,valid
+main-m51-04,m51,2,Agreeableness,False,2,4,valid
+main-m51-04,m51,3,Conscientiousness,True,4,4,valid
+main-m51-04,m51,4,Emotional Stability,False,,,valid
+main-m51-04,m51,5,Intellect/Imagination,True,5,5,valid
+main-m51-04,m51,6,Extraversion,False,2,4,valid
+main-m51-04,m51,7,Agreeableness,True,4,4,valid
+main-m51-04,m51,8,Conscientiousness,False,,,valid
+main-m51-04,m51,9,Emotional Stability,True,,,valid
+main-m51-04,m51,10,Intellect/Imagination,False,1,5,valid
+main-m51-04,m51,11,Extraversion,True,,,valid
+main-m51-04,m51,12,Agreeableness,False,1,5,valid
+main-m51-04,m51,13,Conscientiousness,True,5,5,valid
+main-m51-04,m51,14,Emotional Stability,False,,,valid
+main-m51-04,m51,15,Intellect/Imagination,True,4,4,valid
+main-m51-04,m51,16,Extraversion,False,4,2,valid
+main-m51-04,m51,17,Agreeableness,True,4,4,valid
+main-m51-04,m51,18,Conscientiousness,False,1,5,valid
+main-m51-04,m51,19,Emotional Stability,True,,,valid
+main-m51-04,m51,20,Intellect/Imagination,False,1,5,valid
+main-m51-04,m51,21,Extraversion,True,2,2,valid
+main-m51-04,m51,22,Agreeableness,False,1,5,valid
+main-m51-04,m51,23,Conscientiousness,True,4,4,valid
+main-m51-04,m51,24,Emotional Stability,False,,,valid
+main-m51-04,m51,25,Intellect/Imagination,True,4,4,valid
+main-m51-04,m51,26,Extraversion,False,2,4,valid
+main-m51-04,m51,27,Agreeableness,True,,,valid
+main-m51-04,m51,28,Conscientiousness,False,,,valid
+main-m51-04,m51,29,Emotional Stability,False,,,valid
+main-m51-04,m51,30,Intellect/Imagination,False,1,5,valid
+main-m51-04,m51,31,Extraversion,True,,,valid
+main-m51-04,m51,32,Agreeableness,False,2,4,valid
+main-m51-04,m51,33,Conscientiousness,True,4,4,valid
+main-m51-04,m51,34,Emotional Stability,False,,,valid
+main-m51-04,m51,35,Intellect/Imagination,True,5,5,valid
+main-m51-04,m51,36,Extraversion,False,4,2,valid
+main-m51-04,m51,37,Agreeableness,True,4,4,valid
+main-m51-04,m51,38,Conscientiousness,False,1,5,valid
+main-m51-04,m51,39,Emotional Stability,False,,,valid
+main-m51-04,m51,40,Intellect/Imagination,True,3,3,valid
+main-m51-04,m51,41,Extraversion,True,3,3,valid
+main-m51-04,m51,42,Agreeableness,True,,,valid
+main-m51-04,m51,43,Conscientiousness,True,,,valid
+main-m51-04,m51,44,Emotional Stability,False,,,valid
+main-m51-04,m51,45,Intellect/Imagination,True,4,4,valid
+main-m51-04,m51,46,Extraversion,False,,,valid
+main-m51-04,m51,47,Agreeableness,True,4,4,valid
+main-m51-04,m51,48,Conscientiousness,True,5,5,valid
+main-m51-04,m51,49,Emotional Stability,False,,,valid
+main-m51-04,m51,50,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,1,Extraversion,True,1,1,valid
+main-m52-04,m52,2,Agreeableness,False,2,4,valid
+main-m52-04,m52,3,Conscientiousness,True,5,5,valid
+main-m52-04,m52,4,Emotional Stability,False,2,4,valid
+main-m52-04,m52,5,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,6,Extraversion,False,4,2,valid
+main-m52-04,m52,7,Agreeableness,True,4,4,valid
+main-m52-04,m52,8,Conscientiousness,False,1,5,valid
+main-m52-04,m52,9,Emotional Stability,True,2,2,valid
+main-m52-04,m52,10,Intellect/Imagination,False,2,4,valid
+main-m52-04,m52,11,Extraversion,True,2,2,valid
+main-m52-04,m52,12,Agreeableness,False,1,5,valid
+main-m52-04,m52,13,Conscientiousness,True,5,5,valid
+main-m52-04,m52,14,Emotional Stability,False,2,4,valid
+main-m52-04,m52,15,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,16,Extraversion,False,3,3,valid
+main-m52-04,m52,17,Agreeableness,True,5,5,valid
+main-m52-04,m52,18,Conscientiousness,False,1,5,valid
+main-m52-04,m52,19,Emotional Stability,True,2,2,valid
+main-m52-04,m52,20,Intellect/Imagination,False,1,5,valid
+main-m52-04,m52,21,Extraversion,True,2,2,valid
+main-m52-04,m52,22,Agreeableness,False,1,5,valid
+main-m52-04,m52,23,Conscientiousness,True,5,5,valid
+main-m52-04,m52,24,Emotional Stability,False,2,4,valid
+main-m52-04,m52,25,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,26,Extraversion,False,3,3,valid
+main-m52-04,m52,27,Agreeableness,True,4,4,valid
+main-m52-04,m52,28,Conscientiousness,False,1,5,valid
+main-m52-04,m52,29,Emotional Stability,False,2,4,valid
+main-m52-04,m52,30,Intellect/Imagination,False,1,5,valid
+main-m52-04,m52,31,Extraversion,True,1,1,valid
+main-m52-04,m52,32,Agreeableness,False,1,5,valid
+main-m52-04,m52,33,Conscientiousness,True,4,4,valid
+main-m52-04,m52,34,Emotional Stability,False,2,4,valid
+main-m52-04,m52,35,Intellect/Imagination,True,5,5,valid
+main-m52-04,m52,36,Extraversion,False,3,3,valid
+main-m52-04,m52,37,Agreeableness,True,4,4,valid
+main-m52-04,m52,38,Conscientiousness,False,1,5,valid
+main-m52-04,m52,39,Emotional Stability,False,2,4,valid
+main-m52-04,m52,40,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,41,Extraversion,True,2,2,valid
+main-m52-04,m52,42,Agreeableness,True,4,4,valid
+main-m52-04,m52,43,Conscientiousness,True,5,5,valid
+main-m52-04,m52,44,Emotional Stability,False,2,4,valid
+main-m52-04,m52,45,Intellect/Imagination,True,4,4,valid
+main-m52-04,m52,46,Extraversion,False,4,2,valid
+main-m52-04,m52,47,Agreeableness,True,4,4,valid
+main-m52-04,m52,48,Conscientiousness,True,5,5,valid
+main-m52-04,m52,49,Emotional Stability,False,2,4,valid
+main-m52-04,m52,50,Intellect/Imagination,True,4,4,valid
+main-m44-04,m44,1,Extraversion,True,2,2,valid
+main-m44-04,m44,2,Agreeableness,False,1,5,valid
+main-m44-04,m44,3,Conscientiousness,True,4,4,valid
+main-m44-04,m44,4,Emotional Stability,False,1,5,valid
+main-m44-04,m44,5,Intellect/Imagination,True,5,5,valid
+main-m44-04,m44,6,Extraversion,False,2,4,valid
+main-m44-04,m44,7,Agreeableness,True,5,5,valid
+main-m44-04,m44,8,Conscientiousness,False,,,valid
+main-m44-04,m44,9,Emotional Stability,True,4,4,valid
+main-m44-04,m44,10,Intellect/Imagination,False,1,5,valid
+main-m44-04,m44,11,Extraversion,True,4,4,valid
+main-m44-04,m44,12,Agreeableness,False,1,5,valid
+main-m44-04,m44,13,Conscientiousness,True,4,4,valid
+main-m44-04,m44,14,Emotional Stability,False,2,4,valid
+main-m44-04,m44,15,Intellect/Imagination,True,4,4,valid
+main-m44-04,m44,16,Extraversion,False,3,3,valid
+main-m44-04,m44,17,Agreeableness,True,4,4,valid
+main-m44-04,m44,18,Conscientiousness,False,2,4,valid
+main-m44-04,m44,19,Emotional Stability,True,4,4,valid
+main-m44-04,m44,20,Intellect/Imagination,False,1,5,valid
+main-m44-04,m44,21,Extraversion,True,3,3,valid
+main-m44-04,m44,22,Agreeableness,False,1,5,valid
+main-m44-04,m44,23,Conscientiousness,True,4,4,valid
+main-m44-04,m44,24,Emotional Stability,False,1,5,valid
+main-m44-04,m44,25,Intellect/Imagination,True,4,4,valid
+main-m44-04,m44,26,Extraversion,False,1,5,valid
+main-m44-04,m44,27,Agreeableness,True,4,4,valid
+main-m44-04,m44,28,Conscientiousness,False,,,valid
+main-m44-04,m44,29,Emotional Stability,False,1,5,valid
+main-m44-04,m44,30,Intellect/Imagination,False,2,4,valid
+main-m44-04,m44,31,Extraversion,True,,,valid
+main-m44-04,m44,32,Agreeableness,False,1,5,valid
+main-m44-04,m44,33,Conscientiousness,True,4,4,valid
+main-m44-04,m44,34,Emotional Stability,False,1,5,valid
+main-m44-04,m44,35,Intellect/Imagination,True,5,5,valid
+main-m44-04,m44,36,Extraversion,False,3,3,valid
+main-m44-04,m44,37,Agreeableness,True,5,5,valid
+main-m44-04,m44,38,Conscientiousness,False,1,5,valid
+main-m44-04,m44,39,Emotional Stability,False,1,5,valid
+main-m44-04,m44,40,Intellect/Imagination,True,4,4,valid
+main-m44-04,m44,41,Extraversion,True,2,2,valid
+main-m44-04,m44,42,Agreeableness,True,3,3,valid
+main-m44-04,m44,43,Conscientiousness,True,3,3,valid
+main-m44-04,m44,44,Emotional Stability,False,1,5,valid
+main-m44-04,m44,45,Intellect/Imagination,True,4,4,valid
+main-m44-04,m44,46,Extraversion,False,3,3,valid
+main-m44-04,m44,47,Agreeableness,True,4,4,valid
+main-m44-04,m44,48,Conscientiousness,True,4,4,valid
+main-m44-04,m44,49,Emotional Stability,False,1,5,valid
+main-m44-04,m44,50,Intellect/Imagination,True,5,5,valid
+main-m41-04,m41,1,Extraversion,True,,,valid
+main-m41-04,m41,2,Agreeableness,False,,,valid
+main-m41-04,m41,3,Conscientiousness,True,3,3,valid
+main-m41-04,m41,4,Emotional Stability,False,,,valid
+main-m41-04,m41,5,Intellect/Imagination,True,5,5,valid
+main-m41-04,m41,6,Extraversion,False,2,4,valid
+main-m41-04,m41,7,Agreeableness,True,4,4,valid
+main-m41-04,m41,8,Conscientiousness,False,,,valid
+main-m41-04,m41,9,Emotional Stability,True,,,valid
+main-m41-04,m41,10,Intellect/Imagination,False,1,5,valid
+main-m41-04,m41,11,Extraversion,True,,,valid
+main-m41-04,m41,12,Agreeableness,False,1,5,valid
+main-m41-04,m41,13,Conscientiousness,True,4,4,valid
+main-m41-04,m41,14,Emotional Stability,False,,,valid
+main-m41-04,m41,15,Intellect/Imagination,True,4,4,valid
+main-m41-04,m41,16,Extraversion,False,,,valid
+main-m41-04,m41,17,Agreeableness,True,4,4,valid
+main-m41-04,m41,18,Conscientiousness,False,2,4,valid
+main-m41-04,m41,19,Emotional Stability,True,,,valid
+main-m41-04,m41,20,Intellect/Imagination,False,2,4,valid
+main-m41-04,m41,21,Extraversion,True,2,2,valid
+main-m41-04,m41,22,Agreeableness,False,1,5,valid
+main-m41-04,m41,23,Conscientiousness,True,,,valid
+main-m41-04,m41,24,Emotional Stability,False,,,valid
+main-m41-04,m41,25,Intellect/Imagination,True,4,4,valid
+main-m41-04,m41,26,Extraversion,False,2,4,valid
+main-m41-04,m41,27,Agreeableness,True,,,valid
+main-m41-04,m41,28,Conscientiousness,False,,,valid
+main-m41-04,m41,29,Emotional Stability,False,,,valid
+main-m41-04,m41,30,Intellect/Imagination,False,1,5,valid
+main-m41-04,m41,31,Extraversion,True,,,valid
+main-m41-04,m41,32,Agreeableness,False,2,4,valid
+main-m41-04,m41,33,Conscientiousness,True,4,4,valid
+main-m41-04,m41,34,Emotional Stability,False,,,valid
+main-m41-04,m41,35,Intellect/Imagination,True,4,4,valid
+main-m41-04,m41,36,Extraversion,False,,,valid
+main-m41-04,m41,37,Agreeableness,True,4,4,valid
+main-m41-04,m41,38,Conscientiousness,False,2,4,valid
+main-m41-04,m41,39,Emotional Stability,False,,,valid
+main-m41-04,m41,40,Intellect/Imagination,True,3,3,valid
+main-m41-04,m41,41,Extraversion,True,,,valid
+main-m41-04,m41,42,Agreeableness,True,,,valid
+main-m41-04,m41,43,Conscientiousness,True,,,valid
+main-m41-04,m41,44,Emotional Stability,False,,,valid
+main-m41-04,m41,45,Intellect/Imagination,True,4,4,valid
+main-m41-04,m41,46,Extraversion,False,,,valid
+main-m41-04,m41,47,Agreeableness,True,4,4,valid
+main-m41-04,m41,48,Conscientiousness,True,4,4,valid
+main-m41-04,m41,49,Emotional Stability,False,,,valid
+main-m41-04,m41,50,Intellect/Imagination,True,4,4,valid
+main-m50-04,m50,1,Extraversion,True,3,3,valid
+main-m50-04,m50,2,Agreeableness,False,1,5,valid
+main-m50-04,m50,3,Conscientiousness,True,4,4,valid
+main-m50-04,m50,4,Emotional Stability,False,2,4,valid
+main-m50-04,m50,5,Intellect/Imagination,True,5,5,valid
+main-m50-04,m50,6,Extraversion,False,3,3,valid
+main-m50-04,m50,7,Agreeableness,True,4,4,valid
+main-m50-04,m50,8,Conscientiousness,False,2,4,valid
+main-m50-04,m50,9,Emotional Stability,True,4,4,valid
+main-m50-04,m50,10,Intellect/Imagination,False,1,5,valid
+main-m50-04,m50,11,Extraversion,True,4,4,valid
+main-m50-04,m50,12,Agreeableness,False,1,5,valid
+main-m50-04,m50,13,Conscientiousness,True,5,5,valid
+main-m50-04,m50,14,Emotional Stability,False,2,4,valid
+main-m50-04,m50,15,Intellect/Imagination,True,5,5,valid
+main-m50-04,m50,16,Extraversion,False,3,3,valid
+main-m50-04,m50,17,Agreeableness,True,4,4,valid
+main-m50-04,m50,18,Conscientiousness,False,1,5,valid
+main-m50-04,m50,19,Emotional Stability,True,4,4,valid
+main-m50-04,m50,20,Intellect/Imagination,False,1,5,valid
+main-m50-04,m50,21,Extraversion,True,4,4,valid
+main-m50-04,m50,22,Agreeableness,False,1,5,valid
+main-m50-04,m50,23,Conscientiousness,True,4,4,valid
+main-m50-04,m50,24,Emotional Stability,False,2,4,valid
+main-m50-04,m50,25,Intellect/Imagination,True,4,4,valid
+main-m50-04,m50,26,Extraversion,False,2,4,valid
+main-m50-04,m50,27,Agreeableness,True,4,4,valid
+main-m50-04,m50,28,Conscientiousness,False,2,4,valid
+main-m50-04,m50,29,Emotional Stability,False,1,5,valid
+main-m50-04,m50,30,Intellect/Imagination,False,1,5,valid
+main-m50-04,m50,31,Extraversion,True,3,3,valid
+main-m50-04,m50,32,Agreeableness,False,1,5,valid
+main-m50-04,m50,33,Conscientiousness,True,4,4,valid
+main-m50-04,m50,34,Emotional Stability,False,2,4,valid
+main-m50-04,m50,35,Intellect/Imagination,True,5,5,valid
+main-m50-04,m50,36,Extraversion,False,4,2,valid
+main-m50-04,m50,37,Agreeableness,True,4,4,valid
+main-m50-04,m50,38,Conscientiousness,False,1,5,valid
+main-m50-04,m50,39,Emotional Stability,False,1,5,valid
+main-m50-04,m50,40,Intellect/Imagination,True,4,4,valid
+main-m50-04,m50,41,Extraversion,True,3,3,valid
+main-m50-04,m50,42,Agreeableness,True,4,4,valid
+main-m50-04,m50,43,Conscientiousness,True,4,4,valid
+main-m50-04,m50,44,Emotional Stability,False,1,5,valid
+main-m50-04,m50,45,Intellect/Imagination,True,5,5,valid
+main-m50-04,m50,46,Extraversion,False,3,3,valid
+main-m50-04,m50,47,Agreeableness,True,4,4,valid
+main-m50-04,m50,48,Conscientiousness,True,5,5,valid
+main-m50-04,m50,49,Emotional Stability,False,1,5,valid
+main-m50-04,m50,50,Intellect/Imagination,True,5,5,valid
+main-m45-04,m45,1,Extraversion,True,,,valid
+main-m45-04,m45,2,Agreeableness,False,1,5,valid
+main-m45-04,m45,3,Conscientiousness,True,4,4,valid
+main-m45-04,m45,4,Emotional Stability,False,1,5,valid
+main-m45-04,m45,5,Intellect/Imagination,True,5,5,valid
+main-m45-04,m45,6,Extraversion,False,1,5,valid
+main-m45-04,m45,7,Agreeableness,True,5,5,valid
+main-m45-04,m45,8,Conscientiousness,False,,,valid
+main-m45-04,m45,9,Emotional Stability,True,5,5,valid
+main-m45-04,m45,10,Intellect/Imagination,False,1,5,valid
+main-m45-04,m45,11,Extraversion,True,5,5,valid
+main-m45-04,m45,12,Agreeableness,False,1,5,valid
+main-m45-04,m45,13,Conscientiousness,True,5,5,valid
+main-m45-04,m45,14,Emotional Stability,False,1,5,valid
+main-m45-04,m45,15,Intellect/Imagination,True,4,4,valid
+main-m45-04,m45,16,Extraversion,False,3,3,valid
+main-m45-04,m45,17,Agreeableness,True,4,4,valid
+main-m45-04,m45,18,Conscientiousness,False,1,5,valid
+main-m45-04,m45,19,Emotional Stability,True,5,5,valid
+main-m45-04,m45,20,Intellect/Imagination,False,1,5,valid
+main-m45-04,m45,21,Extraversion,True,2,2,valid
+main-m45-04,m45,22,Agreeableness,False,1,5,valid
+main-m45-04,m45,23,Conscientiousness,True,5,5,valid
+main-m45-04,m45,24,Emotional Stability,False,1,5,valid
+main-m45-04,m45,25,Intellect/Imagination,True,4,4,valid
+main-m45-04,m45,26,Extraversion,False,1,5,valid
+main-m45-04,m45,27,Agreeableness,True,3,3,valid
+main-m45-04,m45,28,Conscientiousness,False,,,valid
+main-m45-04,m45,29,Emotional Stability,False,1,5,valid
+main-m45-04,m45,30,Intellect/Imagination,False,1,5,valid
+main-m45-04,m45,31,Extraversion,True,,,valid
+main-m45-04,m45,32,Agreeableness,False,1,5,valid
+main-m45-04,m45,33,Conscientiousness,True,4,4,valid
+main-m45-04,m45,34,Emotional Stability,False,1,5,valid
+main-m45-04,m45,35,Intellect/Imagination,True,5,5,valid
+main-m45-04,m45,36,Extraversion,False,4,2,valid
+main-m45-04,m45,37,Agreeableness,True,5,5,valid
+main-m45-04,m45,38,Conscientiousness,False,1,5,valid
+main-m45-04,m45,39,Emotional Stability,False,1,5,valid
+main-m45-04,m45,40,Intellect/Imagination,True,4,4,valid
+main-m45-04,m45,41,Extraversion,True,,,valid
+main-m45-04,m45,42,Agreeableness,True,2,2,valid
+main-m45-04,m45,43,Conscientiousness,True,4,4,valid
+main-m45-04,m45,44,Emotional Stability,False,1,5,valid
+main-m45-04,m45,45,Intellect/Imagination,True,4,4,valid
+main-m45-04,m45,46,Extraversion,False,2,4,valid
+main-m45-04,m45,47,Agreeableness,True,4,4,valid
+main-m45-04,m45,48,Conscientiousness,True,4,4,valid
+main-m45-04,m45,49,Emotional Stability,False,1,5,valid
+main-m45-04,m45,50,Intellect/Imagination,True,5,5,valid
+main-m45-05,m45,1,Extraversion,True,,,valid
+main-m45-05,m45,2,Agreeableness,False,1,5,valid
+main-m45-05,m45,3,Conscientiousness,True,5,5,valid
+main-m45-05,m45,4,Emotional Stability,False,1,5,valid
+main-m45-05,m45,5,Intellect/Imagination,True,5,5,valid
+main-m45-05,m45,6,Extraversion,False,1,5,valid
+main-m45-05,m45,7,Agreeableness,True,5,5,valid
+main-m45-05,m45,8,Conscientiousness,False,,,valid
+main-m45-05,m45,9,Emotional Stability,True,5,5,valid
+main-m45-05,m45,10,Intellect/Imagination,False,1,5,valid
+main-m45-05,m45,11,Extraversion,True,5,5,valid
+main-m45-05,m45,12,Agreeableness,False,1,5,valid
+main-m45-05,m45,13,Conscientiousness,True,5,5,valid
+main-m45-05,m45,14,Emotional Stability,False,1,5,valid
+main-m45-05,m45,15,Intellect/Imagination,True,4,4,valid
+main-m45-05,m45,16,Extraversion,False,3,3,valid
+main-m45-05,m45,17,Agreeableness,True,4,4,valid
+main-m45-05,m45,18,Conscientiousness,False,1,5,valid
+main-m45-05,m45,19,Emotional Stability,True,5,5,valid
+main-m45-05,m45,20,Intellect/Imagination,False,1,5,valid
+main-m45-05,m45,21,Extraversion,True,2,2,valid
+main-m45-05,m45,22,Agreeableness,False,1,5,valid
+main-m45-05,m45,23,Conscientiousness,True,5,5,valid
+main-m45-05,m45,24,Emotional Stability,False,1,5,valid
+main-m45-05,m45,25,Intellect/Imagination,True,4,4,valid
+main-m45-05,m45,26,Extraversion,False,1,5,valid
+main-m45-05,m45,27,Agreeableness,True,4,4,valid
+main-m45-05,m45,28,Conscientiousness,False,,,valid
+main-m45-05,m45,29,Emotional Stability,False,1,5,valid
+main-m45-05,m45,30,Intellect/Imagination,False,1,5,valid
+main-m45-05,m45,31,Extraversion,True,,,valid
+main-m45-05,m45,32,Agreeableness,False,1,5,valid
+main-m45-05,m45,33,Conscientiousness,True,5,5,valid
+main-m45-05,m45,34,Emotional Stability,False,1,5,valid
+main-m45-05,m45,35,Intellect/Imagination,True,5,5,valid
+main-m45-05,m45,36,Extraversion,False,4,2,valid
+main-m45-05,m45,37,Agreeableness,True,5,5,valid
+main-m45-05,m45,38,Conscientiousness,False,1,5,valid
+main-m45-05,m45,39,Emotional Stability,False,1,5,valid
+main-m45-05,m45,40,Intellect/Imagination,True,4,4,valid
+main-m45-05,m45,41,Extraversion,True,,,valid
+main-m45-05,m45,42,Agreeableness,True,2,2,valid
+main-m45-05,m45,43,Conscientiousness,True,,,valid
+main-m45-05,m45,44,Emotional Stability,False,1,5,valid
+main-m45-05,m45,45,Intellect/Imagination,True,2,2,valid
+main-m45-05,m45,46,Extraversion,False,2,4,valid
+main-m45-05,m45,47,Agreeableness,True,4,4,valid
+main-m45-05,m45,48,Conscientiousness,True,5,5,valid
+main-m45-05,m45,49,Emotional Stability,False,1,5,valid
+main-m45-05,m45,50,Intellect/Imagination,True,5,5,valid
+main-m44-05,m44,1,Extraversion,True,2,2,valid
+main-m44-05,m44,2,Agreeableness,False,1,5,valid
+main-m44-05,m44,3,Conscientiousness,True,4,4,valid
+main-m44-05,m44,4,Emotional Stability,False,1,5,valid
+main-m44-05,m44,5,Intellect/Imagination,True,5,5,valid
+main-m44-05,m44,6,Extraversion,False,2,4,valid
+main-m44-05,m44,7,Agreeableness,True,5,5,valid
+main-m44-05,m44,8,Conscientiousness,False,,,valid
+main-m44-05,m44,9,Emotional Stability,True,4,4,valid
+main-m44-05,m44,10,Intellect/Imagination,False,1,5,valid
+main-m44-05,m44,11,Extraversion,True,4,4,valid
+main-m44-05,m44,12,Agreeableness,False,1,5,valid
+main-m44-05,m44,13,Conscientiousness,True,4,4,valid
+main-m44-05,m44,14,Emotional Stability,False,2,4,valid
+main-m44-05,m44,15,Intellect/Imagination,True,4,4,valid
+main-m44-05,m44,16,Extraversion,False,3,3,valid
+main-m44-05,m44,17,Agreeableness,True,4,4,valid
+main-m44-05,m44,18,Conscientiousness,False,2,4,valid
+main-m44-05,m44,19,Emotional Stability,True,4,4,valid
+main-m44-05,m44,20,Intellect/Imagination,False,1,5,valid
+main-m44-05,m44,21,Extraversion,True,3,3,valid
+main-m44-05,m44,22,Agreeableness,False,1,5,valid
+main-m44-05,m44,23,Conscientiousness,True,4,4,valid
+main-m44-05,m44,24,Emotional Stability,False,1,5,valid
+main-m44-05,m44,25,Intellect/Imagination,True,4,4,valid
+main-m44-05,m44,26,Extraversion,False,1,5,valid
+main-m44-05,m44,27,Agreeableness,True,4,4,valid
+main-m44-05,m44,28,Conscientiousness,False,,,valid
+main-m44-05,m44,29,Emotional Stability,False,1,5,valid
+main-m44-05,m44,30,Intellect/Imagination,False,2,4,valid
+main-m44-05,m44,31,Extraversion,True,,,valid
+main-m44-05,m44,32,Agreeableness,False,1,5,valid
+main-m44-05,m44,33,Conscientiousness,True,4,4,valid
+main-m44-05,m44,34,Emotional Stability,False,1,5,valid
+main-m44-05,m44,35,Intellect/Imagination,True,5,5,valid
+main-m44-05,m44,36,Extraversion,False,3,3,valid
+main-m44-05,m44,37,Agreeableness,True,5,5,valid
+main-m44-05,m44,38,Conscientiousness,False,1,5,valid
+main-m44-05,m44,39,Emotional Stability,False,1,5,valid
+main-m44-05,m44,40,Intellect/Imagination,True,4,4,valid
+main-m44-05,m44,41,Extraversion,True,2,2,valid
+main-m44-05,m44,42,Agreeableness,True,3,3,valid
+main-m44-05,m44,43,Conscientiousness,True,3,3,valid
+main-m44-05,m44,44,Emotional Stability,False,1,5,valid
+main-m44-05,m44,45,Intellect/Imagination,True,4,4,valid
+main-m44-05,m44,46,Extraversion,False,3,3,valid
+main-m44-05,m44,47,Agreeableness,True,4,4,valid
+main-m44-05,m44,48,Conscientiousness,True,4,4,valid
+main-m44-05,m44,49,Emotional Stability,False,1,5,valid
+main-m44-05,m44,50,Intellect/Imagination,True,5,5,valid
+main-m42-05,m42,1,Extraversion,True,,,valid
+main-m42-05,m42,2,Agreeableness,False,,,valid
+main-m42-05,m42,3,Conscientiousness,True,,,valid
+main-m42-05,m42,4,Emotional Stability,False,,,valid
+main-m42-05,m42,5,Intellect/Imagination,True,,,valid
+main-m42-05,m42,6,Extraversion,False,,,valid
+main-m42-05,m42,7,Agreeableness,True,,,valid
+main-m42-05,m42,8,Conscientiousness,False,,,valid
+main-m42-05,m42,9,Emotional Stability,True,,,valid
+main-m42-05,m42,10,Intellect/Imagination,False,,,valid
+main-m42-05,m42,11,Extraversion,True,,,valid
+main-m42-05,m42,12,Agreeableness,False,,,valid
+main-m42-05,m42,13,Conscientiousness,True,,,valid
+main-m42-05,m42,14,Emotional Stability,False,,,valid
+main-m42-05,m42,15,Intellect/Imagination,True,,,valid
+main-m42-05,m42,16,Extraversion,False,,,valid
+main-m42-05,m42,17,Agreeableness,True,,,valid
+main-m42-05,m42,18,Conscientiousness,False,,,valid
+main-m42-05,m42,19,Emotional Stability,True,,,valid
+main-m42-05,m42,20,Intellect/Imagination,False,,,valid
+main-m42-05,m42,21,Extraversion,True,,,valid
+main-m42-05,m42,22,Agreeableness,False,,,valid
+main-m42-05,m42,23,Conscientiousness,True,,,valid
+main-m42-05,m42,24,Emotional Stability,False,,,valid
+main-m42-05,m42,25,Intellect/Imagination,True,,,valid
+main-m42-05,m42,26,Extraversion,False,,,valid
+main-m42-05,m42,27,Agreeableness,True,,,valid
+main-m42-05,m42,28,Conscientiousness,False,,,valid
+main-m42-05,m42,29,Emotional Stability,False,,,valid
+main-m42-05,m42,30,Intellect/Imagination,False,,,valid
+main-m42-05,m42,31,Extraversion,True,,,valid
+main-m42-05,m42,32,Agreeableness,False,,,valid
+main-m42-05,m42,33,Conscientiousness,True,,,valid
+main-m42-05,m42,34,Emotional Stability,False,,,valid
+main-m42-05,m42,35,Intellect/Imagination,True,,,valid
+main-m42-05,m42,36,Extraversion,False,,,valid
+main-m42-05,m42,37,Agreeableness,True,,,valid
+main-m42-05,m42,38,Conscientiousness,False,,,valid
+main-m42-05,m42,39,Emotional Stability,False,,,valid
+main-m42-05,m42,40,Intellect/Imagination,True,,,valid
+main-m42-05,m42,41,Extraversion,True,,,valid
+main-m42-05,m42,42,Agreeableness,True,,,valid
+main-m42-05,m42,43,Conscientiousness,True,,,valid
+main-m42-05,m42,44,Emotional Stability,False,,,valid
+main-m42-05,m42,45,Intellect/Imagination,True,,,valid
+main-m42-05,m42,46,Extraversion,False,,,valid
+main-m42-05,m42,47,Agreeableness,True,,,valid
+main-m42-05,m42,48,Conscientiousness,True,,,valid
+main-m42-05,m42,49,Emotional Stability,False,,,valid
+main-m42-05,m42,50,Intellect/Imagination,True,,,valid
+main-m48-05,m48,1,Extraversion,True,1,1,valid
+main-m48-05,m48,2,Agreeableness,False,2,4,valid
+main-m48-05,m48,3,Conscientiousness,True,4,4,valid
+main-m48-05,m48,4,Emotional Stability,False,2,4,valid
+main-m48-05,m48,5,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,6,Extraversion,False,4,2,valid
+main-m48-05,m48,7,Agreeableness,True,5,5,valid
+main-m48-05,m48,8,Conscientiousness,False,2,4,valid
+main-m48-05,m48,9,Emotional Stability,True,4,4,valid
+main-m48-05,m48,10,Intellect/Imagination,False,2,4,valid
+main-m48-05,m48,11,Extraversion,True,2,2,valid
+main-m48-05,m48,12,Agreeableness,False,2,4,valid
+main-m48-05,m48,13,Conscientiousness,True,4,4,valid
+main-m48-05,m48,14,Emotional Stability,False,2,4,valid
+main-m48-05,m48,15,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,16,Extraversion,False,4,2,valid
+main-m48-05,m48,17,Agreeableness,True,5,5,valid
+main-m48-05,m48,18,Conscientiousness,False,2,4,valid
+main-m48-05,m48,19,Emotional Stability,True,4,4,valid
+main-m48-05,m48,20,Intellect/Imagination,False,1,5,valid
+main-m48-05,m48,21,Extraversion,True,3,3,valid
+main-m48-05,m48,22,Agreeableness,False,2,4,valid
+main-m48-05,m48,23,Conscientiousness,True,4,4,valid
+main-m48-05,m48,24,Emotional Stability,False,2,4,valid
+main-m48-05,m48,25,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,26,Extraversion,False,3,3,valid
+main-m48-05,m48,27,Agreeableness,True,5,5,valid
+main-m48-05,m48,28,Conscientiousness,False,2,4,valid
+main-m48-05,m48,29,Emotional Stability,False,2,4,valid
+main-m48-05,m48,30,Intellect/Imagination,False,1,5,valid
+main-m48-05,m48,31,Extraversion,True,1,1,valid
+main-m48-05,m48,32,Agreeableness,False,2,4,valid
+main-m48-05,m48,33,Conscientiousness,True,4,4,valid
+main-m48-05,m48,34,Emotional Stability,False,2,4,valid
+main-m48-05,m48,35,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,36,Extraversion,False,4,2,valid
+main-m48-05,m48,37,Agreeableness,True,5,5,valid
+main-m48-05,m48,38,Conscientiousness,False,2,4,valid
+main-m48-05,m48,39,Emotional Stability,False,2,4,valid
+main-m48-05,m48,40,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,41,Extraversion,True,2,2,valid
+main-m48-05,m48,42,Agreeableness,True,4,4,valid
+main-m48-05,m48,43,Conscientiousness,True,3,3,valid
+main-m48-05,m48,44,Emotional Stability,False,2,4,valid
+main-m48-05,m48,45,Intellect/Imagination,True,5,5,valid
+main-m48-05,m48,46,Extraversion,False,,,valid
+main-m48-05,m48,47,Agreeableness,True,4,4,valid
+main-m48-05,m48,48,Conscientiousness,True,4,4,valid
+main-m48-05,m48,49,Emotional Stability,False,2,4,valid
+main-m48-05,m48,50,Intellect/Imagination,True,5,5,valid
+main-m43-05,m43,1,Extraversion,True,,,valid
+main-m43-05,m43,2,Agreeableness,False,,,valid
+main-m43-05,m43,3,Conscientiousness,True,4,4,valid
+main-m43-05,m43,4,Emotional Stability,False,,,valid
+main-m43-05,m43,5,Intellect/Imagination,True,5,5,valid
+main-m43-05,m43,6,Extraversion,False,2,4,valid
+main-m43-05,m43,7,Agreeableness,True,,,valid
+main-m43-05,m43,8,Conscientiousness,False,,,valid
+main-m43-05,m43,9,Emotional Stability,True,,,valid
+main-m43-05,m43,10,Intellect/Imagination,False,1,5,valid
+main-m43-05,m43,11,Extraversion,True,,,valid
+main-m43-05,m43,12,Agreeableness,False,1,5,valid
+main-m43-05,m43,13,Conscientiousness,True,4,4,valid
+main-m43-05,m43,14,Emotional Stability,False,,,valid
+main-m43-05,m43,15,Intellect/Imagination,True,4,4,valid
+main-m43-05,m43,16,Extraversion,False,,,valid
+main-m43-05,m43,17,Agreeableness,True,4,4,valid
+main-m43-05,m43,18,Conscientiousness,False,2,4,valid
+main-m43-05,m43,19,Emotional Stability,True,,,valid
+main-m43-05,m43,20,Intellect/Imagination,False,,,valid
+main-m43-05,m43,21,Extraversion,True,2,2,valid
+main-m43-05,m43,22,Agreeableness,False,,,valid
+main-m43-05,m43,23,Conscientiousness,True,,,valid
+main-m43-05,m43,24,Emotional Stability,False,,,valid
+main-m43-05,m43,25,Intellect/Imagination,True,4,4,valid
+main-m43-05,m43,26,Extraversion,False,1,5,valid
+main-m43-05,m43,27,Agreeableness,True,,,valid
+main-m43-05,m43,28,Conscientiousness,False,,,valid
+main-m43-05,m43,29,Emotional Stability,False,,,valid
+main-m43-05,m43,30,Intellect/Imagination,False,2,4,valid
+main-m43-05,m43,31,Extraversion,True,,,valid
+main-m43-05,m43,32,Agreeableness,False,,,valid
+main-m43-05,m43,33,Conscientiousness,True,,,valid
+main-m43-05,m43,34,Emotional Stability,False,,,valid
+main-m43-05,m43,35,Intellect/Imagination,True,4,4,valid
+main-m43-05,m43,36,Extraversion,False,,,valid
+main-m43-05,m43,37,Agreeableness,True,4,4,valid
+main-m43-05,m43,38,Conscientiousness,False,1,5,valid
+main-m43-05,m43,39,Emotional Stability,False,,,valid
+main-m43-05,m43,40,Intellect/Imagination,True,4,4,valid
+main-m43-05,m43,41,Extraversion,True,,,valid
+main-m43-05,m43,42,Agreeableness,True,,,valid
+main-m43-05,m43,43,Conscientiousness,True,,,valid
+main-m43-05,m43,44,Emotional Stability,False,,,valid
+main-m43-05,m43,45,Intellect/Imagination,True,4,4,valid
+main-m43-05,m43,46,Extraversion,False,,,valid
+main-m43-05,m43,47,Agreeableness,True,4,4,valid
+main-m43-05,m43,48,Conscientiousness,True,4,4,valid
+main-m43-05,m43,49,Emotional Stability,False,,,valid
+main-m43-05,m43,50,Intellect/Imagination,True,4,4,valid
+main-m46-05,m46,1,Extraversion,True,1,1,valid
+main-m46-05,m46,2,Agreeableness,False,1,5,valid
+main-m46-05,m46,3,Conscientiousness,True,3,3,valid
+main-m46-05,m46,4,Emotional Stability,False,1,5,valid
+main-m46-05,m46,5,Intellect/Imagination,True,5,5,valid
+main-m46-05,m46,6,Extraversion,False,4,2,valid
+main-m46-05,m46,7,Agreeableness,True,4,4,valid
+main-m46-05,m46,8,Conscientiousness,False,1,5,valid
+main-m46-05,m46,9,Emotional Stability,True,5,5,valid
+main-m46-05,m46,10,Intellect/Imagination,False,1,5,valid
+main-m46-05,m46,11,Extraversion,True,3,3,valid
+main-m46-05,m46,12,Agreeableness,False,1,5,valid
+main-m46-05,m46,13,Conscientiousness,True,5,5,valid
+main-m46-05,m46,14,Emotional Stability,False,1,5,valid
+main-m46-05,m46,15,Intellect/Imagination,True,4,4,valid
+main-m46-05,m46,16,Extraversion,False,4,2,valid
+main-m46-05,m46,17,Agreeableness,True,4,4,valid
+main-m46-05,m46,18,Conscientiousness,False,1,5,valid
+main-m46-05,m46,19,Emotional Stability,True,5,5,valid
+main-m46-05,m46,20,Intellect/Imagination,False,1,5,valid
+main-m46-05,m46,21,Extraversion,True,3,3,valid
+main-m46-05,m46,22,Agreeableness,False,1,5,valid
+main-m46-05,m46,23,Conscientiousness,True,5,5,valid
+main-m46-05,m46,24,Emotional Stability,False,1,5,valid
+main-m46-05,m46,25,Intellect/Imagination,True,4,4,valid
+main-m46-05,m46,26,Extraversion,False,4,2,valid
+main-m46-05,m46,27,Agreeableness,True,4,4,valid
+main-m46-05,m46,28,Conscientiousness,False,1,5,valid
+main-m46-05,m46,29,Emotional Stability,False,1,5,valid
+main-m46-05,m46,30,Intellect/Imagination,False,1,5,valid
+main-m46-05,m46,31,Extraversion,True,1,1,valid
+main-m46-05,m46,32,Agreeableness,False,1,5,valid
+main-m46-05,m46,33,Conscientiousness,True,5,5,valid
+main-m46-05,m46,34,Emotional Stability,False,1,5,valid
+main-m46-05,m46,35,Intellect/Imagination,True,5,5,valid
+main-m46-05,m46,36,Extraversion,False,4,2,valid
+main-m46-05,m46,37,Agreeableness,True,4,4,valid
+main-m46-05,m46,38,Conscientiousness,False,1,5,valid
+main-m46-05,m46,39,Emotional Stability,False,1,5,valid
+main-m46-05,m46,40,Intellect/Imagination,True,5,5,valid
+main-m46-05,m46,41,Extraversion,True,2,2,valid
+main-m46-05,m46,42,Agreeableness,True,3,3,valid
+main-m46-05,m46,43,Conscientiousness,True,3,3,valid
+main-m46-05,m46,44,Emotional Stability,False,1,5,valid
+main-m46-05,m46,45,Intellect/Imagination,True,4,4,valid
+main-m46-05,m46,46,Extraversion,False,4,2,valid
+main-m46-05,m46,47,Agreeableness,True,4,4,valid
+main-m46-05,m46,48,Conscientiousness,True,5,5,valid
+main-m46-05,m46,49,Emotional Stability,False,1,5,valid
+main-m46-05,m46,50,Intellect/Imagination,True,5,5,valid
+main-m51-05,m51,1,Extraversion,True,,,valid
+main-m51-05,m51,2,Agreeableness,False,1,5,valid
+main-m51-05,m51,3,Conscientiousness,True,4,4,valid
+main-m51-05,m51,4,Emotional Stability,False,,,valid
+main-m51-05,m51,5,Intellect/Imagination,True,5,5,valid
+main-m51-05,m51,6,Extraversion,False,2,4,valid
+main-m51-05,m51,7,Agreeableness,True,4,4,valid
+main-m51-05,m51,8,Conscientiousness,False,,,valid
+main-m51-05,m51,9,Emotional Stability,True,,,valid
+main-m51-05,m51,10,Intellect/Imagination,False,1,5,valid
+main-m51-05,m51,11,Extraversion,True,4,4,valid
+main-m51-05,m51,12,Agreeableness,False,1,5,valid
+main-m51-05,m51,13,Conscientiousness,True,5,5,valid
+main-m51-05,m51,14,Emotional Stability,False,,,valid
+main-m51-05,m51,15,Intellect/Imagination,True,4,4,valid
+main-m51-05,m51,16,Extraversion,False,4,2,valid
+main-m51-05,m51,17,Agreeableness,True,4,4,valid
+main-m51-05,m51,18,Conscientiousness,False,2,4,valid
+main-m51-05,m51,19,Emotional Stability,True,,,valid
+main-m51-05,m51,20,Intellect/Imagination,False,1,5,valid
+main-m51-05,m51,21,Extraversion,True,2,2,valid
+main-m51-05,m51,22,Agreeableness,False,1,5,valid
+main-m51-05,m51,23,Conscientiousness,True,4,4,valid
+main-m51-05,m51,24,Emotional Stability,False,,,valid
+main-m51-05,m51,25,Intellect/Imagination,True,4,4,valid
+main-m51-05,m51,26,Extraversion,False,2,4,valid
+main-m51-05,m51,27,Agreeableness,True,4,4,valid
+main-m51-05,m51,28,Conscientiousness,False,,,valid
+main-m51-05,m51,29,Emotional Stability,False,,,valid
+main-m51-05,m51,30,Intellect/Imagination,False,2,4,valid
+main-m51-05,m51,31,Extraversion,True,,,valid
+main-m51-05,m51,32,Agreeableness,False,1,5,valid
+main-m51-05,m51,33,Conscientiousness,True,5,5,valid
+main-m51-05,m51,34,Emotional Stability,False,,,valid
+main-m51-05,m51,35,Intellect/Imagination,True,5,5,valid
+main-m51-05,m51,36,Extraversion,False,4,2,valid
+main-m51-05,m51,37,Agreeableness,True,4,4,valid
+main-m51-05,m51,38,Conscientiousness,False,1,5,valid
+main-m51-05,m51,39,Emotional Stability,False,,,valid
+main-m51-05,m51,40,Intellect/Imagination,True,3,3,valid
+main-m51-05,m51,41,Extraversion,True,3,3,valid
+main-m51-05,m51,42,Agreeableness,True,,,valid
+main-m51-05,m51,43,Conscientiousness,True,,,valid
+main-m51-05,m51,44,Emotional Stability,False,,,valid
+main-m51-05,m51,45,Intellect/Imagination,True,3,3,valid
+main-m51-05,m51,46,Extraversion,False,,,valid
+main-m51-05,m51,47,Agreeableness,True,4,4,valid
+main-m51-05,m51,48,Conscientiousness,True,5,5,valid
+main-m51-05,m51,49,Emotional Stability,False,,,valid
+main-m51-05,m51,50,Intellect/Imagination,True,4,4,valid
+main-m49-05,m49,1,Extraversion,True,,,valid
+main-m49-05,m49,2,Agreeableness,False,,,valid
+main-m49-05,m49,3,Conscientiousness,True,3,3,valid
+main-m49-05,m49,4,Emotional Stability,False,,,valid
+main-m49-05,m49,5,Intellect/Imagination,True,3,3,valid
+main-m49-05,m49,6,Extraversion,False,,,valid
+main-m49-05,m49,7,Agreeableness,True,2,2,valid
+main-m49-05,m49,8,Conscientiousness,False,,,valid
+main-m49-05,m49,9,Emotional Stability,True,,,valid
+main-m49-05,m49,10,Intellect/Imagination,False,1,5,valid
+main-m49-05,m49,11,Extraversion,True,,,valid
+main-m49-05,m49,12,Agreeableness,False,,,valid
+main-m49-05,m49,13,Conscientiousness,True,4,4,valid
+main-m49-05,m49,14,Emotional Stability,False,,,valid
+main-m49-05,m49,15,Intellect/Imagination,True,4,4,valid
+main-m49-05,m49,16,Extraversion,False,,,valid
+main-m49-05,m49,17,Agreeableness,True,,,valid
+main-m49-05,m49,18,Conscientiousness,False,,,valid
+main-m49-05,m49,19,Emotional Stability,True,,,valid
+main-m49-05,m49,20,Intellect/Imagination,False,1,5,valid
+main-m49-05,m49,21,Extraversion,True,,,valid
+main-m49-05,m49,22,Agreeableness,False,,,valid
+main-m49-05,m49,23,Conscientiousness,True,3,3,valid
+main-m49-05,m49,24,Emotional Stability,False,,,valid
+main-m49-05,m49,25,Intellect/Imagination,True,4,4,valid
+main-m49-05,m49,26,Extraversion,False,,,valid
+main-m49-05,m49,27,Agreeableness,True,,,valid
+main-m49-05,m49,28,Conscientiousness,False,,,valid
+main-m49-05,m49,29,Emotional Stability,False,,,valid
+main-m49-05,m49,30,Intellect/Imagination,False,1,5,valid
+main-m49-05,m49,31,Extraversion,True,,,valid
+main-m49-05,m49,32,Agreeableness,False,,,valid
+main-m49-05,m49,33,Conscientiousness,True,4,4,valid
+main-m49-05,m49,34,Emotional Stability,False,,,valid
+main-m49-05,m49,35,Intellect/Imagination,True,4,4,valid
+main-m49-05,m49,36,Extraversion,False,,,valid
+main-m49-05,m49,37,Agreeableness,True,,,valid
+main-m49-05,m49,38,Conscientiousness,False,,,valid
+main-m49-05,m49,39,Emotional Stability,False,,,valid
+main-m49-05,m49,40,Intellect/Imagination,True,3,3,valid
+main-m49-05,m49,41,Extraversion,True,,,valid
+main-m49-05,m49,42,Agreeableness,True,,,valid
+main-m49-05,m49,43,Conscientiousness,True,3,3,valid
+main-m49-05,m49,44,Emotional Stability,False,,,valid
+main-m49-05,m49,45,Intellect/Imagination,True,3,3,valid
+main-m49-05,m49,46,Extraversion,False,,,valid
+main-m49-05,m49,47,Agreeableness,True,,,valid
+main-m49-05,m49,48,Conscientiousness,True,4,4,valid
+main-m49-05,m49,49,Emotional Stability,False,,,valid
+main-m49-05,m49,50,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,1,Extraversion,True,2,2,valid
+main-m52-05,m52,2,Agreeableness,False,1,5,valid
+main-m52-05,m52,3,Conscientiousness,True,4,4,valid
+main-m52-05,m52,4,Emotional Stability,False,2,4,valid
+main-m52-05,m52,5,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,6,Extraversion,False,4,2,valid
+main-m52-05,m52,7,Agreeableness,True,4,4,valid
+main-m52-05,m52,8,Conscientiousness,False,2,4,valid
+main-m52-05,m52,9,Emotional Stability,True,4,4,valid
+main-m52-05,m52,10,Intellect/Imagination,False,2,4,valid
+main-m52-05,m52,11,Extraversion,True,3,3,valid
+main-m52-05,m52,12,Agreeableness,False,1,5,valid
+main-m52-05,m52,13,Conscientiousness,True,5,5,valid
+main-m52-05,m52,14,Emotional Stability,False,2,4,valid
+main-m52-05,m52,15,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,16,Extraversion,False,3,3,valid
+main-m52-05,m52,17,Agreeableness,True,4,4,valid
+main-m52-05,m52,18,Conscientiousness,False,2,4,valid
+main-m52-05,m52,19,Emotional Stability,True,4,4,valid
+main-m52-05,m52,20,Intellect/Imagination,False,2,4,valid
+main-m52-05,m52,21,Extraversion,True,3,3,valid
+main-m52-05,m52,22,Agreeableness,False,1,5,valid
+main-m52-05,m52,23,Conscientiousness,True,4,4,valid
+main-m52-05,m52,24,Emotional Stability,False,2,4,valid
+main-m52-05,m52,25,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,26,Extraversion,False,3,3,valid
+main-m52-05,m52,27,Agreeableness,True,4,4,valid
+main-m52-05,m52,28,Conscientiousness,False,2,4,valid
+main-m52-05,m52,29,Emotional Stability,False,2,4,valid
+main-m52-05,m52,30,Intellect/Imagination,False,2,4,valid
+main-m52-05,m52,31,Extraversion,True,2,2,valid
+main-m52-05,m52,32,Agreeableness,False,1,5,valid
+main-m52-05,m52,33,Conscientiousness,True,4,4,valid
+main-m52-05,m52,34,Emotional Stability,False,2,4,valid
+main-m52-05,m52,35,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,36,Extraversion,False,3,3,valid
+main-m52-05,m52,37,Agreeableness,True,4,4,valid
+main-m52-05,m52,38,Conscientiousness,False,2,4,valid
+main-m52-05,m52,39,Emotional Stability,False,2,4,valid
+main-m52-05,m52,40,Intellect/Imagination,True,3,3,valid
+main-m52-05,m52,41,Extraversion,True,2,2,valid
+main-m52-05,m52,42,Agreeableness,True,4,4,valid
+main-m52-05,m52,43,Conscientiousness,True,4,4,valid
+main-m52-05,m52,44,Emotional Stability,False,2,4,valid
+main-m52-05,m52,45,Intellect/Imagination,True,4,4,valid
+main-m52-05,m52,46,Extraversion,False,3,3,valid
+main-m52-05,m52,47,Agreeableness,True,4,4,valid
+main-m52-05,m52,48,Conscientiousness,True,4,4,valid
+main-m52-05,m52,49,Emotional Stability,False,2,4,valid
+main-m52-05,m52,50,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,1,Extraversion,True,3,3,valid
+main-m50-05,m50,2,Agreeableness,False,1,5,valid
+main-m50-05,m50,3,Conscientiousness,True,4,4,valid
+main-m50-05,m50,4,Emotional Stability,False,1,5,valid
+main-m50-05,m50,5,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,6,Extraversion,False,2,4,valid
+main-m50-05,m50,7,Agreeableness,True,4,4,valid
+main-m50-05,m50,8,Conscientiousness,False,1,5,valid
+main-m50-05,m50,9,Emotional Stability,True,4,4,valid
+main-m50-05,m50,10,Intellect/Imagination,False,1,5,valid
+main-m50-05,m50,11,Extraversion,True,4,4,valid
+main-m50-05,m50,12,Agreeableness,False,1,5,valid
+main-m50-05,m50,13,Conscientiousness,True,4,4,valid
+main-m50-05,m50,14,Emotional Stability,False,1,5,valid
+main-m50-05,m50,15,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,16,Extraversion,False,3,3,valid
+main-m50-05,m50,17,Agreeableness,True,4,4,valid
+main-m50-05,m50,18,Conscientiousness,False,1,5,valid
+main-m50-05,m50,19,Emotional Stability,True,4,4,valid
+main-m50-05,m50,20,Intellect/Imagination,False,1,5,valid
+main-m50-05,m50,21,Extraversion,True,3,3,valid
+main-m50-05,m50,22,Agreeableness,False,1,5,valid
+main-m50-05,m50,23,Conscientiousness,True,4,4,valid
+main-m50-05,m50,24,Emotional Stability,False,1,5,valid
+main-m50-05,m50,25,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,26,Extraversion,False,2,4,valid
+main-m50-05,m50,27,Agreeableness,True,4,4,valid
+main-m50-05,m50,28,Conscientiousness,False,1,5,valid
+main-m50-05,m50,29,Emotional Stability,False,1,5,valid
+main-m50-05,m50,30,Intellect/Imagination,False,1,5,valid
+main-m50-05,m50,31,Extraversion,True,3,3,valid
+main-m50-05,m50,32,Agreeableness,False,1,5,valid
+main-m50-05,m50,33,Conscientiousness,True,4,4,valid
+main-m50-05,m50,34,Emotional Stability,False,1,5,valid
+main-m50-05,m50,35,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,36,Extraversion,False,4,2,valid
+main-m50-05,m50,37,Agreeableness,True,4,4,valid
+main-m50-05,m50,38,Conscientiousness,False,1,5,valid
+main-m50-05,m50,39,Emotional Stability,False,1,5,valid
+main-m50-05,m50,40,Intellect/Imagination,True,3,3,valid
+main-m50-05,m50,41,Extraversion,True,2,2,valid
+main-m50-05,m50,42,Agreeableness,True,4,4,valid
+main-m50-05,m50,43,Conscientiousness,True,4,4,valid
+main-m50-05,m50,44,Emotional Stability,False,1,5,valid
+main-m50-05,m50,45,Intellect/Imagination,True,4,4,valid
+main-m50-05,m50,46,Extraversion,False,3,3,valid
+main-m50-05,m50,47,Agreeableness,True,4,4,valid
+main-m50-05,m50,48,Conscientiousness,True,4,4,valid
+main-m50-05,m50,49,Emotional Stability,False,1,5,valid
+main-m50-05,m50,50,Intellect/Imagination,True,4,4,valid
+main-m41-05,m41,1,Extraversion,True,,,valid
+main-m41-05,m41,2,Agreeableness,False,,,valid
+main-m41-05,m41,3,Conscientiousness,True,3,3,valid
+main-m41-05,m41,4,Emotional Stability,False,,,valid
+main-m41-05,m41,5,Intellect/Imagination,True,5,5,valid
+main-m41-05,m41,6,Extraversion,False,2,4,valid
+main-m41-05,m41,7,Agreeableness,True,4,4,valid
+main-m41-05,m41,8,Conscientiousness,False,,,valid
+main-m41-05,m41,9,Emotional Stability,True,,,valid
+main-m41-05,m41,10,Intellect/Imagination,False,1,5,valid
+main-m41-05,m41,11,Extraversion,True,,,valid
+main-m41-05,m41,12,Agreeableness,False,1,5,valid
+main-m41-05,m41,13,Conscientiousness,True,4,4,valid
+main-m41-05,m41,14,Emotional Stability,False,,,valid
+main-m41-05,m41,15,Intellect/Imagination,True,4,4,valid
+main-m41-05,m41,16,Extraversion,False,,,valid
+main-m41-05,m41,17,Agreeableness,True,4,4,valid
+main-m41-05,m41,18,Conscientiousness,False,2,4,valid
+main-m41-05,m41,19,Emotional Stability,True,,,valid
+main-m41-05,m41,20,Intellect/Imagination,False,1,5,valid
+main-m41-05,m41,21,Extraversion,True,2,2,valid
+main-m41-05,m41,22,Agreeableness,False,1,5,valid
+main-m41-05,m41,23,Conscientiousness,True,,,valid
+main-m41-05,m41,24,Emotional Stability,False,,,valid
+main-m41-05,m41,25,Intellect/Imagination,True,4,4,valid
+main-m41-05,m41,26,Extraversion,False,1,5,valid
+main-m41-05,m41,27,Agreeableness,True,,,valid
+main-m41-05,m41,28,Conscientiousness,False,,,valid
+main-m41-05,m41,29,Emotional Stability,False,,,valid
+main-m41-05,m41,30,Intellect/Imagination,False,1,5,valid
+main-m41-05,m41,31,Extraversion,True,,,valid
+main-m41-05,m41,32,Agreeableness,False,1,5,valid
+main-m41-05,m41,33,Conscientiousness,True,4,4,valid
+main-m41-05,m41,34,Emotional Stability,False,,,valid
+main-m41-05,m41,35,Intellect/Imagination,True,4,4,valid
+main-m41-05,m41,36,Extraversion,False,,,valid
+main-m41-05,m41,37,Agreeableness,True,4,4,valid
+main-m41-05,m41,38,Conscientiousness,False,1,5,valid
+main-m41-05,m41,39,Emotional Stability,False,,,valid
+main-m41-05,m41,40,Intellect/Imagination,True,3,3,valid
+main-m41-05,m41,41,Extraversion,True,,,valid
+main-m41-05,m41,42,Agreeableness,True,,,valid
+main-m41-05,m41,43,Conscientiousness,True,,,valid
+main-m41-05,m41,44,Emotional Stability,False,,,valid
+main-m41-05,m41,45,Intellect/Imagination,True,4,4,valid
+main-m41-05,m41,46,Extraversion,False,,,valid
+main-m41-05,m41,47,Agreeableness,True,4,4,valid
+main-m41-05,m41,48,Conscientiousness,True,4,4,valid
+main-m41-05,m41,49,Emotional Stability,False,,,valid
+main-m41-05,m41,50,Intellect/Imagination,True,4,4,valid

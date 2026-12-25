@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+template.aux
+template.log
+template.out
+.env
+.env.router
+data/frontier/*.lock
+data/step_followup/*.lock
+data/step_8192/*.lock
+data/affordable_additions/*.lock
+data/collection.lock
+data/revision_v2/collection.lock
+data/modern/budget.lock
+data/modern/collection.lock
+*.tmp

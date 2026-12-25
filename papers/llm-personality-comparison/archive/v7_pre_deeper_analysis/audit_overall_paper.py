@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Check prose claims and preserve a sentence-level, version-locked evidence map.
+
+The explicit --record-review operation records the agent's completed reading of
+the text. It is not a substitute for that reading or independent human review.
+"""
+
+import argparse
+import hashlib
+import itertools
+import json
+import re
+
+from api_support import ROOT, now, write_json
+from audit_modern_details import display
+from full_audit import TRAITS, check
+from overall_details import OUT, rows
+
+# Each prose paragraph/caption has an explicit evidence route and claim scope.
+# Interpretations and future-work sentences are identified rather than passed
+# off as quantities established by the arithmetic verifier.
+EVIDENCE = [
+    ("This study compares how", "Empirical summary and scope", "results/overall/summary.json; details.json; independent verification.json; body Sections 4-5"),
+    ("Language models can", "Motivation and alternative explanations", "references 4-8; published item meanings; fixed assistant-self prompt; no mechanism asserted"),
+    ("Earlier studies elicited", "External evidence and interpretation", "literature/REVIEW_NOTES.md; primary methods/results for references 4-8"),
+    ("This study compares 55", "Study question and design", "all five frozen main schedules; overall_protocol.md; model_configurations.csv"),
+    ("The study compares trait", "Contribution and structure", "Sections 2-6; overall analysis outputs; no novelty or priority assertion"),
+    ("This selective narrative", "Review scope", "literature/REVIEW_NOTES.md search/selection record"),
+    ("Miotto,", "External empirical study", "literature/sources/miotto_2022.txt sections 2-3, including response-memory HVS condition; prior factual audit F02"),
+    ("Jiang et al.", "External empirical study and design contrast", "literature/sources/jiang_2023.txt MPI construction and prompting; data/instrument.json; shared prompt"),
+    ("IPIP-50 provides", "Instrument definition and scope", "official IPIP pages 1-3; literature/factcheck/ipip_key.txt; data/instrument.json"),
+    ("Shu et al.", "External empirical study and interpretation", "literature/sources/shu_2024.txt sections 2-3 and perturbation results; prior factual audit F03"),
+    ("Bodroža et al.", "External empirical study and design contrast", "literature/factcheck/bodroza_article.txt methods 2.1-2.3; prior factual audit F04"),
+    ("Serapio-García et al.", "External empirical study and inference boundary", "literature/factcheck/serapio_garcia_article.txt Methods and Discussion; prior factual audit F05"),
+    ("InCharacter evaluates", "External empirical study", "literature/sources/incharacter_2024.txt introduction and section 3; prior factual audit F06"),
+    ("TRAIT contains", "External empirical study", "literature/sources/trait_2025.txt abstract and sections 2-3; hypothetical rather than deployed behavior"),
+    ("Ma et al.'s", "External preprint and construct contrast", "literature/sources/csi_2025.txt sections 3.1-3.4; literature/factcheck/csi_metadata.txt"),
+    ("**Table 1.", "Literature comparison caption", "same eight primary texts; final row checked against overall settings"),
+    ("The purposive panel", "Sampling and scope", "results/overall/candidates.csv; model_settings.json; planning/overall/aa_models.txt and aa_sources.json; frontier_protocol.md"),
+    ("Of 58 screened", "Admission/exclusion facts", "three setup-only candidates; setup attempts for m37/m47/m55; frontier_protocol.md and admissions; no score-based admission"),
+    ("All fifty English", "Administered procedure", "frozen prompts and actual main requests; official questionnaire snapshot; verify_overall.py"),
+    ("The study used three", "Submitted settings", "results/overall/model_configurations.csv and actual request verification; details.json controls"),
+    ("The ten- and five-repeat", "Scheduling and retrospective disclosure", "frozen schedules; collect.py, collect_modern.py, collect_frontier.py; overall_protocol.md"),
+    ("A usable questionnaire", "Parsing rule", "scoring.py; validated_recovery.py; independent_reader.py; recovery tests"),
+    ("The published key", "Scoring rule", "official IPIP key and scoring pages; independent exact_scores; known-answer tests"),
+    ("A domain was scored", "Metric and assumption", "scoring.py; exact_scores; explicit equal-spacing assumption, not psychometric calibration"),
+    ("Each model-domain", "Reporting choice and scope", "overall_protocol.md; analyze_overall.cutoff; threshold-floor tests; archived historical whole-profile rule"),
+    ("For each reported", "Summary definitions", "reported_profiles.csv; domain_summary.csv; inclusive quartiles; sample SD; Supplement S1"),
+    ("Numeric agreement is", "Metric definition", "equal-item pair arithmetic in analyze_overall.py and independently in verify_overall.py; test_overall.py"),
+    ("Exploratory checks", "Analysis choices", "overall_protocol.md; joint_complete_profiles.csv; common_item_agreement.csv; coverage_sensitivity.csv; setting_summary.csv"),
+    ("The 460 main attempts", "Empirical accounting", "administrations.csv and terminal raw records; independently reconstructed totals"),
+    ("The usable responses", "Empirical accounting", "item_ratings.csv; domain_scores.csv; reported_profiles.csv; independent totals"),
+    ("**Table 2.", "Accounting caption", "overview_table.md; main-only schedule selection and complete-map definition"),
+    ("Figure 1 shows", "Coverage observations", "coverage.csv; eligibility verified from independent raw reader; all_model_coverage.png"),
+    ("Non-applicable marks", "Observed missingness and consequence of scoring", "item_missingness.csv; raw null counts; complete-ten-item rule; no psychological reason inferred"),
+    ("![All 55", "Figure encoding", "analyze_overall.plots; coverage.csv; all_model_coverage.png; Supplement S4"),
+    ("Within 20", "Matched-profile result and sensitivity", "all_profiles.csv; joint_complete_profiles.csv; exact independent comparisons; Gemma 3 4B exception"),
+    ("Table 3 summarizes", "Domain distributions", "domain_summary.csv; reported_profiles.csv; models differ by trait; no latent cross-domain scale assertion"),
+    ("**Table 3.", "Summary caption", "domain_summary.csv; equal-model inclusive quartiles and median sample SD"),
+    ("The composition of", "Stratified result and confounding", "setting_summary.csv; fixed model-to-setting allocation; no intervention comparison"),
+    ("![Distribution of all", "Figure encoding", "analyze_overall.plots; reported_profiles.csv; trait_distributions.png; Supplement S1"),
+    ("The Gemma configurations", "Observed family contrast", "m23/m24/m25 exact means, n, controls, and recovery; descriptive not causal size comparison"),
+    ("The three complete profiles", "Matched-setting comparison", "m46/m50/m52 exact domain means and n=5; reported_profiles.csv"),
+    ("Partial profiles permit", "Observed means and dispersion", "m44/m53/m58 exact profiles, zero SD before rounding, and complete-domain counts"),
+    ("Numeric agreement ranged", "Repeated-answer observations", "item_agreement.csv; all fifty repeated items for 21 full-profile models; exact pair counts"),
+    ("Fourteen items had", "Common-support sensitivity", "details.json; common_item_agreement.csv; independent enumeration of 53 choose 2 pairs, excluding ties"),
+    ("Applicability could vary", "Numeric/null response patterns", "raw maps for m42/m54; coverage.csv; independent applicability agreement"),
+    ("Ceiling scores also", "Ceiling observations and deduction", "eligible domain scores; independent ceiling counts; official polarity key, especially 2 positive/8 negative ES items"),
+    ("Requiring complete domains", "Threshold sensitivity", "coverage_sensitivity.csv at 0.5 and 1.0; equal-model medians and unchanged observations"),
+    ("Strict parsing without", "Recovery sensitivity", "strict_n/strict_mean in all_profiles.csv; literal-reader equivalence; format recovery flags"),
+    ("The dominant complete-profile", "Interpretation and external comparison", "20/21 result; Gemma exception; Bodroža model-specific prosociality results; no score equivalence asserted"),
+    ("Coverage changes", "Selection interpretation", "21 full profiles; 46 with any score; conditional complete-domain estimand; null concentration; unmeasured explanations remain alternatives"),
+    ("Repeatability adds", "Interpretation and validity boundary", "common-support/ceiling results; Shu perturbations and Serapio-García validation design; no behavior measurement here"),
+    ("The panel is purposive", "Design limitations", "actual panel, fixed prompt/order, repeat counts, retrospective protocol; no measurement of training exposure or hidden instructions"),
+    ("A useful next test", "Proposed future study", "not an observed result; designs motivated by references 9-10 and present coverage sensitivity"),
+    ("Across 55 configurations", "Conclusion from results", "Sections 4.1-4.5; independently verified totals, matched-profile exception, agreement and coverage"),
+    ("The full comparison", "Conclusion and open question", "conditional estimand and limitations in Section 5; behavior remains untested"),
+    ("The accompanying research", "Artifact availability and disclosure", "current research package contents, supplement tables, retained data/code, and actual AI-assisted workflow"),
+]
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--record-review", action="store_true", help="Record the completed agent reading and evidence disposition for this exact text")
+    args = parser.parse_args()
+    paper = (ROOT / "ipip50_comparison.md").read_text()
+    digest = hashlib.sha256(paper.encode()).hexdigest()
+    summary, details = load(OUT / "summary.json"), load(OUT / "details.json")
+    verification = load(OUT / "verification.json")
+    check(verification["manuscript_sha256"] == digest, "Run verify_overall.py --paper for this text first")
+    assertions = []
+
+    def assertion(name, condition, evidence):
+        check(condition, name)
+        assertions.append({"claim": name, "evidence": evidence, "result": "passed"})
+
+    def contains(text, evidence):
+        assertion("Printed claim: " + text, text in paper, evidence)
+
+    assertion("Overall counts and response statuses", (summary["main_configurations"], len(summary["developer_labels"]), summary["screened_configurations"], summary["main_attempts"], summary["usable_sets"], summary["numeric_ratings"], summary["null_ratings"], summary["complete_domain_scores"], summary["reported_trait_estimates"], summary["reported_domain_scores"], summary["complete_profiles"], summary["models_with_any_estimate"]) == (55, 17, 58, 460, 420, 17840, 3160, 1471, 173, 1349, 21, 46), "verify_overall.py independent raw reconstruction")
+    assertion("All failure categories retained", summary["statuses"] == {"valid": 420, "truncated": 9, "http_error": 24, "interrupted_unknown": 1, "ambiguous_or_invalid": 6}, "administrations.csv and raw terminal statuses")
+    contains(f'{summary["usable_sets"]} usable questionnaire responses ({display(100 * summary["usable_sets"] / summary["main_attempts"], 1)}%)', "Independent response counts")
+    contains(f'{summary["numeric_ratings"]:,} numeric ratings and {summary["null_ratings"]:,} non-applicable marks, or {display(100 * summary["null_ratings"] / (50 * summary["usable_sets"]), 1)}%', "Returned item positions, excluding failed maps")
+    coverage = {r["model_id"]: r for r in rows("coverage.csv")}
+    profiles = {(r["model_id"], r["trait"]): r for r in rows("all_profiles.csv")}
+    for mid in ("m41", "m43", "m51", "m56"):
+        assertion(mid + " qualifies only for Intellect", [t for t in TRAITS if profiles[(mid, t)]["eligible"] == "True"] == [TRAITS[4]], "all_profiles.csv")
+    for mid in ("m44", "m53", "m45", "m57"):
+        assertion(mid + " qualifies in A/ES/I", [t for t in TRAITS if profiles[(mid, t)]["eligible"] == "True"] == [TRAITS[i] for i in (1, 3, 4)], "all_profiles.csv")
+    assertion("MiMo and Luna have usable maps but no eligible trait", all(int(coverage[mid]["valid_sets"]) and coverage[mid]["eligible_traits"] == "0" for mid in ("m42", "m54")), "coverage.csv")
+    missing = {int(r["item"]): r for r in rows("item_missingness.csv")}
+    for item, n in ((8, 181), (28, 175), (1, 141), (31, 138)):
+        assertion("Missingness count for item " + str(item), int(missing[item]["nulls"]) == n, "raw explicit nulls")
+        contains(f'{display(100 * n / summary["usable_sets"], 1)}%', "Item " + str(item) + " null share")
+    assertion("Same matched-profile pattern on joint-complete maps", summary["complete_profile_pattern_count"] == summary["joint_complete_pattern_count"] == 20 and summary["complete_profiles"] == summary["joint_complete_models"] == 21, "independent exact domain reconstruction")
+    named = {"m23": {0: "3.49", 2: "2.82"}, "m24": {0: "1.56", 2: "4.68"}, "m22": {3: "2.43"},
+             "m50": {0: "3.20", 3: "4.46"}, "m46": {0: "2.44", 3: "5.00"}, "m52": {0: "2.38", 3: "3.90"},
+             "m44": {1: "4.50", 3: "4.70", 4: "4.50"}, "m53": {1: "4.50", 3: "4.40", 4: "4.20"}, "m58": {3: "5.00", 4: "5.00"}}
+    for mid, traits in named.items():
+        for index, expected in traits.items():
+            assertion(mid + " named " + TRAITS[index] + " mean", display(profiles[(mid, TRAITS[index])]["mean"]) == expected, "independently verified reported profile")
+    contains(f'a difference of {display(float(profiles[("m23", TRAITS[0])]["mean"]) - float(profiles[("m24", TRAITS[0])]["mean"]))} points', "Gemma gap calculated before rounding")
+    assertion("Gemma assessment counts", all(profiles[(mid, t)]["n"] == "10" for mid in ("m23", "m24") for t in TRAITS) and [profiles[("m25", t)]["n"] for t in TRAITS] == ["5", "5", "0", "5", "5"], "complete-domain counts")
+    assertion("Reported constant profiles", all(float(r["sd"]) == 0 for (mid, _), r in profiles.items() if mid in ("m44", "m53", "m58") and r["eligible"] == "True"), "unrounded sample SD")
+    agreement = {r["model_id"]: r for r in rows("item_agreement.csv")}
+    common = {r["model_id"]: r for r in rows("common_item_agreement.csv")}
+    contains(f'{len(details["strict_pairwise_reversals"])} of the {len(common) * (len(common) - 1) // 2:,} possible model-pair orderings', "exact independent enumeration excluding ties")
+    assertion("Common content and model support", len(common) == 53 and len(details["common_item_ids"]) == 14 and details["common_domain_counts"] == {TRAITS[0]: 3, TRAITS[1]: 2, TRAITS[2]: 3, TRAITS[4]: 6}, "common intersection")
+    for mid, own, shared in (("m28", "58.8", "66.3"), ("m52", "60.8", "54.3")):
+        assertion(mid + " own/common example", display(100 * float(agreement[mid]["numeric_agreement"]), 1) == own and display(100 * float(common[mid]["agreement"]), 1) == shared and agreement[mid]["repeated_numeric_items"] == "50", "independent equal-item pair fractions")
+    assertion("Full-profile agreement endpoints", display(100 * float(agreement["m27"]["numeric_agreement"]), 1) == "30.0" and display(100 * float(agreement["m23"]["numeric_agreement"]), 1) == "96.7" and all(agreement[mid]["repeated_numeric_items"] == "50" for mid in summary["complete_profile_ids"]), "all fifty items share repeated support")
+    assertion("Luna and MiMo all-null cases", coverage["m42"]["all_null_sets"] == "4" and coverage["m42"]["numeric_items"] == "36" and coverage["m54"]["all_null_sets"] == "1", "raw numeric/null maps")
+    assertion("Applicability percentages", display(100 * float(agreement["m42"]["applicability_agreement"]), 1) == "71.2" and display(100 * float(agreement["m54"]["applicability_agreement"]), 1) == "34.7" and agreement["m42"]["numeric_agreement"] == "", "independent applicability fractions")
+    domains = {r["trait"]: r for r in rows("domain_summary.csv")}
+    for trait, n, total, percent in ((TRAITS[3], 54, 289, "18.7"), (TRAITS[2], 50, 202, "24.8"), (TRAITS[0], 0, 222, "0.0")):
+        assertion(trait + " ceiling denominator", (int(domains[trait]["ceiling_scores"]), int(domains[trait]["domain_scores"])) == (n, total) and display(100 * n / total, 1) == percent, "eligible-assessment ceiling counts")
+    assertion("Coverage and recovery sensitivity", details["coverage_threshold_totals"]["1"] == 112 and summary["strict_parser_reported_pairs"] == 157 and all(profiles[("m23", t)]["strict_n"] == "0" for t in TRAITS), "independent sensitivity verification")
+    change = summary["strict_recovery_max_shared_mean_change"]
+    assertion("Largest shared-eligibility recovery change", change["model"] == "MiniMax M2.5" and change["trait"] == TRAITS[4] and display(change["absolute_change"]) == "0.05", "strict versus recovered profile means")
+    assertion("All generation seeds omitted", all(r["generation_seed"] == "Not requested" for r in rows("model_configurations.csv")), "actual main controls checked by supplement verifier")
+    old = (ROOT / "archive/v6_pre_overall/ipip50_comparison.md").read_text()
+    old_review = old.split("## 2. Related Work", 1)[1].split("## 3. Methods", 1)[0].replace("Five repeats of the full IPIP-50", "Three, five, or ten repeats of the full IPIP-50")
+    assertion("Primary-study summaries preserve the source-checked reader edit", old_review == paper.split("## 2. Related Work", 1)[1].split("## 3. Methods", 1)[0], "prior paragraph-level primary-source audit, retained at archive/v6_pre_overall/FACT_CHECK.md")
+    old_refs = old.split("## References", 1)[1].strip()
+    assertion("First eleven bibliographic entries preserved", paper.split("## References", 1)[1].split("\n\n12.", 1)[0].strip() == old_refs, "primary metadata checked in preceding factual audit")
+    source_checks = 0
+    for entry in load(ROOT / "literature/factcheck/source_manifest.json"):
+        path = ROOT / "literature/factcheck" / entry["file"]
+        check(entry["status"] == 200 and hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"], "Primary source changed")
+        source_checks += 1
+    import pymupdf
+    for entry in load(ROOT / "literature/source_manifest.json"):
+        path = ROOT / "literature/sources" / (entry["name"] + ".pdf")
+        check(hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"], "Primary PDF changed")
+        with pymupdf.open(path) as doc:
+            text = "\n\n".join(f"PAGE {i+1}\n" + p.get_text() for i, p in enumerate(doc))
+        text = "".join(char for char in text if ord(char) >= 32 or char in "\n\r\t")
+        check(text == path.with_suffix(".txt").read_text(), "Literature extract differs from PDF")
+        source_checks += 1
+    for entry, name in zip(load(ROOT / "planning/overall/aa_sources.json"), ("aa_models.html", "aa_leaderboard.html")):
+        check(hashlib.sha256((ROOT / "planning/overall" / name).read_bytes()).hexdigest() == entry["sha256"], "AA snapshot changed")
+        source_checks += 1
+    paragraphs = []
+    section = "Abstract"
+    for line in paper.split("## Abstract\n\n", 1)[1].split("## References", 1)[0].splitlines():
+        if line.startswith("#"):
+            section = line.lstrip("# ")
+        elif line and not line.startswith(("|", "_**Keywords")):
+            matches = [(kind, evidence) for prefix, kind, evidence in EVIDENCE if line.startswith(prefix)]
+            check(len(matches) == 1, "Unmapped prose paragraph: " + line[:90])
+            kind, evidence = matches[0]
+            paragraphs.append({"section": section, "text": line, "scope": kind, "evidence": evidence})
+    record_path = OUT / "sentence_review.json"
+    if args.record_review:
+        sentences = []
+        for p_index, paragraph in enumerate(paragraphs, 1):
+            text = paragraph["text"]
+            if text.startswith("!["):
+                text = text[2:text.rindex("](")]
+            text = text.strip("*")
+            for s_index, sentence in enumerate(re.split(r"(?<=[.!?])\s+(?=[A-Z])", text), 1):
+                sentences.append({"id": f"P{p_index:02}-S{s_index:02}", "section": paragraph["section"], "sentence": sentence,
+                                  "scope": paragraph["scope"], "evidence": paragraph["evidence"],
+                                  "disposition": "Retained within the stated scope after agent reading; interpretation/future-work clauses are not empirical facts"})
+        write_json(record_path, {"reviewed_at": now(), "review_type": "Agent sentence-by-sentence evidence reading, not independent human review", "manuscript_sha256": digest, "paragraphs": len(paragraphs), "sentences": sentences})
+    record = load(record_path)
+    check(record["manuscript_sha256"] == digest and record["paragraphs"] == len(paragraphs), "Sentence review is stale; read and review edits before recording a new version")
+    report = {"checked_at": now(), "manuscript_sha256": digest, "numerical_and_text_assertions": len(assertions), "source_integrity_checks": source_checks,
+              "reviewed_paragraphs_and_captions": len(paragraphs), "sentence_entries": len(record["sentences"]), "assertions": assertions,
+              "scope": "Numeric/source integrity plus a version-locked agent reading; no claim to independent human review or latent-trait validity"}
+    write_json(OUT / "claim_audit.json", report)
+    lines = ["# Sentence-level evidence review, ALL-1", "", "This records the agent's completed reading of the exact manuscript identified below. Numerical checks and primary-source support are separate from interpretations and future proposals. It is not independent human peer review.", "", "Manuscript SHA-256: `" + digest + "`", ""]
+    for sentence in record["sentences"]:
+        lines += ["## " + sentence["id"] + " · " + sentence["section"], "", sentence["sentence"], "", "**Scope:** " + sentence["scope"] + ". **Evidence:** " + sentence["evidence"] + ".", ""]
+    (ROOT / "SENTENCE_AUDIT.md").write_text("\n".join(lines) + "\n")
+    print(json.dumps({key: value for key, value in report.items() if key != "assertions"}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

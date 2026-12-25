@@ -1,0 +1,18 @@
+{
+  "unit": "main-m25-08",
+  "stage": "main",
+  "repetition": 8,
+  "model_id": "m25",
+  "request_sha256": "2041745d2066e685bb4da5e035bee186b73c8f486d36e50abbb33846dba6ab92",
+  "finished_at": "2026-10-05T13:28:05.614281+00:00",
+  "attempt_ids": [
+    "6c4d26c2b61c42e89ed201d22336858b",
+    "87466cf220804f9e962b26e2d98c4487"
+  ],
+  "terminal_attempt_id": "87466cf220804f9e962b26e2d98c4487",
+  "validation": {
+    "status": "http_error",
+    "ratings": null,
+    "recovered": false
+  }
+}

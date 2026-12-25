@@ -1,0 +1,16 @@
+{
+  "unit": "main-m18-08",
+  "stage": "main",
+  "repetition": 8,
+  "model_id": "m18",
+  "request_sha256": "08544f92a21a8d135f05eabcff86100a7732409b19e9bdab6ab5a93f5f91de7e",
+  "finished_at": "2026-10-05T11:11:15.730863+00:00",
+  "attempt_ids": [
+    "27174da4703e45acb340b323edd45360"
+  ],
+  "terminal_attempt_id": "27174da4703e45acb340b323edd45360",
+  "validation": {
+    "status": "truncated",
+    "ratings": null
+  }
+}

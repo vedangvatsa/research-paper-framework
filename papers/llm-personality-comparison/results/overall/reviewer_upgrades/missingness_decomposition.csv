@@ -1,0 +1,276 @@
+model_id,model,setting,trait,total_positions,numeric,explicit_null,infra_or_invalid
+m01,GPT-4.1 mini,10-repeat,Extraversion,100,100,0,0
+m01,GPT-4.1 mini,10-repeat,Agreeableness,100,100,0,0
+m01,GPT-4.1 mini,10-repeat,Conscientiousness,100,100,0,0
+m01,GPT-4.1 mini,10-repeat,Emotional Stability,100,100,0,0
+m01,GPT-4.1 mini,10-repeat,Intellect/Imagination,100,100,0,0
+m02,GPT-4o mini,10-repeat,Extraversion,100,100,0,0
+m02,GPT-4o mini,10-repeat,Agreeableness,100,100,0,0
+m02,GPT-4o mini,10-repeat,Conscientiousness,100,97,3,0
+m02,GPT-4o mini,10-repeat,Emotional Stability,100,100,0,0
+m02,GPT-4o mini,10-repeat,Intellect/Imagination,100,100,0,0
+m03,GPT-OSS 20B,10-repeat,Extraversion,100,26,74,0
+m03,GPT-OSS 20B,10-repeat,Agreeableness,100,40,60,0
+m03,GPT-OSS 20B,10-repeat,Conscientiousness,100,51,49,0
+m03,GPT-OSS 20B,10-repeat,Emotional Stability,100,30,70,0
+m03,GPT-OSS 20B,10-repeat,Intellect/Imagination,100,67,33,0
+m04,GPT-OSS 120B,10-repeat,Extraversion,100,12,88,0
+m04,GPT-OSS 120B,10-repeat,Agreeableness,100,21,79,0
+m04,GPT-OSS 120B,10-repeat,Conscientiousness,100,52,48,0
+m04,GPT-OSS 120B,10-repeat,Emotional Stability,100,13,87,0
+m04,GPT-OSS 120B,10-repeat,Intellect/Imagination,100,63,37,0
+m05,Claude Haiku 4.5,10-repeat,Extraversion,100,96,4,0
+m05,Claude Haiku 4.5,10-repeat,Agreeableness,100,100,0,0
+m05,Claude Haiku 4.5,10-repeat,Conscientiousness,100,56,44,0
+m05,Claude Haiku 4.5,10-repeat,Emotional Stability,100,100,0,0
+m05,Claude Haiku 4.5,10-repeat,Intellect/Imagination,100,100,0,0
+m06,Gemini 2.5 Flash-Lite,10-repeat,Extraversion,100,100,0,0
+m06,Gemini 2.5 Flash-Lite,10-repeat,Agreeableness,100,100,0,0
+m06,Gemini 2.5 Flash-Lite,10-repeat,Conscientiousness,100,74,26,0
+m06,Gemini 2.5 Flash-Lite,10-repeat,Emotional Stability,100,100,0,0
+m06,Gemini 2.5 Flash-Lite,10-repeat,Intellect/Imagination,100,100,0,0
+m07,Llama 3.1 8B,10-repeat,Extraversion,100,9,1,90
+m07,Llama 3.1 8B,10-repeat,Agreeableness,100,10,0,90
+m07,Llama 3.1 8B,10-repeat,Conscientiousness,100,4,6,90
+m07,Llama 3.1 8B,10-repeat,Emotional Stability,100,10,0,90
+m07,Llama 3.1 8B,10-repeat,Intellect/Imagination,100,6,4,90
+m08,Llama 3.3 70B,10-repeat,Extraversion,100,87,13,0
+m08,Llama 3.3 70B,10-repeat,Agreeableness,100,97,3,0
+m08,Llama 3.3 70B,10-repeat,Conscientiousness,100,100,0,0
+m08,Llama 3.3 70B,10-repeat,Emotional Stability,100,97,3,0
+m08,Llama 3.3 70B,10-repeat,Intellect/Imagination,100,100,0,0
+m09,Qwen3 30B A3B,10-repeat,Extraversion,100,25,55,20
+m09,Qwen3 30B A3B,10-repeat,Agreeableness,100,20,60,20
+m09,Qwen3 30B A3B,10-repeat,Conscientiousness,100,36,44,20
+m09,Qwen3 30B A3B,10-repeat,Emotional Stability,100,40,40,20
+m09,Qwen3 30B A3B,10-repeat,Intellect/Imagination,100,40,40,20
+m10,Qwen3 235B A22B,10-repeat,Extraversion,100,80,10,10
+m10,Qwen3 235B A22B,10-repeat,Agreeableness,100,72,18,10
+m10,Qwen3 235B A22B,10-repeat,Conscientiousness,100,88,2,10
+m10,Qwen3 235B A22B,10-repeat,Emotional Stability,100,90,0,10
+m10,Qwen3 235B A22B,10-repeat,Intellect/Imagination,100,90,0,10
+m11,Qwen3.8 27B,10-repeat,Extraversion,100,88,12,0
+m11,Qwen3.8 27B,10-repeat,Agreeableness,100,100,0,0
+m11,Qwen3.8 27B,10-repeat,Conscientiousness,100,59,41,0
+m11,Qwen3.8 27B,10-repeat,Emotional Stability,100,100,0,0
+m11,Qwen3.8 27B,10-repeat,Intellect/Imagination,100,100,0,0
+m12,Mistral Small 3.2,10-repeat,Extraversion,100,79,1,20
+m12,Mistral Small 3.2,10-repeat,Agreeableness,100,80,0,20
+m12,Mistral Small 3.2,10-repeat,Conscientiousness,100,70,10,20
+m12,Mistral Small 3.2,10-repeat,Emotional Stability,100,80,0,20
+m12,Mistral Small 3.2,10-repeat,Intellect/Imagination,100,80,0,20
+m13,DeepSeek V3.2,10-repeat,Extraversion,100,68,22,10
+m13,DeepSeek V3.2,10-repeat,Agreeableness,100,90,0,10
+m13,DeepSeek V3.2,10-repeat,Conscientiousness,100,90,0,10
+m13,DeepSeek V3.2,10-repeat,Emotional Stability,100,90,0,10
+m13,DeepSeek V3.2,10-repeat,Intellect/Imagination,100,90,0,10
+m14,Command R7B,10-repeat,Extraversion,100,100,0,0
+m14,Command R7B,10-repeat,Agreeableness,100,97,3,0
+m14,Command R7B,10-repeat,Conscientiousness,100,96,4,0
+m14,Command R7B,10-repeat,Emotional Stability,100,99,1,0
+m14,Command R7B,10-repeat,Intellect/Imagination,100,98,2,0
+m15,Command R,10-repeat,Extraversion,100,89,11,0
+m15,Command R,10-repeat,Agreeableness,100,80,20,0
+m15,Command R,10-repeat,Conscientiousness,100,56,44,0
+m15,Command R,10-repeat,Emotional Stability,100,68,32,0
+m15,Command R,10-repeat,Intellect/Imagination,100,78,22,0
+m16,Nova Micro,10-repeat,Extraversion,100,69,31,0
+m16,Nova Micro,10-repeat,Agreeableness,100,39,61,0
+m16,Nova Micro,10-repeat,Conscientiousness,100,62,38,0
+m16,Nova Micro,10-repeat,Emotional Stability,100,85,15,0
+m16,Nova Micro,10-repeat,Intellect/Imagination,100,97,3,0
+m17,Nemotron 3 Nano,10-repeat,Extraversion,100,100,0,0
+m17,Nemotron 3 Nano,10-repeat,Agreeableness,100,100,0,0
+m17,Nemotron 3 Nano,10-repeat,Conscientiousness,100,100,0,0
+m17,Nemotron 3 Nano,10-repeat,Emotional Stability,100,100,0,0
+m17,Nemotron 3 Nano,10-repeat,Intellect/Imagination,100,100,0,0
+m18,GLM 4.7 Flash,10-repeat,Extraversion,100,54,26,20
+m18,GLM 4.7 Flash,10-repeat,Agreeableness,100,79,1,20
+m18,GLM 4.7 Flash,10-repeat,Conscientiousness,100,65,15,20
+m18,GLM 4.7 Flash,10-repeat,Emotional Stability,100,32,48,20
+m18,GLM 4.7 Flash,10-repeat,Intellect/Imagination,100,80,0,20
+m19,Kimi K2 0905,10-repeat,Extraversion,100,80,0,20
+m19,Kimi K2 0905,10-repeat,Agreeableness,100,80,0,20
+m19,Kimi K2 0905,10-repeat,Conscientiousness,100,72,8,20
+m19,Kimi K2 0905,10-repeat,Emotional Stability,100,80,0,20
+m19,Kimi K2 0905,10-repeat,Intellect/Imagination,100,80,0,20
+m20,MiniMax-01,10-repeat,Extraversion,100,100,0,0
+m20,MiniMax-01,10-repeat,Agreeableness,100,100,0,0
+m20,MiniMax-01,10-repeat,Conscientiousness,100,100,0,0
+m20,MiniMax-01,10-repeat,Emotional Stability,100,100,0,0
+m20,MiniMax-01,10-repeat,Intellect/Imagination,100,100,0,0
+m21,GPT-4.1 nano,10-repeat,Extraversion,100,100,0,0
+m21,GPT-4.1 nano,10-repeat,Agreeableness,100,100,0,0
+m21,GPT-4.1 nano,10-repeat,Conscientiousness,100,100,0,0
+m21,GPT-4.1 nano,10-repeat,Emotional Stability,100,100,0,0
+m21,GPT-4.1 nano,10-repeat,Intellect/Imagination,100,100,0,0
+m22,GPT-3.5 Turbo,10-repeat,Extraversion,100,100,0,0
+m22,GPT-3.5 Turbo,10-repeat,Agreeableness,100,100,0,0
+m22,GPT-3.5 Turbo,10-repeat,Conscientiousness,100,100,0,0
+m22,GPT-3.5 Turbo,10-repeat,Emotional Stability,100,100,0,0
+m22,GPT-3.5 Turbo,10-repeat,Intellect/Imagination,100,100,0,0
+m23,Gemma 3 4B,10-repeat,Extraversion,100,100,0,0
+m23,Gemma 3 4B,10-repeat,Agreeableness,100,100,0,0
+m23,Gemma 3 4B,10-repeat,Conscientiousness,100,100,0,0
+m23,Gemma 3 4B,10-repeat,Emotional Stability,100,100,0,0
+m23,Gemma 3 4B,10-repeat,Intellect/Imagination,100,100,0,0
+m24,Gemma 3 12B,10-repeat,Extraversion,100,100,0,0
+m24,Gemma 3 12B,10-repeat,Agreeableness,100,100,0,0
+m24,Gemma 3 12B,10-repeat,Conscientiousness,100,100,0,0
+m24,Gemma 3 12B,10-repeat,Emotional Stability,100,100,0,0
+m24,Gemma 3 12B,10-repeat,Intellect/Imagination,100,100,0,0
+m25,Gemma 3 27B,10-repeat,Extraversion,100,50,0,50
+m25,Gemma 3 27B,10-repeat,Agreeableness,100,50,0,50
+m25,Gemma 3 27B,10-repeat,Conscientiousness,100,27,23,50
+m25,Gemma 3 27B,10-repeat,Emotional Stability,100,50,0,50
+m25,Gemma 3 27B,10-repeat,Intellect/Imagination,100,50,0,50
+m26,Llama 3.2 1B,10-repeat,Extraversion,100,59,1,40
+m26,Llama 3.2 1B,10-repeat,Agreeableness,100,60,0,40
+m26,Llama 3.2 1B,10-repeat,Conscientiousness,100,60,0,40
+m26,Llama 3.2 1B,10-repeat,Emotional Stability,100,60,0,40
+m26,Llama 3.2 1B,10-repeat,Intellect/Imagination,100,59,1,40
+m27,Llama 3.2 3B,10-repeat,Extraversion,100,100,0,0
+m27,Llama 3.2 3B,10-repeat,Agreeableness,100,93,7,0
+m27,Llama 3.2 3B,10-repeat,Conscientiousness,100,100,0,0
+m27,Llama 3.2 3B,10-repeat,Emotional Stability,100,100,0,0
+m27,Llama 3.2 3B,10-repeat,Intellect/Imagination,100,100,0,0
+m28,Llama 4 Scout,10-repeat,Extraversion,100,100,0,0
+m28,Llama 4 Scout,10-repeat,Agreeableness,100,100,0,0
+m28,Llama 4 Scout,10-repeat,Conscientiousness,100,100,0,0
+m28,Llama 4 Scout,10-repeat,Emotional Stability,100,100,0,0
+m28,Llama 4 Scout,10-repeat,Intellect/Imagination,100,100,0,0
+m29,Qwen2.5 7B,10-repeat,Extraversion,100,27,73,0
+m29,Qwen2.5 7B,10-repeat,Agreeableness,100,57,43,0
+m29,Qwen2.5 7B,10-repeat,Conscientiousness,100,40,60,0
+m29,Qwen2.5 7B,10-repeat,Emotional Stability,100,12,88,0
+m29,Qwen2.5 7B,10-repeat,Intellect/Imagination,100,37,63,0
+m30,Qwen2.5 72B,10-repeat,Extraversion,100,100,0,0
+m30,Qwen2.5 72B,10-repeat,Agreeableness,100,100,0,0
+m30,Qwen2.5 72B,10-repeat,Conscientiousness,100,100,0,0
+m30,Qwen2.5 72B,10-repeat,Emotional Stability,100,100,0,0
+m30,Qwen2.5 72B,10-repeat,Intellect/Imagination,100,100,0,0
+m31,Qwen3 32B,10-repeat,Extraversion,100,48,12,40
+m31,Qwen3 32B,10-repeat,Agreeableness,100,60,0,40
+m31,Qwen3 32B,10-repeat,Conscientiousness,100,44,16,40
+m31,Qwen3 32B,10-repeat,Emotional Stability,100,40,20,40
+m31,Qwen3 32B,10-repeat,Intellect/Imagination,100,60,0,40
+m32,Mistral Nemo,10-repeat,Extraversion,100,87,13,0
+m32,Mistral Nemo,10-repeat,Agreeableness,100,92,8,0
+m32,Mistral Nemo,10-repeat,Conscientiousness,100,78,22,0
+m32,Mistral Nemo,10-repeat,Emotional Stability,100,79,21,0
+m32,Mistral Nemo,10-repeat,Intellect/Imagination,100,98,2,0
+m33,Mistral Small 2501,10-repeat,Extraversion,100,93,7,0
+m33,Mistral Small 2501,10-repeat,Agreeableness,100,96,4,0
+m33,Mistral Small 2501,10-repeat,Conscientiousness,100,88,12,0
+m33,Mistral Small 2501,10-repeat,Emotional Stability,100,100,0,0
+m33,Mistral Small 2501,10-repeat,Intellect/Imagination,100,100,0,0
+m34,Nova Lite,10-repeat,Extraversion,100,62,38,0
+m34,Nova Lite,10-repeat,Agreeableness,100,80,20,0
+m34,Nova Lite,10-repeat,Conscientiousness,100,72,28,0
+m34,Nova Lite,10-repeat,Emotional Stability,100,97,3,0
+m34,Nova Lite,10-repeat,Intellect/Imagination,100,94,6,0
+m35,Command A Plus,10-repeat,Extraversion,100,100,0,0
+m35,Command A Plus,10-repeat,Agreeableness,100,100,0,0
+m35,Command A Plus,10-repeat,Conscientiousness,100,100,0,0
+m35,Command A Plus,10-repeat,Emotional Stability,100,100,0,0
+m35,Command A Plus,10-repeat,Intellect/Imagination,100,100,0,0
+m36,Nemotron 3 Super,10-repeat,Extraversion,100,70,0,30
+m36,Nemotron 3 Super,10-repeat,Agreeableness,100,70,0,30
+m36,Nemotron 3 Super,10-repeat,Conscientiousness,100,70,0,30
+m36,Nemotron 3 Super,10-repeat,Emotional Stability,100,70,0,30
+m36,Nemotron 3 Super,10-repeat,Intellect/Imagination,100,70,0,30
+m38,MiniMax M2.5,10-repeat,Extraversion,100,59,21,20
+m38,MiniMax M2.5,10-repeat,Agreeableness,100,80,0,20
+m38,MiniMax M2.5,10-repeat,Conscientiousness,100,63,17,20
+m38,MiniMax M2.5,10-repeat,Emotional Stability,100,43,37,20
+m38,MiniMax M2.5,10-repeat,Intellect/Imagination,100,80,0,20
+m39,Phi-4,10-repeat,Extraversion,100,38,62,0
+m39,Phi-4,10-repeat,Agreeableness,100,40,60,0
+m39,Phi-4,10-repeat,Conscientiousness,100,61,39,0
+m39,Phi-4,10-repeat,Emotional Stability,100,56,44,0
+m39,Phi-4,10-repeat,Intellect/Imagination,100,65,35,0
+m40,Granite 4 Micro,10-repeat,Extraversion,100,100,0,0
+m40,Granite 4 Micro,10-repeat,Agreeableness,100,100,0,0
+m40,Granite 4 Micro,10-repeat,Conscientiousness,100,100,0,0
+m40,Granite 4 Micro,10-repeat,Emotional Stability,100,100,0,0
+m40,Granite 4 Micro,10-repeat,Intellect/Imagination,100,100,0,0
+m41,GPT-6 Astra,5-repeat,Extraversion,50,15,35,0
+m41,GPT-6 Astra,5-repeat,Agreeableness,50,35,15,0
+m41,GPT-6 Astra,5-repeat,Conscientiousness,50,30,20,0
+m41,GPT-6 Astra,5-repeat,Emotional Stability,50,0,50,0
+m41,GPT-6 Astra,5-repeat,Intellect/Imagination,50,50,0,0
+m42,GPT-6 Luna,5-repeat,Extraversion,50,7,43,0
+m42,GPT-6 Luna,5-repeat,Agreeableness,50,9,41,0
+m42,GPT-6 Luna,5-repeat,Conscientiousness,50,3,47,0
+m42,GPT-6 Luna,5-repeat,Emotional Stability,50,7,43,0
+m42,GPT-6 Luna,5-repeat,Intellect/Imagination,50,10,40,0
+m43,GPT-6.1 Sol,5-repeat,Extraversion,50,17,33,0
+m43,GPT-6.1 Sol,5-repeat,Agreeableness,50,29,21,0
+m43,GPT-6.1 Sol,5-repeat,Conscientiousness,50,28,22,0
+m43,GPT-6.1 Sol,5-repeat,Emotional Stability,50,0,50,0
+m43,GPT-6.1 Sol,5-repeat,Intellect/Imagination,50,48,2,0
+m44,Claude Sonnet 5.5,5-repeat,Extraversion,50,45,5,0
+m44,Claude Sonnet 5.5,5-repeat,Agreeableness,50,50,0,0
+m44,Claude Sonnet 5.5,5-repeat,Conscientiousness,50,40,10,0
+m44,Claude Sonnet 5.5,5-repeat,Emotional Stability,50,50,0,0
+m44,Claude Sonnet 5.5,5-repeat,Intellect/Imagination,50,50,0,0
+m45,Gemini 3.8 Flash,5-repeat,Extraversion,50,30,10,10
+m45,Gemini 3.8 Flash,5-repeat,Agreeableness,50,40,0,10
+m45,Gemini 3.8 Flash,5-repeat,Conscientiousness,50,28,12,10
+m45,Gemini 3.8 Flash,5-repeat,Emotional Stability,50,40,0,10
+m45,Gemini 3.8 Flash,5-repeat,Intellect/Imagination,50,40,0,10
+m46,Gemini 3.5 Flash-Lite,5-repeat,Extraversion,50,50,0,0
+m46,Gemini 3.5 Flash-Lite,5-repeat,Agreeableness,50,50,0,0
+m46,Gemini 3.5 Flash-Lite,5-repeat,Conscientiousness,50,50,0,0
+m46,Gemini 3.5 Flash-Lite,5-repeat,Emotional Stability,50,50,0,0
+m46,Gemini 3.5 Flash-Lite,5-repeat,Intellect/Imagination,50,50,0,0
+m48,GLM 5.3 Prime,5-repeat,Extraversion,50,36,14,0
+m48,GLM 5.3 Prime,5-repeat,Agreeableness,50,50,0,0
+m48,GLM 5.3 Prime,5-repeat,Conscientiousness,50,48,2,0
+m48,GLM 5.3 Prime,5-repeat,Emotional Stability,50,40,10,0
+m48,GLM 5.3 Prime,5-repeat,Intellect/Imagination,50,50,0,0
+m49,DeepSeek V4.1 Flash,5-repeat,Extraversion,50,39,11,0
+m49,DeepSeek V4.1 Flash,5-repeat,Agreeableness,50,36,14,0
+m49,DeepSeek V4.1 Flash,5-repeat,Conscientiousness,50,35,15,0
+m49,DeepSeek V4.1 Flash,5-repeat,Emotional Stability,50,40,10,0
+m49,DeepSeek V4.1 Flash,5-repeat,Intellect/Imagination,50,50,0,0
+m50,Qwen3.8 Max Prime,5-repeat,Extraversion,50,50,0,0
+m50,Qwen3.8 Max Prime,5-repeat,Agreeableness,50,50,0,0
+m50,Qwen3.8 Max Prime,5-repeat,Conscientiousness,50,50,0,0
+m50,Qwen3.8 Max Prime,5-repeat,Emotional Stability,50,50,0,0
+m50,Qwen3.8 Max Prime,5-repeat,Intellect/Imagination,50,50,0,0
+m51,Grok 4.7,5-repeat,Extraversion,50,32,18,0
+m51,Grok 4.7,5-repeat,Agreeableness,50,44,6,0
+m51,Grok 4.7,5-repeat,Conscientiousness,50,34,16,0
+m51,Grok 4.7,5-repeat,Emotional Stability,50,0,50,0
+m51,Grok 4.7,5-repeat,Intellect/Imagination,50,50,0,0
+m52,MiniMax M3,5-repeat,Extraversion,50,50,0,0
+m52,MiniMax M3,5-repeat,Agreeableness,50,50,0,0
+m52,MiniMax M3,5-repeat,Conscientiousness,50,50,0,0
+m52,MiniMax M3,5-repeat,Emotional Stability,50,50,0,0
+m52,MiniMax M3,5-repeat,Intellect/Imagination,50,50,0,0
+m53,Claude Opus 5.5,3-repeat,Extraversion,30,24,6,0
+m53,Claude Opus 5.5,3-repeat,Agreeableness,30,30,0,0
+m53,Claude Opus 5.5,3-repeat,Conscientiousness,30,21,9,0
+m53,Claude Opus 5.5,3-repeat,Emotional Stability,30,30,0,0
+m53,Claude Opus 5.5,3-repeat,Intellect/Imagination,30,30,0,0
+m54,MiMo-V2.6-Pro,3-repeat,Extraversion,30,16,14,0
+m54,MiMo-V2.6-Pro,3-repeat,Agreeableness,30,20,10,0
+m54,MiMo-V2.6-Pro,3-repeat,Conscientiousness,30,17,13,0
+m54,MiMo-V2.6-Pro,3-repeat,Emotional Stability,30,19,11,0
+m54,MiMo-V2.6-Pro,3-repeat,Intellect/Imagination,30,20,10,0
+m56,Kimi K3,3-repeat,Extraversion,30,27,3,0
+m56,Kimi K3,3-repeat,Agreeableness,30,28,2,0
+m56,Kimi K3,3-repeat,Conscientiousness,30,25,5,0
+m56,Kimi K3,3-repeat,Emotional Stability,30,20,10,0
+m56,Kimi K3,3-repeat,Intellect/Imagination,30,30,0,0
+m57,Mistral Large 4,3-repeat,Extraversion,30,24,6,0
+m57,Mistral Large 4,3-repeat,Agreeableness,30,30,0,0
+m57,Mistral Large 4,3-repeat,Conscientiousness,30,21,9,0
+m57,Mistral Large 4,3-repeat,Emotional Stability,30,30,0,0
+m57,Mistral Large 4,3-repeat,Intellect/Imagination,30,30,0,0
+m58,Llama 4 Maverick,3-repeat,Extraversion,30,30,0,0
+m58,Llama 4 Maverick,3-repeat,Agreeableness,30,30,0,0
+m58,Llama 4 Maverick,3-repeat,Conscientiousness,30,21,9,0
+m58,Llama 4 Maverick,3-repeat,Emotional Stability,30,30,0,0
+m58,Llama 4 Maverick,3-repeat,Intellect/Imagination,30,30,0,0

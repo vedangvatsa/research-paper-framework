@@ -1,0 +1,56 @@
+model_id,model,developer,api_id,setting,planned,minimum_n,temperature,output_cap,reasoning,json_control,generation_seed,source_batch,service
+m01,GPT-4.1 mini,OpenAI,openai/gpt-4.1-mini,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m02,GPT-4o mini,OpenAI,openai/gpt-4o-mini-2024-07-18,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m03,GPT-OSS 20B,OpenAI,openai/gpt-oss-20b,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,groq
+m04,GPT-OSS 120B,OpenAI,openai/gpt-oss-120b,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,groq
+m05,Claude Haiku 4.5,Anthropic,anthropic/claude-haiku-4.5,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,original,openrouter
+m06,Gemini 2.5 Flash-Lite,Google,google/gemini-2.5-flash-lite,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,original,openrouter
+m07,Llama 3.1 8B,Meta,meta-llama/llama-3.1-8b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m08,Llama 3.3 70B,Meta,meta-llama/llama-3.3-70b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m09,Qwen3 30B A3B,Alibaba,qwen/qwen3-30b-a3b-instruct-2507,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m10,Qwen3 235B A22B,Alibaba,qwen/qwen3-235b-a22b-2507,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m11,Qwen3.8 27B,Alibaba,qwen/qwen3.8-27b,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,groq
+m12,Mistral Small 3.2,Mistral,mistralai/mistral-small-3.2-24b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m13,DeepSeek V3.2,DeepSeek,deepseek/deepseek-v3.2,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,original,openrouter
+m14,Command R7B,Cohere,command-r7b-12-2024,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,cohere
+m15,Command R,Cohere,command-r-08-2024,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,cohere
+m16,Nova Micro,Amazon,amazon/nova-micro-v1,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m17,Nemotron 3 Nano,NVIDIA,nvidia/nemotron-3-nano-30b-a3b,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,original,openrouter
+m18,GLM 4.7 Flash,Z.ai,z-ai/glm-4.7-flash,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,original,openrouter
+m19,Kimi K2 0905,Moonshot,moonshotai/kimi-k2-0905,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m20,MiniMax-01,MiniMax,minimax/minimax-01,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,original,openrouter
+m21,GPT-4.1 nano,OpenAI,openai/gpt-4.1-nano,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m22,GPT-3.5 Turbo,OpenAI,openai/gpt-3.5-turbo,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m23,Gemma 3 4B,Google,google/gemma-3-4b-it,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m24,Gemma 3 12B,Google,google/gemma-3-12b-it,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m25,Gemma 3 27B,Google,google/gemma-3-27b-it,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m26,Llama 3.2 1B,Meta,meta-llama/llama-3.2-1b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m27,Llama 3.2 3B,Meta,meta-llama/llama-3.2-3b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m28,Llama 4 Scout,Meta,meta-llama/llama-4-scout,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m29,Qwen2.5 7B,Alibaba,qwen/qwen-2.5-7b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m30,Qwen2.5 72B,Alibaba,qwen/qwen-2.5-72b-instruct,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m31,Qwen3 32B,Alibaba,qwen/qwen3-32b,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,extension,openrouter
+m32,Mistral Nemo,Mistral,mistralai/mistral-nemo,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m33,Mistral Small 2501,Mistral,mistralai/mistral-small-24b-instruct-2501,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m34,Nova Lite,Amazon,amazon/nova-lite-v1,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m35,Command A Plus,Cohere,cohere/command-a-plus,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,extension,openrouter
+m36,Nemotron 3 Super,NVIDIA,nvidia/nemotron-3-super-120b-a12b,10-repeat,10,5,0.7,1536,"{""enabled"": false}","""Prompt only""",Not requested,extension,openrouter
+m38,MiniMax M2.5,MiniMax,minimax/minimax-m2.5,10-repeat,10,5,0.7,1536,"{""enabled"": true, ""exclude"": true}","""Prompt only""",Not requested,extension,openrouter
+m39,Phi-4,Microsoft,microsoft/phi-4,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m40,Granite 4 Micro,IBM,ibm-granite/granite-4.0-h-micro,10-repeat,10,5,0.7,1536,{},"""Prompt only""",Not requested,extension,openrouter
+m41,GPT-6 Astra,OpenAI,gpt-6-astra,5-repeat,5,3,Not requested,4096,"{""effort"": ""low""}","{""type"": ""json_object""}",Not requested,modern,openai
+m42,GPT-6 Luna,OpenAI,gpt-6-luna,5-repeat,5,3,Not requested,4096,"{""effort"": ""none""}","{""type"": ""json_object""}",Not requested,modern,openai
+m43,GPT-6.1 Sol,OpenAI,gpt-6.1-sol,5-repeat,5,3,Not requested,4096,"{""effort"": ""low""}","{""type"": ""json_object""}",Not requested,modern,openai
+m44,Claude Sonnet 5.5,Anthropic,anthropic/claude-sonnet-5.5,5-repeat,5,3,Not requested,4096,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m45,Gemini 3.8 Flash,Google,gemini-3.8-flash,5-repeat,5,3,Not requested,4096,"{""includeThoughts"": false, ""thinkingLevel"": ""LOW""}","""application/json""",Not requested,modern,gemini
+m46,Gemini 3.5 Flash-Lite,Google,gemini-3.5-flash-lite,5-repeat,5,3,Not requested,4096,"{""includeThoughts"": false, ""thinkingLevel"": ""LOW""}","""application/json""",Not requested,modern,gemini
+m48,GLM 5.3 Prime,Z.ai,z-ai/glm-5.3-prime,5-repeat,5,3,Not requested,4096,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m49,DeepSeek V4.1 Flash,DeepSeek,deepseek/deepseek-v4.1-flash,5-repeat,5,3,Not requested,4096,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m50,Qwen3.8 Max Prime,Alibaba,qwen/qwen3.8-max-prime,5-repeat,5,3,Not requested,4096,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m51,Grok 4.7,SpaceXAI,x-ai/grok-4.7,5-repeat,5,3,Not requested,4096,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m52,MiniMax M3,MiniMax,minimax/minimax-m3,5-repeat,5,3,Not requested,4096,"{""enabled"": false, ""exclude"": true}","{""type"": ""json_object""}",Not requested,modern,openrouter
+m53,Claude Opus 5.5,Anthropic,anthropic/claude-opus-5.5,3-repeat,3,3,Not requested,1536,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,frontier,openrouter
+m54,MiMo-V2.6-Pro,Xiaomi,xiaomi/mimo-v2.6-pro,3-repeat,3,3,Not requested,1536,"{""enabled"": false, ""exclude"": true}","{""type"": ""json_object""}",Not requested,frontier,openrouter
+m56,Kimi K3,Moonshot,moonshotai/kimi-k3,3-repeat,3,3,Not requested,1536,"{""effort"": ""low"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,frontier,openrouter
+m57,Mistral Large 4,Mistral,mistralai/mistral-large-4-0,3-repeat,3,3,Not requested,1536,"{""effort"": ""none"", ""exclude"": true}","{""type"": ""json_object""}",Not requested,affordable,openrouter
+m58,Llama 4 Maverick,Meta,meta-llama/llama-4-maverick,3-repeat,3,3,Not requested,1536,{},"{""type"": ""json_object""}",Not requested,affordable,openrouter

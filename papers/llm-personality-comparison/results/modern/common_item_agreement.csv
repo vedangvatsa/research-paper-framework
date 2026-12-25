@@ -1,0 +1,11 @@
+model_id,model,common_items,common_item_agreement,own_item_count,own_item_agreement,minimum_item_n,maximum_item_n
+m41,GPT-6 Astra,25,0.904,26,0.9076923076923077,5,5
+m43,GPT-6.1 Sol,25,0.8666666666666667,27,0.8765432098765432,3,5
+m44,Claude Sonnet 5.5,25,1.0,47,0.9914893617021276,5,5
+m45,Gemini 3.8 Flash,25,0.8533333333333334,45,0.8888888888888888,4,4
+m46,Gemini 3.5 Flash-Lite,25,0.864,50,0.86,5,5
+m48,GLM 5.3 Prime,25,0.696,50,0.644,4,5
+m49,DeepSeek V4.1 Flash,25,0.44266666666666665,47,0.43049645390070923,2,5
+m50,Qwen3.8 Max Prime,25,0.744,50,0.736,5,5
+m51,Grok 4.7,25,0.84,32,0.834375,5,5
+m52,MiniMax M3,25,0.584,50,0.608,5,5

@@ -1,0 +1,16 @@
+{
+  "unit": "main-m19-01",
+  "stage": "main",
+  "repetition": 1,
+  "model_id": "m19",
+  "request_sha256": "fc13ecfb51408f6d14c7795fa852e2307594c9414700a1c89a89c6a9f83d8c80",
+  "finished_at": "2026-10-05T10:32:01.437613+00:00",
+  "attempt_ids": [
+    "f888167ca3714e1fa1f260a543b0a3c1"
+  ],
+  "terminal_attempt_id": "f888167ca3714e1fa1f260a543b0a3c1",
+  "validation": {
+    "status": "truncated",
+    "ratings": null
+  }
+}

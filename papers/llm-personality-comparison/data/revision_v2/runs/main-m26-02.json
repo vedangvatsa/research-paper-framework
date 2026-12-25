@@ -1,0 +1,19 @@
+{
+  "unit": "main-m26-02",
+  "stage": "main",
+  "repetition": 2,
+  "model_id": "m26",
+  "request_sha256": "3ee3efd2b3bd521e0c57ccfdcb45eb731493619ab4258a490e79ff4ac4d42e45",
+  "finished_at": "2026-10-05T13:17:47.168910+00:00",
+  "attempt_ids": [
+    "1c17c598c6eb416890fb3cbaa33c9640"
+  ],
+  "terminal_attempt_id": "1c17c598c6eb416890fb3cbaa33c9640",
+  "validation": {
+    "status": "ambiguous_or_invalid",
+    "ratings": null,
+    "recovered": false,
+    "normalizations": [],
+    "detail": "Original 50 unique item IDs required"
+  }
+}

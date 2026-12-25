@@ -1,0 +1,67 @@
+# Fresh publication fact-check, ALL-5
+
+## Scope and outcome
+
+This audit checks the completed 55-configuration comparison against retained requests and responses, the published IPIP instrument, the eight cited research studies, public model documentation, and the delivered ALL-4 files. It also independently checks the integrity and accounting of the separate unfinished pilot. It uses no paid generation calls. The pre-edit manuscript and evidence are preserved in `archive/v10_pre_factcheck_all5/`.
+
+No further rating, count, score, or bibliographic correction was established. The ALL-4 results remain 422 usable maps from 460 attempts, 178 eligible model-domain estimates, and 22 complete profiles. The two previously recovered maps remain explicitly documented in `RESPONSE_CORRECTION.md`. This audit found wording and cross-reference issues, recorded below. Passing these checks does not guarantee that every possible error has been eliminated.
+
+## Corrections and clarifications
+
+| Location | Finding | ALL-5 treatment and evidence |
+|---|---|---|
+| Abstract | “Each model answered ... several times” implied repeated successful responses from every configuration. Llama 3.1 8B has ten attempts but only one usable map. | Says every model received repeated requests. `coverage.csv`, `administrations.csv`, and independently checked raw outcomes establish the distinction. |
+| Section 2.2, Shu summary | “Consistent positive answers across prompt variants” blurred the measured consistency dimensions with the authors' explanation of positive-response bias. | Names option-order/answer-label consistency, contrasts it with reversed meanings, and describes positive-answer bias as something that could inflate those metrics. Published Figure 1 and §5.3 support this wording. |
+| Section 3.1 | Requested identities could be mistaken for independently verified backend weights. | States that configuration identities are API labels. Request/response identifiers and public catalogs are corroborating documentation, not access to weights. |
+| Section 3.4 and Table S10 | “Tied averages ... are excluded” did not specify which ties. | Excludes tied full-sample means from stability-rate summaries; ties between three-response averages remain in the denominator and do not preserve a strict ordering. The computation already followed this rule. |
+| Sections 3.4 and 4.2 | “Rating categories” and “worded items” could imply a different transformation or grammatical classification. | Specifies keyed score categories after reverse scoring and positive/negative keying. The ordinal derivation and item-orientation calculation remain unchanged. Keying direction is not the same as the grammatical presence of negation. |
+| Table S4 | The coverage table still called itself the text equivalent of Figure 1 after the roster moved to an appendix. | Points to the Appendix A coverage figure. Figure 1 shows trait distributions. |
+| Table S7 | “Setup access failed” was an imprecise summary of GLM 5.3 Flash's original exclusions. | Lists reasoning-control rejection, rate limits, and truncated output. Original setup failures remain distinct from later successful pilot admission. |
+| Supporting README | Default reproduction commands attempted Desktop copies and described a Desktop hash check even though the latest copy was blocked. | Uses the local build for verification and the requested Downloads publication-folder export. The older Desktop copy is not represented as current. |
+
+## Primary-source reading
+
+Fresh evidence is retained in `literature/factcheck_all5/`. All 24 source retrievals returned HTTP 200. `verify_publication_sources.py` checks the saved bytes and regenerates all text extracts, including six PDFs. It also reconstructs all fifty official item texts, their order, domain assignments, and polarity from the public sample, checks the separate factor key, and verifies the eight research references against publisher/arXiv metadata. Those mechanical checks support, rather than replace, the content reading below.
+
+| Reference | Primary passages inspected | Support and limit of the manuscript's claim |
+|---|---|---|
+| IPIP [1-3] | Fresh sample questionnaire and its item-level key; ten-item sections of the factor key; positive and negative scoring instructions | All fifty administered statements and assignments match. The source specifies keyed sums. Division by ten is the paper's stated mean-score convention. The assistant-self instruction and null option are study adaptations, not a claim of a standardized human administration. |
+| Miotto et al. [4] | Published PDF §§2.1-2.5 and 3.2-3.4, including itemwise prompts, temperature variation, personality comparisons, and response-memory HVS condition | HEXACO-60 and human values, temperature-sensitive results, and mixed correspondence with human patterns are supported. The history condition belongs to the values study. No validation of current IPIP-50 model profiles follows. |
+| Jiang et al. [5] | Version 3, §3.1 MPI construction and §4 personality prompting/vignettes; conference metadata | Supports 120-item and 1,000-item versions, IPIP-derived/BFI-S ancestry, and induced trait expression. The manuscript does not adopt the source's stronger intrinsic-personality interpretation. The fresh PDF reproduces the earlier readable, control-character-cleaned extract. NeurIPS 2023 is the publication year, distinct from the first 2022 preprint. |
+| Shu et al. [6] | Published PDF §§2-4, Figure 1, §5.3, and abstract | Supports 693 questions, 39 instruments, seventeen models overall, binary prompting, and format/option/order/negation perturbations. Different subtasks used model subsets. Figure 1 and §5.3 compare order/option consistency with direct and paraphrastic negation. Positive-answer bias is an explanation for inflated consistency, not this paper's fixed-prompt repeat metric. |
+| Bodroža et al. [7] | PMC methods §§2.1-2.3, reliability results, and discussion | Supports seven models, five-day within-model intervals, separate collection periods, human-role instructions, BFI-2/HEXACO-100, and heterogeneous agreement. Prosocial elevations were model- and trait-specific relative to human norms, not universal or numerically interchangeable with the present scores. |
+| Serapio-García et al. [8] | Nature main/results, “Evaluation settings,” “Administering psychometric tests to LLMs,” and downstream-task section | Supports eighteen models, IPIP-NEO-300/BFI-44, independent itemwise administration, controlled prompt variation, and model-conditional reliability/validity findings. It includes downstream text tasks but does not validate this fixed-prompt IPIP-50 comparison. The base persona instruction was fixed while biographic descriptions and item framing varied. |
+| Wang et al. [9] | Published InCharacter introduction, §§3-4 and character benchmark | Supports 32 characters, fourteen scales, interview-based elicitation, LLM option conversion/expert-style assessment, and human-perceived reference labels. This evaluates fidelity to assigned characters, not a default assistant's intrinsic personality or an independent clinical diagnosis. |
+| Lee et al. [10] | Published TRAIT abstract, construction and evaluation sections | Supports 8,000 hypothetical multiple-choice scenarios derived from Big Five/Short Dark Triad material and checks involving prompts, option order, and paraphrasing. These are test responses, not naturally observed deployment behavior. |
+| Ma et al. [11] | CSI version 2 §§3.1-3.4 and version metadata | Supports word-association sentiment scores and optimism/pessimism/neutrality. Neutrality includes inconsistent and neutral/reluctant labels. The source is a 2025 preprint revised in August 2026, with a different construct from Big Five traits. |
+| Artificial Analysis [12] | Retained selection-time pages and refreshed model-comparison page | Supports a model-coverage planning reference only. Capability/effort rankings are not personality measurements, and the panel is not exhaustive. |
+
+The titles, lead authors, dates, and cited page ranges match fresh metadata. The fully listed Miotto and Bodroža coauthors also match their source records. No author, year, title, or reference URL was invented to repair the narrative. A reachable source does not make all of that source's own interpretations established facts; the manuscript retains its narrower claims.
+
+## Model and record provenance
+
+`audit_publication_provenance.py` verified all 2,030 entries in the delivered ALL-4 export manifest. Its PDF SHA-256 was `af8a19327a1293161bc1771b04b12f234ee3656905e3deccd4b88f53915c14d9`. All 1,371 retained data, current analysis CSV, and current figure files compared against that export also match the local files byte for byte. This historical-copy check is in `results/factcheck_all5/provenance.json`; the new release has its own package/export manifests.
+
+All 55 requested model IDs match the freshly retained public catalog. For 53 configurations, saved successful responses return the requested model label. Command R7B and Command R responses do not include a returned model field; their identity evidence consists of the submitted request/configuration and catalog. The audit found no conflicting returned label and no duplicate among 435 terminal generation IDs. HTTP 200 alone is not a usable answer: the terminal set includes 435 HTTP 200 records, 23 HTTP 429 records, one HTTP 503 record, and one interrupted slot with no saved response. Only 422 pass the questionnaire-reading rules.
+
+Fresh official OpenAI documentation names `gpt-6-astra`, `gpt-6-luna`, and `gpt-6.1-sol`. Anthropic's official overview names Sonnet 5.5 and Opus 5.5; Google lists Gemini 3.8 Flash and Gemini 3.5 Flash-Lite. Router and native API naming conventions differ where documented. The seventeen-developer count is the number of developer labels in the frozen configurations, not a legal-ownership audit. Public documentation and saved API records do not establish immutable backend weights or hidden settings.
+
+## Quantities, deductions, and interpretation
+
+- `verify_overall.py` reconstructs all scheduled outcomes and reported quantities independently from the retained raw responses. No new responses were generated for this revision.
+- `verify_response_repair.py` preserves the two-map correction and checks that other scheduled item positions are unchanged.
+- `verify_deeper_analysis.py` uses exact arithmetic to check subsets, bounds, polarity, and ordinal comparisons. A keyed-category dominance guarantee is conditional on applying an increasing transformation after reverse scoring. Completion bounds are conditional on assigning every unknown accepted-data position a hypothetical 1-5 value, including all positions in unusable maps. Neither check creates observations.
+- The broad ordering holds in twenty of 22 complete profiles, with two exceptions. Eighteen profiles pass the stronger ordinal rule, with four exceptions. A small recorded difference reverses in forty of 100 subset comparisons. These are finite-data findings, not population or future-response probabilities.
+- The current sentence evidence map distinguishes recorded quantities, definitions/deductions, literature descriptions, interpretations, and proposed further work. Fixed prompt wording, selection, unmatched settings, limited repeats, and unmeasured behavior still constrain the conclusions.
+
+## Separate unfinished pilot
+
+`audit_pilot_integrity.py` independently checked all 51 retained request records, frozen source hashes, exact condition prompts, the schedule, the permitted retry, literal readings, receipt/reservation accounting, and unsent units. It confirms 43 recorded main administrations out of 45, with 42 usable maps and one network failure. `main-m55-C-03` and `main-m55-B-03` remain unsent. The recorded network-failed A request is not replayed.
+
+The additional conservative ledger is $0.285703614425 and the cumulative ledger is $1.22802726903500000181 under the later additional-dollar authorization. Unknown costs retain reservations; provider invoices are not verified. This is an integrity audit of partial records, not a final condition-effect analysis. No pilot effects enter the manuscript findings.
+
+## Review boundary
+
+Executed checks for the final text include 68 passing unit/regression tests, independent raw/deeper-analysis/correction verification, 83 numerical/text assertions, 48 source-integrity records, and an evidence reading covering 70 prose/caption paragraphs and 325 sentence entries. All thirteen manuscript URLs returned HTTP 200. The eleven-page PDF passed checks of 65 quantitative table values, both figure pixel maps, author/contact links, page bounds, and absent running headers. All eleven page renders were inspected. The style scan flagged only permitted colons in cited titles. Offline package reproduction and export manifests provide the separate distribution checks.
+
+This is a source-based and computational audit performed with AI assistance, not independent human peer review. Source transport, extracted-text agreement, arithmetic, tests, PDF inspection, and offline reproduction each address specific failure modes. They cannot certify absence of every possible factual error, latent psychological validity, hidden provider properties, temporal invariance, or representativeness. The package preserves the evidence and corrections so a reader can inspect those limits directly.

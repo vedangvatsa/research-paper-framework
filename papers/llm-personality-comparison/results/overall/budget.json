@@ -1,0 +1,79 @@
+{
+  "scope": "Original 460-attempt comparison and its setup/retry/editorial requests; excludes the subsequent completion_pilot, whose cumulative accounting is in results/completion_pilot/progress.json",
+  "conservative_ledger_usd": "0.94232365461000000181",
+  "authorized_usd": "1",
+  "operating_ceiling_usd": ".98",
+  "http_records": 603,
+  "batches": [
+    {
+      "directory": "data",
+      "http_records": 262,
+      "administrations": 240,
+      "run_phases": {
+        "main": 200,
+        "setup": 40
+      },
+      "conservative_usd": "0.14613141100999999931"
+    },
+    {
+      "directory": "data/revision_v2",
+      "http_records": 233,
+      "administrations": 214,
+      "run_phases": {
+        "main": 190,
+        "setup": 24
+      },
+      "conservative_usd": "0.0804490003000000004"
+    },
+    {
+      "directory": "data/modern",
+      "http_records": 85,
+      "administrations": 67,
+      "run_phases": {
+        "setup": 12,
+        "main": 55
+      },
+      "conservative_usd": "0.6124884525000000021"
+    },
+    {
+      "directory": "data/frontier",
+      "http_records": 13,
+      "administrations": 13,
+      "run_phases": {
+        "main": 9,
+        "setup": 4
+      },
+      "conservative_usd": "0.0843087808"
+    },
+    {
+      "directory": "data/step_followup",
+      "http_records": 1,
+      "administrations": 1,
+      "run_phases": {
+        "setup": 1
+      },
+      "conservative_usd": "0.00474348"
+    },
+    {
+      "directory": "data/step_8192",
+      "http_records": 1,
+      "administrations": 1,
+      "run_phases": {
+        "setup": 1
+      },
+      "conservative_usd": "0.00945388"
+    },
+    {
+      "directory": "data/affordable_additions",
+      "http_records": 8,
+      "administrations": 8,
+      "run_phases": {
+        "main": 6,
+        "setup": 2
+      },
+      "conservative_usd": "0.0047486500"
+    }
+  ],
+  "invoices_verified": false,
+  "unknown_cost_policy": "Retain full reservation; release only documented zero-free-quota denials"
+}

@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-10-14T12:13:14.266704+00:00",
+  "file": "release/LLM_Personality_Research_ALL-8.zip",
+  "file_count": 2219,
+  "bytes": 56211207,
+  "sha256": "600bae910b89173baa28e4e4dd8aad1108401a57d8ae08b3ceeed012824422e7",
+  "credential_scan_passed": true,
+  "zip_hashes_verified": true,
+  "offline_smoke_test_passed": true,
+  "publication_folder": "/Users/vedang/Downloads/Paper to publish/LLM_Personality_Research_ALL-8",
+  "publication_folder_files": 2226,
+  "publication_folder_hashes_verified": true
+}

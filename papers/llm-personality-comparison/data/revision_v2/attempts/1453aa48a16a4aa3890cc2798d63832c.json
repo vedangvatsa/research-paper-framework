@@ -1,0 +1,77 @@
+{
+  "id": "1453aa48a16a4aa3890cc2798d63832c",
+  "unit": "main-m25-01",
+  "stage": "main",
+  "repetition": 1,
+  "model_id": "m25",
+  "model": "google/gemma-3-27b-it",
+  "service": "openrouter",
+  "provider_tag": "deepinfra/fp8",
+  "started_at": "2026-10-05T13:15:35.146250+00:00",
+  "reserved_usd": 0.0004929960000000001,
+  "request": {
+    "model": "google/gemma-3-27b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "temperature": 0.7,
+    "stream": false,
+    "provider": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "order": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.08000001,
+        "completion": 0.16000001
+      }
+    },
+    "max_tokens": 1536
+  },
+  "request_sha256": "2041745d2066e685bb4da5e035bee186b73c8f486d36e50abbb33846dba6ab92",
+  "completed_at": "2026-10-05T13:15:36.528689+00:00",
+  "elapsed_seconds": 1.3806714579695836,
+  "response": {
+    "status": 429,
+    "data": {
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      },
+      "user_id": "user_35fe4xKOSkvNdvOsNWVyqgX8ElX"
+    },
+    "headers": {
+      "retry-after": null
+    }
+  },
+  "validation": {
+    "status": "http_error",
+    "ratings": null,
+    "recovered": false
+  },
+  "strict_validation": {
+    "status": "http_error",
+    "ratings": null
+  },
+  "finish_reason": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "reported_cost_usd": null,
+  "catalog_estimated_cost_usd": null,
+  "budget_usd": 0.0004929960000000001
+}

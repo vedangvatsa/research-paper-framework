@@ -1,0 +1,18 @@
+{
+  "unit": "setup-m09-97d33d3509",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m09",
+  "request_sha256": "97d33d35096520e45e919cc0ecd409c9262a4dc472b2a27ad9ae08205f938736",
+  "finished_at": "2026-10-05T10:21:06.177630+00:00",
+  "attempt_ids": [
+    "a8b33177c9fb4fa38990cd7c9dd88510",
+    "c75fd5723d924360af8aa9715a2bf387"
+  ],
+  "terminal_attempt_id": "c75fd5723d924360af8aa9715a2bf387",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expected one ratings object"
+  }
+}

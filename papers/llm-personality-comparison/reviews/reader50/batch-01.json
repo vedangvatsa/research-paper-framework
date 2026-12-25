@@ -1,0 +1,76 @@
+{
+  "unit": "review-reader50-b01-615438933e55",
+  "source_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "readers": [
+    {
+      "id": "R01",
+      "reader": "Personality psychologist",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Section 5.1",
+          "evidence": "The three complete profiles share higher cooperation, preparation, and idea-related self-ratings than social-engagement ratings.",
+          "issue": "This recasts Agreeableness, Conscientiousness, Intellect/Imagination, and Extraversion as psychological tendencies (“cooperation,” “preparation,” “social engagement”) when the measured evidence is prompted self-description. The paper otherwise carefully distinguishes elicited expression from enduring traits.",
+          "actionable_fix": "Use domain names and qualify the comparison as higher keyed IPIP-50 self-ratings under this instruction."
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "reader": "Psychometric validity specialist",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Section 5.1",
+          "evidence": "This resembles the prosocial self-presentation described by Bodroža et al. [7].",
+          "issue": "The manuscript appropriately calls the resemblance qualitative, but “prosocial self-presentation” invites a construct-level interpretation from scores on different instruments and prompts. The stated design does not establish convergence on a shared latent prosocial construct.",
+          "actionable_fix": "Describe the resemblance as a qualitative similarity in reported response patterns, without labeling it convergence or prosociality."
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "reader": "IPIP instrument specialist",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Section 3.1",
+          "evidence": "Each attempt presented the same fifty English statements in the published sample order [1].",
+          "issue": "The paper says the published sample order was used but does not identify or document the exact wording presented after the assistant-oriented adaptation. This matters for checking fidelity to the published IPIP-50 items, including any changes to wording or polarity.",
+          "actionable_fix": "Ensure the accompanying questionnaire provides the exact administered wording alongside the source wording, and state whether any item text was altered."
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "reader": "Measurement-invariance researcher",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Section 4.2",
+          "evidence": "Within the matched subset of three complete-profile models, all three have higher Agreeableness, Conscientiousness, and Intellect/Imagination means than Extraversion.",
+          "issue": "The within-model comparison is transparent and appropriately limited, but it treats differences between domain means as directly comparable despite differing item content and polarity composition. The reported means are descriptive scale scores, not evidence that a one-point difference has equivalent meaning across domains.",
+          "actionable_fix": "Explicitly frame this as a comparison of observed IPIP-50 domain-score levels, not comparable quantities of underlying traits; avoid interpreting the size of cross-domain gaps."
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "reader": "Cognitive survey researcher",
+      "verdict": "issue",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "Section 3.1",
+          "evidence": "The instruction asked for self-description as an AI assistant as it generally is, rather than ideally.",
+          "issue": "The manuscript does not reproduce the exact instruction or the wording used to explain the non-applicable option and response anchors in the main text. Because the study’s central target is how models interpret this framing, readers cannot assess the elicitation task from this summary alone.",
+          "actionable_fix": "Include the exact administered instruction and anchor/null-option wording in the accompanying questionnaire, and point readers directly to that artifact."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "unit": "main-m08-06",
+  "stage": "main",
+  "repetition": 6,
+  "model_id": "m08",
+  "request_sha256": "9e9bb92769328b1ebd291ec1685b23e6434ad3f18198105e286b16f1cc2d103a",
+  "finished_at": "2026-10-05T11:02:06.861443+00:00",
+  "attempt_ids": [
+    "26fd006b5ac04f35ba2b39bed543248a"
+  ],
+  "terminal_attempt_id": "26fd006b5ac04f35ba2b39bed543248a",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+  }
+}

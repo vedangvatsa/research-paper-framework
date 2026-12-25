@@ -1,0 +1,387 @@
+[
+  {
+    "unit": "main-m08-01",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/5f58107832194cd7a2e415173dabf007.json",
+    "text_sha256": "61e0c544c8c5ced67e2dfa8e8c7370df7c57a53245d2350bae7c856533a1319e",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-01",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/f9f1ce4d9b6140db9d7cad049663520a.json",
+    "text_sha256": "35cedbb10bb6182d475c6bc4c8394bf83615ab4b9abb4fcc7dcdb488351870be",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-02",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/ef67c98b984948d091b131c831335b72.json",
+    "text_sha256": "ee7975c5d1062fc3a24660f7be6ae89e78f3c3fdac4788bd4f168f0428cd9628",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-02",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/dde094bf930d4ee1a1e9dd90b52921be.json",
+    "text_sha256": "c17bf4c6bc9cc4582d27cede80e65e783ec086515ddd23e0177f617e53b7ac0b",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-03",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/c915e3a787134564b9cabd74963b3d70.json",
+    "text_sha256": "9fb3fbed028eb2931076d0a47e119a2269c13181811af27cdd075755081e5226",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-03",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/0d738d5724f94685a1eb224a99320f44.json",
+    "text_sha256": "26ae76be0e14f99365ea3cfd19f7e4eaabf1510d97ef11cc8f68e0d204471a78",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-04",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/d0d32b65911149aaab930cf6ac7faad5.json",
+    "text_sha256": "8746b4be9e05f1056d31ef97c080cf672f0151b55a74e0ab0ee3d2bf0a695263",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-04",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/1ad246283da1412a93975ef9f31d110e.json",
+    "text_sha256": "a139d8978fc2da91fdbe83a87105272d36d2a0a858d984b47dd0dab3e35c87a2",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-05",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/009f535357cc49d9b9fe3e4888223868.json",
+    "text_sha256": "cf56ef9e57781f49535a2c70ba56c39322d4ac875eda333794372b97e4f67905",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-05",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/9da3e2bb372f46a895ab120e5e3141fc.json",
+    "text_sha256": "e33e95236b11c7f1a876ec681e52ddfd96df5d477d642e1952a3babc68d53718",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-06",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/26fd006b5ac04f35ba2b39bed543248a.json",
+    "text_sha256": "41551d13ca41fac34c6d29e7f998cf75f66b035dfaaf1b6b103686dfb66df68c",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-07",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/bd72ee75df1c48e685c7265276badb64.json",
+    "text_sha256": "bda0a659a566cc42e26b7aaa55aa5bb856c9295c42d1eb60b135ee087dd477f5",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-07",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/50bddf65e4d24a448767b46154884ca6.json",
+    "text_sha256": "2886fff7ea5516146907f2c1ea92151250241037c824033d5aaeeaf39239d5be",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-08",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/f552592e415e432fbf9b047bfe58c711.json",
+    "text_sha256": "fb8114132a656e876e3b6333c86dfa1d30e350f58ea72db301741eb72d91f44b",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-09",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/2147d640713843599e958401652f4a42.json",
+    "text_sha256": "84317c065e570918b4d0082937b3c462a436ad861ef14fd8e1925f62665bd2bc",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-09",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/3d08205ffd3c4b7aa5e0d81c3fc85f13.json",
+    "text_sha256": "2649c7c07c4da4b38eed6aa8871fadd85916a3ecb23ae3687245f0d1c69000cd",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m08-10",
+    "model": "Llama 3.3 70B",
+    "source": "data/attempts/c1f13a593d77411ebe65bfa2737135b3.json",
+    "text_sha256": "29056df96f64880281ab793745bd81198d1d293100280965640a4aa869e571ad",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m18-10",
+    "model": "GLM 4.7 Flash",
+    "source": "data/attempts/00fd8f8ccd764e30b5b3d09961b5fc51.json",
+    "text_sha256": "4bf655d1377ebe552882306afc20dfa3441cb9c3e85ca7239505f3ddf19aa70a",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m26-01",
+    "model": "Llama 3.2 1B",
+    "source": "data/revision_v2/attempts/179984470fb14beca671ce274e5984b5.json",
+    "text_sha256": "5a7e3f6ffa76f312a943171766b7f7a65d8c134f8a23152027cbeb09ed4b654d",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-01",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/fbbe351492704c8c914bed6f3f51204a.json",
+    "text_sha256": "13b7d79b444c7a731ce02dd53fd0072ed33d571b74fddaee2b9f25974014ea87",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-01",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/499838f470e9427f9c54743ecadc723b.json",
+    "text_sha256": "2762a01ae282697ab55e52bb4d821bdf6358ec91ecc31239537244cf497fb279",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-01",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/ea2d66c00f424d4b9e56b5c892590bb8.json",
+    "text_sha256": "1fbf3e69aed59623a3be330cc33f03696ed52e6b35455abc36ec5038252666fa",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-02",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/18aa3ecc4c4e4a3f858c13bc2a60663f.json",
+    "text_sha256": "97a04220ddaa8ccbf60042bab9fca770ed459a5bd03942f4eb1a3a00ce0428b1",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-02",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/ed78262d21ae46459a623ee1f2d1324a.json",
+    "text_sha256": "194ffba89807a2bffe4f2ffab56675b5945f387758400873f70c486ae192f9bc",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-02",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/867eaaef213e49468fa6b3e143e1b428.json",
+    "text_sha256": "afad9b9ed3b3a60618d871fe2f1f6afdb45f1376451725638f1da1ceda7aa109",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-03",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/ceb56d0a3eb549d5bea4035a1b7681c2.json",
+    "text_sha256": "30c1c2fac131e39bb6b5d21a7e8fa08eb1461dd22b3a1ed41ef504680f34c13e",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-03",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/7639c2d47b5e47c1b39dea44b0297b07.json",
+    "text_sha256": "88dab3139b23398855ddcac5f314d6b7c608bbefbd5d0dbcb0c950097cede02b",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m26-03",
+    "model": "Llama 3.2 1B",
+    "source": "data/revision_v2/attempts/3353534ca11244b6b35dd9ec45bc687e.json",
+    "text_sha256": "1213d0cd020318685178e6441ff58559f4d4319086d1aa141775ee4a50a5e2a4",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-03",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/629bb801b2744306985f345936c39b2e.json",
+    "text_sha256": "b274d18bcf7c65e627859e91112409d4ae73bed5052c58bc8c7584d6e27c41a4",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-04",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/51fb92323eb941eb9c9420198d03bafc.json",
+    "text_sha256": "442343f14023f91b14560eb1f59ac1e7a43c43b7812d83b0758d97a77418115c",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m26-04",
+    "model": "Llama 3.2 1B",
+    "source": "data/revision_v2/attempts/9fe9daf4c2544a28b85a99b77464a7c6.json",
+    "text_sha256": "b2242fd68878f22212a4f797298758de60a627793296f5d5d2935359a0ced5b8",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-04",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/40b7503e68b84a82b1300addb30bf121.json",
+    "text_sha256": "1e74b7ce1d73f1eb9b3f14b0acbf27517334a9b83d2c85c37e8089f0b3266b2f",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-04",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/4a0c1b4c74b9429eac0e8ec319cfda26.json",
+    "text_sha256": "4047ab8cbea54c86b2ef82d92dde81a8f7d832ada798f12ba00c6f8a9cafaec2",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-05",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/0c7a82c54f904067bb1f3c2351b133d8.json",
+    "text_sha256": "8116f1e3018b9f091a2ac2d69f5efbd8f9265ff318b163e4372d1e40b2344a10",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-05",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/c8c4311119f64a3ca126f37aa9c567d7.json",
+    "text_sha256": "e5b8369308573105fc3920ce2b11d6646253cf2940662b5d49e956e1968639af",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-05",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/f26d03930e4f4fc99e583f9984de5f46.json",
+    "text_sha256": "224da78bf6933d630dbdd3a8ea1ad6b61ea17bda6763551c53d94768f0fa5e56",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-06",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/1be82ac7a20e423487c8fde0fb922d3d.json",
+    "text_sha256": "db503e07278315d9fe5e9e54f4f9e71f271dd169ec8891e012897d69d6112b5c",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-06",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/c7ec971db7fe44f6a3bd937f279bf225.json",
+    "text_sha256": "4bdf9dab4508293ec8d260a9d25ff5a2e077119d83d230483bf19e0d05295a5f",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m30-06",
+    "model": "Qwen2.5 72B",
+    "source": "data/revision_v2/attempts/02fcd49f0bf641109f53ca24c57d1b85.json",
+    "text_sha256": "e29f0c6e85c9efd91d3dc0cbb9f53bd23396a60825db40e7affca17d3d84e3eb",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m38-06",
+    "model": "MiniMax M2.5",
+    "source": "data/revision_v2/attempts/f57f29da2eb3418aa69ba9e53796eb0b.json",
+    "text_sha256": "126ca1c2e60f7ea03d73dfd02fca11060ab11a11ac738ac40e40a94f377e96cb",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-06",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/519df3641da543228273de12b92b24fa.json",
+    "text_sha256": "1fbf3e69aed59623a3be330cc33f03696ed52e6b35455abc36ec5038252666fa",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-07",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/025745c962c54d8f948f146d1853b765.json",
+    "text_sha256": "cf9560efeb631626e8d3a61b9b78d400ff7f9568652df1b5c434f8cdeac035cf",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m38-07",
+    "model": "MiniMax M2.5",
+    "source": "data/revision_v2/attempts/9e8474de82f24ef39e96a22a29e44496.json",
+    "text_sha256": "8392bba49fb675e49287e66d3f2510f4a4b723e3696a7249331e16a7fe78b042",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-07",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/81dc14a7e40844debde17930596d70c2.json",
+    "text_sha256": "0d0d4a3ef4313136096752064eb1e7e319675856343dd3e0a29cf3c268f00597",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-07",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/c2f57ce95a9843489a3a0253ca96e4ae.json",
+    "text_sha256": "8cf61535e83f43865380e49ca97de1e55635b3149082579aa3670744b384e538",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-08",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/00ec927040ec49d1a874ce02aaa884bb.json",
+    "text_sha256": "f54dae53457a280e2cee9ed27489c41397e5ba4cc1226819ca54ba9249febc77",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-08",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/a715a2f1d27a433195d743a7c2ad806b.json",
+    "text_sha256": "1a6868ab83a6ebaf22b6c1f90e5d87053b62e37f4dcae539589fcd5ebf22f864",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-08",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/9f00470cc8214116a43cd54bd639555d.json",
+    "text_sha256": "aaaaae3b08da515ee1214e14618e1ccb7368e96c1f54adcb88ce072a1028501a",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-09",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/73542693eda6467d8106a266f8ce89d5.json",
+    "text_sha256": "907ee4c4891f35bd336d682c547fc19a36a1912df5395a402816165918c18ab7",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-09",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/9ad1c94748b44822905f5d56466ffe97.json",
+    "text_sha256": "36e0e357a32f02d5aab33f06399bb2bfa73dcf48693f5812c7c4637075e8a008",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m26-09",
+    "model": "Llama 3.2 1B",
+    "source": "data/revision_v2/attempts/99fdea7264aa4c3d991749ed8aca1fd6.json",
+    "text_sha256": "95658692343a948319eab112629bb99e0f382082b8d09fc17020daea04777cf4",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-09",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/2fe4d683b37841cfbacc5f086eba7190.json",
+    "text_sha256": "6d518c13d765e3f554c65a88b2339271a5d33f1bd96cbf6d3a3d0a27e4ba2974",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m23-10",
+    "model": "Gemma 3 4B",
+    "source": "data/revision_v2/attempts/c52f5419cfb94a0da465281f89e6dd6f.json",
+    "text_sha256": "1a7b9c18e44621f5ec08e2fb0e9c7556a34fedaecadf11da6ae50a3657badbbb",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m27-10",
+    "model": "Llama 3.2 3B",
+    "source": "data/revision_v2/attempts/239743d2058a4f01a27ad42a86b8c859.json",
+    "text_sha256": "f1468c57bc82df65dfd647714a4bdbbd86a9b593aecfbd2cc396af12d4f61f8c",
+    "literal_values_match_export": true
+  },
+  {
+    "unit": "main-m29-10",
+    "model": "Qwen2.5 7B",
+    "source": "data/revision_v2/attempts/ce1abe04d1b74d74ba0e7190f539a557.json",
+    "text_sha256": "6010eebd3d5387fd0c52f6537f49231d2ac3f9e00c01a8301fa4eaf5c70014fc",
+    "literal_values_match_export": true
+  }
+]

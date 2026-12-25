@@ -1,0 +1,4 @@
+service,scope,attempts,reported_usd,estimated_usd,unknown_cost_reserved_usd,budget_usd,zero_quota_rejections
+gemini,modern collection and reviews only,18,0,0.0186335625,0.208766250000,0.227399812500,2
+openai,modern collection and reviews only,31,0,0.0860452500000000012824750,0,0.0860452500000000012824750,0
+openrouter,modern collection and reviews only,36,0.299043390,0.33304517450,0,0.299043390,0

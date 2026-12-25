@@ -1,0 +1,4 @@
+model_id,model,developer,batch,api_id,main_tested,planned,eligible_traits
+m37,GLM 5.3 Flash,Z.ai,extension,z-ai/glm-5.3-flash,False,0,0
+m47,Gemini 3.1 Pro,Google,modern,gemini-3.1-pro-preview,False,0,0
+m55,Step 3.7 Flash,StepFun,frontier,stepfun/step-3.7-flash,False,0,0

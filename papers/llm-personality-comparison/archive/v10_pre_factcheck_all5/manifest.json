@@ -1,0 +1,22 @@
+{
+  "archived_at": "2026-10-12T20:04:35.603428+00:00",
+  "scope": "ALL-4 text and evidence before the fresh full-publication fact audit",
+  "sha256": {
+    "ipip50_comparison.md": "9cf5068bfd91adbdd8412330eec4e65c64eec838f1f0176f5b215202ee7fa920",
+    "template.pdf": "af8a19327a1293161bc1771b04b12f234ee3656905e3deccd4b88f53915c14d9",
+    "template.tex": "acccd16bca58d9ea66e54a769ea6b4fa0c545bd5990ccd2a46a28068ccb192a2",
+    "supplement.md": "c1f0ac44a759edd18af82e7606dff98e402a3c4da89c4f90a496e16a0fefd96e",
+    "supplement.html": "a040a1ec685dcff012376d167404e5b88f36dde39b19df4e0c831fe49cf93c6b",
+    "manuscript.html": "276fb7554209c01d1031fd45abb457efbc4a489f144a4464bc7ca4996256ae90",
+    "README.md": "990035bf0b9206c9d92ef21944656e5c2edcb384598d6ab85680763e885b45f0",
+    "FACT_CHECK.md": "9ec313f9d1d1fddc7e388acec78a29408aeeda7d472ce6118d5515831f1b9f5c",
+    "DATA_DICTIONARY.md": "ca54adfdeed6e348564fcc56d57f40cf3211b836bc84e15355664e0cbaabcaab",
+    "DRAFT_REVIEW.md": "faca41584c38133d9d4ad2967db38556d60d8d2d537d3ff11826e8464473d15d",
+    "CORRECTNESS_AUDIT.md": "0012f4a7c5b8e5ce99c1a24613673318ef7fa20ac9085fa6a4feed5c8066b640",
+    "SENTENCE_AUDIT.md": "deb30913be421ab4bb6adf10d8829579bd9d3a99a426b02a56b2a8c2ebe351ea",
+    "audit_overall_paper.py": "8381a585e3420ad771a1e286ee561bd31d1c2d2e63aa9b6cc134c3a45406ba59",
+    "results/overall/verification.json": "1151d7c12b01a5189539cdf7a937f47f4314e8a6537694a5df05495b13c6fc2a",
+    "results/overall/claim_audit.json": "f6799ab8b03cff9610530e1072a6f704d44cbb0e5bfa41288bc6a6567aafb21b",
+    "results/current_manifest.json": "9fb76717b76df643f2213b8d740d48df0f366381b5772fb756749fd2330a55c0"
+  }
+}

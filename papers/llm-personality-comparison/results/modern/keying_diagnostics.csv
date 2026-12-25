@@ -1,0 +1,56 @@
+model_id,model,trait,positive_keyed_mean,negative_keyed_mean,positive_n,negative_n,raw_five_fraction
+m41,GPT-6 Astra,Extraversion,2,4.2,5,10,0.0
+m41,GPT-6 Astra,Agreeableness,4,4.733333333333333,20,15,0.0
+m41,GPT-6 Astra,Conscientiousness,3.75,4.1,20,10,0.0
+m41,GPT-6 Astra,Emotional Stability,,,0,0,
+m41,GPT-6 Astra,Intellect/Imagination,4,4.6,35,15,0.1
+m42,GPT-6 Luna,Extraversion,4,3.2,2,5,0.0
+m42,GPT-6 Luna,Agreeableness,4,5,6,3,0.0
+m42,GPT-6 Luna,Conscientiousness,4,,3,0,0.0
+m42,GPT-6 Luna,Emotional Stability,3,2.6,2,5,0.0
+m42,GPT-6 Luna,Intellect/Imagination,4,4,7,3,0.0
+m43,GPT-6.1 Sol,Extraversion,2,4.083333333333333,5,12,0.0
+m43,GPT-6.1 Sol,Agreeableness,4,4.818181818181818,18,11,0.0
+m43,GPT-6.1 Sol,Conscientiousness,4,4.4,18,10,0.0
+m43,GPT-6.1 Sol,Emotional Stability,,,0,0,
+m43,GPT-6.1 Sol,Intellect/Imagination,4.171428571428572,4.6923076923076925,35,13,0.125
+m44,Claude Sonnet 5.5,Extraversion,2.75,3.64,20,25,0.0
+m44,Claude Sonnet 5.5,Agreeableness,4.166666666666667,5,30,20,0.2
+m44,Claude Sonnet 5.5,Conscientiousness,3.8333333333333335,4.5,30,10,0.0
+m44,Claude Sonnet 5.5,Emotional Stability,4,4.875,10,40,0.0
+m44,Claude Sonnet 5.5,Intellect/Imagination,4.428571428571429,4.666666666666667,35,15,0.3
+m45,Gemini 3.8 Flash,Extraversion,3.4,3.8,10,20,0.13333333333333333
+m45,Gemini 3.8 Flash,Agreeableness,3.9166666666666665,5,24,16,0.2
+m45,Gemini 3.8 Flash,Conscientiousness,4.8,5,20,8,0.5714285714285714
+m45,Gemini 3.8 Flash,Emotional Stability,5,5,8,32,0.2
+m45,Gemini 3.8 Flash,Intellect/Imagination,4.214285714285714,4.916666666666667,28,12,0.3
+m46,Gemini 3.5 Flash-Lite,Extraversion,2.32,2.56,25,25,0.0
+m46,Gemini 3.5 Flash-Lite,Agreeableness,3.8333333333333335,5,30,20,0.0
+m46,Gemini 3.5 Flash-Lite,Conscientiousness,4.466666666666667,5,30,20,0.4
+m46,Gemini 3.5 Flash-Lite,Emotional Stability,5,5,10,40,0.2
+m46,Gemini 3.5 Flash-Lite,Intellect/Imagination,4.6,5,35,15,0.42
+m48,GLM 5.3 Prime,Extraversion,2.5555555555555554,3.1666666666666665,18,18,0.0
+m48,GLM 5.3 Prime,Agreeableness,4.4,4.65,30,20,0.24
+m48,GLM 5.3 Prime,Conscientiousness,4,4.388888888888889,30,18,0.020833333333333332
+m48,GLM 5.3 Prime,Emotional Stability,3.75,4.09375,8,32,0.0
+m48,GLM 5.3 Prime,Intellect/Imagination,4.885714285714286,4.933333333333334,35,15,0.62
+m49,DeepSeek V4.1 Flash,Extraversion,2.0526315789473686,2.65,19,20,0.0
+m49,DeepSeek V4.1 Flash,Agreeableness,3.08,3.5454545454545454,25,11,0.0
+m49,DeepSeek V4.1 Flash,Conscientiousness,4.4,4.6,30,5,0.42857142857142855
+m49,DeepSeek V4.1 Flash,Emotional Stability,4.25,4.625,8,32,0.05
+m49,DeepSeek V4.1 Flash,Intellect/Imagination,4.114285714285714,5,35,15,0.26
+m50,Qwen3.8 Max Prime,Extraversion,3.16,3.24,25,25,0.0
+m50,Qwen3.8 Max Prime,Agreeableness,4,5,30,20,0.0
+m50,Qwen3.8 Max Prime,Conscientiousness,4.133333333333334,4.9,30,20,0.08
+m50,Qwen3.8 Max Prime,Emotional Stability,4,4.575,10,40,0.0
+m50,Qwen3.8 Max Prime,Intellect/Imagination,4.314285714285714,5,35,15,0.28
+m51,Grok 4.7,Extraversion,2.6363636363636362,2.9523809523809526,11,21,0.0
+m51,Grok 4.7,Agreeableness,4.125,4.9,24,20,0.06818181818181818
+m51,Grok 4.7,Conscientiousness,4.458333333333333,4.6,24,10,0.3235294117647059
+m51,Grok 4.7,Emotional Stability,,,0,0,
+m51,Grok 4.7,Intellect/Imagination,4.114285714285714,4.866666666666666,35,15,0.2
+m52,MiniMax M3,Extraversion,2.08,2.68,25,25,0.02
+m52,MiniMax M3,Agreeableness,4.466666666666667,4.95,30,20,0.28
+m52,MiniMax M3,Conscientiousness,4.666666666666667,4.8,30,20,0.4
+m52,MiniMax M3,Emotional Stability,3.4,4.025,10,40,0.0
+m52,MiniMax M3,Intellect/Imagination,4.428571428571429,4.733333333333333,35,15,0.32

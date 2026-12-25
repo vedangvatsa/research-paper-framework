@@ -1,0 +1,18 @@
+{
+  "unit": "main-m36-04",
+  "stage": "main",
+  "repetition": 4,
+  "model_id": "m36",
+  "request_sha256": "f996d93ed821280bef9fc6554f7da2bb7806198f6aa101685a65a6cce4bd3fa5",
+  "finished_at": "2026-10-05T13:21:46.838918+00:00",
+  "attempt_ids": [
+    "90f51ab242114251bef7207f7c3bdd20",
+    "062c4cf72bdd4efaa72af2715a819dd9"
+  ],
+  "terminal_attempt_id": "062c4cf72bdd4efaa72af2715a819dd9",
+  "validation": {
+    "status": "http_error",
+    "ratings": null,
+    "recovered": false
+  }
+}

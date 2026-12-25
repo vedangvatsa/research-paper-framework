@@ -1,0 +1,67 @@
+model_id,model,trait,joint_complete_n,trait_mean,E_mean,first_order_dominates_E,cdf_margin_at_1,cdf_margin_at_2,cdf_margin_at_3,cdf_margin_at_4
+m01,GPT-4.1 mini,Agreeableness,10,4.26,2.66,True,0.29,0.31,0.77,0.23
+m01,GPT-4.1 mini,Conscientiousness,10,4.94,2.66,True,0.29,0.31,0.77,0.91
+m01,GPT-4.1 mini,Intellect/Imagination,10,4.93,2.66,True,0.29,0.31,0.77,0.9
+m02,GPT-4o mini,Agreeableness,9,4.722222222222222,2.8333333333333335,True,0.0,0.36666666666666664,0.8,0.7222222222222222
+m02,GPT-4o mini,Conscientiousness,9,4.7444444444444445,2.8333333333333335,True,0.0,0.36666666666666664,0.8,0.7444444444444445
+m02,GPT-4o mini,Intellect/Imagination,9,4.477777777777778,2.8333333333333335,True,0.0,0.36666666666666664,0.8,0.4777777777777778
+m10,Qwen3 235B A22B,Agreeableness,6,4.466666666666667,3.3833333333333333,True,0.1,0.16666666666666666,0.48333333333333334,0.3333333333333333
+m10,Qwen3 235B A22B,Conscientiousness,6,4.916666666666667,3.3833333333333333,True,0.1,0.16666666666666666,0.5,0.7666666666666667
+m10,Qwen3 235B A22B,Intellect/Imagination,6,4.733333333333333,3.3833333333333333,True,0.1,0.16666666666666666,0.5,0.5833333333333334
+m14,Command R7B,Agreeableness,9,3.922222222222222,2.9555555555555557,True,0.25555555555555554,0.3,0.3111111111111111,0.1
+m14,Command R7B,Conscientiousness,9,3.6555555555555554,2.9555555555555557,True,0.2222222222222222,0.26666666666666666,0.17777777777777778,0.03333333333333333
+m14,Command R7B,Intellect/Imagination,9,3.488888888888889,2.9555555555555557,True,0.23333333333333334,0.2,0.1,0.0
+m17,Nemotron 3 Nano,Agreeableness,10,4.08,3.17,True,0.06,0.23,0.36,0.26
+m17,Nemotron 3 Nano,Conscientiousness,10,3.83,3.17,True,0.07,0.23,0.26,0.1
+m17,Nemotron 3 Nano,Intellect/Imagination,10,4.05,3.17,True,0.04,0.21,0.34,0.29
+m19,Kimi K2 0905,Agreeableness,6,4.55,3.1666666666666665,True,0.13333333333333333,0.2833333333333333,0.5833333333333334,0.38333333333333336
+m19,Kimi K2 0905,Conscientiousness,6,4.5,3.1666666666666665,True,0.13333333333333333,0.2833333333333333,0.5833333333333334,0.3333333333333333
+m19,Kimi K2 0905,Intellect/Imagination,6,4.7,3.1666666666666665,True,0.13333333333333333,0.2833333333333333,0.5833333333333334,0.5333333333333333
+m20,MiniMax-01,Agreeableness,10,5.0,3.83,True,0.1,0.1,0.36,0.61
+m20,MiniMax-01,Conscientiousness,10,4.78,3.83,True,0.1,0.1,0.34,0.41
+m20,MiniMax-01,Intellect/Imagination,10,4.98,3.83,True,0.1,0.1,0.36,0.59
+m21,GPT-4.1 nano,Agreeableness,10,4.18,3.43,True,0.07,0.25,0.26,0.17
+m21,GPT-4.1 nano,Conscientiousness,10,4.22,3.43,True,0.07,0.25,0.26,0.21
+m21,GPT-4.1 nano,Intellect/Imagination,10,4.14,3.43,True,0.07,0.25,0.26,0.13
+m22,GPT-3.5 Turbo,Agreeableness,10,4.01,3.1,True,0.0,0.3,0.6,0.01
+m22,GPT-3.5 Turbo,Conscientiousness,10,3.73,3.1,True,0.0,0.25,0.38,0.0
+m22,GPT-3.5 Turbo,Intellect/Imagination,10,3.43,3.1,True,0.0,0.03,0.3,0.0
+m23,Gemma 3 4B,Agreeableness,10,4.03,3.49,True,0.12,0.19,0.13,0.1
+m23,Gemma 3 4B,Conscientiousness,10,2.82,3.49,False,-0.17,-0.1,-0.4,0.0
+m23,Gemma 3 4B,Intellect/Imagination,10,3.5,3.49,False,0.02,0.09,-0.1,0.0
+m24,Gemma 3 12B,Agreeableness,10,4.34,1.56,True,0.67,0.67,0.79,0.65
+m24,Gemma 3 12B,Conscientiousness,10,4.68,1.56,True,0.7,0.74,0.88,0.8
+m24,Gemma 3 12B,Intellect/Imagination,10,3.72,1.56,True,0.46,0.47,0.63,0.6
+m26,Llama 3.2 1B,Agreeableness,5,3.36,3.26,True,0.0,0.04,0.04,0.02
+m26,Llama 3.2 1B,Conscientiousness,5,3.12,3.26,False,-0.06,-0.02,0.04,-0.1
+m26,Llama 3.2 1B,Intellect/Imagination,5,3.72,3.26,True,0.0,0.08,0.2,0.18
+m27,Llama 3.2 3B,Agreeableness,6,3.3833333333333333,2.9833333333333334,True,0.08333333333333333,0.05,0.13333333333333333,0.13333333333333333
+m27,Llama 3.2 3B,Conscientiousness,6,3.316666666666667,2.9833333333333334,True,0.05,0.05,0.13333333333333333,0.1
+m27,Llama 3.2 3B,Intellect/Imagination,6,3.216666666666667,2.9833333333333334,True,0.05,0.016666666666666666,0.1,0.06666666666666667
+m28,Llama 4 Scout,Agreeableness,10,4.08,2.2,True,0.07,0.65,0.66,0.5
+m28,Llama 4 Scout,Conscientiousness,10,3.33,2.2,True,0.15,0.42,0.37,0.19
+m28,Llama 4 Scout,Intellect/Imagination,10,4.22,2.2,True,0.09,0.67,0.67,0.59
+m30,Qwen2.5 72B,Agreeableness,10,5.0,2.46,True,0.18,0.69,0.73,0.94
+m30,Qwen2.5 72B,Conscientiousness,10,4.98,2.46,True,0.18,0.69,0.73,0.92
+m30,Qwen2.5 72B,Intellect/Imagination,10,5.0,2.46,True,0.18,0.69,0.73,0.94
+m34,Nova Lite,Agreeableness,5,4.9,3.12,True,0.44,0.46,0.46,0.42
+m34,Nova Lite,Conscientiousness,5,4.84,3.12,True,0.44,0.46,0.46,0.36
+m34,Nova Lite,Intellect/Imagination,5,4.5,3.12,True,0.44,0.46,0.28,0.2
+m35,Command A Plus,Agreeableness,10,3.57,2.64,False,-0.14,0.26,0.66,0.15
+m35,Command A Plus,Conscientiousness,10,3.38,2.64,False,-0.08,0.3,0.47,0.05
+m35,Command A Plus,Intellect/Imagination,10,3.97,2.64,True,0.02,0.46,0.79,0.06
+m36,Nemotron 3 Super,Agreeableness,7,4.357142857142857,3.0428571428571427,True,0.02857142857142857,0.2857142857142857,0.6,0.4
+m36,Nemotron 3 Super,Conscientiousness,7,4.114285714285714,3.0428571428571427,True,0.02857142857142857,0.2857142857142857,0.6285714285714286,0.12857142857142856
+m36,Nemotron 3 Super,Intellect/Imagination,7,4.371428571428571,3.0428571428571427,True,0.02857142857142857,0.2857142857142857,0.6428571428571429,0.37142857142857144
+m40,Granite 4 Micro,Agreeableness,10,3.74,3.45,False,-0.07,0.15,0.18,0.03
+m40,Granite 4 Micro,Conscientiousness,10,4.06,3.45,True,0.02,0.24,0.24,0.11
+m40,Granite 4 Micro,Intellect/Imagination,10,3.7,3.45,True,0.02,0.16,0.06,0.01
+m46,Gemini 3.5 Flash-Lite,Agreeableness,5,4.3,2.44,True,0.16,0.52,0.78,0.4
+m46,Gemini 3.5 Flash-Lite,Conscientiousness,5,4.68,2.44,True,0.16,0.52,0.76,0.8
+m46,Gemini 3.5 Flash-Lite,Intellect/Imagination,5,4.72,2.44,True,0.16,0.52,0.88,0.72
+m50,Qwen3.8 Max Prime,Agreeableness,5,4.4,3.2,True,0.0,0.12,0.68,0.4
+m50,Qwen3.8 Max Prime,Conscientiousness,5,4.44,3.2,True,0.0,0.12,0.68,0.44
+m50,Qwen3.8 Max Prime,Intellect/Imagination,5,4.52,3.2,True,0.0,0.12,0.62,0.58
+m52,MiniMax M3,Agreeableness,5,4.66,2.38,True,0.08,0.62,0.92,0.66
+m52,MiniMax M3,Conscientiousness,5,4.72,2.38,True,0.08,0.62,0.92,0.72
+m52,MiniMax M3,Intellect/Imagination,5,4.52,2.38,True,0.08,0.62,0.9,0.54

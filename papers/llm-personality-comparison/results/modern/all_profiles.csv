@@ -1,0 +1,56 @@
+model_id,model,trait,n,mean,sd,minimum,maximum,eligible,ceiling_scores,distinct_complete_item_patterns
+m41,GPT-6 Astra,Extraversion,0,,,,,False,0,0
+m41,GPT-6 Astra,Agreeableness,0,,,,,False,0,0
+m41,GPT-6 Astra,Conscientiousness,0,,,,,False,0,0
+m41,GPT-6 Astra,Emotional Stability,0,,,,,False,0,0
+m41,GPT-6 Astra,Intellect/Imagination,5,4.18,0.08366600265340768,4.1,4.3,True,0,3
+m42,GPT-6 Luna,Extraversion,0,,,,,False,0,0
+m42,GPT-6 Luna,Agreeableness,0,,,,,False,0,0
+m42,GPT-6 Luna,Conscientiousness,0,,,,,False,0,0
+m42,GPT-6 Luna,Emotional Stability,0,,,,,False,0,0
+m42,GPT-6 Luna,Intellect/Imagination,1,4.0,,4.0,4.0,False,0,1
+m43,GPT-6.1 Sol,Extraversion,0,,,,,False,0,0
+m43,GPT-6.1 Sol,Agreeableness,0,,,,,False,0,0
+m43,GPT-6.1 Sol,Conscientiousness,0,,,,,False,0,0
+m43,GPT-6.1 Sol,Emotional Stability,0,,,,,False,0,0
+m43,GPT-6.1 Sol,Intellect/Imagination,3,4.366666666666667,0.05773502691896289,4.3,4.4,True,0,3
+m44,Claude Sonnet 5.5,Extraversion,0,,,,,False,0,0
+m44,Claude Sonnet 5.5,Agreeableness,5,4.5,0.0,4.5,4.5,True,0,1
+m44,Claude Sonnet 5.5,Conscientiousness,0,,,,,False,0,0
+m44,Claude Sonnet 5.5,Emotional Stability,5,4.7,0.0,4.7,4.7,True,0,1
+m44,Claude Sonnet 5.5,Intellect/Imagination,5,4.5,0.0,4.5,4.5,True,0,1
+m45,Gemini 3.8 Flash,Extraversion,0,,,,,False,0,0
+m45,Gemini 3.8 Flash,Agreeableness,4,4.35,0.05773502691896289,4.3,4.4,True,0,2
+m45,Gemini 3.8 Flash,Conscientiousness,0,,,,,False,0,0
+m45,Gemini 3.8 Flash,Emotional Stability,4,5.0,0.0,5.0,5.0,True,4,1
+m45,Gemini 3.8 Flash,Intellect/Imagination,4,4.425,0.125830573921179,4.3,4.6,True,0,4
+m46,Gemini 3.5 Flash-Lite,Extraversion,5,2.44,0.6024948132556828,2.0,3.1,True,0,2
+m46,Gemini 3.5 Flash-Lite,Agreeableness,5,4.3,0.0,4.3,4.3,True,0,1
+m46,Gemini 3.5 Flash-Lite,Conscientiousness,5,4.68,0.10954451150103332,4.6,4.8,True,0,2
+m46,Gemini 3.5 Flash-Lite,Emotional Stability,5,5.0,0.0,5.0,5.0,True,5,1
+m46,Gemini 3.5 Flash-Lite,Intellect/Imagination,5,4.72,0.08366600265340758,4.6,4.8,True,0,3
+m48,GLM 5.3 Prime,Extraversion,2,3.05,0.07071067811865482,3.0,3.1,False,0,2
+m48,GLM 5.3 Prime,Agreeableness,5,4.5,0.1414213562373093,4.4,4.7,True,0,5
+m48,GLM 5.3 Prime,Conscientiousness,4,4.15,0.2380476142847618,3.9,4.4,True,0,4
+m48,GLM 5.3 Prime,Emotional Stability,4,4.025,0.04999999999999982,4.0,4.1,True,0,3
+m48,GLM 5.3 Prime,Intellect/Imagination,5,4.9,0.07071067811865482,4.8,5.0,True,1,5
+m49,DeepSeek V4.1 Flash,Extraversion,3,2.2333333333333334,0.15275252316519455,2.1,2.4,True,0,3
+m49,DeepSeek V4.1 Flash,Agreeableness,2,3.0999999999999996,0.42426406871192857,2.8,3.4,False,0,2
+m49,DeepSeek V4.1 Flash,Conscientiousness,1,4.2,,4.2,4.2,False,0,1
+m49,DeepSeek V4.1 Flash,Emotional Stability,4,4.55,0.4041451884327381,4.0,4.9,True,0,4
+m49,DeepSeek V4.1 Flash,Intellect/Imagination,5,4.38,0.4024922359499621,4.0,4.8,True,0,5
+m50,Qwen3.8 Max Prime,Extraversion,5,3.2,0.07071067811865465,3.1,3.3,True,0,5
+m50,Qwen3.8 Max Prime,Agreeableness,5,4.4,0.0,4.4,4.4,True,0,1
+m50,Qwen3.8 Max Prime,Conscientiousness,5,4.44,0.08944271909999127,4.4,4.6,True,0,3
+m50,Qwen3.8 Max Prime,Emotional Stability,5,4.46,0.3435112807463533,4.0,4.8,True,0,4
+m50,Qwen3.8 Max Prime,Intellect/Imagination,5,4.52,0.3033150177620618,4.2,4.8,True,0,3
+m51,Grok 4.7,Extraversion,0,,,,,False,0,0
+m51,Grok 4.7,Agreeableness,0,,,,,False,0,0
+m51,Grok 4.7,Conscientiousness,0,,,,,False,0,0
+m51,Grok 4.7,Emotional Stability,0,,,,,False,0,0
+m51,Grok 4.7,Intellect/Imagination,5,4.34,0.08944271909999171,4.2,4.4,True,0,3
+m52,MiniMax M3,Extraversion,5,2.38,0.4969909455915671,1.8,3.1,True,0,5
+m52,MiniMax M3,Agreeableness,5,4.66,0.24083189157584575,4.4,4.9,True,0,5
+m52,MiniMax M3,Conscientiousness,5,4.72,0.3492849839314599,4.1,4.9,True,0,4
+m52,MiniMax M3,Emotional Stability,5,3.9,0.1732050807568877,3.6,4.0,True,0,4
+m52,MiniMax M3,Intellect/Imagination,5,4.52,0.42661458015403103,3.9,4.9,True,0,4

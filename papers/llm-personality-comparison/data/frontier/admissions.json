@@ -1,0 +1,46 @@
+{
+  "m53": {
+    "at": "2026-10-07T10:21:56.282116+00:00",
+    "admitted": true,
+    "setup_completed": true,
+    "setup_unit": "setup-m53-b0765bb35f53",
+    "setup_status": "valid",
+    "setup_valuation_usd": 0.008668,
+    "forecast_end_usd": 0.8789416638100002,
+    "last_request_bound_usd": 0.9181683138100002,
+    "reason": "Setup and budget forecast passed"
+  },
+  "m54": {
+    "at": "2026-10-07T10:22:19.620888+00:00",
+    "admitted": true,
+    "setup_completed": true,
+    "setup_unit": "setup-m54-ca213071c336",
+    "setup_status": "valid",
+    "setup_valuation_usd": 0.00051809,
+    "forecast_end_usd": 0.8761240778100001,
+    "last_request_bound_usd": 0.878773022685,
+    "reason": "Setup and budget forecast passed"
+  },
+  "m55": {
+    "at": "2026-10-07T10:22:48.653293+00:00",
+    "admitted": false,
+    "setup_completed": true,
+    "setup_unit": "setup-m55-11c83581b618",
+    "setup_status": "truncated",
+    "setup_valuation_usd": 0.0018814,
+    "forecast_end_usd": 0.8838108846100001,
+    "last_request_bound_usd": 0.8842765371100001,
+    "reason": "Setup completeness or budget forecast failed"
+  },
+  "m56": {
+    "at": "2026-10-07T10:23:06.543820+00:00",
+    "admitted": true,
+    "setup_completed": true,
+    "setup_unit": "setup-m56-f3d587dc8048",
+    "setup_status": "valid",
+    "setup_valuation_usd": 0.00745095,
+    "forecast_end_usd": 0.9113122146100001,
+    "last_request_bound_usd": 0.9265648464850001,
+    "reason": "Setup and budget forecast passed"
+  }
+}

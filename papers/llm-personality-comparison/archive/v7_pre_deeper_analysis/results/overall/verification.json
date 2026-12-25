@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-07T11:39:08.396352+00:00",
+  "models": 55,
+  "candidates": 58,
+  "main_attempts": 460,
+  "usable_sets": 420,
+  "numeric_ratings": 17840,
+  "null_ratings": 3160,
+  "format_recovered_sets": 55,
+  "domain_scores": 1471,
+  "eligible_trait_estimates": 173,
+  "complete_profiles": 21,
+  "matched_profile_pattern": 20,
+  "independent_raw_reader_agrees": true,
+  "frozen_hashes_verified": true,
+  "additional_paid_request_records": 23,
+  "cumulative_conservative_ledger_usd": "0.94232365461000000181",
+  "total_paid_request_records": 603,
+  "joint_complete_profiles_verified": 21,
+  "common_items_verified": 14,
+  "common_models_verified": 53,
+  "strict_pairwise_agreement_reversals": 186,
+  "manuscript_sha256": "3e597fc69fc52ff7b0855f500c48cdafbd8b2d508c3f26a4cf346f0040544e1e",
+  "supplement": {
+    "tables": 8,
+    "score_rows": 173,
+    "agreement_rows": 53,
+    "settings_rows": 55,
+    "coverage_rows": 55,
+    "exact_prompt": true,
+    "semantic_headers": true
+  },
+  "pdf": {
+    "pages": 9,
+    "numeric_values_checked": 53,
+    "figure_pixel_matches": 2,
+    "reference_links": 12,
+    "desktop_matches": false,
+    "sha256": "7b56ff8907e17e48ea3595b9ae3dffb3812681db88fc126c579b6a87bf317568"
+  }
+}

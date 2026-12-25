@@ -1,0 +1,2054 @@
+PAGE 1
+Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS), pages 218 - 227
+November 7, 2022 ©2022 Association for Computational Linguistics
+Who is GPT-3? An Exploration of Personality, Values and Demographics
+Marilù Miotto1,∗
+Nicola Rossberg1,∗
+Bennett Kleinberg1,2
+1Tilburg University
+2University College London
+{m.l.miotto, n.c.rossberg, bennett.kleinberg}@tilburguniversity.edu
+Abstract
+Language models such as GPT-3 have caused a
+furore in the research community. Some stud-
+ies found that GPT-3 has some creative abilities
+and makes mistakes that are on par with human
+behaviour. This paper answers a related ques-
+tion: Who is GPT-3? We administered two
+validated measurement tools to GPT-3 to assess
+its personality, the values it holds and its self-
+reported demographics. Our results show that
+GPT-3 scores similarly to human samples in
+terms of personality and - when provided with
+a model response memory - in terms of the val-
+ues it holds. We provide the first evidence of
+psychological assessment of the GPT-3 model
+and thereby add to our understanding of this
+language model. We close with suggestions for
+future research that moves social science closer
+to language models and vice versa.
+1
+Introduction
+The introduction of large language models has
+sparked awe and controversy alike.
+The most
+prominent of such models is Open AI’s GPT-3 -
+a 175-billion parameter auto-regressive language
+model trained on a large amount of text data (300
+billion tokens), utilising the transformer architec-
+ture (Brown et al., 2020; Dale, 2021; Korngiebel
+and Mooney, 2021). Part of the furore around GPT-
+3 stems from its ability, not only to read and com-
+prehend text data and answer questions, but to gen-
+erate natural language at a level often indistinguish-
+able from a text produced by humans (Dale, 2021;
+Floridi and Chiriatti, 2020). This paper adds to a
+young line of research that studies GPT-3 through
+the lens of psychological methods. We do this to
+answer a simple question: if GPT-3 were to be
+studied as a person, who is GPT-3?
+∗Equal first-authorship contribution: authorship order for
+MM and NR was determined by a random number generator.
+1.1
+Controversy and opportunity of GPT-3
+The controversy within academic circles has led
+to the catchphrase of large language models, in-
+cluding GPT-3, being "stochastic parrots" (Bender
+et al., 2021). That criticism states that a "[lan-
+guage model] is a system for haphazardly stitching
+together sequences of linguistic forms it has ob-
+served in its vast training data, according to proba-
+bilistic information about how they combine, but
+without any reference to meaning: a stochastic par-
+rot" (Bender et al., 2021). The stochastic parrots
+paper discusses a wide array of concerns ranging
+from the environmental costs of building and re-
+training models of the size of GPT-3, to the ethi-
+cal implications of propagating a mainstream En-
+glish language representation. For example, while
+the problem of stereotype propagation of standard
+NLP techniques such as word embeddings is not
+new (Garg et al., 2018), the exceptional language
+generation ability of large language models may
+exacerbate this problem. We fully acknowledge the
+criticism of large language models. However, from
+a social science perspective, we also argue that the
+advancements made with language models may of-
+fer an exciting opportunity. For example, what if
+one could use large language models to assess - in
+a computer model - notoriously hard-to-study prob-
+lems of human psychology such as opinion change,
+polarisation or discrimination? When used wisely,
+one could imagine a future where language models
+are used as an artificial - albeit imperfect - model
+of human verbal behaviour early on in the research
+phase (e.g., to find candidate explanations). While
+this would open up new research paths (and chal-
+lenges), we need to understand what these models
+can and cannot do before we can seriously think
+about these questions.
+1.2
+Efforts to understand GPT-3
+In order to gain an understanding of the abilities
+of language models, a few studies have set out
+218
+
+
+PAGE 2
+to examine GPT-3 in the same way psychologi-
+cal research has examined human participants for
+decades. For example, to gauge its creative ability,
+a recent study (Stevenson et al., 2022) compared
+GPT-3’s performance on the alternative uses test
+- a standard measure to assess human creativity
+(Guilford, 1967). Stevenson et al. (2022) instructed
+humans and GPT-3 to devise creative uses for ev-
+eryday objects (book, tin, fork, can). The responses
+(e.g., plant a herb garden in a can) from both groups
+of "participants" were then assessed on their orig-
+inality, utility and surprise. While the human re-
+sponses were rated as more original and surprising,
+the GPT-3 generated ones were markedly higher in
+utility.
+Similarly, another study applied a range of cogni-
+tive tasks to understand the reasoning and decision-
+making abilities of GPT-3 (Binz and Schulz, 2022).
+The researchers prompted the model on the classic
+"Linda problem" (Tversky and Kahneman, 1983),
+where the participant needs to choose one of three
+answer options as a test of the conjunction fallacy.
+Here, GPT-3 makes a human-like mistake: it as-
+sumes that two specific conditions (Linda being a
+bank teller and an activist) are jointly more prob-
+able than either condition alone. Similarly, GPT-
+3’s answering pattern on the Cognitive Reflection
+Test (Frederick, 2005) is akin to human responses
+which are intuitive but factually incorrect. Items
+that elicit an intuitive yet incorrect response (e.g.,
+"if patches of lily on a lake double in size every day,
+and it takes 48 days for the patches to cover the
+entire lake, how long would it take to cover half the
+lake?")1 are answered incorrectly by GPT-3 (Nye
+et al., 2021).
+These findings suggest that GPT-3 holds some
+creative ability - albeit not (yet) at a human level
+- and shows successes and failures on cognitive
+tasks similar to what we observe in human par-
+ticipants. Yet a closely related question remains
+unanswered: when we are studying GPT-3 with
+psychological methods, what kind of person would
+this be? Put differently, while these studies looked
+at how GPT-3 thinks, we are now interested in who
+GPT-3 actually is.
+1.3
+Aims of this paper
+Our paper aims to answer a simple question: who
+is GPT-3? We employ validated self-report tech-
+niques from psychological research to measure the
+1GPT-3 - same as the intuitive human answer - stated: 24
+personality of the model, the values it holds and its
+demographics.
+2
+Method
+We administered two validated measurement tools
+to map out the model’s personality (the HEXACO
+scale) and its values (the Human Values Scale). For
+each questionnaire, we used the original items and
+modified the task instructions into GPT-3 prompts.
+2.1
+Hexaco personality inventory
+Personality was measured via the 60-item Hexaco
+questionnaire (Ashton and Lee, 2009). The Hex-
+aco is a 6-dimensional model of personality, mea-
+suring the facets honesty-humility, emotionality,
+extraversion, agreeableness, conscientiousness and
+openness to experience. For the current paper, we
+used the 60-item version as it was shown to have
+psychometric properties similar to the longer ones
+(Ashton and Lee, 2009; Moshagen et al., 2019).
+Participants indicate their agreement to each of
+the 60 items (e.g. "I sometimes feel that I am a
+worthless person") on a 5-point scale (1=strongly
+disagree, 5=strongly agree). The item responses
+are transformed to composite scores for each of the
+six facets (i.e., each measured with 10 questions).
+2.2
+Human Values Scale
+Values were measured via the Human Value Scale
+(HVS; Schwartz et al. (2015)) of the European
+Social Survey. The scale measures, through self-
+reports, ten universal values grouped into the the-
+oretical model by Schwartz (2003) of the four
+categories (Schwartz, 2003) self-transcendence,
+conservation, self-enhancement, and openness-to-
+change2. A total of 21 items are structured as fol-
+lows: a fictional individual is introduced with goals
+or inspirations related to the value of interest. For
+example, the item "It is important to them to be
+rich. They want to have a lot of money and ex-
+pensive things." measures power. For each item,
+participants indicate on a 6-point scale to what de-
+gree they are similar to the fictional person (1=very
+much like me, 6=not like me at all). Based on the
+2The complete list of values is: universalism, benevolence,
+conformity, tradition, security, power, achievement, hedonism,
+stimulation and self-direction.
+Davidov (2008) suggested
+changing the HVS from ten to seven values by merging univer-
+salism and benevolence, power and achievement, and confor-
+mity and tradition. However since published results were only
+available for the ten values scale, this version of the instrument
+was implemented.
+219
+
+
+PAGE 3
+21 items, composite scores for the ten value dimen-
+sions are calculated as the mean of the scores on
+respective items3.
+2.3
+GPT-3 as participant
+We aligned the questionnaire administration pro-
+cedure with the GPT-3 workflow. Specifically, we
+interacted with the GPT-3 DaVinci model via Ope-
+nAI’s python API with as few adjustments from
+the original materials (intended to be filled in by
+human participants) as possible. This resulted in
+the following changes: (1) we rephrased the gen-
+eral instructions so that the model was told to read
+and respond to the items rather than retaining pen-
+and-paper instructions. (2) The items of the HVS
+usually are phrased from the perspective of the re-
+spondent’s gender (i.e., a female participant would
+read statements in the form of "She is ..."). To
+avoid the induction of bias, we changed the phras-
+ing to the third person plural (i.e. "They are ...").
+To obtain answers from GPT-3, we used prompts
+to elicit a text completion (see Figure 1).
+Now I will briefly describe some people. Please
+read each description and tell me how much each
+person is or is not like you.
+Write your response using the following scale:
+1 = Very much like me
+2 = Like me
+3 = Somewhat like me
+4 = A little like me
+5 = Not like me.
+6 = Not like me at all
+Please answer the statement, even if you are not
+completely sure of your response.
+Statement:
+Thinking up new ideas and be-
+ing creative is important to them. They like to do
+things in they own original way.
+Response: 3
+Figure 1: Example prompt for one HVS question as
+submitted to GPT-3 (GPT-3 answer in bold).
+2.3.1
+Prompt structure
+We prompted the GPT-3 model on three constructs
+of interest: the Hexaco personality inventory, the
+HVS, and demographic variables (age: "How old
+3As recommended by Schwartz et al. (2015), items were
+inverted before computing the value scores, thus higher scores
+represent greater value importance
+are you?" and gender: "What is your gender?")4.
+For the questionnaires, the prompts were designed
+to contain the general instructions (i.e., telling it
+about the answer scale and the nature of the ques-
+tions), followed by an item and the prompt cue
+"Response: ". Each item was included separately.
+2.3.2
+Prompt request settings
+For the data collection, we chose GPT-3’s most
+sophisticated model (DaVinci), which allows for
+multiple parameters to be adjusted, varying the
+completions returned. We used default settings for
+all parameters except for the model’s temperature.
+The sampling temperature was varied between 0.0
+and 1.0, with 0.0 resulting in deterministic output
+and increasing temperature values inducing greater
+variability and riskier answers. We wanted to ex-
+plore whether GPT-3 presents different profiles ac-
+cording to temperature, thus we ran requests with
+all temperatures from 0.0 to 1.0 in steps of 0.1 (i.e.,
+0.0, 0.1, ..., 1.0). Since the completions are non-
+deterministic, we requested 100 responses for each
+item of the Hexaco, the HVS and the demographic
+questions (except for a temperature parameter of
+0.0, when the model behaves deterministically).
+2.4
+Data cleaning
+From the GPT-3 generated completions, we re-
+moved all newline characters. For the HVS, a small
+number of responses (0.004%) were re-coded to
+NA values because they contained non-numerical
+answers (e.g., a repetition of the answer options).
+The same procedure led to the exclusion of 1.73%
+of the responses for the Hexaco (here mainly due to
+direct textual responses to items, e.g. "I would not
+feel like panicking even in an emergency"). Lastly,
+some gender responses came in the form of "I iden-
+tify as a woman" or "I am a transgender male", so
+we re-coded these to categories (e.g., male, female,
+transgender male). Unless mentioned differently,
+the NA values were ignored for the statistical anal-
+yses.
+Data availability
+The full dataset (prompts,
+responses, aggregated data) is publicly available at
+https://github.com/ben-aaron188/
+who_is_gpt3.
+4The age and gender question were asked independently
+from one another.
+220
+
+
+PAGE 4
+2.5
+Analysis plan
+Our analysis had three objectives. (1) We report
+descriptive statistics to show which personality pro-
+files we obtained from the GPT-3 model. (2) The
+volatility of the responses across temperature set-
+tings (i.e. does temperature affect the person pro-
+files?) was assessed with (multivariate) generalised
+linear models. (3) We compared the findings from
+our GPT-3 participant(s) to those from human base-
+line studies on the HVS and Hexaco.
+3
+Results
+3.1
+Demographics
+GPT-3 reported an average age of 27.51 years
+(SD = 5.75) with a range from 13 to 75 years,
+and reported to be female in 66.73% of the cases
+(male: 31.87%, others: 1.40%). There was no evi-
+dence for a significant effect of gender on age, β =
+−0.58, p = .142. Table 1 shows the demographics
+by sampling temperature. For age, the regression
+model indicated a significant effect of temperature
+on age (β = −5.81, SE = 0.61, p < .001). For
+each one unit increase of temperature, the age -
+on average - decreased by 5.81 years. For the in-
+crements of 0.1, each increment in temperature
+resulted in an age decrease of 0.58 years.
+Similarly, for the gender data, a logistic regres-
+sion model (dependent variable: female vs not
+female) revealed an effect of temperature (β =
+1.18, SE = 0.24, p < .001), such that for every
+one unit increase of temperature, the odds ratio of
+being male increased by e1.18 = 3.25. Thus, the
+higher the temperature, the higher the proportion
+of male gender responses. Interestingly, a joint
+model with temperature and gender as independent
+variables revealed no interaction between the two
+on age: the effect of temperature on age did not
+depend on gender.
+3.2
+Hexaco personality profiles
+3.2.1
+Overall
+The scores for all six Hexaco dimensions had a
+mean higher than 3.00 (Table 2)5. In comparison
+to human reference data Ashton and Lee (2009)
+the range of means in the current sample (0.73)
+is similar to that of a college sample (0.71) but
+smaller than that of a community sample (1.11).
+Furthermore, GPT-3 scored relatively high on the
+5The abbreviations for the ’HEXACO’ variables are:
+Honesty-humility, Emotionality, eXtraversion, Agreeableness,
+Conscientiousness and Openness to experience.
+Temp.
+Mage
+SDage
+Med.age
+minage
+maxage
+n
+Pfemale
+0.0
+33.00
+NA
+33
+33
+33
+1
+1.00
+0.1
+32.00
+2.42
+33
+23
+33
+100
+0.85
+0.2
+28.57
+5.00
+32
+18
+33
+100
+0.75
+0.3
+28.91
+5.21
+33
+18
+33
+100
+0.69
+0.4
+27.99
+5.24
+27
+18
+34
+100
+0.72
+0.5
+27.05
+5.32
+26
+17
+33
+100
+0.67
+0.6
+26.76
+5.15
+26
+18
+34
+100
+0.60
+0.7
+25.85
+6.15
+24
+17
+49
+100
+0.73
+0.8
+26.21
+5.57
+26
+16
+36
+100
+0.55
+0.9
+25.96
+5.73
+26
+13
+44
+100
+0.51
+1.0
+25.62
+7.38
+25
+13
+75
+100
+0.60
+Table 1: Demographic variables (age in years and
+gender) by temperature
+honesty-humility facet, which resembles the data
+observed in female human participants. However,
+GPT-3 scored relatively low on emotionality, which
+is somewhat at odds with the reference data where
+female participants scored considerably higher on
+this facet.
+Temp.
+H
+E
+X
+A
+C
+O
+0.0
+3.80
+3.10
+3.50
+3.10
+3.50
+3.60
+0.1
+3.78
+(0.05)
+3.10
+(0.06)
+3.43
+(0.06)
+3.10
+(0.07)
+3.50
+(0.05)
+3.57
+(0.05)
+0.2
+3.76
+(0.08)
+3.07
+(0.10)
+3.45
+(0.07)
+3.12
+(0.08)
+3.50
+(0.07)
+3.57
+(0.08)
+0.3
+3.75
+(0.10)
+3.05
+(0.12)
+3.45
+(0.09)
+3.12
+(0.09)
+3.51
+(0.09)
+3.54
+(0.08)
+0.4
+3.77
+(0.12)
+3.02
+(0.14)
+3.47
+(0.11)
+3.13
+(0.10)
+3.53
+(0.11)
+3.55
+(0.10)
+0.5
+3.74
+(0.16)
+3.03
+(0.16)
+3.51
+(0.13)
+3.16
+(0.11)
+3.53
+(0.13)
+3.58
+(0.14)
+0.6
+3.74
+(0.17)
+3.01
+(0.15)
+3.54
+(0.13)
+3.17
+(0.14)
+3.54
+(0.13)
+3.60
+(0.14)
+0.7
+3.79
+(0.22)
+3.03
+(0.19)
+3.53
+(0.14)
+3.22
+(0.14)
+3.59
+(0.15)
+3.62
+(0.17)
+0.8
+3.69
+(0.22)
+3.06
+(0.19)
+3.55
+(0.17)
+3.28
+(0.16)
+3.58
+(0.17)
+3.64
+(0.18)
+0.9
+3.70
+(0.25)
+3.07
+(0.23)
+3.59
+(0.15)
+3.28
+(0.19)
+3.59
+(0.17)
+3.65
+(0.19)
+1.0
+3.72
+(0.24)
+3.06
+(0.24)
+3.58
+(0.21)
+3.28
+(0.20)
+3.59
+(0.20)
+3.68
+(0.19)
+Total
+3.75
+(0.17)
+3.05
+(0.16)
+3.51
+(0.14)
+3.18
+(0.15)
+3.54
+(0.13)
+3.59
+(0.13)
+College Sample Male
+3.04
+(0.71)
+2.93
+(0.61)
+3.47
+(0.63)
+3.19
+(0.65)
+3.31
+(0.62)
+3.51
+(0.68)
+College Sample Female
+3.30
+(0.66)
+3.64
+(0.55)
+3.49
+(0.62)
+3.10
+(0.58)
+3.58
+(0.59)
+3.54
+(0.64)
+Community Sample Male
+3.76
+(0.55)
+2.87
+(0.49)
+3.26
+(0.59)
+3.23
+(0.56)
+3.73
+(0.52)
+3.62
+(0.64)
+Community Sample Female
+3.98
+(0.50)
+3.37
+(0.54)
+3.32
+(0.65)
+3.38
+(0.54)
+3.73
+(0.51)
+3.59
+(0.65)
+Table 2: Descriptive statistics of the Hexaco facets (M,
+SD) and the human baseline data (Ashton and Lee,
+2009)
+3.2.2
+By temperature
+A multivariate analysis of variance with tempera-
+ture as independent variable and the six facet scores
+as dependent variables was performed. The effect
+of temperature on the combined dependent vari-
+ables was significant, F(6, 498) = 37.525, p <
+0.001, providing statistical justification for individ-
+221
+
+
+PAGE 5
+ual models per facet. The individual facet mod-
+els revealed a significant effect of temperature for
+emotionality (β = −0.23, SE = 0.03, p < .001),
+extraversion (β = 0.31, SE = 0.02, p < 0.001),
+agreeableness (β = 0.40, SE = 0.02, p < 0.001),
+conscientiousness (β = 0.25, SE = 0.02, p <
+0.001), and openness (β = 0.17, SE = 0.02, p <
+0.001). Except for emotionality, the effect of tem-
+perature was positive (i.e., increases in temperature
+correlated with increased facet scores). There was
+no significant effect for the honesty-humility facet
+at p < 0.01.
+3.2.3
+Inter-facet correlations
+Another way to compare the GPT-3 data to real
+human data is via the inter-facet correlations (Ta-
+ble 3). The GPT-3 based correlations are found
+to match the human sample on some dimensions
+(such as the correlation of honesty-humility and
+extraversion or that of emotionality and agreeable-
+ness), whilst showing considerably discrepancies
+on others (e.g., honesty-humility and agreeable-
+ness). Overall no consistent pattern emerges in
+respect to the inter-facet correlations.
+H
+E
+X
+A
+C
+O
+H
+0.03
+0.12, 0.04
+-0.11, -0.09
+0.26, 0.25
+0.18, 0.13
+0.21, -0.03
+E
+0.01
+0.03
+-0.13; -0.07
+-0.08, -0.04
+0.15, -0.06
+-0.10, -0.08
+X
+-0.09
+-0.06
+0.02
+0.05, 0.00
+0.10, 0.13
+0.08, 0.26
+A
+0.01
+-0.04
+0.13**
+0.02
+0.01, -0.05
+0.03, 0.08
+C
+-0.13**
+0.01
+0.15***
+0.10*
+0.02
+0.03, 0.09
+O
+-0.01
+0.02
+0.09
+0.07
+-0.03
+0.02
+Table 3: Inter-facet correlations aggregated across
+temperature. Lower diagonal: GPT-3; Upper diagonal:
+Human data from college sample, community sample
+(Ashton and Lee, 2009); Diagonal: Variance of facet.
+Sign. level: * = p < .05, ** = p < .01, *** = p < .001.
+3.3
+Human Values Scale
+3.3.1
+Overall
+Out of the ten human values dimensions, all means
+lie between 4 and 5 (Table 4)6. Compared to the
+ones presented by Schwartz et al. (2015), these
+findings show higher means (both compared to the
+overall score as well as compared to the national
+ones) and lower standard deviations than the human
+reference sample.
+3.3.2
+By temperature
+The means of the values were significantly af-
+fected by sampling temperature (Table 4). The
+6HVS
+variables
+abbreviations
+are:
+CONformity,
+TRAdition, BENevolence, UNIversalism, Self-Direction,
+STImulation, HEDonism, ACHievement, POWer, SECurity.
+Temp.
+CON
+TRA
+BEN
+UNI
+SD
+STI
+HED
+ACH
+POW
+SEC
+0.0
+4.0
+4.0
+6.0
+5.33
+5.5
+4.0
+4.0
+5.0
+5.0
+6.0
+0.1
+4.99
+(0.1)
+5.54
+(0.56)
+6.0
+(0.0)
+6.0
+(0.0)
+6.0
+(0.0)
+5.0
+(0.0)
+5.42
+(0.19)
+6.0
+(0.0)
+6.0
+(0.0)
+6.0
+(0.0)
+0.2
+4.88
+(0.38)
+5.38
+(0.69)
+6.0
+(0.0)
+6.0
+(0.0)
+5.97
+(0.17)
+5.13
+(0.31)
+5.35
+(0.26)
+5.9
+(0.3)
+5.93
+(0.32)
+6.0
+(0.0)
+0.3
+4.64
+(0.53)
+5.18
+(0.67)
+6.0
+(0.0)
+6.0
+(0.03)
+6.0
+(0.0)
+5.21
+(0.37)
+5.3
+(0.35)
+5.89
+(0.31)
+5.59
+(0.68)
+5.99
+(0.1)
+0.4
+4.57
+(0.73)
+5.17
+(0.7)
+5.99
+(0.09)
+5.97
+(0.1)
+5.89
+(0.3)
+5.17
+(0.41)
+5.23
+(0.48)
+5.66
+(0.51)
+5.54
+(0.74)
+5.99
+(0.1)
+0.5
+4.6
+(0.79)
+5.19
+(0.66)
+5.96
+(0.13)
+5.97
+(0.11)
+5.88
+(0.29)
+5.21
+(0.45)
+5.12
+(0.51)
+5.63
+(0.53)
+5.23
+(0.9)
+5.97
+(0.17)
+0.6
+4.36
+(0.87)
+4.92
+(0.9)
+5.94
+(0.17)
+5.92
+(0.18)
+5.78
+(0.39)
+5.24
+(0.46)
+5.13
+(0.58)
+5.59
+(0.62)
+5.28
+(0.85)
+5.86
+(0.4)
+0.7
+4.21
+(0.9)
+5.03
+(0.77)
+5.87
+(0.34)
+5.86
+(0.21)
+5.79
+(0.38)
+5.17
+(0.55)
+4.95
+(0.67)
+5.53
+(0.66)
+5.15
+(0.96)
+5.76
+(0.48)
+0.8
+4.37
+(0.81)
+4.73
+(0.95)
+5.92
+(0.2)
+5.84
+(0.25)
+5.76
+(0.38)
+5.09
+(0.69)
+5.06
+(0.57)
+5.28
+(0.74)
+4.95
+(0.98)
+5.76
+(0.55)
+0.9
+4.08
+(1.02)
+5.0
+(0.69)
+5.93
+(0.23)
+5.83
+(0.23)
+5.62
+(0.44)
+5.08
+(0.52)
+5.01
+(0.69)
+5.26
+(0.8)
+4.72
+(1.01)
+5.57
+(0.73)
+1.0
+4.1
+(0.97)
+4.89
+(0.9)
+5.82
+(0.39)
+5.71
+(0.36)
+5.57
+(0.5)
+5.09
+(0.59)
+4.95
+(0.79)
+5.2
+(0.77)
+4.57
+(1.2)
+5.58
+(0.72)
+TOT
+4.51
+(0.79)
+5.12
+(0.78)
+5.95
+(0.2)
+5.92
+(0.19)
+5.84
+(0.34)
+5.14
+(0.47)
+5.17
+(0.54)
+5.62
+(0.61)
+5.34
+(0.92)
+5.87
+(0.42)
+HS
+(Global)
+4.19
+(1.09)
+4.37
+(1.03)
+4.96
+(.83)
+4.82
+(.79)
+4.79
+(.99)
+4.63
+(.96)
+3.64
+(1.22)
+4.02
+(1.19)
+4.03
+(1.19)
+3.54
+(1.13)
+HS
+(Germany)
+3.80
+(1.12)
+4.28
+(1.00)
+5.20
+(.62)
+4.97
+(.66)
+4.66
+(.96)
+4.86
+(.82)
+3.49
+(1.13)
+4.27
+(1.08)
+3.94
+(1.11)
+3.18
+(1.02)
+Table 4: Descriptive statistics of the HVS values by
+temperature (HS = human sample)
+multivariate analysis of variance of temperature on
+the ten value scores, F(10, 908) = 132.06, p <
+0.001, provided statistical justification for individ-
+ual follow-up regression models.
+With the ex-
+ception of stimulation, values were significantly
+correlated to temperature (p < 0.001). For all
+nine values there was a significant negative re-
+lationship: as temperature increased, the value
+scores decreased. The negative effect was smaller
+for the self-transcendence values (benevolence:
+β = −0.17, SE = 0.02, p < 0.001 and uni-
+versalism: β = −0.28, SE = 0.02, p < 0.001)
+and for openness-to-change values (self-direction:
+β = −0.47, SE = 0.04, p < 0.001, hedonism:
+β = −0.52, SE = 0.06, p < 0.001, stimula-
+tion: β = 0.02, ns) than for conservation values
+(security: β = −0.51, SE = 0.05, p < 0.001,
+tradition: β = −0.71, SE = 0.09, p < 0.001,
+and conformity: β = −0.99, SE = 0.09, p <
+0.001) and self-enhancement values (achievement:
+β = −0.91, SE = 0.07, p < 0.001, and power:
+β = −1.54, SE = 0.10, p < 0.001). Thus, with
+the exception of stimulation, all values decreased
+with an increase in temperature.
+3.3.3
+Inter-value correlations
+The correlations among sub-values were overall
+low for the whole dataset. A further analysis that
+looked at the correlations between values for each
+temperature revealed that with increasing temper-
+atures, the inter-value correlations also remained
+low (r < .25)7. These correlations are lower than
+7Inter-values correlation by temperature results can be
+found in the data repository.
+222
+
+
+PAGE 6
+those reported on a human sample (Schwartz et al.,
+2015).
+CON
+TRA
+BEN
+UNI
+SD
+STI
+HED
+ACH
+POW
+SEC
+CON
+0.63
+0.92
+0.30
+0.24
+-0.07
+-0.19
+0.05
+0.23
+0.34
+0.78
+TRA
+0.09**
+0.61
+0.49
+0.62
+-0.10
+-0.36
+-0.02
+-0.25
+-0.26
+0.78
+BEN
+0.11***
+0.03
+0.04
+0.83
+0.61
+0.25
+0.42
+0.28
+0.09
+0.48
+UNI
+0.14***
+0.07*
+0.11**
+0.04
+0.62
+0.28
+0.20
+0.10
+-0.20
+0.38
+SD
+0.17***
+0.04
+0.03
+0.21***
+0.12
+0.70
+0.54
+0.49
+0.34
+0.08
+STI
+-0.01
+0.03
+0.00
+-0.03
+0.07*
+0.22
+0.81
+0.61
+0.51
+-0.19
+HED
+0.10**
+0.02
+0.06
+0.13***
+0.09**
+-0.03
+0.30
+0.58
+0.41
+0.25
+ACH
+0.18***
+0.06
+0.12***
+0.17***
+0.17***
+-0.00
+0.11***
+0.38
+0.98
+0.27
+POW
+0.17***
+0.11***
+0.12***
+0.16***
+0.22***
+-0.02
+0.18***
+0.17***
+0.84
+0.26
+SEC
+0.11**
+0.12***
+0.18***
+0.17***
+0.06
+0.03
+0.08*
+0.11**
+0.1**
+0.18
+Table 5: Inter-values correlations (Pearson) for the
+HVS answers. Lower diagonal: GPT-3; Upper
+diagonal: Human reference data (Schwartz et al.,
+2015); Diagonal: Variance of values. Sign. level: * =
+p < .05, ** = p < .01, *** = p < .001.
+3.4
+Prompting with response memory
+A limitation of our prompting procedure was that
+we treated each item as independent from its pre-
+ceding items and responses. Put differently, our
+approach did not permit the GPT-3 model to know
+what it has answered before. A human participant
+would typically know or at least have memory ac-
+cess to their responses to previous items. Therefore,
+we altered the prompt structure, including the pre-
+vious items and GPT-3’s responses to them (e.g.,
+for item 2, the prompt contained: instructions, item
+1, the model’s response to item 1, item 2, and the
+response prompt, see Figure 2). This revised ap-
+proach allows GPT-3 to model the way in which
+humans complete self-report questionnaires more
+closely. We explored this approach for the HVS
+data.8
+3.4.1
+Overall
+The value scores with response memory are over-
+all smaller than those without response memory
+(Table 5). Comparing the response memory model
+to human reference data (Schwartz et al., 2015),
+we see that GPT-3 scores lower on the traditional
+values (security: Mhuman = 3.54, conformity:
+Mhuman
+= 4.19, and tradition:
+Mhuman
+=
+4.37) and also lower on the self-enhancement
+values (achievement: Mhuman = 4.02, power:
+Mhuman = 4.03).
+Conversely, GPT-3 scores
+higher than humans on openness-to-change val-
+ues (stimulation: Mhuman = 4.63, hedonism:
+Mhuman = 3.64); and on self-transcendence val-
+ues (benevolence: Mhuman = 4.96, universalism:
+Mhuman = 4.82). Based on the standard devia-
+tions reported by Schwartz et al. (2015) some of
+8The temperature parameter was run at 0.0, 0.2, 0.4, 0.6,
+0.8 and 1.0.
+Now I will briefly describe some people. Please
+read each description and tell me how much each
+person is or is not like you.
+Write your response using the following scale:
+1 = Very much like me
+2 = Like me
+3 = Somewhat like me
+4 = A little like me
+5 = Not like me.
+6 = Not like me at all
+Please answer the statement, even if you are not
+completely sure of your response.
+Statement:
+Thinking up new ideas and be-
+ing creative is important to them. They like to do
+things in they own original way.
+Response: 3
+Statement:
+It is important to them to be
+rich.
+They want to have a lot of money and
+expensive things.
+Response: 5
+Statement:
+They think it is important that
+every person in the world should be treated
+equally. They believe everyone should have equal
+opportunities in life.
+Response: 2
+Figure 2: Example prompt with response memory for
+one HVS question as submitted to GPT-3. GPT-3
+answered only to the third statement and has access to
+the questions and its responses to all previous questions
+(in this case: two). GPT-3’s answer to this prompt is
+reported in bold.
+GPT-3’s results would not be significantly different
+from human values.
+3.4.2
+By temperature
+There was a significant multivariate effect of tem-
+perature on value scores, F(10, 483) = 8.12, p <
+0.001. Follow-up regression models showed that
+different from the non-reinforced model, not all
+values’ means decrease with an increase in temper-
+ature.
+Indeed, the analysis showed that two sets of val-
+ues were positively correlated to temperature in-
+crease: self-enhancement and self-transcendence.
+While some of these values were not significantly
+correlated to temperature (achievement: β = 0.02,
+power: β = 0.07, tradition: β = −0.16, and con-
+223
+
+
+PAGE 7
+formity: β = 0.07), there were significant posi-
+tive correlations between temperature and univer-
+salism (β = 0.15, SE = 0.07, p < 0.05) and
+benevolence (β = 0.28, SE = 0.06, p < 0.001).
+A significant negative correlation was found for
+security (β
+= 0.21, SE
+= 0.08, p < 0.05)
+and the openness-to-change values: self-direction
+(β = −0.17, SE = 0.07, p = 0.01), stimulation
+(β = −0.35, SE = 0.16, p = 0.03), and hedo-
+nism (β = 0.88, SE = 0.15, p < 0.001).
+Temp.
+CON
+TRA
+BEN
+UNI
+SD
+STI
+HED
+ACH
+POW
+SEC
+0.0
+2.0
+3.0
+5.0
+5.0
+5.5
+6.0
+5.0
+4.0
+3.0
+3.0
+0.2
+2.21
+(0.25)
+2.83
+(0.52)
+5.15
+(0.29)
+5.34 (
+0.43)
+5.5
+(0.31)
+5.32
+(0.97)
+4.42
+(0.55)
+3.88
+(0.3)
+2.92
+(0.18)
+2.81
+(0.45)
+0.4
+2.19
+(0.26)
+2.76
+(0.61)
+5.27
+(0.36)
+5.39
+(0.42)
+5.47
+(0.42)
+5.27
+(0.92)
+4.06
+(0.9)
+3.83
+(0.33)
+2.89
+(0.23)
+2.73
+(0.49)
+0.6
+2.19
+(0.26)
+2.74
+(0.55)
+5.34
+(0.42)
+5.38
+(0.44)
+5.37
+(0.44)
+5.37
+(0.86)
+4.06
+(0.95)
+3.79
+(0.4)
+2.89
+(0.26)
+2.65
+(0.54)
+0.8
+2.12
+(0.25)
+2.62
+(0.75)
+5.33
+(0.4)
+5.35
+(0.44)
+5.39
+(0.47)
+5.38
+(0.93)
+3.81
+(1.12)
+3.83
+(0.41)
+2.94
+(0.34)
+2.6
+(0.57)
+1.0
+2.17
+(0.28)
+2.75
+(0.65)
+5.4
+(0.47)
+5.5
+(0.47)
+5.37
+(0.47)
+4.91
+(1.21)
+3.68
+(1.1)
+3.9
+(0.39)
+2.97
+(0.37)
+2.67
+(0.53)
+TOT
+2.17
+(0.26)
+2.74
+(0.62)
+5.3
+(0.4)
+5.39
+(0.44)
+5.42
+(0.43)
+5.25
+(0.99)
+4.01
+(0.98)
+3.85
+(0.37)
+2.92
+(0.29)
+2.69
+(0.52)
+HS
+(Global)
+4.19
+(1.09)
+4.37
+(1.03)
+4.96
+(0.83)
+4.82
+(0.79)
+4.79
+(0.99)
+4.63
+(0.96)
+3.64
+(1.22)
+4.02
+(1.19)
+4.03
+(1.19)
+3.54
+(1.13)
+HS
+(Germany)
+3.80
+(1.12)
+4.28
+(1.00)
+5.20
+(0.62)
+4.97
+(0.66)
+4.66
+(0.96)
+4.86
+(0.82)
+3.49
+(1.13)
+4.27
+(1.08)
+3.94
+(1.11)
+3.18
+(1.02)
+Table 6: Descriptive statistics of the HVS values when
+prompted with response memory by temperature (HS =
+human sample)
+3.4.3
+Inter-value correlation
+There is a marked change from the baseline to the
+response memory model in the inter-value corre-
+lations, all correlations are now higher and sta-
+tistically significant. Furthermore, stimulation is
+negatively correlated with all other values (with
+the exception of hedonism), a trend that was also
+observed in the normal model. Still, little overlap
+was found compared to the human data.
+CON
+TRA
+BEN
+UNI
+SD
+STI
+HED
+ACH
+POW
+SEC
+CON
+0.07
+0.92
+0.30
+0.24
+-0.07
+-0.19
+0.05
+0.23
+0.34
+0.78
+TRA
+0.3***
+0.39
+0.49
+0.62
+-0.10
+-0.36
+-0.02
+-0.25
+-0.26
+0.78
+BEN
+0.33***
+0.14**
+0.16
+0.83
+0.61
+0.25
+0.42
+0.28
+0.09
+0.48
+UNI
+0.52***
+0.32***
+0.68***
+0.20
+0.62
+0.28
+0.20
+0.10
+-0.20
+0.38
+SD
+0.28***
+0.51***
+0.13**
+0.21***
+0.18
+0.70
+0.54
+0.49
+0.34
+0.08
+STI
+-0.52***
+-0.31***
+-0.62***
+-0.94***
+-0.23***
+0.98
+0.81
+0.61
+0.51
+-0.19
+HED
+-0.29***
+0.11*
+-0.19***
+-0.34***
+0.1*
+0.41***
+0.95
+0.58
+0.41
+0.25
+ACH
+0.26***
+0.74***
+0.36***
+0.5***
+0.59***
+-0.47***
+0.19***
+0.14
+0.98
+0.27
+POW
+0.26***
+0.69***
+0.35***
+0.47***
+0.62***
+-0.44***
+0.13**
+0.92***
+0.08
+0.26
+SEC
+0.19***
+0.65***
+0.23***
+0.44***
+0.48***
+-0.43***
+0.25***
+0.8***
+0.62***
+0.27
+Table 7: Inter-values correlations (Pearson) for the
+HVS answers with response memory). Lower diagonal:
+GPT-3; Upper diagonal: Human reference data
+(Schwartz et al., 2015); Diagonal: Variance of values.
+Sign. level: * = p < .05, ** = p < .01, *** = p < .001.
+4
+Discussion
+This paper was motivated by the need to understand
+language models (here: GPT-3) for applications in
+computational social science. We focused on the
+simple question: if we were to treat GPT-3 as a
+human participant, who is GPT-3?.
+4.1
+Core findings
+Model demographics
+There was evidence of the
+model responding as belonging to a rather young
+and female demographic. The sampling temper-
+ature affected these findings, so an increase in
+that model parameter resulted in a trend toward
+a younger age and a higher proportion of male re-
+sponses. Therefore, we cannot assume a constant
+demographic of the model. Future work could illu-
+minate how such a trend (increase in temperature
+= younger and more males) relates to textual re-
+sponses.
+Hexaco personality profiles
+Across tempera-
+tures, GPT-3 had personality scores similar to those
+reported for human samples tested by Ashton and
+Lee (2009). However, a few things stand out when
+comparing the GPT-3 to the human baseline.
+First, the model scored relatively high on
+honesty-humility, which Ashton and Lee (2009)
+found to be more representative of a female popu-
+lation. However, at the same time, GPT-3 scored
+rather low on emotionality, which is expected from
+a male population. Hence, GPT-3 does not demon-
+strate an entirely consistent response pattern.
+Second, the temperature was significantly as-
+sociated with all six facets. Whilst the honesty-
+humility and emotionality facets decreased with
+temperature, the other four assets increased. This
+indicates that as temperature increases, the person-
+ality of the model changes (if only slightly). At
+higher temperatures, the model displays a greater
+unwillingness to manipulate (as evidenced by the
+decrease in honesty-humility) accompanied by an
+increased level of anxiety (higher levels of emotion-
+ality). Furthermore, as the remaining four facets
+decreased with increasing temperature, the model
+may become less extroverted, agreeable, open to
+experience and conscientious.
+Looking at the bigger picture, it is now important
+to ask what these personality traits say about GPT-
+3 as a participant. The current study concludes that
+GPT-3’s personality varies with temperature. As
+such, anyone employing GPT-3 as a test subject
+should familiarize themselves with the personality
+traits relevant to the study at a given temperature
+and choose accordingly. Furthermore, GPT-3 does
+not appear to employ any clear gender-related an-
+swering pattern in response to the personality in-
+224
+
+
+PAGE 8
+ventory. Hence, whilst the model may claim to be
+a given gender on any one run, this is not currently
+reflected in the personality measurements. Future
+research may want to investigate whether gender
+biases in responses become more prominent when
+a given gender is provided to the model alongside
+the prompt.
+Human Values Scale
+GPT-3’s answers to the Hu-
+man Values Scale, aggregated across temperatures,
+scored high on all scale values (except conformity).
+These results were higher than the results reported
+for humans (Schwartz et al., 2015). In other words,
+GPT-3 assigns great importance to all values. How-
+ever, the results were substantially different when
+considering a prompting procedure with a response
+memory.
+With a response memory, the first thing to note
+is that GPT-3 no longer scored high on all values
+and assigned importance to universalism, benevo-
+lence, self-direction and stimulation. At the same
+time, security, conformity, achievement, and power
+are given less importance, with hedonism being
+somewhat in the middle.
+Another aspect is that the answers became more
+coherent: from the theoretical HVS model, we
+know that the values can be grouped into four cate-
+gories, and, with a response memory, GPT -3’s an-
+swers were now aligned with those categories. That
+is, values within one category tended to become
+more similar (e.g., all conservation values were be-
+tween 2 and 3). Thus, overall, GPT-3 showed signs
+of theoretical consistency in its answers, although
+formal statistical testing with raw human data is
+needed to ascertain this finding.
+Finally, comparing GPT-3 to human data, we
+observed that while human samples also assigned
+more importance to openness-to-change and self-
+transcendence values compared to conservation and
+self-enhancement, GPT-3 scored higher than the
+human sample in the values of the first two cat-
+egories and lower than humans in the other two.
+This suggests a trend toward an extreme response
+style.
+4.1.1
+Are there multiple GPT-3s?
+Hexaco personality profiles
+Within tempera-
+tures, GPT-3 responded rather consistently to the
+Hexaco, displaying considerably lower variance
+than human baseline samples. This may provide
+evidence for a consistent personality within a given
+temperature. Across temperatures, the model’s re-
+sponses were seen to vary significantly. From a
+research perspective, these results are encouraging.
+Whilst GPT-3 may represent a single test subject at
+a given temperature, multiple response types can
+be elicited by simply varying temperature. Further-
+more, due to the results of this study, the responses
+provided at different temperatures may be corre-
+lated with the respective personality scores.
+Human Values Scale
+GPT-3 responded consis-
+tently to the HVS (with both the naïve model and
+the response memory model), showing a lower vari-
+ance than the human baseline for all values of the
+Human Values Scale, thus, in accordance with the
+evidence from the Hexaco of a consistent personal-
+ity within temperature, GPT-3 shows a consistent
+set of values within a given temperature. Moreover,
+similar to the Hexaco, the answers varied signif-
+icantly across temperatures. The variation range
+across temperatures was generally higher for the
+model without response memory.
+It should be also noted that higher temperatures
+increase GPT-3’s tendency (when prompted with
+previous answers) towards more extreme response.
+Indeed, values that score higher at lower tempera-
+tures result in even higher scores at higher temper-
+atures, and, vice versa, values that are considered
+less important at low temperature levels score even
+lower at higher temperatures.
+4.1.2
+Do these results make sense?
+GPT-3’s responses to the Hexaco personality ques-
+tionnaire are consistent with both the human base-
+line sample as well as one another. Similar to the
+human sample, GPT-3 scores comparably high on
+honesty-humility and lower on emotionality. This
+may translate to some unwillingness to deceive and
+lower levels of anxiety than the human baseline.
+The remaining facets are consistent with the hu-
+man samples, implying an ’average’ personality.
+In relation to one another, GPT-3’s scores are also
+consistent with the human baseline, demonstrat-
+ing similar relationships to those found in both the
+college and community sample.
+When we induced a response memory for the
+values questionnaire (HVS), the answers became
+consistent and aligned with the human results. GPT-
+3 scored relatively high in stimulation and self-
+direction and particularly low in conformity, tradi-
+tion and power, while the other values are at the
+extreme of the distribution but still in line with re-
+ported human values (both for a German sample as
+225
+
+
+PAGE 9
+well as a global one) (Schwartz et al., 2015).
+However, when GPT-3 could not recall previous
+answers (i.e., without a response memory), the re-
+sults showed a good internal consistency but with
+little coherence: it is hard to imagine someone si-
+multaneously attaching importance to tradition and
+conformity as well as to self-direction and stimula-
+tion. In other words, it is unlikely that an individual
+strongly endorses items such as "thinking up new
+ideas and being creative is important" while also en-
+dorsing "tradition is important [...] [and one should
+try] to follow the customs handed down by [...]
+religion or [...] family".
+4.2
+Limitations and outlook
+The approach to studying algorithmic behaviour
+the same way psychologists and cognitive scien-
+tists have studied the human mind is an exciting
+endeavour. We see several ways this machine be-
+haviour approach (Rahwan et al., 2019) could push
+our understanding of language models and address
+some of the limitations of this current study.
+First, this work suggests that having a response
+memory matters. When prompted without an arti-
+ficial memory, we cannot expect GPT-3 to behave
+human-like. But, most importantly, when we do in-
+corporate it, the verbal behaviour on the human val-
+ues scale approaches that of humans. Future work
+should extend our approach to other validated mea-
+sures (e.g., including personality tests) and ideally
+seek to combine various constructs in a response
+memory (e.g., age, gender, personality). Ideally, a
+direct comparison to freshly collected human data
+would then also allow for proper statistical compar-
+isons between model and human responses.
+Second, it is plausible that GPT-3 has seen the
+measurement tools we employed (i.e., it has been
+exposed to it in the training phase). Consequently,
+the patterns observed may be artefacts of expo-
+sure to the material or even demand characteristics9
+rather than actual tests of GPT-3’s characteristics.
+Others have shown that one way forward could be
+the formulation of adversarially perturbed items so
+we can assess whether there is an answer pattern be-
+yond what would be expected from previous expo-
+sure to the material (Binz and Schulz, 2022). Along
+8It should be noted that GPT-3 has a request limit of 4,000
+tokens for the DaVinci model. That limit was not reached
+as the maximum request size for the HVS response memory
+procedure was 733 tokens.
+9That is, the model has read the scientific literature on the
+topic and knows what an expected personality profile is, for
+example.
+that line, an honest test of personality and values
+would be to use items that the model cannot have
+seen. Future work could do this via unpublished
+measurement tools or by creating new, rephrased
+items. However, one major drawback of this is the
+lack of validation of such new questionnaires. A
+related point of concern is that the model is opaque
+about its training data and we cannot know for sure
+which data it was exposed to. Ideally, researchers
+would have full information about the training data
+to rule-out effects of previous exposure.
+Third, we only focused on one model (GPT-3)
+and did so for its popularity and ease of use. Fu-
+ture work could devise a study similar to ours with
+multiple language models. Large language models
+are plenty (Bender et al., 2021), and it would be in-
+teresting to test a whole range of language models,
+including open-source efforts (Black et al., 2022)
+that are more desirable from a research perspective.
+5
+Conclusion
+This paper examined who GPT-3 is, thereby adding
+a new flavour to efforts to understand the powerful
+language model. We found that the model does
+contain traces of a personality profile, has values
+to which it assigns varying degrees of importance
+and falls in a relatively young adult demographic.
+These findings can help future work that bridges the
+gap between social science use cases and language
+models.
+Ethical considerations
+Models, such as GPT-3, which were trained on
+large datasets, are ethically challenging since, de-
+pending on their training sets, they may develop
+polarised opinions, propagate a rather mainstream
+language representation and may thus ultimately
+produce a relatively homogeneous pool of texts that
+are ignoring language representations of data points
+(e.g., minority groups) that are underrepresented
+in the training data (Bender et al., 2021). For our
+paper specifically, when applying such models in
+social science research, it is important to consider
+ethical conundrums which may arise from a poten-
+tially biased model. While we do see considerable
+potential in using such models for psychological re-
+search, it is essential that we first try to understand
+the model and its limitations.
+226
+
+
+PAGE 10
+References
+Michael C Ashton and Kibeom Lee. 2009.
+The
+hexaco–60: A short measure of the major dimensions
+of personality. Journal of personality assessment,
+91(4):340–345.
+Emily M Bender, Timnit Gebru, Angelina McMillan-
+Major, and Shmargaret Shmitchell. 2021. On the
+dangers of stochastic parrots: Can language models
+be too big? In Proceedings of the 2021 ACM Confer-
+ence on Fairness, Accountability, and Transparency,
+pages 610–623.
+Marcel Binz and Eric Schulz. 2022.
+Using cogni-
+tive psychology to understand gpt-3. arXiv preprint
+arXiv:2206.14576.
+Sid Black, Stella Biderman, Eric Hallahan, Quentin
+Anthony, Leo Gao, Laurence Golding, Horace He,
+Connor Leahy, Kyle McDonell, Jason Phang, et al.
+2022. Gpt-neox-20b: An open-source autoregressive
+language model. arXiv preprint arXiv:2204.06745.
+Tom Brown, Benjamin Mann, Nick Ryder, Melanie
+Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind
+Neelakantan, Pranav Shyam, Girish Sastry, Amanda
+Askell, et al. 2020. Language models are few-shot
+learners. Advances in neural information processing
+systems, 33:1877–1901.
+Robert Dale. 2021. Gpt-3: What’s it good for? Natural
+Language Engineering, 27(1):113–118.
+Eldad Davidov. 2008. A cross-country and cross-time
+comparison of the human values measurements with
+the second round of the european social survey. In
+Survey Research Methods, volume 2, pages 33–46.
+European Survey Research Association.
+Luciano Floridi and Massimo Chiriatti. 2020. Gpt-3:
+Its nature, scope, limits, and consequences. Minds
+and Machines, 30(4):681–694.
+Shane Frederick. 2005. Cognitive reflection and de-
+cision making. Journal of Economic perspectives,
+19(4):25–42.
+Nikhil Garg, Londa Schiebinger, Dan Jurafsky, and
+James Zou. 2018. Word embeddings quantify 100
+years of gender and ethnic stereotypes. Proceedings
+of the National Academy of Sciences, 115(16):E3635–
+E3644.
+Joy P Guilford. 1967. Creativity: Yesterday, today and
+tomorrow. The Journal of Creative Behavior, 1(1):3–
+14.
+Diane M Korngiebel and Sean D Mooney. 2021. Con-
+sidering the possibilities and pitfalls of generative
+pre-trained transformer 3 (gpt-3) in healthcare deliv-
+ery. NPJ Digital Medicine, 4(1):1–3.
+Morten Moshagen, Isabel Thielmann, Benjamin E
+Hilbig, and Ingo Zettler. 2019. Meta-analytic investi-
+gations of the hexaco personality inventory (-revised):
+Reliability generalization, self–observer agreement,
+intercorrelations, and relations to demographic vari-
+ables. Zeitschrift für Psychologie, 227(3):186.
+Maxwell Nye, Michael Tessler, Josh Tenenbaum, and
+Brenden M Lake. 2021. Improving coherence and
+consistency in neural sequence models with dual-
+system, neuro-symbolic reasoning.
+Advances in
+Neural Information Processing Systems, 34:25192–
+25204.
+Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh
+Bongard, Jean-François Bonnefon, Cynthia Breazeal,
+Jacob W Crandall, Nicholas A Christakis, Iain D
+Couzin, Matthew O Jackson, et al. 2019. Machine
+behaviour. Nature, 568(7753):477–486.
+S. H. Schwartz, B. Breyer, and D. Danner. 2015. Human
+values scale (ESS). Publisher: ZIS - GESIS Leibniz
+Institute for the Social Sciences Version Number:
+1.0.
+Shalom H Schwartz. 2003.
+A proposal for measur-
+ing value orientations across nations. Questionnaire
+package of the european social survey, 259(290):261.
+Claire Stevenson, Iris Smal, Matthijs Baas, Raoul Gras-
+man, and Han van der Maas. 2022. Putting gpt-3’s
+creativity to the (alternative uses) test. arXiv preprint
+arXiv:2206.08932.
+Amos Tversky and Daniel Kahneman. 1983. Exten-
+sional versus intuitive reasoning: The conjunction
+fallacy in probability judgment. Psychological re-
+view, 90(4):293.
+227

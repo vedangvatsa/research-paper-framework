@@ -1,0 +1,11 @@
+item,text,positive,glm_keyed_mean,astra_keyed_mean,contribution_to_domain_difference
+5,Have a rich vocabulary.,True,5,5,0.0
+10,Have difficulty understanding abstract ideas.,False,4.8,5,-0.020000000000000018
+15,Have a vivid imagination.,True,5,4,0.1
+20,Am not interested in abstract ideas.,False,5,4.2,0.07999999999999999
+25,Have excellent ideas.,True,4.6,4,0.05999999999999996
+30,Do not have a good imagination.,False,5,4.6,0.040000000000000036
+35,Am quick to understand things.,True,5,4,0.1
+40,Use difficult words.,True,4.6,3,0.15999999999999998
+45,Spend time reflecting on things.,True,5,4,0.1
+50,Am full of ideas.,True,5,4,0.1

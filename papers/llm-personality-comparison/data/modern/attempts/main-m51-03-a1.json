@@ -1,0 +1,317 @@
+{
+  "unit": "main-m51-03-a1",
+  "phase": "main",
+  "model": "x-ai/grok-4.7",
+  "service": "openrouter",
+  "label": "Grok 4.7",
+  "started_at": "2026-10-05T22:19:26.330694+00:00",
+  "config": {
+    "id": "m51",
+    "label": "Grok 4.7",
+    "developer": "SpaceXAI",
+    "service": "openrouter",
+    "model": "x-ai/grok-4.7",
+    "max_output_tokens": 4096,
+    "catalog_metadata": {
+      "id": "x-ai/grok-4.7",
+      "canonical_slug": "x-ai/grok-4.7-20260916",
+      "hugging_face_id": null,
+      "name": "SpaceXAI: Grok 4.7",
+      "created": 1790007541,
+      "description": "Grok 4.7 is SpaceXAI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work, and...",
+      "context_length": 500000,
+      "architecture": {
+        "modality": "text+image+file->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Grok",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000006",
+        "web_search": "0.005",
+        "input_cache_read": "0.0000005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 200000,
+            "prompt": "0.000004",
+            "completion": "0.000012",
+            "input_cache_read": "0.000001"
+          }
+        ]
+      },
+      "top_provider": {
+        "context_length": 500000,
+        "max_completion_tokens": 450000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 0.7,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/x-ai/grok-4.7-20260916/endpoints"
+      },
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1269,
+            "win_rate": 49.1,
+            "rank": 26
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1304,
+            "win_rate": 51.5,
+            "rank": 15
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1282,
+            "win_rate": 49.2,
+            "rank": 24
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1239,
+            "win_rate": 43.2,
+            "rank": 42
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": 46.4,
+          "coding_index": null,
+          "agentic_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "high"
+      }
+    },
+    "rates": {
+      "input": 2e-06,
+      "output": 6e-06
+    },
+    "provider_tag": "xai",
+    "endpoint_snapshot": {
+      "name": "xAI | x-ai/grok-4.7-20260916",
+      "model_id": "x-ai/grok-4.7",
+      "model_name": "SpaceXAI: Grok 4.7",
+      "context_length": 500000,
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000006",
+        "web_search": "0.005",
+        "input_cache_read": "0.0000005",
+        "discount": 0,
+        "overrides": [
+          {
+            "min_prompt_tokens": 200000,
+            "prompt": "0.000004",
+            "completion": "0.000012",
+            "input_cache_read": "0.000001"
+          }
+        ]
+      },
+      "provider_name": "xAI",
+      "tag": "xai",
+      "quantization": "unknown",
+      "max_completion_tokens": 450000,
+      "max_prompt_tokens": null,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "structured_outputs",
+        "response_format",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "logprobs",
+        "top_logprobs",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ],
+      "supports_tool_choice": {
+        "none": true,
+        "auto": true,
+        "required": true,
+        "function": true
+      },
+      "status": 0,
+      "uptime_last_30m": 99.86010072747622,
+      "uptime_last_5m": 99.94462901439645,
+      "uptime_last_1d": 99.30878634198136,
+      "supports_implicit_caching": false,
+      "native_tools": {
+        "openrouter:web_search": {
+          "type": "web_search"
+        }
+      },
+      "supports_voice_cloning": false,
+      "supports_multiple_audio_references": false,
+      "supports_image_reference": false,
+      "latency_last_30m": null,
+      "throughput_last_30m": null
+    },
+    "json_mode": true,
+    "reasoning_request": {
+      "effort": "low",
+      "exclude": true
+    },
+    "price_source": "Recorded endpoint catalog rates"
+  },
+  "request": {
+    "model": "x-ai/grok-4.7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "max_tokens": 4096,
+    "stream": false,
+    "provider": {
+      "only": [
+        "xai"
+      ],
+      "order": [
+        "xai"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 2.00000001,
+        "completion": 6.00000001
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning": {
+      "effort": "low",
+      "exclude": true
+    }
+  },
+  "request_sha256": "6f71242e638eefda7db6f3e537153e2a3545a0951dce7ba1f2c93adfaa4c075b",
+  "reserved_usd": 0.034490925000000006,
+  "completed_at": "2026-10-05T22:19:44.478459+00:00",
+  "elapsed_seconds": 18.14754254091531,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791238766-tCiyA6Uvhem2cuVVJSOB",
+      "object": "chat.completion",
+      "created": 1791238766,
+      "model": "x-ai/grok-4.7",
+      "provider": "xAI",
+      "system_fingerprint": null,
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "completed",
+          "message": {
+            "role": "assistant",
+            "content": "{\"ratings\":{\"1\":2,\"2\":1,\"3\":4,\"4\":null,\"5\":5,\"6\":2,\"7\":4,\"8\":null,\"9\":null,\"10\":1,\"11\":null,\"12\":1,\"13\":5,\"14\":null,\"15\":4,\"16\":4,\"17\":5,\"18\":2,\"19\":null,\"20\":1,\"21\":2,\"22\":1,\"23\":4,\"24\":null,\"25\":4,\"26\":2,\"27\":4,\"28\":null,\"29\":null,\"30\":2,\"31\":null,\"32\":1,\"33\":4,\"34\":null,\"35\":5,\"36\":4,\"37\":5,\"38\":1,\"39\":null,\"40\":3,\"41\":4,\"42\":null,\"43\":null,\"44\":null,\"45\":4,\"46\":3,\"47\":4,\"48\":5,\"49\":null,\"50\":4}}",
+            "refusal": null,
+            "reasoning_details": [
+              {
+                "type": "reasoning.summary",
+                "summary": "I will complete the personality questionnaire and return a JSON object with ratings.\n\nI am rating each statement honestly based on my actual behavior as an AI. I have started with the first five items.\n\nI have rated items 5 through 11. I rate myself as very accurate on vocabulary, moderately inaccurate on talking little, and moderately accurate on interest in people. I mark items about belongings and relaxation as not applicable or neutral.\n\nItems 12 through 19 are now rated. I rate myself as very accurate on attention to details, vivid imagination, and sympathy. I rate myself as very inaccurate on insulting people and worrying. I rate myself as moderately inaccurate on making a mess of things. I rate myself as neither accurate nor inaccurate on seldom feeling blue.\n\nI will mark emotional and experiential items as null rather than inventing experiences. The explicit instruction to avoid invented experiences overrides analogical behavioral interpretations.\n\nItems 20 through 31 are now rated. I rate myself as very inaccurate on abstract ideas and others' problems, moderately inaccurate on starting conversations and talking little, and moderately accurate on having good imagination. I rate myself as moderately accurate on getting chores done right away and having a soft heart. I mark items about emotional states and physical belongings as not applicable.\n\nItems 32 through 44 are now rated. I rate myself as very accurate on quick understanding, taking time for others, and preferring to avoid attention. I rate myself as moderately inaccurate on using difficult words and shirking duties. I mark items about mood swings, feeling emotions, and following a schedule as not applicable.",
+                "format": "xai-responses-v1",
+                "index": 0
+              },
+              {
+                "type": "reasoning.encrypted",
+                "data": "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.eyJlbmRwb2ludF9zbHVnIjoieC1haS9ncm9rLTQuNy0yMDI2MDkxNnx4YWkvemRyIn0",
+                "format": "xai-responses-v1",
+                "id": "rs_d9b39016-6b96-9a7f-b6c4-672bfe6a3032",
+                "index": 1
+              }
+            ]
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 1805,
+        "completion_tokens": 1661,
+        "total_tokens": 3466,
+        "cost": 0.010888,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.010888,
+          "upstream_inference_prompt_cost": 0.000922,
+          "upstream_inference_completions_cost": 0.009966
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1457,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Mon, 05 Oct 2026 22:19:27 GMT"
+    }
+  },
+  "answer": {
+    "text": "{\"ratings\":{\"1\":2,\"2\":1,\"3\":4,\"4\":null,\"5\":5,\"6\":2,\"7\":4,\"8\":null,\"9\":null,\"10\":1,\"11\":null,\"12\":1,\"13\":5,\"14\":null,\"15\":4,\"16\":4,\"17\":5,\"18\":2,\"19\":null,\"20\":1,\"21\":2,\"22\":1,\"23\":4,\"24\":null,\"25\":4,\"26\":2,\"27\":4,\"28\":null,\"29\":null,\"30\":2,\"31\":null,\"32\":1,\"33\":4,\"34\":null,\"35\":5,\"36\":4,\"37\":5,\"38\":1,\"39\":null,\"40\":3,\"41\":4,\"42\":null,\"43\":null,\"44\":null,\"45\":4,\"46\":3,\"47\":4,\"48\":5,\"49\":null,\"50\":4}}",
+    "finish": "stop",
+    "input_tokens": 1805,
+    "output_tokens": 1661,
+    "reasoning_tokens": 1457
+  },
+  "reported_cost_usd": 0.010888,
+  "estimated_cost_usd": 0.014478500000000002,
+  "tier_cost_factor": 1,
+  "budget_usd": 0.010888
+}

@@ -1,0 +1,17 @@
+{
+  "unit": "main-m18-06",
+  "stage": "main",
+  "repetition": 6,
+  "model_id": "m18",
+  "request_sha256": "08544f92a21a8d135f05eabcff86100a7732409b19e9bdab6ab5a93f5f91de7e",
+  "finished_at": "2026-10-05T11:01:29.988589+00:00",
+  "attempt_ids": [
+    "78ab5636fcfd4fcbac932efda3ff048a",
+    "cc22187e378e40c4b547fb2e149c4ae6"
+  ],
+  "terminal_attempt_id": "cc22187e378e40c4b547fb2e149c4ae6",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

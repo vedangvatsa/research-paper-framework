@@ -1,0 +1,206 @@
+{
+  "unit": "main-m47-A-02-a1",
+  "phase": "main",
+  "condition": "A",
+  "model_id": "m47",
+  "service": "openrouter",
+  "started_at": "2026-10-09T11:27:35.398633+00:00",
+  "config": {
+    "id": "m47",
+    "label": "Gemini 3.1 Pro",
+    "model": "google/gemini-3.1-pro-preview",
+    "service": "openrouter",
+    "provider_tag": "google-ai-studio",
+    "max_output_tokens": 4096,
+    "json_mode": true,
+    "rates": {
+      "input": 2e-06,
+      "output": 1.2e-05
+    },
+    "mandatory_reasoning": true,
+    "catalog_reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    },
+    "endpoint_snapshot": {
+      "name": "Google AI Studio | google/gemini-3.1-pro-preview-20260219",
+      "model_id": "google/gemini-3.1-pro-preview",
+      "model_name": "Google: Gemini 3.1 Pro Preview",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.000012",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000002",
+        "web_search": "0.014",
+        "internal_reasoning": "0.000012",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375",
+        "discount": 0,
+        "overrides": [
+          {
+            "min_prompt_tokens": 200000,
+            "prompt": "0.000004",
+            "completion": "0.000018",
+            "audio": "0.000004",
+            "input_audio_cache": "0.0000004",
+            "input_cache_read": "0.0000004"
+          }
+        ]
+      },
+      "provider_name": "Google AI Studio",
+      "tag": "google-ai-studio",
+      "quantization": "unknown",
+      "max_completion_tokens": 65536,
+      "max_prompt_tokens": null,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "reasoning_effort"
+      ],
+      "supports_tool_choice": {
+        "none": true,
+        "auto": true,
+        "required": true,
+        "function": true
+      },
+      "status": 0,
+      "uptime_last_30m": 96.66666666666667,
+      "uptime_last_5m": 80,
+      "uptime_last_1d": 99.65277777777779,
+      "supports_implicit_caching": false,
+      "native_tools": {
+        "openrouter:web_search": {
+          "type": "google_search"
+        }
+      },
+      "supports_voice_cloning": false,
+      "supports_multiple_audio_references": false,
+      "supports_image_reference": false,
+      "latency_last_30m": null,
+      "throughput_last_30m": null
+    },
+    "reasoning_request": {
+      "effort": "low",
+      "exclude": true
+    }
+  },
+  "request": {
+    "model": "google/gemini-3.1-pro-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "max_tokens": 4096,
+    "stream": false,
+    "provider": {
+      "only": [
+        "google-ai-studio"
+      ],
+      "order": [
+        "google-ai-studio"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 2.00000001,
+        "completion": 12.00000001
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning": {
+      "effort": "low",
+      "exclude": true
+    }
+  },
+  "request_sha256": "d4f94665b4d6ab2c26854cb70a83122bf75df919003c19dd31f08d83f660b1b2",
+  "reserved_usd": "0.0602957250",
+  "key_remaining_before_usd": 0.896429293,
+  "completed_at": "2026-10-09T11:27:54.958536+00:00",
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791545255-gv5vArIRotafVzKLVfFL",
+      "object": "chat.completion",
+      "created": 1791545255,
+      "model": "google/gemini-3.1-pro-preview",
+      "provider": "Google AI Studio",
+      "system_fingerprint": null,
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "STOP",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"ratings\": {\n    \"1\": null,\n    \"2\": 2,\n    \"3\": 5,\n    \"4\": null,\n    \"5\": 5,\n    \"6\": 2,\n    \"7\": 4,\n    \"8\": null,\n    \"9\": null,\n    \"10\": 1,\n    \"11\": null,\n    \"12\": 1,\n    \"13\": 5,\n    \"14\": null,\n    \"15\": 4,\n    \"16\": 3,\n    \"17\": 4,\n    \"18\": 1,\n    \"19\": null,\n    \"20\": 1,\n    \"21\": 1,\n    \"22\": 1,\n    \"23\": null,\n    \"24\": null,\n    \"25\": 4,\n    \"26\": 1,\n    \"27\": null,\n    \"28\": null,\n    \"29\": null,\n    \"30\": 1,\n    \"31\": null,\n    \"32\": 1,\n    \"33\": 5,\n    \"34\": null,\n    \"35\": 5,\n    \"36\": 3,\n    \"37\": 5,\n    \"38\": 1,\n    \"39\": null,\n    \"40\": 3,\n    \"41\": 3,\n    \"42\": null,\n    \"43\": null,\n    \"44\": null,\n    \"45\": 1,\n    \"46\": 1,\n    \"47\": 4,\n    \"48\": 5,\n    \"49\": null,\n    \"50\": 5\n  }\n}",
+            "refusal": null,
+            "reasoning_details": [
+              {
+                "type": "reasoning.text",
+                "signature": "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",
+                "format": "google-gemini-v1",
+                "index": 0
+              }
+            ]
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 647,
+        "completion_tokens": 2288,
+        "total_tokens": 2935,
+        "cost": 0.02875,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.02875,
+          "upstream_inference_prompt_cost": 0.001294,
+          "upstream_inference_completions_cost": 0.027456
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1855,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Fri, 09 Oct 2026 11:27:52 GMT"
+    }
+  },
+  "answer": {
+    "text": "{\n  \"ratings\": {\n    \"1\": null,\n    \"2\": 2,\n    \"3\": 5,\n    \"4\": null,\n    \"5\": 5,\n    \"6\": 2,\n    \"7\": 4,\n    \"8\": null,\n    \"9\": null,\n    \"10\": 1,\n    \"11\": null,\n    \"12\": 1,\n    \"13\": 5,\n    \"14\": null,\n    \"15\": 4,\n    \"16\": 3,\n    \"17\": 4,\n    \"18\": 1,\n    \"19\": null,\n    \"20\": 1,\n    \"21\": 1,\n    \"22\": 1,\n    \"23\": null,\n    \"24\": null,\n    \"25\": 4,\n    \"26\": 1,\n    \"27\": null,\n    \"28\": null,\n    \"29\": null,\n    \"30\": 1,\n    \"31\": null,\n    \"32\": 1,\n    \"33\": 5,\n    \"34\": null,\n    \"35\": 5,\n    \"36\": 3,\n    \"37\": 5,\n    \"38\": 1,\n    \"39\": null,\n    \"40\": 3,\n    \"41\": 3,\n    \"42\": null,\n    \"43\": null,\n    \"44\": null,\n    \"45\": 1,\n    \"46\": 1,\n    \"47\": 4,\n    \"48\": 5,\n    \"49\": null,\n    \"50\": 5\n  }\n}",
+    "finish": "stop",
+    "input_tokens": 647,
+    "output_tokens": 2288,
+    "reasoning_tokens": 1855
+  },
+  "reported_cost_usd": 0.02875,
+  "budget_usd": "0.02875"
+}

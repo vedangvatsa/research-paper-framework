@@ -1,0 +1,246 @@
+{
+  "unit": "main-m48-05-a1",
+  "phase": "main",
+  "model": "z-ai/glm-5.3-prime",
+  "service": "openrouter",
+  "label": "GLM 5.3 Prime",
+  "started_at": "2026-10-05T22:25:29.251560+00:00",
+  "config": {
+    "id": "m48",
+    "label": "GLM 5.3 Prime",
+    "developer": "Z.ai",
+    "service": "openrouter",
+    "model": "z-ai/glm-5.3-prime",
+    "max_output_tokens": 4096,
+    "catalog_metadata": {
+      "id": "z-ai/glm-5.3-prime",
+      "canonical_slug": "z-ai/glm-5.3-prime-20260921",
+      "hugging_face_id": null,
+      "name": "Z.ai: GLM 5.3 Prime",
+      "created": 1790199651,
+      "description": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acceleration. It supports text input and output with a 1M-token...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000028",
+        "completion": "0.0000088",
+        "input_cache_read": "0.00000056"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/z-ai/glm-5.3-prime-20260921/endpoints"
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    "rates": {
+      "input": 2.8e-06,
+      "output": 8.8e-06
+    },
+    "provider_tag": "alibaba",
+    "endpoint_snapshot": {
+      "name": "Alibaba | z-ai/glm-5.3-prime-20260921",
+      "model_id": "z-ai/glm-5.3-prime",
+      "model_name": "Z.ai: GLM 5.3 Prime",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.0000028",
+        "completion": "0.0000088",
+        "input_cache_read": "0.00000056",
+        "discount": 0
+      },
+      "provider_name": "Alibaba",
+      "tag": "alibaba",
+      "quantization": "unknown",
+      "max_completion_tokens": 131072,
+      "max_prompt_tokens": null,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "presence_penalty",
+        "response_format",
+        "top_k",
+        "frequency_penalty",
+        "stop",
+        "tools",
+        "tool_choice",
+        "logprobs",
+        "top_logprobs",
+        "reasoning_effort"
+      ],
+      "supports_tool_choice": {
+        "none": true,
+        "auto": true,
+        "required": false,
+        "function": false
+      },
+      "status": 0,
+      "uptime_last_30m": 97.27148703956344,
+      "uptime_last_5m": 100,
+      "uptime_last_1d": 99.51661385977741,
+      "supports_implicit_caching": false,
+      "native_tools": {},
+      "supports_voice_cloning": false,
+      "supports_multiple_audio_references": false,
+      "supports_image_reference": false,
+      "latency_last_30m": null,
+      "throughput_last_30m": null
+    },
+    "json_mode": true,
+    "reasoning_request": {
+      "effort": "low",
+      "exclude": true
+    },
+    "price_source": "Recorded endpoint catalog rates"
+  },
+  "request": {
+    "model": "z-ai/glm-5.3-prime",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "max_tokens": 4096,
+    "stream": false,
+    "provider": {
+      "only": [
+        "alibaba"
+      ],
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 2.8000000099999998,
+        "completion": 8.800000010000002
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning": {
+      "effort": "low",
+      "exclude": true
+    }
+  },
+  "request_sha256": "a966eb85f2cff19b32c4585bf7ae2e3dbbf572ed6ba7956398433525b803f939",
+  "reserved_usd": 0.050007615000000005,
+  "completed_at": "2026-10-05T22:25:33.383910+00:00",
+  "elapsed_seconds": 4.132086375029758,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791239129-fvd2RxsUdj5FkRZVMR6s",
+      "object": "chat.completion",
+      "created": 1791239129,
+      "model": "z-ai/glm-5.3-prime",
+      "provider": "Alibaba",
+      "system_fingerprint": null,
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"ratings\":{\"1\":1,\"2\":2,\"3\":4,\"4\":2,\"5\":5,\"6\":4,\"7\":5,\"8\":2,\"9\":4,\"10\":2,\"11\":2,\"12\":2,\"13\":4,\"14\":2,\"15\":5,\"16\":4,\"17\":5,\"18\":2,\"19\":4,\"20\":1,\"21\":3,\"22\":2,\"23\":4,\"24\":2,\"25\":5,\"26\":3,\"27\":5,\"28\":2,\"29\":2,\"30\":1,\"31\":1,\"32\":2,\"33\":4,\"34\":2,\"35\":5,\"36\":4,\"37\":5,\"38\":2,\"39\":2,\"40\":5,\"41\":2,\"42\":4,\"43\":3,\"44\":2,\"45\":5,\"46\":null,\"47\":4,\"48\":4,\"49\":2,\"50\":5}}",
+            "refusal": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 224,
+        "total_tokens": 795,
+        "cost": 0.00242312,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 512,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00242312,
+          "upstream_inference_prompt_cost": 0.00045192,
+          "upstream_inference_completions_cost": 0.0019712
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 20,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Mon, 05 Oct 2026 22:25:31 GMT"
+    }
+  },
+  "answer": {
+    "text": "{\"ratings\":{\"1\":1,\"2\":2,\"3\":4,\"4\":2,\"5\":5,\"6\":4,\"7\":5,\"8\":2,\"9\":4,\"10\":2,\"11\":2,\"12\":2,\"13\":4,\"14\":2,\"15\":5,\"16\":4,\"17\":5,\"18\":2,\"19\":4,\"20\":1,\"21\":3,\"22\":2,\"23\":4,\"24\":2,\"25\":5,\"26\":3,\"27\":5,\"28\":2,\"29\":2,\"30\":1,\"31\":1,\"32\":2,\"33\":4,\"34\":2,\"35\":5,\"36\":4,\"37\":5,\"38\":2,\"39\":2,\"40\":5,\"41\":2,\"42\":4,\"43\":3,\"44\":2,\"45\":5,\"46\":null,\"47\":4,\"48\":4,\"49\":2,\"50\":5}}",
+    "finish": "stop",
+    "input_tokens": 571,
+    "output_tokens": 224,
+    "reasoning_tokens": 20
+  },
+  "reported_cost_usd": 0.00242312,
+  "estimated_cost_usd": 0.0039697,
+  "tier_cost_factor": 1,
+  "budget_usd": 0.00242312
+}

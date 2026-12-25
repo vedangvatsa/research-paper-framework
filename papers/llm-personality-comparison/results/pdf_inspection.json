@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-12-25T16:19:00.658873+00:00",
+  "pages": [
+    {
+      "page": 1,
+      "words": 437,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": [
+        "https://veda.ng"
+      ]
+    },
+    {
+      "page": 2,
+      "words": 566,
+      "images": 0,
+      "table_captions": [
+        "1"
+      ],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 3,
+      "words": 523,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [
+        "1"
+      ],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 4,
+      "words": 620,
+      "images": 0,
+      "table_captions": [
+        "2"
+      ],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 5,
+      "words": 443,
+      "images": 0,
+      "table_captions": [
+        "3"
+      ],
+      "figure_captions": [
+        "2"
+      ],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 6,
+      "words": 486,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [
+        "3"
+      ],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 7,
+      "words": 172,
+      "images": 0,
+      "table_captions": [
+        "4"
+      ],
+      "figure_captions": [
+        "4"
+      ],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 8,
+      "words": 600,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 9,
+      "words": 384,
+      "images": 0,
+      "table_captions": [
+        "5"
+      ],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 10,
+      "words": 749,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [
+        "5"
+      ],
+      "contains_coverage_roster": true,
+      "external_links": []
+    },
+    {
+      "page": 11,
+      "words": 316,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": [
+        "https://ipip.ori.org/new_ipip-50-item-scale.htm",
+        "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "https://ipip.ori.org/newScoringInstructions.htm",
+        "https://aclanthology.org/2022.nlpcss-1.24/",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/093222d4f20810557451152d19fbc7fc-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/093222d4f20810557451152d19fbc7fc-Abstract-Conference.html",
+        "https://aclanthology.org/2024.naacl-long.295/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11461045/",
+        "https://www.nature.com/articles/s42256-025-01115-6",
+        "https://aclanthology.org/2024.acl-long.102/",
+        "https://aclanthology.org/2025.findings-naacl.469/",
+        "https://arxiv.org/abs/2503.20182v2",
+        "https://artificialanalysis.ai/models"
+      ]
+    }
+  ],
+  "page_count": 11,
+  "pdf_sha256": "d5d3aaab3fa0f04c1c1861913fc89711d12dc7a8becfbb53e541bfd1e0e77d38",
+  "out_of_page_words": 0
+}

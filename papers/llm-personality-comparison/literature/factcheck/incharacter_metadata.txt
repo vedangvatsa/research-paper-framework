@@ -1,0 +1,311 @@
+InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews - ACL Anthology
+ACL Anthology
+About
+Announcements
+Communication channels
+Related work
+Copyright
+Credits
+Volunteer
+Development
+Feedback
+Using
+Author directory
+Citing papers
+Links in the Anthology
+Data access
+All FAQs
+Details
+Anthology identifiers
+Names
+ORCID iDs
+DOIs
+Verified authors
+Contributions
+Submissions
+Corrections
+Maintain author pages
+Attachments
+GitHub
+InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews
+Xintao Wang,
+Yunze Xiao,
+Jen-tse Huang,
+Siyu Yuan,
+Rui Xu,
+Haoran Guo,
+Quan Tu,
+Yaying Fei,
+Ziang Leng,
+Wei Wang,
+Jiangjie Chen,
+Cheng Li,
+Yanghua Xiao
+Correct Metadata for
+Use this form to create a GitHub issue with structured data describing the correction. You will need a GitHub account.
+Once you create that issue, the correction will be reviewed by a staff member.
+⚠️ Mobile Users: Submitting this form to create a new issue will only work with github.com, not the GitHub Mobile app.
+Important: The Anthology treat PDFs as authoritative. Please use this form only to correct data
+that is out of line with the PDF. See our corrections
+guidelines if you need to change the PDF.
+Title
+Adjust the title. Retain tags such as
+<fixed-case>.
+Authors
+Adjust author names and order to match the
+PDF.
+Add Author
+Abstract
+Correct abstract if needed. Retain XML formatting tags such as <tex-math>. You may use <b>...</b> for bold, <i>...</i> for italic, <u>...</u> for underline, <sc>...</sc> for small-caps, <tt>...<tt> for typewriter text, <url>...</url> for URLs, <a href=...> for hyperlinks, and <par/> for paragraph breaks.
+Verification against PDF
+Ensure that the new title/authors match the snapshot below. (If there
+is no snapshot or it is too small, consult the PDF.)
+Authors concatenated from the text boxes above:
+ALL author names match the snapshot above—including
+middle initials, hyphens, and accents.
+Create GitHub issue for staff review
+AbstractRole-playing agents (RPAs), powered by large language models, have emerged as a flourishing field of applications. However, a key challenge lies in assessing whether RPAs accurately reproduce the personas of target characters, namely their character fidelity. Existing methods mainly focus on the knowledge and linguistic patterns of characters. This paper, instead, introduces a novel perspective to evaluate the personality fidelity of RPAs with psychological scales. Overcoming drawbacks of previous self-report assessments on RPAs, we propose InCharacter, namely Interviewing Character agents for personality tests. Experiments include various types of RPAs and LLMs, covering 32 distinct characters on 14 widely used psychological scales. The results validate the effectiveness of InCharacter in measuring RPA personalities. Then, with InCharacter, we show that state-of-the-art RPAs exhibit personalities highly aligned with the human-perceived personalities of the characters, achieving an accuracy up to 80.7%.
+Anthology ID:2024.acl-long.102Volume:Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)Month:AugustYear:2024Address:Bangkok, ThailandEditors:Lun-Wei Ku,
+Andre Martins,
+Vivek SrikumarVenue:ACLSIG:Publisher:Association for Computational LinguisticsNote:Pages:1840–1873Language:URL:https://aclanthology.org/2024.acl-long.102/DOI:10.18653/v1/2024.acl-long.102Bibkey:wang-etal-2024-incharacterCite (ACL):Xintao Wang, Yunze Xiao, Jen-tse Huang, Siyu Yuan, Rui Xu, Haoran Guo, Quan Tu, Yaying Fei, Ziang Leng, Wei Wang, Jiangjie Chen, Cheng Li, and Yanghua Xiao. 2024. InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1840–1873, Bangkok, Thailand. Association for Computational Linguistics.Cite (Informal):InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews (Wang et al., ACL 2024)Copy Citation:BibTeX
+Markdown
+MODS XML
+Endnote
+More
+options…PDF:https://aclanthology.org/2024.acl-long.102.pdf
+PDF
+Cite
+Search
+Fix data
+Export citation
+BibTeX
+MODS XML
+Endnote
+Preformatted
+@inproceedings{wang-etal-2024-incharacter,
+title = "{I}n{C}haracter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews",
+author = "Wang, Xintao and
+Xiao, Yunze and
+Huang, Jen-tse and
+Yuan, Siyu and
+Xu, Rui and
+Guo, Haoran and
+Tu, Quan and
+Fei, Yaying and
+Leng, Ziang and
+Wang, Wei and
+Chen, Jiangjie and
+Li, Cheng and
+Xiao, Yanghua",
+editor = "Ku, Lun-Wei and
+Martins, Andre and
+Srikumar, Vivek",
+booktitle = "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+month = aug,
+year = "2024",
+address = "Bangkok, Thailand",
+publisher = "Association for Computational Linguistics",
+url = "https://aclanthology.org/2024.acl-long.102/",
+doi = "10.18653/v1/2024.acl-long.102",
+pages = "1840--1873",
+abstract = "Role-playing agents (RPAs), powered by large language models, have emerged as a flourishing field of applications. However, a key challenge lies in assessing whether RPAs accurately reproduce the personas of target characters, namely their character fidelity. Existing methods mainly focus on the knowledge and linguistic patterns of characters. This paper, instead, introduces a novel perspective to evaluate the personality fidelity of RPAs with psychological scales. Overcoming drawbacks of previous self-report assessments on RPAs, we propose InCharacter, namely \textbf{In}terviewing \textbf{Character} agents for personality tests. Experiments include various types of RPAs and LLMs, covering 32 distinct characters on 14 widely used psychological scales. The results validate the effectiveness of InCharacter in measuring RPA personalities. Then, with InCharacter, we show that state-of-the-art RPAs exhibit personalities highly aligned with the human-perceived personalities of the characters, achieving an accuracy up to 80.7{\%}."
+}
+Download as
+File
+Copy to Clipboard
+<?xml version="1.0" encoding="UTF-8"?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3">
+<mods ID="wang-etal-2024-incharacter">
+<titleInfo>
+<title>InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">Xintao</namePart>
+<namePart type="family">Wang</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Yunze</namePart>
+<namePart type="family">Xiao</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Jen-tse</namePart>
+<namePart type="family">Huang</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Siyu</namePart>
+<namePart type="family">Yuan</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Rui</namePart>
+<namePart type="family">Xu</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Haoran</namePart>
+<namePart type="family">Guo</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Quan</namePart>
+<namePart type="family">Tu</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Yaying</namePart>
+<namePart type="family">Fei</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Ziang</namePart>
+<namePart type="family">Leng</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Wei</namePart>
+<namePart type="family">Wang</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Jiangjie</namePart>
+<namePart type="family">Chen</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Cheng</namePart>
+<namePart type="family">Li</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Yanghua</namePart>
+<namePart type="family">Xiao</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<originInfo>
+<dateIssued>2024-08</dateIssued>
+</originInfo>
+<typeOfResource>text</typeOfResource>
+<relatedItem type="host">
+<titleInfo>
+<title>Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">Lun-Wei</namePart>
+<namePart type="family">Ku</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Andre</namePart>
+<namePart type="family">Martins</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Vivek</namePart>
+<namePart type="family">Srikumar</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<originInfo>
+<publisher>Association for Computational Linguistics</publisher>
+<place>
+<placeTerm type="text">Bangkok, Thailand</placeTerm>
+</place>
+</originInfo>
+<genre authority="marcgt">conference publication</genre>
+</relatedItem>
+<abstract>Role-playing agents (RPAs), powered by large language models, have emerged as a flourishing field of applications. However, a key challenge lies in assessing whether RPAs accurately reproduce the personas of target characters, namely their character fidelity. Existing methods mainly focus on the knowledge and linguistic patterns of characters. This paper, instead, introduces a novel perspective to evaluate the personality fidelity of RPAs with psychological scales. Overcoming drawbacks of previous self-report assessments on RPAs, we propose InCharacter, namely Interviewing Character agents for personality tests. Experiments include various types of RPAs and LLMs, covering 32 distinct characters on 14 widely used psychological scales. The results validate the effectiveness of InCharacter in measuring RPA personalities. Then, with InCharacter, we show that state-of-the-art RPAs exhibit personalities highly aligned with the human-perceived personalities of the characters, achieving an accuracy up to 80.7%.</abstract>
+<identifier type="citekey">wang-etal-2024-incharacter</identifier>
+<identifier type="doi">10.18653/v1/2024.acl-long.102</identifier>
+<location>
+<url>https://aclanthology.org/2024.acl-long.102/</url>
+</location>
+<part>
+<date>2024-08</date>
+<extent unit="page">
+<start>1840</start>
+<end>1873</end>
+</extent>
+</part>
+</mods>
+</modsCollection>
+Download as
+File
+Copy to Clipboard
+%0 Conference Proceedings
+%T InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews
+%A Wang, Xintao
+%A Xiao, Yunze
+%A Huang, Jen-tse
+%A Yuan, Siyu
+%A Xu, Rui
+%A Guo, Haoran
+%A Tu, Quan
+%A Fei, Yaying
+%A Leng, Ziang
+%A Wang, Wei
+%A Chen, Jiangjie
+%A Li, Cheng
+%A Xiao, Yanghua
+%Y Ku, Lun-Wei
+%Y Martins, Andre
+%Y Srikumar, Vivek
+%S Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+%D 2024
+%8 August
+%I Association for Computational Linguistics
+%C Bangkok, Thailand
+%F wang-etal-2024-incharacter
+%X Role-playing agents (RPAs), powered by large language models, have emerged as a flourishing field of applications. However, a key challenge lies in assessing whether RPAs accurately reproduce the personas of target characters, namely their character fidelity. Existing methods mainly focus on the knowledge and linguistic patterns of characters. This paper, instead, introduces a novel perspective to evaluate the personality fidelity of RPAs with psychological scales. Overcoming drawbacks of previous self-report assessments on RPAs, we propose InCharacter, namely Interviewing Character agents for personality tests. Experiments include various types of RPAs and LLMs, covering 32 distinct characters on 14 widely used psychological scales. The results validate the effectiveness of InCharacter in measuring RPA personalities. Then, with InCharacter, we show that state-of-the-art RPAs exhibit personalities highly aligned with the human-perceived personalities of the characters, achieving an accuracy up to 80.7%.
+%R 10.18653/v1/2024.acl-long.102
+%U https://aclanthology.org/2024.acl-long.102/
+%U https://doi.org/10.18653/v1/2024.acl-long.102
+%P 1840-1873
+Download as
+File
+Copy to Clipboard
+Markdown (Informal)
+[InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews](https://aclanthology.org/2024.acl-long.102/) (Wang et al., ACL 2024)
+InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews (Wang et al., ACL 2024)
+ACL
+Xintao Wang, Yunze Xiao, Jen-tse Huang, Siyu Yuan, Rui Xu, Haoran Guo, Quan Tu, Yaying Fei, Ziang Leng, Wei Wang, Jiangjie Chen, Cheng Li, and Yanghua Xiao. 2024. InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1840–1873, Bangkok, Thailand. Association for Computational Linguistics.
+Copy Markdown to
+Clipboard
+Copy ACL to
+Clipboard
+ACL materials are Copyright © 1963–2026 ACL; other materials are copyrighted by their respective copyright holders. Materials prior to 2016 here are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International License. Permission is granted to make copies for the purposes of teaching and research. Materials published in or after 2016 are licensed on a Creative Commons Attribution 4.0 International License.
+The ACL Anthology is managed and built by the ACL Anthology team of volunteers.
+Site last built on 05 October 2026 at 10:49 UTC with commit aec6a18.

@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-10-14T12:05:27.187048+00:00",
+  "repaired_units": [
+    {
+      "unit": "main-m26-05",
+      "source_attempt": "data/revision_v2/attempts/fd7f7841327d40938a6c0afd3d926a29.json",
+      "source_sha256": "c0395a83aa9bc487a3754c1e535c8625f804137bcda10e9564d8af52c217f75d",
+      "original_text_sha256": "01a6f3ce0b76f1a32d675334ce54c4fd2f1332f66ca09390f4d6abb18949e7c8",
+      "operation": "Append one closing brace only",
+      "explicit_ratings_preserved": 50
+    },
+    {
+      "unit": "main-m26-08",
+      "source_attempt": "data/revision_v2/attempts/56a483d188fa44b5aa96956f82f80ada.json",
+      "source_sha256": "157edf4c38d2ba0209c78f8d4c203c3ac1b5bfd22896fef3a172bc65baa5c19a",
+      "original_text_sha256": "f1ae5b4af1251425c15444fd110dd6cd4230d8f649c3ef5411b3ec65bc969b45",
+      "operation": "Append one closing brace only",
+      "explicit_ratings_preserved": 50
+    }
+  ],
+  "unchanged_other_item_positions": 22900,
+  "before_after": {
+    "usable_sets": {
+      "before": 420,
+      "after": 422
+    },
+    "numeric_ratings": {
+      "before": 17840,
+      "after": 17940
+    },
+    "null_ratings": {
+      "before": 3160,
+      "after": 3160
+    },
+    "format_recovered_sets": {
+      "before": 55,
+      "after": 57
+    },
+    "complete_domain_scores": {
+      "before": 1471,
+      "after": 1481
+    },
+    "reported_trait_estimates": {
+      "before": 173,
+      "after": 178
+    },
+    "models_with_any_estimate": {
+      "before": 46,
+      "after": 47
+    },
+    "complete_profiles": {
+      "before": 21,
+      "after": 22
+    },
+    "complete_profile_pattern_count": {
+      "before": 20,
+      "after": 20
+    }
+  },
+  "raw_records_unchanged": true,
+  "no_ratings_invented": true,
+  "attempt_denominator": 460
+}

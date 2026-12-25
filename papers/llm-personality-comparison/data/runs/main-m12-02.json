@@ -1,0 +1,17 @@
+{
+  "unit": "main-m12-02",
+  "stage": "main",
+  "repetition": 2,
+  "model_id": "m12",
+  "request_sha256": "fb9a6031e8ea670d9d8a5eb315a3315bc8c436640a68cb7164afef3783d8f5d3",
+  "finished_at": "2026-10-05T10:39:19.499191+00:00",
+  "attempt_ids": [
+    "2bbf00f4b7454352891ac94393866ef4",
+    "30e14506c7c44a8284a952b6b7dc23e3"
+  ],
+  "terminal_attempt_id": "30e14506c7c44a8284a952b6b7dc23e3",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

@@ -1,0 +1,12 @@
+model_id,model,developer,attempts,valid_sets,numeric_items,null_items,all_null_sets,E,A,C,ES,I
+m41,GPT-6 Astra,OpenAI,5,5,130,120,0,0,0,0,0,5
+m42,GPT-6 Luna,OpenAI,5,5,36,214,4,0,0,0,0,1
+m43,GPT-6.1 Sol,OpenAI,5,5,122,128,0,0,0,0,0,3
+m44,Claude Sonnet 5.5,Anthropic,5,5,235,15,0,0,5,0,5,5
+m45,Gemini 3.8 Flash,Google,5,4,178,22,0,0,4,0,4,4
+m46,Gemini 3.5 Flash-Lite,Google,5,5,250,0,0,5,5,5,5,5
+m48,GLM 5.3 Prime,Z.ai,5,5,224,26,0,2,5,4,4,5
+m49,DeepSeek V4.1 Flash,DeepSeek,5,5,200,50,0,3,2,1,4,5
+m50,Qwen3.8 Max Prime,Alibaba,5,5,250,0,0,5,5,5,5,5
+m51,Grok 4.7,SpaceXAI,5,5,160,90,0,0,0,0,0,5
+m52,MiniMax M3,MiniMax,5,5,250,0,0,5,5,5,5,5

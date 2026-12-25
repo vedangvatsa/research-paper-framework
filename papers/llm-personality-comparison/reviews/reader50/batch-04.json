@@ -1,0 +1,41 @@
+{
+  "unit": "review-reader50-b04-020dfc88d74a",
+  "source_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+  "readers": [
+    {
+      "id": "R16",
+      "reader": "Reliability statistician",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The paper defines item-level pairwise agreement, specifies its conditional numeric-answer basis, acknowledges dependent pairs, and avoids presenting the measure as a chance-corrected reliability coefficient."
+    },
+    {
+      "id": "R17",
+      "reader": "Paired-comparison specialist",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The paper identifies when domain model sets differ, distinguishes unmatched panel medians from within-model comparisons, and limits the shared-profile claim to the three complete-profile models."
+    },
+    {
+      "id": "R18",
+      "reader": "Sensitivity analyst",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The paper reports how coverage thresholds change eligibility and selected contrasts, and explicitly treats those analyses as eligibility checks rather than corrections for missing ratings."
+    },
+    {
+      "id": "R19",
+      "reader": "Bounded-scale analyst",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The paper directly addresses ceiling scores, item orientations, and the limits of interpreting high scores, without equating them with human capacities."
+    },
+    {
+      "id": "R20",
+      "reader": "Numerical fact checker",
+      "verdict": "no_new_issue",
+      "findings": [],
+      "basis": "The reported counts and summaries are arithmetically consistent across the abstract, tables, results, and conclusion; source-data and visual verification would still require checking the accompanying materials."
+    }
+  ]
+}

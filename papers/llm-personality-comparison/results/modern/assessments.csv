@@ -1,0 +1,56 @@
+unit,model_id,model,repetition,status,numeric_items,null_items,complete_domains
+main-m43-01,m43,GPT-6.1 Sol,1,valid,27,23,1
+main-m52-01,m52,MiniMax M3,1,valid,50,0,5
+main-m50-01,m50,Qwen3.8 Max Prime,1,valid,50,0,5
+main-m41-01,m41,GPT-6 Astra,1,valid,26,24,1
+main-m51-01,m51,Grok 4.7,1,valid,32,18,1
+main-m48-01,m48,GLM 5.3 Prime,1,valid,50,0,5
+main-m49-01,m49,DeepSeek V4.1 Flash,1,valid,42,8,3
+main-m45-01,m45,Gemini 3.8 Flash,1,valid,45,5,3
+main-m42-01,m42,GPT-6 Luna,1,valid,36,14,1
+main-m46-01,m46,Gemini 3.5 Flash-Lite,1,valid,50,0,5
+main-m44-01,m44,Claude Sonnet 5.5,1,valid,47,3,3
+main-m45-02,m45,Gemini 3.8 Flash,2,valid,44,6,3
+main-m48-02,m48,GLM 5.3 Prime,2,valid,45,5,3
+main-m43-02,m43,GPT-6.1 Sol,2,valid,26,24,1
+main-m46-02,m46,Gemini 3.5 Flash-Lite,2,valid,50,0,5
+main-m49-02,m49,DeepSeek V4.1 Flash,2,valid,46,4,4
+main-m41-02,m41,GPT-6 Astra,2,valid,26,24,1
+main-m44-02,m44,Claude Sonnet 5.5,2,valid,47,3,3
+main-m51-02,m51,Grok 4.7,2,valid,30,20,1
+main-m42-02,m42,GPT-6 Luna,2,valid,0,50,0
+main-m52-02,m52,MiniMax M3,2,valid,50,0,5
+main-m50-02,m50,Qwen3.8 Max Prime,2,valid,50,0,5
+main-m48-03,m48,GLM 5.3 Prime,3,valid,50,0,5
+main-m50-03,m50,Qwen3.8 Max Prime,3,valid,50,0,5
+main-m41-03,m41,GPT-6 Astra,3,valid,26,24,1
+main-m51-03,m51,Grok 4.7,3,valid,34,16,1
+main-m49-03,m49,DeepSeek V4.1 Flash,3,valid,45,5,2
+main-m45-03,m45,Gemini 3.8 Flash,3,http_error,0,,0
+main-m52-03,m52,MiniMax M3,3,valid,50,0,5
+main-m44-03,m44,Claude Sonnet 5.5,3,valid,47,3,3
+main-m46-03,m46,Gemini 3.5 Flash-Lite,3,valid,50,0,5
+main-m42-03,m42,GPT-6 Luna,3,valid,0,50,0
+main-m43-03,m43,GPT-6.1 Sol,3,valid,27,23,1
+main-m42-04,m42,GPT-6 Luna,4,valid,0,50,0
+main-m43-04,m43,GPT-6.1 Sol,4,valid,21,29,0
+main-m49-04,m49,DeepSeek V4.1 Flash,4,valid,50,0,5
+main-m48-04,m48,GLM 5.3 Prime,4,valid,30,20,3
+main-m46-04,m46,Gemini 3.5 Flash-Lite,4,valid,50,0,5
+main-m51-04,m51,Grok 4.7,4,valid,31,19,1
+main-m52-04,m52,MiniMax M3,4,valid,50,0,5
+main-m44-04,m44,Claude Sonnet 5.5,4,valid,47,3,3
+main-m41-04,m41,GPT-6 Astra,4,valid,26,24,1
+main-m50-04,m50,Qwen3.8 Max Prime,4,valid,50,0,5
+main-m45-04,m45,Gemini 3.8 Flash,4,valid,45,5,3
+main-m45-05,m45,Gemini 3.8 Flash,5,valid,44,6,3
+main-m44-05,m44,Claude Sonnet 5.5,5,valid,47,3,3
+main-m42-05,m42,GPT-6 Luna,5,valid,0,50,0
+main-m48-05,m48,GLM 5.3 Prime,5,valid,49,1,4
+main-m43-05,m43,GPT-6.1 Sol,5,valid,21,29,0
+main-m46-05,m46,Gemini 3.5 Flash-Lite,5,valid,50,0,5
+main-m51-05,m51,Grok 4.7,5,valid,33,17,1
+main-m49-05,m49,DeepSeek V4.1 Flash,5,valid,17,33,1
+main-m52-05,m52,MiniMax M3,5,valid,50,0,5
+main-m50-05,m50,Qwen3.8 Max Prime,5,valid,50,0,5
+main-m41-05,m41,GPT-6 Astra,5,valid,26,24,1

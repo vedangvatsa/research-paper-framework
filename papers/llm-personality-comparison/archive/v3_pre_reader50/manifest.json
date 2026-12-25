@@ -1,0 +1,22 @@
+{
+  "archived_at": "2026-10-06T09:40:19.030797+00:00",
+  "sha256": {
+    "ipip50_comparison.md": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f",
+    "template.pdf": "0bf9390b34c25e8d326760a83725aa0d4ccb9496dce8fdda123d59bcfa949dae",
+    "template.tex": "5f5e6a5754edba98db73e0da69d5a7e5a6df6e391419bdb2c492ec1579a6678c",
+    "build_tex.py": "8787a84ba677d2f41896fed60f3ba26472c52dd2c189e57aac5067a3be637ec4",
+    "analyze_modern.py": "71fc918abc90326f5055ec6198061169ec7e403ebfeee985a94973d636cc4193",
+    "verify_modern.py": "b571b18af873440e564330a7366c19738b0f5514eac59d20faf65f97d838978b",
+    "audit_modern_details.py": "02552cfb87ce4246d74c9c6f9663f8546130a78a0cebb8805a3a887c8b7fa639",
+    "README.md": "8fc4258eb1d733080dccb3e09a0a5175673c9f8154143b28a485134acaff868e",
+    "DRAFT_REVIEW.md": "49e934f84c29091336dd98cba5debff1984072f8925d5185af5e775bcc63c666",
+    "CORRECTNESS_AUDIT.md": "9633fda25981651e62105b0e50077eec8743a81bd30433aeb0c4de575b77df8e",
+    "results/BUDGET_NOTES.md": "852425ddd9c630bf99b55ec55ff6d01adcdb912f07977827542951e254efa531",
+    "results/modern/summary.json": "4d113e274e8afc3d8d1209d9704c7782f3dc191a097629655e1a506bb35df0fa",
+    "results/modern/verification.json": "505bafaf488f07f964573fe9797c5efabfa8330e9c9198f6d4593f4f5c363d24",
+    "results/modern/reported_profiles.csv": "a8739c118ef8b9086bd1ad63198f563a02d3e81b5dc4dfa0c3d5f2c4f9fb1ad8",
+    "results/modern/item_agreement.csv": "8fb1e7f6a9533a6eb93e79aa364ffa561a900c2aebc7ebfbb4d0bcdfac33c133",
+    "figures/modern/trait_profiles.png": "114493d5746062fc63cfae898bc5a37336703585a8cd1a1b87c88a9d6fbed46b",
+    "figures/modern/intellect_profile.png": "94e1ec43e47ddb27473c135fff84067bf6c25120062329d7ecda8120355fed46"
+  }
+}

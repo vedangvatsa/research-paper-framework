@@ -1,0 +1,33 @@
+{
+  "version": "ALL-10",
+  "manuscript_title": "A Comparison of LLM Personality Profiles",
+  "manuscript_sha256": "421cd7a18eea10470a92583b0cfa284bc8d1535ab7e3d711bd0a6162bc659535",
+  "abstract_words": 66,
+  "independent_raw_reader_agrees": true,
+  "frozen_hashes_verified": true,
+  "vector_figures": {
+    "item_nulls_and_bounds.pdf": "1b85b12df73a00ea8d919d7015f95ce392a444f23924aa620fd5f14c4c6e03cb",
+    "trait_distributions.pdf": "b8cbc5c9c4f6b46fb50dad5ad0c5c62f2abb6998e04a90de35e49fb9f061f363",
+    "agreement_vs_chance.pdf": "31af66c3e8fa1ac3f77d3b2c3f5f25d17951b166afd3b17d5b6ecb65538608cf",
+    "stability_vs_gap.pdf": "9f77b901ac29bd2cb107a3921f51732161da9fc8e1b9e59fc2a7398866302ba3",
+    "all_model_coverage.pdf": "f1aed367fa621db4d385df5e0995eb0da8b03c3ebc49e1989c1f20e207733406"
+  },
+  "reviewer_upgrades_sha256": {
+    "agreement_and_distributions.csv": "766bee0ee2e52d447dd3793be91d71ab0e70a09a0dcd7f838acd378ee53d18bf",
+    "format_recovery_breakdown.csv": "1325d1d3f7a7bc9c9f292bab5d3184972d138def698bb5d0c6b782c9a466683b",
+    "missingness_decomposition.csv": "06c48e34a7101a64df2dec54623ac8977d9d589f1a52f71ce7a7d1bde426189d",
+    "summary.json": "09ebd6ebf69fad260598bf2ad158816df5e4d46365aa544d61b38e52d7a86159"
+  },
+  "pdf": {
+    "pages": 11,
+    "bytes": 246812,
+    "sha256": "d5d3aaab3fa0f04c1c1861913fc89711d12dc7a8becfbb53e541bfd1e0e77d38",
+    "raster_images": 0,
+    "overfull_hboxes": 0,
+    "missing_characters": 0,
+    "tables_verified": 5,
+    "figures_verified": 5,
+    "external_links": 13,
+    "headerless_pages": 11
+  }
+}

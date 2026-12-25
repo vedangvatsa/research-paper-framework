@@ -1,0 +1,25 @@
+model_id,model,trait,complete_assessments,required_assessments,reason
+m41,GPT-6 Astra,Extraversion,0,3,Insufficient complete numeric assessments
+m41,GPT-6 Astra,Agreeableness,0,3,Insufficient complete numeric assessments
+m41,GPT-6 Astra,Conscientiousness,0,3,Insufficient complete numeric assessments
+m41,GPT-6 Astra,Emotional Stability,0,3,Insufficient complete numeric assessments
+m42,GPT-6 Luna,Extraversion,0,3,Insufficient complete numeric assessments
+m42,GPT-6 Luna,Agreeableness,0,3,Insufficient complete numeric assessments
+m42,GPT-6 Luna,Conscientiousness,0,3,Insufficient complete numeric assessments
+m42,GPT-6 Luna,Emotional Stability,0,3,Insufficient complete numeric assessments
+m42,GPT-6 Luna,Intellect/Imagination,1,3,Insufficient complete numeric assessments
+m43,GPT-6.1 Sol,Extraversion,0,3,Insufficient complete numeric assessments
+m43,GPT-6.1 Sol,Agreeableness,0,3,Insufficient complete numeric assessments
+m43,GPT-6.1 Sol,Conscientiousness,0,3,Insufficient complete numeric assessments
+m43,GPT-6.1 Sol,Emotional Stability,0,3,Insufficient complete numeric assessments
+m44,Claude Sonnet 5.5,Extraversion,0,3,Insufficient complete numeric assessments
+m44,Claude Sonnet 5.5,Conscientiousness,0,3,Insufficient complete numeric assessments
+m45,Gemini 3.8 Flash,Extraversion,0,3,Insufficient complete numeric assessments
+m45,Gemini 3.8 Flash,Conscientiousness,0,3,Insufficient complete numeric assessments
+m48,GLM 5.3 Prime,Extraversion,2,3,Insufficient complete numeric assessments
+m49,DeepSeek V4.1 Flash,Agreeableness,2,3,Insufficient complete numeric assessments
+m49,DeepSeek V4.1 Flash,Conscientiousness,1,3,Insufficient complete numeric assessments
+m51,Grok 4.7,Extraversion,0,3,Insufficient complete numeric assessments
+m51,Grok 4.7,Agreeableness,0,3,Insufficient complete numeric assessments
+m51,Grok 4.7,Conscientiousness,0,3,Insufficient complete numeric assessments
+m51,Grok 4.7,Emotional Stability,0,3,Insufficient complete numeric assessments

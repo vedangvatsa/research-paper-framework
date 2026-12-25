@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m20-8bd7de42dc",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m20",
+  "request_sha256": "8bd7de42dc088ec32e6399b8dbcfb9483ed5bfe21d6f470628449ce756b49e3a",
+  "finished_at": "2026-10-05T10:24:05.913405+00:00",
+  "attempt_ids": [
+    "ed01edc96be14c7ba5f2148420cfa067"
+  ],
+  "terminal_attempt_id": "ed01edc96be14c7ba5f2148420cfa067",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expected one ratings object"
+  }
+}

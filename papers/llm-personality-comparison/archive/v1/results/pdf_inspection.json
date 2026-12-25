@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-10-05T11:44:27.172090+00:00",
+  "pages": [
+    {
+      "page": 1,
+      "words": 425,
+      "images": 0,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": false,
+      "external_links": []
+    },
+    {
+      "page": 2,
+      "words": 596,
+      "images": 0,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": false,
+      "external_links": []
+    },
+    {
+      "page": 3,
+      "words": 626,
+      "images": 0,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": true,
+      "external_links": []
+    },
+    {
+      "page": 4,
+      "words": 574,
+      "images": 0,
+      "contains_profile_table": true,
+      "contains_table_first_and_last_model": true,
+      "external_links": []
+    },
+    {
+      "page": 5,
+      "words": 47,
+      "images": 1,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": false,
+      "external_links": []
+    },
+    {
+      "page": 6,
+      "words": 495,
+      "images": 0,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": false,
+      "external_links": []
+    },
+    {
+      "page": 7,
+      "words": 127,
+      "images": 0,
+      "contains_profile_table": false,
+      "contains_table_first_and_last_model": false,
+      "external_links": [
+        "https://ipip.ori.org/new_ipip-50-item-scale.htm",
+        "https://ipip.ori.org/newBigFive5broadKey.htm",
+        "https://ipip.ori.org/newScoringInstructions.htm",
+        "https://www.nature.com/articles/s42256-025-01115-6",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11461045/",
+        "https://openrouter.ai/docs/guides/routing/provider-selection",
+        "https://console.groq.com/docs/reasoning",
+        "https://docs.cohere.com/reference/chat"
+      ]
+    }
+  ],
+  "page_count": 7,
+  "pdf_sha256": "c31ba9c06a0e6e222ee97a3a49a83d452803a656c1ed98577a03fdeebb34e526",
+  "out_of_page_words": 0,
+  "desktop_copy": "/Users/vedang/Desktop/LLM_Personality_Comparison_DRAFT.pdf"
+}

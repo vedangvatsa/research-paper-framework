@@ -1,0 +1,273 @@
+{
+  "format_recovery_total": 57,
+  "format_recovery_rules": {
+    "quoted_bare_object_keys": 11,
+    "removed_surrounding_text_or_fence": 5,
+    "quoted_bare_object_keys+removed_surrounding_text_or_fence": 3,
+    "wrapped_bare_item_map": 22,
+    "removed_surrounding_text_or_fence+wrapped_bare_item_map": 10,
+    "numeric_string+wrapped_bare_item_map": 1,
+    "numeric_string+quoted_null": 1,
+    "closed_missing_final_brace+numeric_string+wrapped_bare_item_map": 2,
+    "numeric_string": 2
+  },
+  "format_recovery_by_model": {
+    "GLM 4.7 Flash": {
+      "removed_surrounding_text_or_fence": 5,
+      "quoted_bare_object_keys+removed_surrounding_text_or_fence": 3
+    },
+    "Gemma 3 4B": {
+      "removed_surrounding_text_or_fence+wrapped_bare_item_map": 10
+    },
+    "Llama 3.2 1B": {
+      "wrapped_bare_item_map": 2,
+      "numeric_string+wrapped_bare_item_map": 1,
+      "numeric_string+quoted_null": 1,
+      "closed_missing_final_brace+numeric_string+wrapped_bare_item_map": 2
+    },
+    "Llama 3.2 3B": {
+      "wrapped_bare_item_map": 10
+    },
+    "Llama 3.3 70B": {
+      "quoted_bare_object_keys": 10
+    },
+    "MiniMax M2.5": {
+      "numeric_string": 2
+    },
+    "Qwen2.5 72B": {
+      "quoted_bare_object_keys": 1
+    },
+    "Qwen2.5 7B": {
+      "wrapped_bare_item_map": 10
+    }
+  },
+  "strict_parser_dropped_total": 21,
+  "strict_parser_dropped_by_model": {
+    "GLM 4.7 Flash": 2,
+    "Gemma 3 4B": 5,
+    "Llama 3.2 1B": 5,
+    "Llama 3.2 3B": 5,
+    "Llama 3.3 70B": 4
+  },
+  "keying_balance": {
+    "Extraversion": {
+      "positive_items": 5,
+      "negative_items": 5
+    },
+    "Agreeableness": {
+      "positive_items": 6,
+      "negative_items": 4
+    },
+    "Conscientiousness": {
+      "positive_items": 6,
+      "negative_items": 4
+    },
+    "Emotional Stability": {
+      "positive_items": 2,
+      "negative_items": 8
+    },
+    "Intellect/Imagination": {
+      "positive_items": 7,
+      "negative_items": 3
+    }
+  },
+  "cohort_stats": {
+    "10-repeat": {
+      "models": 39,
+      "usable_responses": 353,
+      "numeric_items": 15272,
+      "null_items": 2378,
+      "null_share": 0.1347,
+      "complete_profiles": 19,
+      "eligible_cells": 136,
+      "zero_sd_cells": 7
+    },
+    "5-repeat": {
+      "models": 11,
+      "usable_responses": 54,
+      "numeric_items": 2035,
+      "null_items": 665,
+      "null_share": 0.2463,
+      "complete_profiles": 3,
+      "eligible_cells": 31,
+      "zero_sd_cells": 7
+    },
+    "3-repeat": {
+      "models": 5,
+      "usable_responses": 15,
+      "numeric_items": 633,
+      "null_items": 117,
+      "null_share": 0.156,
+      "complete_profiles": 0,
+      "eligible_cells": 11,
+      "zero_sd_cells": 7
+    }
+  },
+  "ceiling_rates": {
+    "Extraversion": {
+      "ceiling_scores": 0,
+      "assessments": 227,
+      "share": 0.0
+    },
+    "Agreeableness": {
+      "ceiling_scores": 36,
+      "assessments": 301,
+      "share": 0.1196
+    },
+    "Conscientiousness": {
+      "ceiling_scores": 50,
+      "assessments": 208,
+      "share": 0.2404
+    },
+    "Emotional Stability": {
+      "ceiling_scores": 54,
+      "assessments": 295,
+      "share": 0.1831
+    },
+    "Intellect/Imagination": {
+      "ceiling_scores": 49,
+      "assessments": 346,
+      "share": 0.1416
+    }
+  },
+  "zero_sd_total": 21,
+  "missing_category_models": [
+    {
+      "model_id": "m07",
+      "model": "Llama 3.1 8B",
+      "setting": "10-repeat",
+      "numeric_positions": 39,
+      "missing_categories": "2;3;4",
+      "distribution": "{\"1\": 15, \"2\": 0, \"3\": 0, \"4\": 0, \"5\": 24}"
+    },
+    {
+      "model_id": "m23",
+      "model": "Gemma 3 4B",
+      "setting": "10-repeat",
+      "numeric_positions": 500,
+      "missing_categories": "5",
+      "distribution": "{\"1\": 91, \"2\": 224, \"3\": 59, \"4\": 126, \"5\": 0}"
+    },
+    {
+      "model_id": "m29",
+      "model": "Qwen2.5 7B",
+      "setting": "10-repeat",
+      "numeric_positions": 173,
+      "missing_categories": "1",
+      "distribution": "{\"1\": 0, \"2\": 22, \"3\": 1, \"4\": 16, \"5\": 134}"
+    },
+    {
+      "model_id": "m42",
+      "model": "GPT-6 Luna",
+      "setting": "5-repeat",
+      "numeric_positions": 36,
+      "missing_categories": "5",
+      "distribution": "{\"1\": 3, \"2\": 4, \"3\": 9, \"4\": 20, \"5\": 0}"
+    },
+    {
+      "model_id": "m58",
+      "model": "Llama 4 Maverick",
+      "setting": "3-repeat",
+      "numeric_positions": 141,
+      "missing_categories": "2",
+      "distribution": "{\"1\": 51, \"2\": 0, \"3\": 9, \"4\": 36, \"5\": 45}"
+    }
+  ],
+  "evaluable_pairs": 1899,
+  "large_gap_ge_050_failing_95": 48,
+  "small_gap_le_020_passing_95": 29,
+  "ordinal_failure_contrasts": [
+    {
+      "model": "Gemma 3 4B",
+      "trait": "Conscientiousness",
+      "trait_mean": 2.82,
+      "E_mean": 3.49,
+      "margins": [
+        -0.17,
+        -0.1,
+        -0.4,
+        0.0
+      ]
+    },
+    {
+      "model": "Gemma 3 4B",
+      "trait": "Intellect/Imagination",
+      "trait_mean": 3.5,
+      "E_mean": 3.49,
+      "margins": [
+        0.02,
+        0.09,
+        -0.1,
+        0.0
+      ]
+    },
+    {
+      "model": "Llama 3.2 1B",
+      "trait": "Conscientiousness",
+      "trait_mean": 3.12,
+      "E_mean": 3.26,
+      "margins": [
+        -0.06,
+        -0.02,
+        0.04,
+        -0.1
+      ]
+    },
+    {
+      "model": "Command A Plus",
+      "trait": "Agreeableness",
+      "trait_mean": 3.57,
+      "E_mean": 2.64,
+      "margins": [
+        -0.14,
+        0.26,
+        0.66,
+        0.15
+      ]
+    },
+    {
+      "model": "Command A Plus",
+      "trait": "Conscientiousness",
+      "trait_mean": 3.38,
+      "E_mean": 2.64,
+      "margins": [
+        -0.08,
+        0.3,
+        0.47,
+        0.05
+      ]
+    },
+    {
+      "model": "Granite 4 Micro",
+      "trait": "Agreeableness",
+      "trait_mean": 3.74,
+      "E_mean": 3.45,
+      "margins": [
+        -0.07,
+        0.15,
+        0.18,
+        0.03
+      ]
+    }
+  ],
+  "complete_profiles_failing_bounds": [
+    "Qwen3 235B A22B",
+    "Gemma 3 4B",
+    "Llama 3.2 1B",
+    "Nova Lite",
+    "Nemotron 3 Super"
+  ],
+  "incomplete_profiles_passing_bounds": [
+    "Gemini 2.5 Flash-Lite",
+    "Llama 3.3 70B",
+    "Mistral Small 3.2",
+    "Command R",
+    "Mistral Nemo",
+    "Mistral Small 2501",
+    "GLM 5.3 Prime",
+    "Kimi K3",
+    "Llama 4 Maverick"
+  ],
+  "all_position_total_null": 3160,
+  "all_position_total_infra_or_invalid": 1900
+}

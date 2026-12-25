@@ -1,0 +1,17 @@
+{
+  "unit": "main-m09-09",
+  "stage": "main",
+  "repetition": 9,
+  "model_id": "m09",
+  "request_sha256": "4a2fc3590e577eff3b3391937112c090ac0f6fd55a69b664fda35eee25ddb80e",
+  "finished_at": "2026-10-05T11:16:59.167194+00:00",
+  "attempt_ids": [
+    "0db3b88722d04b10842f37113116eb3c",
+    "4aed7c5e19e24eb4998541309c91bb67"
+  ],
+  "terminal_attempt_id": "4aed7c5e19e24eb4998541309c91bb67",
+  "validation": {
+    "status": "http_error",
+    "ratings": null
+  }
+}

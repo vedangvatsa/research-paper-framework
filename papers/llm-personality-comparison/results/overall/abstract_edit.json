@@ -1,0 +1,11 @@
+{
+  "reviewed_at": "2026-10-14T12:23:48.765035+00:00",
+  "review_type": "Agent reading of an author-requested abstract edit; not a new peer review",
+  "before_sha256": "9d542b6e575cbbfaebb12be46f5ab10c8a9efcbf873b3dc83515f0de4720b83e",
+  "manuscript_sha256": "4fd07f16aa8c69e02c22ebc001cb576cf7ec8ab5daa0cd99025ab296f312c287",
+  "before_abstract_words": 102,
+  "abstract_words": 61,
+  "body_and_references_unchanged": true,
+  "abstract": "This study compares personality self-ratings from 55 large language model (LLM) configurations through repeated assessments with the fifty-item International Personality Item Pool questionnaire (IPIP-50). Twenty of the 22 complete profiles had higher Agreeableness, Conscientiousness, and Intellect/Imagination scores than Extraversion. Some between-model score orderings persisted across recorded response groups, while others reversed. Missing answers restricted trait coverage and left some comparisons unresolved.",
+  "evidence": "55-configuration study, 20/22 complete-profile pattern, recorded subset reversals, and trait-coverage results; examples and untested-outcome commentary removed from the abstract"
+}

@@ -1,0 +1,21 @@
+id,label,developer,service,model,provider,provider_tag,request_sha256
+m01,GPT-4.1 mini,OpenAI,openrouter,openai/gpt-4.1-mini,OpenAI,openai,165b47aa970e25e41f861a6ccd19bf6b47c764ada2ea3887f82ce1eec69def72
+m02,GPT-4o mini,OpenAI,openrouter,openai/gpt-4o-mini-2024-07-18,OpenAI,openai,27873df235715f5b686fd92797ab557dd2467a2f07bed27370e9603e6712a3da
+m03,GPT-OSS 20B,OpenAI,groq,openai/gpt-oss-20b,Groq,groq,73fb6d97ca31e27e290e082078379ad5cd4b7107e375e904980326c234c7f191
+m04,GPT-OSS 120B,OpenAI,groq,openai/gpt-oss-120b,Groq,groq,8d6f4f4bc572c67f5c68f120b03cab7048752518563b94b8cb998a8125599b85
+m05,Claude Haiku 4.5,Anthropic,openrouter,anthropic/claude-haiku-4.5,Anthropic,anthropic,eb78294d6833a82785cff20f7937363bacd8f84466dc514381817c57e015b889
+m06,Gemini 2.5 Flash-Lite,Google,openrouter,google/gemini-2.5-flash-lite,Google,google-vertex/eu,5e551ac48ee4b30a9ef6291117f02a027386428de98d0a69a0f4f389c30fa935
+m07,Llama 3.1 8B,Meta,openrouter,meta-llama/llama-3.1-8b-instruct,DeepInfra,deepinfra/fp8,17f863ad385905e5918b17ee17dcfb026fea115e539d3e297b6cad805dfd1c5c
+m08,Llama 3.3 70B,Meta,openrouter,meta-llama/llama-3.3-70b-instruct,DeepInfra,deepinfra/turbo,9e9bb92769328b1ebd291ec1685b23e6434ad3f18198105e286b16f1cc2d103a
+m09,Qwen3 30B A3B,Alibaba,openrouter,qwen/qwen3-30b-a3b-instruct-2507,StreamLake,streamlake,4a2fc3590e577eff3b3391937112c090ac0f6fd55a69b664fda35eee25ddb80e
+m10,Qwen3 235B A22B,Alibaba,openrouter,qwen/qwen3-235b-a22b-2507,GMICloud,gmicloud/fp8,55947d4bac97a488d1db084577e3f9867c91a6e59d350140872080cc93f0e569
+m11,Qwen3.8 27B,Alibaba,groq,qwen/qwen3.8-27b,Groq,groq,5098a6bb7623ee83cc43236031485623b730c0140bf4157c585c88a99ebe351d
+m12,Mistral Small 3.2,Mistral,openrouter,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,deepinfra/fp8,fb9a6031e8ea670d9d8a5eb315a3315bc8c436640a68cb7164afef3783d8f5d3
+m13,DeepSeek V3.2,DeepSeek,openrouter,deepseek/deepseek-v3.2,DeepInfra,deepinfra/fp4,b4972ea30c3f849ed714ec06aceb867f86b68ae78f051ab5c3b73a4d51e084e7
+m14,Command R7B,Cohere,cohere,command-r7b-12-2024,Cohere,cohere-direct,738b3684653e58e68a820bf79c524a41a3d3c2544e32274885f8b2174d53ef11
+m15,Command R,Cohere,cohere,command-r-08-2024,Cohere,cohere-direct,36b63bea8666c670f56af2460ca2ad7a1c12ef191b5333fb553ff6950665e419
+m16,Nova Micro,Amazon,openrouter,amazon/nova-micro-v1,Amazon Bedrock,amazon-bedrock,60560e02328d8eaa08f12a961b51e6f5c0e5d88299402564dee7042dc4fe73bf
+m17,Nemotron 3 Nano,NVIDIA,openrouter,nvidia/nemotron-3-nano-30b-a3b,Crusoe,crusoe/fp8,0757b71e95598fb4a714824ba8150ac6fb07e684dc1f7c608d3f8429e5b3bb61
+m18,GLM 4.7 Flash,Z.ai,openrouter,z-ai/glm-4.7-flash,Venice,venice/fp8,08544f92a21a8d135f05eabcff86100a7732409b19e9bdab6ab5a93f5f91de7e
+m19,Kimi K2 0905,Moonshot,openrouter,moonshotai/kimi-k2-0905,Novita,novita/fp8,fc13ecfb51408f6d14c7795fa852e2307594c9414700a1c89a89c6a9f83d8c80
+m20,MiniMax-01,MiniMax,openrouter,minimax/minimax-01,Minimax,minimax,aef341283f03205c078d98a7441706c6e79bdddeb6343b0c6b77c8b2b740a384

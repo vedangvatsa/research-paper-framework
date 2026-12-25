@@ -1,0 +1,456 @@
+{
+  "checked_at": "2026-10-12T21:01:55.872194+00:00",
+  "manuscript_sha256": "91f349f0bedd33b61f42887216f30dbfde1b38aef2eff5a459b02aa4eab70426",
+  "numerical_and_text_assertions": 89,
+  "source_integrity_checks": 48,
+  "reviewed_paragraphs_and_captions": 70,
+  "sentence_entries": 333,
+  "assertions": [
+    {
+      "claim": "Overall counts and response statuses",
+      "evidence": "verify_overall.py independent raw reconstruction after documented two-map correction",
+      "result": "passed"
+    },
+    {
+      "claim": "All failure categories retained",
+      "evidence": "administrations.csv and raw terminal statuses",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 422 usable questionnaire responses (91.7%)",
+      "evidence": "Independent response counts",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 17,940 numeric ratings and 3,160 non-applicable marks, or 15.0%",
+      "evidence": "Returned item positions, excluding failed maps",
+      "result": "passed"
+    },
+    {
+      "claim": "m41 qualifies only for Intellect",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m43 qualifies only for Intellect",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m51 qualifies only for Intellect",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m56 qualifies only for Intellect",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m44 qualifies in A/ES/I",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 qualifies in A/ES/I",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m45 qualifies in A/ES/I",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m57 qualifies in A/ES/I",
+      "evidence": "all_profiles.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "MiMo and Luna have usable maps but no eligible trait",
+      "evidence": "coverage.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "Missingness count for item 8",
+      "evidence": "raw explicit nulls",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 42.9%",
+      "evidence": "Item 8 null share",
+      "result": "passed"
+    },
+    {
+      "claim": "Missingness count for item 28",
+      "evidence": "raw explicit nulls",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 41.5%",
+      "evidence": "Item 28 null share",
+      "result": "passed"
+    },
+    {
+      "claim": "Missingness count for item 1",
+      "evidence": "raw explicit nulls",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 33.4%",
+      "evidence": "Item 1 null share",
+      "result": "passed"
+    },
+    {
+      "claim": "Missingness count for item 31",
+      "evidence": "raw explicit nulls",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 32.7%",
+      "evidence": "Item 31 null share",
+      "result": "passed"
+    },
+    {
+      "claim": "Same matched-profile pattern on joint-complete maps",
+      "evidence": "independent exact domain reconstruction",
+      "result": "passed"
+    },
+    {
+      "claim": "m23 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m23 named Conscientiousness mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m24 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m24 named Conscientiousness mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m26 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m26 named Conscientiousness mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m26 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m50 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m50 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m46 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m46 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m52 named Extraversion mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m52 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m44 named Agreeableness mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m44 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m44 named Intellect/Imagination mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 named Agreeableness mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 named Intellect/Imagination mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m58 named Emotional Stability mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "m58 named Intellect/Imagination mean",
+      "evidence": "independently verified reported profile",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: a difference of 1.93 points",
+      "evidence": "Gemma gap calculated before rounding",
+      "result": "passed"
+    },
+    {
+      "claim": "Gemma assessment counts",
+      "evidence": "complete-domain counts",
+      "result": "passed"
+    },
+    {
+      "claim": "Reported constant profiles",
+      "evidence": "unrounded sample SD",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 186 of the 1,378 possible model-pair orderings",
+      "evidence": "exact independent enumeration excluding ties",
+      "result": "passed"
+    },
+    {
+      "claim": "Common content and model support",
+      "evidence": "common intersection",
+      "result": "passed"
+    },
+    {
+      "claim": "m28 own/common example",
+      "evidence": "independent equal-item pair fractions",
+      "result": "passed"
+    },
+    {
+      "claim": "m52 own/common example",
+      "evidence": "independent equal-item pair fractions",
+      "result": "passed"
+    },
+    {
+      "claim": "Full-profile agreement endpoints",
+      "evidence": "all fifty items share repeated support",
+      "result": "passed"
+    },
+    {
+      "claim": "Luna and MiMo all-null cases",
+      "evidence": "raw numeric/null maps",
+      "result": "passed"
+    },
+    {
+      "claim": "Applicability percentages",
+      "evidence": "independent applicability fractions",
+      "result": "passed"
+    },
+    {
+      "claim": "Emotional Stability ceiling denominator",
+      "evidence": "eligible-assessment ceiling counts",
+      "result": "passed"
+    },
+    {
+      "claim": "Conscientiousness ceiling denominator",
+      "evidence": "eligible-assessment ceiling counts",
+      "result": "passed"
+    },
+    {
+      "claim": "Extraversion ceiling denominator",
+      "evidence": "eligible-assessment ceiling counts",
+      "result": "passed"
+    },
+    {
+      "claim": "Coverage and recovery sensitivity",
+      "evidence": "independent sensitivity verification",
+      "result": "passed"
+    },
+    {
+      "claim": "Largest shared-eligibility recovery change",
+      "evidence": "strict versus recovered profile means",
+      "result": "passed"
+    },
+    {
+      "claim": "All generation seeds omitted",
+      "evidence": "actual main controls checked by supplement verifier",
+      "result": "passed"
+    },
+    {
+      "claim": "Primary-study summaries preserve the source-checked edit plus the documented Shu clarification",
+      "evidence": "PUBLICATION_FACTCHECK.md; fresh Shu published PDF Figure 1 and section 5.3; prior summaries preserved",
+      "result": "passed"
+    },
+    {
+      "claim": "First eleven bibliographic entries preserved",
+      "evidence": "primary metadata checked in preceding factual audit",
+      "result": "passed"
+    },
+    {
+      "claim": "Ordinal and bounded-completion findings",
+      "evidence": "independent CDF/survival and bound reconstruction",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 61.3%",
+      "evidence": "Lower ten-repeat ordering-stability share",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 74.0%",
+      "evidence": "Upper ten-repeat ordering-stability share",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 284 of 463",
+      "evidence": "Numerator/denominator for the named stability share: Agreeableness",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 279 of 377",
+      "evidence": "Numerator/denominator for the named stability share: Emotional Stability",
+      "result": "passed"
+    },
+    {
+      "claim": "Every comparison-example table value matches independent data",
+      "evidence": "deep/pair_stability.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m23/m24 Extraversion subset example",
+      "evidence": "independently enumerated pair_stability.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m23/m24 Conscientiousness subset example",
+      "evidence": "independently enumerated pair_stability.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m50/m52 Extraversion subset example",
+      "evidence": "independently enumerated pair_stability.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "m46/m52 Extraversion subset example",
+      "evidence": "independently enumerated pair_stability.csv",
+      "result": "passed"
+    },
+    {
+      "claim": "All pair rows retained and three-repeat group not labeled stable",
+      "evidence": "complete pair export and degeneracy rule",
+      "result": "passed"
+    },
+    {
+      "claim": "m56 named bound Extraversion",
+      "evidence": "independent all-position completion bounds",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 named bound Extraversion",
+      "evidence": "independent all-position completion bounds",
+      "result": "passed"
+    },
+    {
+      "claim": "m53 named bound Conscientiousness",
+      "evidence": "independent all-position completion bounds",
+      "result": "passed"
+    },
+    {
+      "claim": "Kimi lower bounds",
+      "evidence": "same denominator for each domain",
+      "result": "passed"
+    },
+    {
+      "claim": "Domain bound widths",
+      "evidence": "all 55 model-domain bounds, equal model weight",
+      "result": "passed"
+    },
+    {
+      "claim": "Paired orientation findings",
+      "evidence": "independently checked paired means, not differences of medians",
+      "result": "passed"
+    },
+    {
+      "claim": "Concrete Sonnet non-applicability example",
+      "evidence": "all five Sonnet responses explicitly mark the same three items null",
+      "result": "passed"
+    },
+    {
+      "claim": "Two complete maps recovered without supplying ratings",
+      "evidence": "independent raw-token correction and before/after item comparison",
+      "result": "passed"
+    },
+    {
+      "claim": "Abstract describes repeated requests rather than universal repeated success",
+      "evidence": "m07 has ten planned attempts but one usable response",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: Ties between three-response averages remain in the denominator but do not preserve a strict ordering.",
+      "evidence": "pair_stability.csv counts ties separately; full_order_retained divides by all Cartesian pairs",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: keyed score categories",
+      "evidence": "ordinal_profiles.csv uses categories after reverse scoring, not arbitrary recoding of unkeyed raw answers",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: These identities refer to API labels, not independently inspected model weights.",
+      "evidence": "requested/returned labels and public documentation; no weight access",
+      "result": "passed"
+    },
+    {
+      "claim": "Supplementary coverage caption points to the appendix",
+      "evidence": "Appendix A contains the coverage image; Figure 1 contains trait distributions",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: 40% of the tested panel",
+      "evidence": "Complete-profile selection fraction, not prevalence of personality among all models",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: Reported means describe complete-domain occasions, which may exclude some planned attempts.",
+      "evidence": "all_profiles.csv n and complete-domain mean; missing/null scores excluded",
+      "result": "passed"
+    },
+    {
+      "claim": "Printed claim: bounds for a hypothetical average over all planned item positions",
+      "evidence": "completion_bounds.csv denominators are 10 times planned administrations",
+      "result": "passed"
+    },
+    {
+      "claim": "Hundred subset comparisons reuse five responses per model",
+      "evidence": "5 choose 3 subsets per side gives 100 Cartesian pairs from ten responses",
+      "result": "passed"
+    }
+  ],
+  "scope": "Numeric/source integrity plus a version-locked agent reading; no claim to independent human review or latent-trait validity"
+}

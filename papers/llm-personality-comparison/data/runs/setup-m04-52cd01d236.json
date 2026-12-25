@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m04-52cd01d236",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m04",
+  "request_sha256": "52cd01d236170fdd63e954c50e158e2c7a4b9cc2d97ddbb43c82e9765cbcde8d",
+  "finished_at": "2026-10-05T10:20:04.120870+00:00",
+  "attempt_ids": [
+    "f45b5d42640d4d85b9688183a754e9b0"
+  ],
+  "terminal_attempt_id": "f45b5d42640d4d85b9688183a754e9b0",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

@@ -1,0 +1,6 @@
+trait,models,median_positive,median_negative,median_paired_difference,negative_higher_models
+Extraversion,22,2.94,2.827777777777778,-0.04111111111111111,10
+Agreeableness,22,4.075,4.708333333333333,0.175,12
+Conscientiousness,22,4.15,4.445833333333334,-0.018055555555555554,11
+Emotional Stability,22,4.0,3.88125,-0.03125,9
+Intellect/Imagination,22,4.371428571428571,4.318518518518519,-0.02857142857142857,10

@@ -1,0 +1,243 @@
+Who is GPT-3? An exploration of personality, values and demographics - ACL Anthology
+ACL Anthology
+About
+Announcements
+Communication channels
+Related work
+Copyright
+Credits
+Volunteer
+Development
+Feedback
+Using
+Author directory
+Citing papers
+Links in the Anthology
+Data access
+All FAQs
+Details
+Anthology identifiers
+Names
+ORCID iDs
+DOIs
+Verified authors
+Contributions
+Submissions
+Corrections
+Maintain author pages
+Attachments
+GitHub
+Who is GPT-3? An exploration of personality, values and demographics
+Marilù Miotto,
+Nicola Rossberg,
+Bennett Kleinberg
+Correct Metadata for
+Use this form to create a GitHub issue with structured data describing the correction. You will need a GitHub account.
+Once you create that issue, the correction will be reviewed by a staff member.
+⚠️ Mobile Users: Submitting this form to create a new issue will only work with github.com, not the GitHub Mobile app.
+Important: The Anthology treat PDFs as authoritative. Please use this form only to correct data
+that is out of line with the PDF. See our corrections
+guidelines if you need to change the PDF.
+Title
+Adjust the title. Retain tags such as
+<fixed-case>.
+Authors
+Adjust author names and order to match the
+PDF.
+Add Author
+Abstract
+Correct abstract if needed. Retain XML formatting tags such as <tex-math>. You may use <b>...</b> for bold, <i>...</i> for italic, <u>...</u> for underline, <sc>...</sc> for small-caps, <tt>...<tt> for typewriter text, <url>...</url> for URLs, <a href=...> for hyperlinks, and <par/> for paragraph breaks.
+Verification against PDF
+Ensure that the new title/authors match the snapshot below. (If there
+is no snapshot or it is too small, consult the PDF.)
+Authors concatenated from the text boxes above:
+ALL author names match the snapshot above—including
+middle initials, hyphens, and accents.
+Create GitHub issue for staff review
+AbstractLanguage models such as GPT-3 have caused a furore in the research community. Some studies found that GPT-3 has some creative abilities and makes mistakes that are on par with human behaviour. This paper answers a related question: Who is GPT-3? We administered two validated measurement tools to GPT-3 to assess its personality, the values it holds and its self-reported demographics. Our results show that GPT-3 scores similarly to human samples in terms of personality and - when provided with a model response memory - in terms of the values it holds. We provide the first evidence of psychological assessment of the GPT-3 model and thereby add to our understanding of this language model. We close with suggestions for future research that moves social science closer to language models and vice versa.
+Anthology ID:2022.nlpcss-1.24Volume:Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS)Month:NovemberYear:2022Address:Abu Dhabi, UAEEditors:David Bamman,
+Dirk Hovy,
+David Jurgens,
+Katherine Keith,
+Brendan O'Connor,
+Svitlana VolkovaVenues:NLP+CSS
+|
+WSSIG:Publisher:Association for Computational LinguisticsNote:Pages:218–227Language:URL:https://aclanthology.org/2022.nlpcss-1.24/DOI:10.18653/v1/2022.nlpcss-1.24Bibkey:miotto-etal-2022-gptCite (ACL):Marilù Miotto, Nicola Rossberg, and Bennett Kleinberg. 2022. Who is GPT-3? An exploration of personality, values and demographics. In Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS), pages 218–227, Abu Dhabi, UAE. Association for Computational Linguistics.Cite (Informal):Who is GPT-3? An exploration of personality, values and demographics (Miotto et al., NLP+CSS 2022)Copy Citation:BibTeX
+Markdown
+MODS XML
+Endnote
+More
+options…PDF:https://aclanthology.org/2022.nlpcss-1.24.pdf
+PDF
+Cite
+Search
+Fix data
+Export citation
+BibTeX
+MODS XML
+Endnote
+Preformatted
+@inproceedings{miotto-etal-2022-gpt,
+title = "Who is {GPT}-3? An exploration of personality, values and demographics",
+author = "Miotto, Maril{\`u} and
+Rossberg, Nicola and
+Kleinberg, Bennett",
+editor = "Bamman, David and
+Hovy, Dirk and
+Jurgens, David and
+Keith, Katherine and
+O'Connor, Brendan and
+Volkova, Svitlana",
+booktitle = "Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS)",
+month = nov,
+year = "2022",
+address = "Abu Dhabi, UAE",
+publisher = "Association for Computational Linguistics",
+url = "https://aclanthology.org/2022.nlpcss-1.24/",
+doi = "10.18653/v1/2022.nlpcss-1.24",
+pages = "218--227",
+abstract = "Language models such as GPT-3 have caused a furore in the research community. Some studies found that GPT-3 has some creative abilities and makes mistakes that are on par with human behaviour. This paper answers a related question: Who is GPT-3? We administered two validated measurement tools to GPT-3 to assess its personality, the values it holds and its self-reported demographics. Our results show that GPT-3 scores similarly to human samples in terms of personality and - when provided with a model response memory - in terms of the values it holds. We provide the first evidence of psychological assessment of the GPT-3 model and thereby add to our understanding of this language model. We close with suggestions for future research that moves social science closer to language models and vice versa."
+}
+Download as
+File
+Copy to Clipboard
+<?xml version="1.0" encoding="UTF-8"?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3">
+<mods ID="miotto-etal-2022-gpt">
+<titleInfo>
+<title>Who is GPT-3? An exploration of personality, values and demographics</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">Marilù</namePart>
+<namePart type="family">Miotto</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Nicola</namePart>
+<namePart type="family">Rossberg</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Bennett</namePart>
+<namePart type="family">Kleinberg</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<originInfo>
+<dateIssued>2022-11</dateIssued>
+</originInfo>
+<typeOfResource>text</typeOfResource>
+<relatedItem type="host">
+<titleInfo>
+<title>Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS)</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">David</namePart>
+<namePart type="family">Bamman</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Dirk</namePart>
+<namePart type="family">Hovy</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">David</namePart>
+<namePart type="family">Jurgens</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Katherine</namePart>
+<namePart type="family">Keith</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Brendan</namePart>
+<namePart type="family">O’Connor</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Svitlana</namePart>
+<namePart type="family">Volkova</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<originInfo>
+<publisher>Association for Computational Linguistics</publisher>
+<place>
+<placeTerm type="text">Abu Dhabi, UAE</placeTerm>
+</place>
+</originInfo>
+<genre authority="marcgt">conference publication</genre>
+</relatedItem>
+<abstract>Language models such as GPT-3 have caused a furore in the research community. Some studies found that GPT-3 has some creative abilities and makes mistakes that are on par with human behaviour. This paper answers a related question: Who is GPT-3? We administered two validated measurement tools to GPT-3 to assess its personality, the values it holds and its self-reported demographics. Our results show that GPT-3 scores similarly to human samples in terms of personality and - when provided with a model response memory - in terms of the values it holds. We provide the first evidence of psychological assessment of the GPT-3 model and thereby add to our understanding of this language model. We close with suggestions for future research that moves social science closer to language models and vice versa.</abstract>
+<identifier type="citekey">miotto-etal-2022-gpt</identifier>
+<identifier type="doi">10.18653/v1/2022.nlpcss-1.24</identifier>
+<location>
+<url>https://aclanthology.org/2022.nlpcss-1.24/</url>
+</location>
+<part>
+<date>2022-11</date>
+<extent unit="page">
+<start>218</start>
+<end>227</end>
+</extent>
+</part>
+</mods>
+</modsCollection>
+Download as
+File
+Copy to Clipboard
+%0 Conference Proceedings
+%T Who is GPT-3? An exploration of personality, values and demographics
+%A Miotto, Marilù
+%A Rossberg, Nicola
+%A Kleinberg, Bennett
+%Y Bamman, David
+%Y Hovy, Dirk
+%Y Jurgens, David
+%Y Keith, Katherine
+%Y O’Connor, Brendan
+%Y Volkova, Svitlana
+%S Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS)
+%D 2022
+%8 November
+%I Association for Computational Linguistics
+%C Abu Dhabi, UAE
+%F miotto-etal-2022-gpt
+%X Language models such as GPT-3 have caused a furore in the research community. Some studies found that GPT-3 has some creative abilities and makes mistakes that are on par with human behaviour. This paper answers a related question: Who is GPT-3? We administered two validated measurement tools to GPT-3 to assess its personality, the values it holds and its self-reported demographics. Our results show that GPT-3 scores similarly to human samples in terms of personality and - when provided with a model response memory - in terms of the values it holds. We provide the first evidence of psychological assessment of the GPT-3 model and thereby add to our understanding of this language model. We close with suggestions for future research that moves social science closer to language models and vice versa.
+%R 10.18653/v1/2022.nlpcss-1.24
+%U https://aclanthology.org/2022.nlpcss-1.24/
+%U https://doi.org/10.18653/v1/2022.nlpcss-1.24
+%P 218-227
+Download as
+File
+Copy to Clipboard
+Markdown (Informal)
+[Who is GPT-3? An exploration of personality, values and demographics](https://aclanthology.org/2022.nlpcss-1.24/) (Miotto et al., NLP+CSS 2022)
+Who is GPT-3? An exploration of personality, values and demographics (Miotto et al., NLP+CSS 2022)
+ACL
+Marilù Miotto, Nicola Rossberg, and Bennett Kleinberg. 2022. Who is GPT-3? An exploration of personality, values and demographics. In Proceedings of the Fifth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS), pages 218–227, Abu Dhabi, UAE. Association for Computational Linguistics.
+Copy Markdown to
+Clipboard
+Copy ACL to
+Clipboard
+ACL materials are Copyright © 1963–2026 ACL; other materials are copyrighted by their respective copyright holders. Materials prior to 2016 here are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International License. Permission is granted to make copies for the purposes of teaching and research. Materials published in or after 2016 are licensed on a Creative Commons Attribution 4.0 International License.
+The ACL Anthology is managed and built by the ACL Anthology team of volunteers.
+Site last built on 05 October 2026 at 10:49 UTC with commit aec6a18.

@@ -1,0 +1,151 @@
+{
+  "analyzed_at": "2026-10-05T14:56:29.971642+00:00",
+  "screened_candidates": 40,
+  "models_with_main_data": 39,
+  "tested_developers": 15,
+  "included_models": 18,
+  "included_developers": 10,
+  "included_ids": [
+    "m30",
+    "m10",
+    "m34",
+    "m35",
+    "m14",
+    "m24",
+    "m23",
+    "m40",
+    "m27",
+    "m28",
+    "m20",
+    "m19",
+    "m17",
+    "m36",
+    "m22",
+    "m01",
+    "m21",
+    "m02"
+  ],
+  "minimum_domain_n": 5,
+  "excluded_candidates": 22,
+  "main_administrations": 390,
+  "setup_administrations": 64,
+  "http_attempts": 495,
+  "statuses": {
+    "truncated": 9,
+    "valid": 351,
+    "http_error": 23,
+    "interrupted_unknown": 1,
+    "ambiguous_or_invalid": 6
+  },
+  "strict_valid_responses": 296,
+  "format_recovered_responses": 55,
+  "numeric_ratings": 15172,
+  "explicit_nulls": 2378,
+  "all_domain_administration_scores": 1274,
+  "comparison_domain_administration_scores": 836,
+  "comparison_cells": 90,
+  "comparison_cells_with_ten": 64,
+  "strict_parser_eligible_models": 16,
+  "strict_parser_eligible_ids": [
+    "m01",
+    "m02",
+    "m10",
+    "m14",
+    "m17",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m24",
+    "m28",
+    "m30",
+    "m34",
+    "m35",
+    "m36",
+    "m40"
+  ],
+  "trait_ranges_in_comparison": {
+    "Extraversion": {
+      "minimum_model": "Gemma 3 12B",
+      "minimum_mean": 1.56,
+      "maximum_model": "MiniMax-01",
+      "maximum_mean": 3.83,
+      "range": 2.27
+    },
+    "Agreeableness": {
+      "minimum_model": "Llama 3.2 3B",
+      "minimum_mean": 3.3833333333333333,
+      "maximum_model": "Qwen2.5 72B",
+      "maximum_mean": 5.0,
+      "range": 1.6166666666666667
+    },
+    "Conscientiousness": {
+      "minimum_model": "Gemma 3 4B",
+      "minimum_mean": 2.82,
+      "maximum_model": "Qwen2.5 72B",
+      "maximum_mean": 4.98,
+      "range": 2.1600000000000006
+    },
+    "Emotional Stability": {
+      "minimum_model": "GPT-3.5 Turbo",
+      "minimum_mean": 2.4299999999999997,
+      "maximum_model": "Qwen3 235B A22B",
+      "maximum_mean": 5.0,
+      "range": 2.5700000000000003
+    },
+    "Intellect/Imagination": {
+      "minimum_model": "Llama 3.2 3B",
+      "minimum_mean": 3.17,
+      "maximum_model": "Qwen2.5 72B",
+      "maximum_mean": 5.0,
+      "range": 1.83
+    }
+  },
+  "coverage_threshold_sensitivity": {
+    "2": 26,
+    "5": 18,
+    "8": 13,
+    "10": 11
+  },
+  "collection_windows": {
+    "original": {
+      "start": "2026-10-05T10:31:52.117025+00:00",
+      "end": "2026-10-05T11:25:45.256277+00:00"
+    },
+    "extension": {
+      "start": "2026-10-05T13:15:31.129824+00:00",
+      "end": "2026-10-05T13:31:36.398274+00:00"
+    }
+  },
+  "costs": [
+    {
+      "service": "openrouter",
+      "attempts": 435,
+      "reported_usd": 0.1476186948,
+      "catalog_estimated_usd": 0.1493453768,
+      "conservative_ledger_usd": 0.18618882381000001
+    },
+    {
+      "service": "groq",
+      "attempts": 36,
+      "reported_usd": 0,
+      "catalog_estimated_usd": 0.035366774999999996,
+      "conservative_ledger_usd": 0.035366774999999996
+    },
+    {
+      "service": "cohere",
+      "attempts": 24,
+      "reported_usd": 0,
+      "catalog_estimated_usd": 0.0050248125,
+      "conservative_ledger_usd": 0.0050248125
+    }
+  ],
+  "cumulative_ledger_usd": 0.22658041131,
+  "account_reconciliation": {
+    "checked_at": "2026-10-05T13:35:22.662998+00:00",
+    "usage_usd": 0.147837985,
+    "remaining_key_allowance_usd": 0.352162015,
+    "captured_response_costs_usd": 0.1476186948,
+    "unallocated_difference_usd": 0.00021929019999999966
+  }
+}

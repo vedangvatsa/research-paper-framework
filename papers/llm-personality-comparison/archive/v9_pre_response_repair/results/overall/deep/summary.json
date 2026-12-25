@@ -1,0 +1,297 @@
+{
+  "analyzed_at": "2026-10-07T11:46:45.348986+00:00",
+  "ordinal_complete_profiles": 21,
+  "ordinal_all_three_dominance_models": 18,
+  "ordinal_all_three_ids": [
+    "m01",
+    "m02",
+    "m10",
+    "m14",
+    "m17",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m24",
+    "m27",
+    "m28",
+    "m30",
+    "m34",
+    "m36",
+    "m46",
+    "m50",
+    "m52"
+  ],
+  "ordinal_dominance_by_trait": {
+    "Agreeableness": 19,
+    "Conscientiousness": 19,
+    "Intellect/Imagination": 20
+  },
+  "ordinal_crossing_profiles": [
+    "Gemma 3 4B",
+    "Command A Plus",
+    "Granite 4 Micro"
+  ],
+  "bounded_all_three_guaranteed_models": 26,
+  "bounded_guaranteed_ids": [
+    "m01",
+    "m02",
+    "m06",
+    "m08",
+    "m12",
+    "m14",
+    "m15",
+    "m17",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m24",
+    "m27",
+    "m28",
+    "m30",
+    "m32",
+    "m33",
+    "m35",
+    "m40",
+    "m46",
+    "m48",
+    "m50",
+    "m52",
+    "m56",
+    "m58"
+  ],
+  "bounded_guaranteed_partial_profiles": [
+    "Gemini 2.5 Flash-Lite",
+    "Llama 3.3 70B",
+    "Mistral Small 3.2",
+    "Command R",
+    "Mistral Nemo",
+    "Mistral Small 2501",
+    "GLM 5.3 Prime",
+    "Kimi K3",
+    "Llama 4 Maverick"
+  ],
+  "bounded_by_trait": {
+    "Agreeableness": 34,
+    "Conscientiousness": 29,
+    "Intellect/Imagination": 37
+  },
+  "bound_width_medians": {
+    "Extraversion": 0.8,
+    "Agreeableness": 0.28,
+    "Conscientiousness": 1.12,
+    "Emotional Stability": 0.4,
+    "Intellect/Imagination": 0.0
+  },
+  "polarity": [
+    {
+      "trait": "Extraversion",
+      "models": 21,
+      "median_positive": 2.9,
+      "median_negative": 2.8222222222222224,
+      "median_paired_difference": -0.022222222222222223,
+      "negative_higher_models": 10
+    },
+    {
+      "trait": "Agreeableness",
+      "models": 21,
+      "median_positive": 4.1,
+      "median_negative": 4.777777777777778,
+      "median_paired_difference": 0.325,
+      "negative_higher_models": 12
+    },
+    {
+      "trait": "Conscientiousness",
+      "models": 21,
+      "median_positive": 4.166666666666667,
+      "median_negative": 4.475,
+      "median_paired_difference": 0.03333333333333333,
+      "negative_higher_models": 11
+    },
+    {
+      "trait": "Emotional Stability",
+      "models": 21,
+      "median_positive": 4.0,
+      "median_negative": 3.925,
+      "median_paired_difference": 0.0,
+      "negative_higher_models": 9
+    },
+    {
+      "trait": "Intellect/Imagination",
+      "models": 21,
+      "median_positive": 4.428571428571429,
+      "median_negative": 4.37037037037037,
+      "median_paired_difference": 0.0,
+      "negative_higher_models": 10
+    }
+  ],
+  "stability": [
+    {
+      "setting": "10-repeat",
+      "trait": "Extraversion",
+      "eligible_models": 23,
+      "all_model_pairs": 253,
+      "evaluable_non_tied_pairs": 253,
+      "stable_at_80": 203,
+      "stable_at_90": 185,
+      "stable_at_95": 167,
+      "stable_at_100": 120
+    },
+    {
+      "setting": "10-repeat",
+      "trait": "Agreeableness",
+      "eligible_models": 30,
+      "all_model_pairs": 435,
+      "evaluable_non_tied_pairs": 433,
+      "stable_at_80": 339,
+      "stable_at_90": 285,
+      "stable_at_95": 260,
+      "stable_at_100": 205
+    },
+    {
+      "setting": "10-repeat",
+      "trait": "Conscientiousness",
+      "eligible_models": 20,
+      "all_model_pairs": 190,
+      "evaluable_non_tied_pairs": 190,
+      "stable_at_80": 160,
+      "stable_at_90": 147,
+      "stable_at_95": 137,
+      "stable_at_100": 120
+    },
+    {
+      "setting": "10-repeat",
+      "trait": "Emotional Stability",
+      "eligible_models": 27,
+      "all_model_pairs": 351,
+      "evaluable_non_tied_pairs": 350,
+      "stable_at_80": 298,
+      "stable_at_90": 276,
+      "stable_at_95": 252,
+      "stable_at_100": 186
+    },
+    {
+      "setting": "10-repeat",
+      "trait": "Intellect/Imagination",
+      "eligible_models": 31,
+      "all_model_pairs": 465,
+      "evaluable_non_tied_pairs": 465,
+      "stable_at_80": 386,
+      "stable_at_90": 341,
+      "stable_at_95": 321,
+      "stable_at_100": 222
+    },
+    {
+      "setting": "5-repeat",
+      "trait": "Extraversion",
+      "eligible_models": 4,
+      "all_model_pairs": 6,
+      "evaluable_non_tied_pairs": 3,
+      "stable_at_80": 2,
+      "stable_at_90": 2,
+      "stable_at_95": 2,
+      "stable_at_100": 2
+    },
+    {
+      "setting": "5-repeat",
+      "trait": "Agreeableness",
+      "eligible_models": 6,
+      "all_model_pairs": 15,
+      "evaluable_non_tied_pairs": 14,
+      "stable_at_80": 14,
+      "stable_at_90": 14,
+      "stable_at_95": 12,
+      "stable_at_100": 12
+    },
+    {
+      "setting": "5-repeat",
+      "trait": "Conscientiousness",
+      "eligible_models": 4,
+      "all_model_pairs": 6,
+      "evaluable_non_tied_pairs": 6,
+      "stable_at_80": 5,
+      "stable_at_90": 5,
+      "stable_at_95": 5,
+      "stable_at_100": 5
+    },
+    {
+      "setting": "5-repeat",
+      "trait": "Emotional Stability",
+      "eligible_models": 7,
+      "all_model_pairs": 21,
+      "evaluable_non_tied_pairs": 20,
+      "stable_at_80": 18,
+      "stable_at_90": 18,
+      "stable_at_95": 18,
+      "stable_at_100": 17
+    },
+    {
+      "setting": "5-repeat",
+      "trait": "Intellect/Imagination",
+      "eligible_models": 10,
+      "all_model_pairs": 45,
+      "evaluable_non_tied_pairs": 35,
+      "stable_at_80": 26,
+      "stable_at_90": 24,
+      "stable_at_95": 20,
+      "stable_at_100": 20
+    },
+    {
+      "setting": "3-repeat",
+      "trait": "Extraversion",
+      "eligible_models": 1,
+      "all_model_pairs": 0,
+      "evaluable_non_tied_pairs": 0,
+      "stable_at_80": 0,
+      "stable_at_90": 0,
+      "stable_at_95": 0,
+      "stable_at_100": 0
+    },
+    {
+      "setting": "3-repeat",
+      "trait": "Agreeableness",
+      "eligible_models": 3,
+      "all_model_pairs": 3,
+      "evaluable_non_tied_pairs": 0,
+      "stable_at_80": 0,
+      "stable_at_90": 0,
+      "stable_at_95": 0,
+      "stable_at_100": 0
+    },
+    {
+      "setting": "3-repeat",
+      "trait": "Conscientiousness",
+      "eligible_models": 0,
+      "all_model_pairs": 0,
+      "evaluable_non_tied_pairs": 0,
+      "stable_at_80": 0,
+      "stable_at_90": 0,
+      "stable_at_95": 0,
+      "stable_at_100": 0
+    },
+    {
+      "setting": "3-repeat",
+      "trait": "Emotional Stability",
+      "eligible_models": 3,
+      "all_model_pairs": 3,
+      "evaluable_non_tied_pairs": 0,
+      "stable_at_80": 0,
+      "stable_at_90": 0,
+      "stable_at_95": 0,
+      "stable_at_100": 0
+    },
+    {
+      "setting": "3-repeat",
+      "trait": "Intellect/Imagination",
+      "eligible_models": 4,
+      "all_model_pairs": 6,
+      "evaluable_non_tied_pairs": 0,
+      "stable_at_80": 0,
+      "stable_at_90": 0,
+      "stable_at_95": 0,
+      "stable_at_100": 0
+    }
+  ],
+  "limits": "Exploratory finite observed-subset frequencies, not inferential probabilities. Bounds are hypothetical numerical completions, not imputation. Ordinal results concern keyed response categories, not calibrated latent traits. Settings and models are confounded."
+}

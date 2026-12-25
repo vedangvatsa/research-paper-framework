@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-25T16:05:35.882531+00:00",
+  "models": 55,
+  "candidates": 58,
+  "main_attempts": 460,
+  "usable_sets": 422,
+  "numeric_ratings": 17940,
+  "null_ratings": 3160,
+  "format_recovered_sets": 57,
+  "domain_scores": 1481,
+  "eligible_trait_estimates": 178,
+  "complete_profiles": 22,
+  "matched_profile_pattern": 20,
+  "independent_raw_reader_agrees": true,
+  "frozen_hashes_verified": true,
+  "additional_paid_request_records": 23,
+  "cumulative_conservative_ledger_usd": "0.94232365461000000181",
+  "total_paid_request_records": 603,
+  "joint_complete_profiles_verified": 22,
+  "common_items_verified": 14,
+  "common_models_verified": 53,
+  "strict_pairwise_agreement_reversals": 186
+}

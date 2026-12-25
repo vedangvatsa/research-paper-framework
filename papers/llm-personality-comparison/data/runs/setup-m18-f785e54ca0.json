@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m18-f785e54ca0",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m18",
+  "request_sha256": "f785e54ca08cb99ec478d1fefcc7e2b7cb81c676770d665e5011092ef21a9736",
+  "finished_at": "2026-10-05T10:23:36.297451+00:00",
+  "attempt_ids": [
+    "ae47b31600e946309615b9091ac35d0c"
+  ],
+  "terminal_attempt_id": "ae47b31600e946309615b9091ac35d0c",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

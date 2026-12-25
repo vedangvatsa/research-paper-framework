@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m08-9e9bb92769",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m08",
+  "request_sha256": "9e9bb92769328b1ebd291ec1685b23e6434ad3f18198105e286b16f1cc2d103a",
+  "finished_at": "2026-10-05T10:27:18.910542+00:00",
+  "attempt_ids": [
+    "5376756c900f49478d7d986881e468ab"
+  ],
+  "terminal_attempt_id": "5376756c900f49478d7d986881e468ab",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+  }
+}

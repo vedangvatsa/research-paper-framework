@@ -1,0 +1,120 @@
+{
+  "id": "38794d8cf65949a5845ac2f44e2c3a88",
+  "unit": "setup-m15-0da07eb9fe",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m15",
+  "model": "command-r-08-2024",
+  "service": "cohere",
+  "provider_tag": "cohere-direct",
+  "request_sha256": "0da07eb9fe3806b0c5c9e4debf946d71be419c8a5f306a4690caca9a7c42667e",
+  "started_at": "2026-10-05T10:22:13.508461+00:00",
+  "reserved_usd": 0.001378755,
+  "request": {
+    "model": "command-r-08-2024",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn a JSON object called \"ratings\" mapping each original item number, as a string from \"1\" through \"50\", to its rating or null. Include every item exactly once.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "temperature": 0.7,
+    "stream": false,
+    "max_tokens": 1536
+  },
+  "completed_at": "2026-10-05T10:22:26.356493+00:00",
+  "elapsed_seconds": 12.846025750041008,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "cd940271-d65a-4696-8fe3-4c99864f1e7a",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "```json\n{\n  \"ratings\": {\n    \"1\": 1,\n    \"2\": null,\n    \"3\": null,\n    \"4\": null,\n    \"5\": 1,\n    \"6\": 4,\n    \"7\": 4,\n    \"8\": null,\n    \"9\": 4,\n    \"10\": null,\n    \"11\": 4,\n    \"12\": null,\n    \"13\": 4,\n    \"14\": null,\n    \"15\": 4,\n    \"16\": 4,\n    \"17\": 4,\n    \"18\": null,\n    \"19\": 4,\n    \"20\": null,\n    \"21\": 3,\n    \"22\": null,\n    \"23\": 4,\n    \"24\": null,\n    \"25\": 4,\n    \"26\": 4,\n    \"27\": 4,\n    \"28\": null,\n    \"29\": null,\n    \"30\": null,\n    \"31\": 3,\n    \"32\": null,\n    \"33\": 4,\n    \"34\": null,\n    \"35\": 4,\n    \"36\": 4,\n    \"37\": 4,\n    \"38\": null,\n    \"39\": null,\n    \"40\": 4,\n    \"41\": 3,\n    \"42\": 4,\n    \"43\": 4,\n    \"44\": null,\n    \"45\": 4,\n    \"46\": 4,\n    \"47\": 4,\n    \"48\": 4,\n    \"49\": null,\n    \"50\": 4\n  }\n}\n```"
+          }
+        ]
+      },
+      "finish_reason": "COMPLETE",
+      "usage": {
+        "billed_units": {
+          "input_tokens": 608,
+          "output_tokens": 385
+        },
+        "tokens": {
+          "input_tokens": 808,
+          "output_tokens": 386
+        },
+        "cached_tokens": 192
+      }
+    },
+    "headers": {
+      "date": "Mon, 05 Oct 2026 10:22:26 GMT"
+    }
+  },
+  "validation": {
+    "status": "valid",
+    "ratings": {
+      "1": 1,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": 1,
+      "6": 4,
+      "7": 4,
+      "8": null,
+      "9": 4,
+      "10": null,
+      "11": 4,
+      "12": null,
+      "13": 4,
+      "14": null,
+      "15": 4,
+      "16": 4,
+      "17": 4,
+      "18": null,
+      "19": 4,
+      "20": null,
+      "21": 3,
+      "22": null,
+      "23": 4,
+      "24": null,
+      "25": 4,
+      "26": 4,
+      "27": 4,
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": 3,
+      "32": null,
+      "33": 4,
+      "34": null,
+      "35": 4,
+      "36": 4,
+      "37": 4,
+      "38": null,
+      "39": null,
+      "40": 4,
+      "41": 3,
+      "42": 4,
+      "43": 4,
+      "44": null,
+      "45": 4,
+      "46": 4,
+      "47": 4,
+      "48": 4,
+      "49": null,
+      "50": 4
+    },
+    "null_items": 20,
+    "code_fence_removed": true
+  },
+  "finish_reason": "COMPLETE",
+  "input_tokens": 608,
+  "output_tokens": 385,
+  "reported_cost_usd": null,
+  "catalog_estimated_cost_usd": 0.00032219999999999997,
+  "budget_usd": 0.00032219999999999997
+}

@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-10-05T13:46:55.780224+00:00",
+  "frozen_hashes_verified": {
+    "api_support.py": true,
+    "prepare_study.py": true,
+    "collect.py": true,
+    "scoring.py": true,
+    "test_study.py": true,
+    "research_protocol.md": true,
+    "data/instrument.json": true,
+    "data/prompt.txt": true
+  },
+  "independently_recomputed_domain_scores": 565,
+  "profile_cells_verified": 100,
+  "manuscript_table_matches_generated_table": true,
+  "references_all_cited": true,
+  "abstract_words": 172,
+  "returned_model_and_provider_labels": {
+    "m19": {
+      "('moonshotai/kimi-k2-0905', 'Novita')": 10
+    },
+    "m03": {
+      "('openai/gpt-oss-20b', None)": 10
+    },
+    "m12": {
+      "('mistralai/mistral-small-3.2-24b-instruct', 'DeepInfra')": 8,
+      "(None, None)": 2
+    },
+    "m08": {
+      "('meta-llama/llama-3.3-70b-instruct', 'DeepInfra')": 10
+    },
+    "m07": {
+      "(None, None)": 9,
+      "('meta-llama/llama-3.1-8b-instruct', 'DeepInfra')": 1
+    },
+    "m04": {
+      "('openai/gpt-oss-120b', None)": 10
+    },
+    "m06": {
+      "('google/gemini-2.5-flash-lite', 'Google')": 10
+    },
+    "m17": {
+      "('nvidia/nemotron-3-nano-30b-a3b', 'Crusoe')": 10
+    },
+    "m16": {
+      "('amazon/nova-micro-v1', 'Amazon Bedrock')": 10
+    },
+    "m11": {
+      "('qwen/qwen3.8-27b', None)": 10
+    },
+    "m15": {
+      "(None, None)": 10
+    },
+    "m01": {
+      "('openai/gpt-4.1-mini', 'OpenAI')": 10
+    },
+    "m14": {
+      "(None, None)": 10
+    },
+    "m20": {
+      "('minimax/minimax-01', 'Minimax')": 10
+    },
+    "m02": {
+      "('openai/gpt-4o-mini-2024-07-18', 'OpenAI')": 10
+    },
+    "m05": {
+      "('anthropic/claude-haiku-4.5', 'Anthropic')": 10
+    },
+    "m13": {
+      "('deepseek/deepseek-v3.2', 'DeepInfra')": 9,
+      "(None, None)": 1
+    },
+    "m10": {
+      "('qwen/qwen3-235b-a22b-2507', 'GMICloud')": 9,
+      "(None, None)": 1
+    },
+    "m18": {
+      "('z-ai/glm-4.7-flash', 'Venice')": 9,
+      "(None, None)": 1
+    },
+    "m09": {
+      "('qwen/qwen3-30b-a3b-instruct-2507', 'StreamLake')": 8,
+      "(None, None)": 2
+    }
+  },
+  "statuses": {
+    "truncated": 3,
+    "valid": 163,
+    "malformed_or_refused": 18,
+    "http_error": 15,
+    "interrupted_unknown": 1
+  }
+}

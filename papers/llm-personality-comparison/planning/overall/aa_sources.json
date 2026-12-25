@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://artificialanalysis.ai/models",
+    "fetched_at": "2026-10-07T10:05:07.723674+00:00",
+    "sha256": "52de9dc441307891423edddabfbff1f888bdf4b16d779bb4bcad3689cb7db980",
+    "status": 200
+  },
+  {
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "fetched_at": "2026-10-07T10:05:08.918430+00:00",
+    "sha256": "bfb39c34801823384627c3db26de84461c1cd97bce51714c998b2b512dbd1a46",
+    "status": 200
+  }
+]

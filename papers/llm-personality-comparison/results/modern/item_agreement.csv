@@ -1,0 +1,12 @@
+model_id,model,items_with_repeats,mean_item_agreement,applicability_agreement,pooled_equal_pairs,pooled_comparable_pairs,distinct_full_answer_vectors
+m41,GPT-6 Astra,26,0.9076923076923077,1.0,236,260,4
+m42,GPT-6 Luna,0,,0.712,0,0,2
+m43,GPT-6.1 Sol,27,0.8765432098765432,0.928,202,226,5
+m44,Claude Sonnet 5.5,47,0.9914893617021276,1.0,466,470,2
+m45,Gemini 3.8 Flash,45,0.8888888888888888,0.9666666666666667,232,262,4
+m46,Gemini 3.5 Flash-Lite,50,0.86,1.0,430,500,3
+m48,GLM 5.3 Prime,50,0.644,0.8119999999999999,267,401,5
+m49,DeepSeek V4.1 Flash,47,0.43049645390070923,0.712,137,328,5
+m50,Qwen3.8 Max Prime,50,0.736,1.0,368,500,5
+m51,Grok 4.7,32,0.834375,0.952,257,308,5
+m52,MiniMax M3,50,0.608,1.0,304,500,5

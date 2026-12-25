@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-09T10:36:39.698383+00:00",
+  "main_tested": 55,
+  "complete_profiles": 21,
+  "partial_profiles": 25,
+  "no_eligible_trait": 9,
+  "unusable_main_slots": 40,
+  "technical_only_optimistic_additional_profiles": [
+    "Llama 3.1 8B",
+    "Mistral Small 3.2",
+    "Gemma 3 27B",
+    "Llama 3.2 1B"
+  ],
+  "incomplete_profiles_still_blocked_by_answer_applicability": 30,
+  "interpretation": "Hypothetical upper bound only: replace each originally unusable slot with an all-numeric map while keeping valid maps and the original planned denominator fixed. No responses are actually replaced. A real fixed follow-up would retain all original outcomes, use its declared denominator, and cannot guarantee these gains.",
+  "setup_only_diagnoses": {
+    "GLM 5.3 Flash": "Four setup settings: reasoning-disable request rejected (400); required-reasoning requests met 429 errors; one 1536-token request returned a truncated map; 4096-token setup ended in 429. Not a finding of global model unavailability.",
+    "Gemini 3.1 Pro": "Both setup HTTP attempts rejected with zero free-tier model quota (429 RESOURCE_EXHAUSTED); no generated answer.",
+    "Step 3.7 Flash": "Setup requests at 1536, 4096, and 8192 output tokens all ended with length truncation; final recorded content was absent. Internal token allocation is not established by that receipt."
+  },
+  "remaining_authorization_usd": "0.05767634538999999819",
+  "remaining_operating_allowance_usd": "0.03767634538999999819",
+  "followup_decisions_needed": [
+    "Keep assistant-self/null-permitting measurement or add a separately labeled forced-choice/metaphorical condition",
+    "Authorize an explicit additional collection budget before a broad follow-up"
+  ]
+}

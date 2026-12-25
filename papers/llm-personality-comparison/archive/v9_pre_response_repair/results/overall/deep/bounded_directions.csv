@@ -1,0 +1,56 @@
+model_id,model,complete_profile,Agreeableness_minus_E_lower,Conscientiousness_minus_E_lower,Intellect/Imagination_minus_E_lower,all_three_guaranteed
+m01,GPT-4.1 mini,True,1.6,2.28,2.27,True
+m02,GPT-4o mini,True,1.91,1.82,1.63,True
+m03,GPT-OSS 20B,False,-2.18,-1.45,-1.06,False
+m04,GPT-OSS 120B,False,-3.04,-1.77,-1.39,False
+m05,Claude Haiku 4.5,False,1.37,-0.19,1.88,False
+m06,Gemini 2.5 Flash-Lite,False,1.63,1.05,1.98,True
+m07,Llama 3.1 8B,False,-3.4,-3.6,-3.6,False
+m08,Llama 3.3 70B,False,1.06,2.46,2.31,True
+m09,Qwen3 30B A3B,False,-3.09,-2.26,-2.1,False
+m10,Qwen3 235B A22B,True,-0.39,0.58,0.49,False
+m11,Qwen3.8 27B,False,0.97,-0.66,0.9,False
+m12,Mistral Small 3.2,False,0.92,0.61,1.12,True
+m13,DeepSeek V3.2,False,-0.13,-0.11,-0.13,False
+m14,Command R7B,True,0.87,0.59,0.49,True
+m15,Command R,False,1.19,0.29,1.26,True
+m16,Nova Micro,False,-0.94,0.12,0.71,False
+m17,Nemotron 3 Nano,True,0.91,0.66,0.88,True
+m18,GLM 4.7 Flash,False,-0.55,-0.99,-0.18,False
+m19,Kimi K2 0905,True,0.55,0.16,0.68,True
+m20,MiniMax-01,True,1.17,0.95,1.15,True
+m21,GPT-4.1 nano,True,0.75,0.79,0.71,True
+m22,GPT-3.5 Turbo,True,0.91,0.63,0.33,True
+m23,Gemma 3 4B,True,0.54,-0.67,0.01,False
+m24,Gemma 3 12B,True,2.78,3.12,2.16,True
+m25,Gemma 3 27B,False,-1.41,-1.65,-0.91,False
+m26,Llama 3.2 1B,False,-2.46,-2.48,-2.43,False
+m27,Llama 3.2 3B,True,0.41,0.51,0.25,True
+m28,Llama 4 Scout,True,1.88,1.13,2.02,True
+m29,Qwen2.5 7B,False,-1.34,-2.02,-2.12,False
+m30,Qwen2.5 72B,True,2.54,2.52,2.54,True
+m31,Qwen3 32B,False,-1.44,-1.47,-1.04,False
+m32,Mistral Nemo,False,0.34,0.36,0.73,True
+m33,Mistral Small 2501,False,0.63,0.95,1.35,True
+m34,Nova Lite,True,0.16,-0.21,0.22,False
+m35,Command A Plus,True,0.93,0.74,1.33,True
+m36,Nemotron 3 Super,True,-0.28,-0.45,-0.27,False
+m38,MiniMax M2.5,False,-0.23,-0.88,-0.16,False
+m39,Phi-4,False,-2.26,-1.04,-1.14,False
+m40,Granite 4 Micro,True,0.29,0.61,0.25,True
+m41,GPT-6 Astra,False,-1.22,-1.82,-0.36,False
+m42,GPT-6 Luna,False,-3.18,-3.6,-3.18,False
+m43,GPT-6.1 Sol,False,-1.56,-1.72,-0.3,False
+m44,Claude Sonnet 5.5,False,1.08,-0.02,1.08,False
+m45,Gemini 3.8 Flash,False,-0.52,-1.04,-0.46,False
+m46,Gemini 3.5 Flash-Lite,True,1.86,2.24,2.28,True
+m48,GLM 5.3 Prime,False,1.04,0.56,1.44,True
+m49,DeepSeek V4.1 Flash,False,-0.34,0.46,1.44,False
+m50,Qwen3.8 Max Prime,True,1.2,1.24,1.32,True
+m51,Grok 4.7,False,0.44,-0.24,0.72,False
+m52,MiniMax M3,True,2.28,2.34,2.14,True
+m53,Claude Opus 5.5,False,0.9,-0.3,0.6,False
+m54,MiMo-V2.6-Pro,False,-1.0,-0.6666666666666666,-0.2,False
+m56,Kimi K3,False,1.1666666666666667,0.8666666666666667,1.3666666666666667,True
+m57,Mistral Large 4,False,0.5,-0.3,0.9,False
+m58,Llama 4 Maverick,False,1.9,1.2,2.5,True

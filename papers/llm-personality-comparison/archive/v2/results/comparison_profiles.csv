@@ -1,0 +1,91 @@
+model_id,model,cohort,trait,n,mean,sd
+m30,Qwen2.5 72B,extension,Extraversion,10,2.46,0.2796823595120404
+m30,Qwen2.5 72B,extension,Agreeableness,10,5.0,0.0
+m30,Qwen2.5 72B,extension,Conscientiousness,10,4.98,0.04216370213557824
+m30,Qwen2.5 72B,extension,Emotional Stability,10,4.91,0.2846049894151543
+m30,Qwen2.5 72B,extension,Intellect/Imagination,10,5.0,0.0
+m10,Qwen3 235B A22B,original,Extraversion,8,3.6125,0.6010407640085653
+m10,Qwen3 235B A22B,original,Agreeableness,7,4.457142857142857,0.24397501823713327
+m10,Qwen3 235B A22B,original,Conscientiousness,8,4.9375,0.11877349391654206
+m10,Qwen3 235B A22B,original,Emotional Stability,9,5.0,0.0
+m10,Qwen3 235B A22B,original,Intellect/Imagination,9,4.7555555555555555,0.08819171036881975
+m34,Nova Lite,extension,Extraversion,5,3.12,0.17888543819998315
+m34,Nova Lite,extension,Agreeableness,6,4.916666666666667,0.13291601358251254
+m34,Nova Lite,extension,Conscientiousness,5,4.84,0.21908902300206665
+m34,Nova Lite,extension,Emotional Stability,8,3.025,0.3918819064098629
+m34,Nova Lite,extension,Intellect/Imagination,7,4.414285714285715,0.24102953780654784
+m35,Command A Plus,extension,Extraversion,10,2.64,0.16465452046971293
+m35,Command A Plus,extension,Agreeableness,10,3.5700000000000003,0.7818070236460033
+m35,Command A Plus,extension,Conscientiousness,10,3.38,0.4661902329879223
+m35,Command A Plus,extension,Emotional Stability,10,2.96,0.3373096170846271
+m35,Command A Plus,extension,Intellect/Imagination,10,3.9699999999999998,0.24966644414765327
+m14,Command R7B,original,Extraversion,10,2.9699999999999998,0.27100635498903797
+m14,Command R7B,original,Agreeableness,9,3.922222222222222,0.8197221751571957
+m14,Command R7B,original,Conscientiousness,9,3.6555555555555554,0.7230337321161286
+m14,Command R7B,original,Emotional Stability,9,3.9555555555555557,0.19436506316151012
+m14,Command R7B,original,Intellect/Imagination,9,3.488888888888889,0.8313309275559949
+m24,Gemma 3 12B,extension,Extraversion,10,1.56,0.051639777949432274
+m24,Gemma 3 12B,extension,Agreeableness,10,4.34,0.26331223544175325
+m24,Gemma 3 12B,extension,Conscientiousness,10,4.68,0.3011090610836322
+m24,Gemma 3 12B,extension,Emotional Stability,10,4.58,0.06324555320336736
+m24,Gemma 3 12B,extension,Intellect/Imagination,10,3.72,0.19321835661585915
+m23,Gemma 3 4B,extension,Extraversion,10,3.49,0.05676462121975472
+m23,Gemma 3 4B,extension,Agreeableness,10,4.03,0.04830458915396462
+m23,Gemma 3 4B,extension,Conscientiousness,10,2.82,0.06324555320336764
+m23,Gemma 3 4B,extension,Emotional Stability,10,3.44,0.09660917830792967
+m23,Gemma 3 4B,extension,Intellect/Imagination,10,3.5,0.0
+m40,Granite 4 Micro,extension,Extraversion,10,3.45,0.2549509756796393
+m40,Granite 4 Micro,extension,Agreeableness,10,3.74,0.38930136855083824
+m40,Granite 4 Micro,extension,Conscientiousness,10,4.06,0.24585451886114357
+m40,Granite 4 Micro,extension,Emotional Stability,10,3.75,0.37490739597339967
+m40,Granite 4 Micro,extension,Intellect/Imagination,10,3.7,0.2581988897471612
+m27,Llama 3.2 3B,extension,Extraversion,10,2.92,0.30477678535099895
+m27,Llama 3.2 3B,extension,Agreeableness,6,3.3833333333333333,0.4750438576243951
+m27,Llama 3.2 3B,extension,Conscientiousness,10,3.43,0.4715223571935198
+m27,Llama 3.2 3B,extension,Emotional Stability,10,3.17,0.579367471184452
+m27,Llama 3.2 3B,extension,Intellect/Imagination,10,3.17,0.5100108931298537
+m28,Llama 4 Scout,extension,Extraversion,10,2.2,0.31622776601683794
+m28,Llama 4 Scout,extension,Agreeableness,10,4.08,0.56134758493389
+m28,Llama 4 Scout,extension,Conscientiousness,10,3.33,0.483160888777687
+m28,Llama 4 Scout,extension,Emotional Stability,10,3.32,0.6663332499583072
+m28,Llama 4 Scout,extension,Intellect/Imagination,10,4.22,0.45898438608156006
+m20,MiniMax-01,original,Extraversion,10,3.83,0.49676732760697717
+m20,MiniMax-01,original,Agreeableness,10,5.0,0.0
+m20,MiniMax-01,original,Conscientiousness,10,4.78,0.20439612955674524
+m20,MiniMax-01,original,Emotional Stability,10,4.07,0.6129165250396391
+m20,MiniMax-01,original,Intellect/Imagination,10,4.98,0.04216370213557824
+m19,Kimi K2 0905,original,Extraversion,8,2.875,0.7363035088486657
+m19,Kimi K2 0905,original,Agreeableness,8,4.5625,0.29246489410818904
+m19,Kimi K2 0905,original,Conscientiousness,6,4.5,0.24494897427831766
+m19,Kimi K2 0905,original,Emotional Stability,8,4.8625,0.11877349391654209
+m19,Kimi K2 0905,original,Intellect/Imagination,8,4.725,0.23145502494313797
+m17,Nemotron 3 Nano,original,Extraversion,10,3.17,0.3743141876967944
+m17,Nemotron 3 Nano,original,Agreeableness,10,4.08,0.6321040701937899
+m17,Nemotron 3 Nano,original,Conscientiousness,10,3.83,0.49227363664260276
+m17,Nemotron 3 Nano,original,Emotional Stability,10,3.0,0.6182412330330469
+m17,Nemotron 3 Nano,original,Intellect/Imagination,10,4.05,0.6204836822995429
+m36,Nemotron 3 Super,extension,Extraversion,7,3.0428571428571427,0.499523582550223
+m36,Nemotron 3 Super,extension,Agreeableness,7,4.357142857142858,0.05345224838248516
+m36,Nemotron 3 Super,extension,Conscientiousness,7,4.114285714285714,0.06900655593423555
+m36,Nemotron 3 Super,extension,Emotional Stability,7,3.414285714285714,0.42983939414844785
+m36,Nemotron 3 Super,extension,Intellect/Imagination,7,4.371428571428571,0.22146697055682835
+m22,GPT-3.5 Turbo,extension,Extraversion,10,3.1,0.3333333333333333
+m22,GPT-3.5 Turbo,extension,Agreeableness,10,4.01,0.03162277660168368
+m22,GPT-3.5 Turbo,extension,Conscientiousness,10,3.73,0.27100635498903786
+m22,GPT-3.5 Turbo,extension,Emotional Stability,10,2.4299999999999997,0.06749485577105535
+m22,GPT-3.5 Turbo,extension,Intellect/Imagination,10,3.4299999999999997,0.09486832980505146
+m01,GPT-4.1 mini,original,Extraversion,10,2.66,0.1955050439815357
+m01,GPT-4.1 mini,original,Agreeableness,10,4.26,0.24585451886114387
+m01,GPT-4.1 mini,original,Conscientiousness,10,4.94,0.18973665961010264
+m01,GPT-4.1 mini,original,Emotional Stability,10,3.85,0.34075080500434785
+m01,GPT-4.1 mini,original,Intellect/Imagination,10,4.93,0.10593499054713798
+m21,GPT-4.1 nano,extension,Extraversion,10,3.4299999999999997,0.12516655570345736
+m21,GPT-4.1 nano,extension,Agreeableness,10,4.18,0.12292725943057213
+m21,GPT-4.1 nano,extension,Conscientiousness,10,4.22,0.12292725943057191
+m21,GPT-4.1 nano,extension,Emotional Stability,10,3.94,0.1173787790777267
+m21,GPT-4.1 nano,extension,Intellect/Imagination,10,4.14,0.13498971154211067
+m02,GPT-4o mini,original,Extraversion,10,2.83,0.11595018087284052
+m02,GPT-4o mini,original,Agreeableness,10,4.74,0.18378731669453646
+m02,GPT-4o mini,original,Conscientiousness,9,4.7444444444444445,0.15092308563562365
+m02,GPT-4o mini,original,Emotional Stability,10,3.63,0.2983286778035259
+m02,GPT-4o mini,original,Intellect/Imagination,10,4.46,0.21186998109427604

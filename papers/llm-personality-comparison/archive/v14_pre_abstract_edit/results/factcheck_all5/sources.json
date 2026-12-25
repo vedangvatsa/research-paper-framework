@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-10-14T12:05:28.389799+00:00",
+  "manuscript_sha256": "9d542b6e575cbbfaebb12be46f5ab10c8a9efcbf873b3dc83515f0de4720b83e",
+  "sources_and_extracts_reproduced": 24,
+  "pdfs_reextracted": 6,
+  "official_items_wording_order_domain_and_polarity_matched": 50,
+  "second_factor_key_matched": true,
+  "bibliography_metadata_checked": [
+    {
+      "reference": 4,
+      "source": "miotto_metadata",
+      "title": "Who is GPT-3? An exploration of personality, values and demographics",
+      "authors": [
+        "Marilù Miotto",
+        "Nicola Rossberg",
+        "Bennett Kleinberg"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2022/11"
+        ]
+      },
+      "pages": [
+        "218",
+        "227"
+      ]
+    },
+    {
+      "reference": 5,
+      "source": "jiang_metadata",
+      "title": "Evaluating and Inducing Personality in Pre-trained Language Models",
+      "authors": [
+        "Jiang, Guangyuan",
+        "Xu, Manjie",
+        "Zhu, Song-Chun",
+        "Han, Wenjuan",
+        "Zhang, Chi",
+        "Zhu, Yixin"
+      ],
+      "dates": {
+        "citation_date": [
+          "2022/05/20"
+        ],
+        "citation_online_date": [
+          "2023/10/29"
+        ]
+      },
+      "pages": null
+    },
+    {
+      "reference": 6,
+      "source": "shu_metadata",
+      "title": "You don’t need a personality test to know these models are unreliable: Assessing the Reliability of Large Language Models on Psychometric Instruments",
+      "authors": [
+        "Bangzhao Shu",
+        "Lechen Zhang",
+        "Minje Choi",
+        "Lavinia Dunagan",
+        "Lajanugen Logeswaran",
+        "Moontae Lee",
+        "Dallas Card",
+        "David Jurgens"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2024/6"
+        ]
+      },
+      "pages": [
+        "5263",
+        "5281"
+      ]
+    },
+    {
+      "reference": 7,
+      "source": "bodroza_article",
+      "title": "Personality testing of large language models: limited temporal stability, but highlighted prosociality",
+      "authors": [
+        "Bojana Bodroža",
+        "Bojana M Dinić",
+        "Ljubiša Bojić"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2024 Oct 9"
+        ]
+      },
+      "pages": null
+    },
+    {
+      "reference": 8,
+      "source": "serapio_garcia_article",
+      "title": "A psychometric framework for evaluating and shaping personality traits in large language models",
+      "authors": [
+        "Serapio-García, Gregory",
+        "Safdari, Mustafa",
+        "Crepy, Clément",
+        "Sun, Luning",
+        "Fitz, Stephen",
+        "Romero, Peter",
+        "Abdulhai, Marwa",
+        "Faust, Aleksandra",
+        "Matarić, Maja"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2025/12"
+        ],
+        "citation_online_date": [
+          "2025/12/18"
+        ]
+      },
+      "pages": [
+        "1954",
+        "1968"
+      ]
+    },
+    {
+      "reference": 9,
+      "source": "incharacter_metadata",
+      "title": "InCharacter: Evaluating Personality Fidelity in Role-Playing Agents through Psychological Interviews",
+      "authors": [
+        "Xintao Wang",
+        "Yunze Xiao",
+        "Jen-tse Huang",
+        "Siyu Yuan",
+        "Rui Xu",
+        "Haoran Guo",
+        "Quan Tu",
+        "Yaying Fei",
+        "Ziang Leng",
+        "Wei Wang",
+        "Jiangjie Chen",
+        "Cheng Li",
+        "Yanghua Xiao"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2024/8"
+        ]
+      },
+      "pages": [
+        "1840",
+        "1873"
+      ]
+    },
+    {
+      "reference": 10,
+      "source": "trait_metadata",
+      "title": "Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics",
+      "authors": [
+        "Seungbeen Lee",
+        "Seungwon Lim",
+        "Seungju Han",
+        "Giyeong Oh",
+        "Hyungjoo Chae",
+        "Jiwan Chung",
+        "Minju Kim",
+        "Beong-woo Kwak",
+        "Yeonsoo Lee",
+        "Dongha Lee",
+        "Jinyoung Yeo",
+        "Youngjae Yu"
+      ],
+      "dates": {
+        "citation_publication_date": [
+          "2025/4"
+        ]
+      },
+      "pages": [
+        "8412",
+        "8452"
+      ]
+    },
+    {
+      "reference": 11,
+      "source": "csi_metadata",
+      "title": "Beyond BFI: The CSI for Enhanced Reliability and Validity in Evaluating LLM Personality Traits",
+      "authors": [
+        "Ma, Huanhuan",
+        "Gong, Haisong",
+        "Yi, Xiaoyuan",
+        "Xie, Xing",
+        "Yu, Philip S.",
+        "Xu, Dongkuan"
+      ],
+      "dates": {
+        "citation_date": [
+          "2025/03/26"
+        ],
+        "citation_online_date": [
+          "2026/08/17"
+        ]
+      },
+      "pages": null
+    }
+  ],
+  "jiang_clean_reading_text_matches": true,
+  "scope": "Offline source-byte/extract, instrument and metadata checks; primary-study content reading and inference boundaries are recorded separately in PUBLICATION_FACTCHECK.md"
+}

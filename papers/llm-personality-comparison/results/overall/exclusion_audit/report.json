@@ -1,0 +1,945 @@
+{
+  "checked_at": "2026-10-12T18:33:14.891724+00:00",
+  "previously_excluded_outcomes": 40,
+  "previous_categories": {
+    "truncated": 9,
+    "http_error": 24,
+    "interrupted_unknown": 1,
+    "ambiguous_or_invalid": 6
+  },
+  "current_excluded_outcomes": 38,
+  "current_categories": {
+    "truncated": 9,
+    "http_error": 24,
+    "interrupted_unknown": 1,
+    "ambiguous_or_invalid": 4
+  },
+  "newly_recovered_units": [
+    "main-m26-05",
+    "main-m26-08"
+  ],
+  "terminal_http_statuses": {
+    "200": 15,
+    "429": 23,
+    "None": 1,
+    "503": 1
+  },
+  "complete_maps_found_by_existing_independent_readers": 2,
+  "complete_maps_with_nonfinal_finish": [],
+  "records": [
+    {
+      "unit": "main-m19-01",
+      "model": "Kimi K2 0905",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/attempts/f888167ca3714e1fa1f260a543b0a3c1.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 0,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m07-01",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/0c792903e1434a10bf18b391353f8e1a.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m07-02",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/5bfd7560e9e44ac7afc9ee1528e3fa15.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m12-02",
+      "model": "Mistral Small 3.2",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/30e14506c7c44a8284a952b6b7dc23e3.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "mistralai/mistral-small-3.2-24b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m09-03",
+      "model": "Qwen3 30B A3B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/51b7a9eff3404e46a11b43dd2c10892b.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "qwen/qwen3-30b-a3b-instruct-2507 is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "StreamLake",
+          "is_byok": false,
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m07-03",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/0fb6203c51ef4da781ede4aea53e4973.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m07-04",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/7f3f7fefb69749e295f9229c81f1a760.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m13-04",
+      "model": "DeepSeek V3.2",
+      "stored_status": "interrupted_unknown",
+      "current_status": "interrupted_unknown",
+      "source_attempt": "data/attempts/720dc0af9e9740199664b977b31e3088.json",
+      "http_status": null,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "interrupted_unknown",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m07-05",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/b15d256caaf64016addbc684500058c2.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m18-06",
+      "model": "GLM 4.7 Flash",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/cc22187e378e40c4b547fb2e149c4ae6.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "z-ai/glm-4.7-flash is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "Venice",
+          "is_byok": false,
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing",
+          "retry_after_seconds": 30,
+          "retry_after_seconds_raw": 30,
+          "headers": {
+            "Retry-After": "30"
+          }
+        }
+      }
+    },
+    {
+      "unit": "main-m07-06",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/d4beed5614d8472eb1d3d895285c8775.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m10-06",
+      "model": "Qwen3 235B A22B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/84a2b38c7ffb42a888f7042feb2c911d.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "qwen/qwen3-235b-a22b-2507 is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "GMICloud",
+          "is_byok": false,
+          "provider_error_code": "rate_limit_exceeded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing",
+          "retry_after_seconds": 60,
+          "retry_after_seconds_raw": 60,
+          "headers": {
+            "Retry-After": "60"
+          }
+        }
+      }
+    },
+    {
+      "unit": "main-m07-07",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/a5d6078117724107ac92c93268309bb7.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m19-07",
+      "model": "Kimi K2 0905",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/attempts/98e37c74d9834cc8b673a53228b4e7d5.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 0,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m18-08",
+      "model": "GLM 4.7 Flash",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/attempts/27174da4703e45acb340b323edd45360.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 6545,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m18-08.txt"
+    },
+    {
+      "unit": "main-m07-08",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/1645080dba224203add9168a8d2eab55.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m12-08",
+      "model": "Mistral Small 3.2",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/475bf31168fe401e9bb254dcfc39cf7f.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "mistralai/mistral-small-3.2-24b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m09-09",
+      "model": "Qwen3 30B A3B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/4aed7c5e19e24eb4998541309c91bb67.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "qwen/qwen3-30b-a3b-instruct-2507 is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "StreamLake",
+          "is_byok": false,
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m07-09",
+      "model": "Llama 3.1 8B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/attempts/02265c3da7e24882aff5c1e38c4ae03d.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "meta-llama/llama-3.1-8b-instruct is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m31-01",
+      "model": "Qwen3 32B",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/676cae3a79a84da1a1cf3865937d2111.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 272,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m31-01.txt"
+    },
+    {
+      "unit": "main-m25-02",
+      "model": "Gemma 3 27B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/8baea593c7594a18bc0e08a18e1e0fad.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m26-02",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "ambiguous_or_invalid",
+      "source_attempt": "data/revision_v2/attempts/1c17c598c6eb416890fb3cbaa33c9640.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 631,
+      "recovery_status": "ambiguous_or_invalid",
+      "recovery_detail": "Original 50 unique item IDs required",
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-02.txt"
+    },
+    {
+      "unit": "main-m25-04",
+      "model": "Gemma 3 27B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/4a61bbfca2784034a976673c1f105d4d.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m38-04",
+      "model": "MiniMax M2.5",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/958249d410d2412aae2ef878bab92101.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 0,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m36-04",
+      "model": "Nemotron 3 Super",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/062c4cf72bdd4efaa72af2715a819dd9.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "nvidia/nemotron-3-super-120b-a12b is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m26-05",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "valid",
+      "source_attempt": "data/revision_v2/attempts/fd7f7841327d40938a6c0afd3d926a29.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 541,
+      "recovery_status": "valid",
+      "recovery_detail": "Only one final brace added; all fifty original IDs and ratings already present",
+      "production_recovers_complete_map": true,
+      "independent_reader_recovers_complete_map": true,
+      "complete_literal_map_if_finish_ignored": true,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-05.txt"
+    },
+    {
+      "unit": "main-m26-06",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "ambiguous_or_invalid",
+      "source_attempt": "data/revision_v2/attempts/42e78cdf007546e3ba2341e356908bf4.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 629,
+      "recovery_status": "ambiguous_or_invalid",
+      "recovery_detail": "Expected one explicit ratings object, found 0",
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-06.txt"
+    },
+    {
+      "unit": "main-m31-06",
+      "model": "Qwen3 32B",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/7099d42dd38a476ba490a96ec7c3ec76.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 326,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m31-06.txt"
+    },
+    {
+      "unit": "main-m25-07",
+      "model": "Gemma 3 27B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/ed2e0304a8a14eccac6ffef8215e9501.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m26-07",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "ambiguous_or_invalid",
+      "source_attempt": "data/revision_v2/attempts/b7080bec751543c99fceb19011befe71.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 531,
+      "recovery_status": "ambiguous_or_invalid",
+      "recovery_detail": "Expected one explicit ratings object, found 0",
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-07.txt"
+    },
+    {
+      "unit": "main-m26-08",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "valid",
+      "source_attempt": "data/revision_v2/attempts/56a483d188fa44b5aa96956f82f80ada.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 541,
+      "recovery_status": "valid",
+      "recovery_detail": "Only one final brace added; all fifty original IDs and ratings already present",
+      "production_recovers_complete_map": true,
+      "independent_reader_recovers_complete_map": true,
+      "complete_literal_map_if_finish_ignored": true,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-08.txt"
+    },
+    {
+      "unit": "main-m36-08",
+      "model": "Nemotron 3 Super",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/e224afa652af4a49b8e777b7290adbb2.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "nvidia/nemotron-3-super-120b-a12b is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m25-08",
+      "model": "Gemma 3 27B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/87466cf220804f9e962b26e2d98c4487.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m25-09",
+      "model": "Gemma 3 27B",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/32fb07fcc9954f78b242e1d391797966.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "google/gemma-3-27b-it is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m31-09",
+      "model": "Qwen3 32B",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/448cc8e5535d481299f6e520ccd36dcd.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 0,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m31-10",
+      "model": "Qwen3 32B",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/55becde931884fbc9635e198f718fb3e.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 0,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null
+    },
+    {
+      "unit": "main-m36-10",
+      "model": "Nemotron 3 Super",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/revision_v2/attempts/50c1255b2ec7420c999f49c24d4cfe20.json",
+      "http_status": 429,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "message": "Provider returned error",
+        "code": 429,
+        "metadata": {
+          "raw": "nvidia/nemotron-3-super-120b-a12b is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations",
+          "provider_name": "DeepInfra",
+          "is_byok": false,
+          "provider_error_code": "engine_overloaded",
+          "limit_source": "upstream_provider_shared_pool",
+          "remedy_hint": "Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing"
+        }
+      }
+    },
+    {
+      "unit": "main-m38-10",
+      "model": "MiniMax M2.5",
+      "stored_status": "truncated",
+      "current_status": "truncated",
+      "source_attempt": "data/revision_v2/attempts/6976b55f3c4444cf8e16b1eb4585b777.json",
+      "http_status": 200,
+      "finish_reason": "length",
+      "final_text_characters": 484,
+      "recovery_status": "truncated",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m38-10.txt"
+    },
+    {
+      "unit": "main-m26-10",
+      "model": "Llama 3.2 1B",
+      "stored_status": "ambiguous_or_invalid",
+      "current_status": "ambiguous_or_invalid",
+      "source_attempt": "data/revision_v2/attempts/62f1c83e785842c7ba6d0d07c66edc2c.json",
+      "http_status": 200,
+      "finish_reason": "stop",
+      "final_text_characters": 463,
+      "recovery_status": "ambiguous_or_invalid",
+      "recovery_detail": "Value not an explicit rating or null",
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": null,
+      "raw_text_file": "results/overall/exclusion_audit/main-m26-10.txt"
+    },
+    {
+      "unit": "main-m45-03",
+      "model": "Gemini 3.8 Flash",
+      "stored_status": "http_error",
+      "current_status": "http_error",
+      "source_attempt": "data/modern/attempts/main-m45-03-a2.json",
+      "http_status": 503,
+      "finish_reason": null,
+      "final_text_characters": 0,
+      "recovery_status": "http_error",
+      "recovery_detail": null,
+      "production_recovers_complete_map": false,
+      "independent_reader_recovers_complete_map": false,
+      "complete_literal_map_if_finish_ignored": false,
+      "error": {
+        "code": 503,
+        "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+        "status": "UNAVAILABLE"
+      }
+    }
+  ]
+}

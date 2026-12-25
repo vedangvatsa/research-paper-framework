@@ -1,0 +1,501 @@
+{
+  "S1": {
+    "caption": "Table S1. All 31 reported trait estimates. Each count is out of five planned attempts; zero SD means identical complete-domain scores before rounding.",
+    "columns": [
+      "Model",
+      "Domain",
+      "Mean",
+      "Sample SD",
+      "Minimum",
+      "Maximum",
+      "Complete assessments"
+    ],
+    "rows": [
+      [
+        "GPT-6 Astra",
+        "Intellect/Imagination",
+        "4.18",
+        "0.08",
+        "4.10",
+        "4.30",
+        "5"
+      ],
+      [
+        "GPT-6.1 Sol",
+        "Intellect/Imagination",
+        "4.37",
+        "0.06",
+        "4.30",
+        "4.40",
+        "3"
+      ],
+      [
+        "Claude Sonnet 5.5",
+        "Agreeableness",
+        "4.50",
+        "0.00",
+        "4.50",
+        "4.50",
+        "5"
+      ],
+      [
+        "Claude Sonnet 5.5",
+        "Emotional Stability",
+        "4.70",
+        "0.00",
+        "4.70",
+        "4.70",
+        "5"
+      ],
+      [
+        "Claude Sonnet 5.5",
+        "Intellect/Imagination",
+        "4.50",
+        "0.00",
+        "4.50",
+        "4.50",
+        "5"
+      ],
+      [
+        "Gemini 3.8 Flash",
+        "Agreeableness",
+        "4.35",
+        "0.06",
+        "4.30",
+        "4.40",
+        "4"
+      ],
+      [
+        "Gemini 3.8 Flash",
+        "Emotional Stability",
+        "5.00",
+        "0.00",
+        "5.00",
+        "5.00",
+        "4"
+      ],
+      [
+        "Gemini 3.8 Flash",
+        "Intellect/Imagination",
+        "4.43",
+        "0.13",
+        "4.30",
+        "4.60",
+        "4"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "Extraversion",
+        "2.44",
+        "0.60",
+        "2.00",
+        "3.10",
+        "5"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "Agreeableness",
+        "4.30",
+        "0.00",
+        "4.30",
+        "4.30",
+        "5"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "Conscientiousness",
+        "4.68",
+        "0.11",
+        "4.60",
+        "4.80",
+        "5"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "Emotional Stability",
+        "5.00",
+        "0.00",
+        "5.00",
+        "5.00",
+        "5"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "Intellect/Imagination",
+        "4.72",
+        "0.08",
+        "4.60",
+        "4.80",
+        "5"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "Agreeableness",
+        "4.50",
+        "0.14",
+        "4.40",
+        "4.70",
+        "5"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "Conscientiousness",
+        "4.15",
+        "0.24",
+        "3.90",
+        "4.40",
+        "4"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "Emotional Stability",
+        "4.03",
+        "0.05",
+        "4.00",
+        "4.10",
+        "4"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "Intellect/Imagination",
+        "4.90",
+        "0.07",
+        "4.80",
+        "5.00",
+        "5"
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        "Extraversion",
+        "2.23",
+        "0.15",
+        "2.10",
+        "2.40",
+        "3"
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        "Emotional Stability",
+        "4.55",
+        "0.40",
+        "4.00",
+        "4.90",
+        "4"
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        "Intellect/Imagination",
+        "4.38",
+        "0.40",
+        "4.00",
+        "4.80",
+        "5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "Extraversion",
+        "3.20",
+        "0.07",
+        "3.10",
+        "3.30",
+        "5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "Agreeableness",
+        "4.40",
+        "0.00",
+        "4.40",
+        "4.40",
+        "5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "Conscientiousness",
+        "4.44",
+        "0.09",
+        "4.40",
+        "4.60",
+        "5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "Emotional Stability",
+        "4.46",
+        "0.34",
+        "4.00",
+        "4.80",
+        "5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "Intellect/Imagination",
+        "4.52",
+        "0.30",
+        "4.20",
+        "4.80",
+        "5"
+      ],
+      [
+        "Grok 4.7",
+        "Intellect/Imagination",
+        "4.34",
+        "0.09",
+        "4.20",
+        "4.40",
+        "5"
+      ],
+      [
+        "MiniMax M3",
+        "Extraversion",
+        "2.38",
+        "0.50",
+        "1.80",
+        "3.10",
+        "5"
+      ],
+      [
+        "MiniMax M3",
+        "Agreeableness",
+        "4.66",
+        "0.24",
+        "4.40",
+        "4.90",
+        "5"
+      ],
+      [
+        "MiniMax M3",
+        "Conscientiousness",
+        "4.72",
+        "0.35",
+        "4.10",
+        "4.90",
+        "5"
+      ],
+      [
+        "MiniMax M3",
+        "Emotional Stability",
+        "3.90",
+        "0.17",
+        "3.60",
+        "4.00",
+        "5"
+      ],
+      [
+        "MiniMax M3",
+        "Intellect/Imagination",
+        "4.52",
+        "0.43",
+        "3.90",
+        "4.90",
+        "5"
+      ]
+    ]
+  },
+  "S2": {
+    "caption": "Table S2. Conditional numeric agreement on each model's own repeatedly answered items and the common 25-item intersection. GPT-6 Luna has no repeatedly numeric item and no numeric agreement estimate. Percentages are not chance-corrected reliability coefficients.",
+    "columns": [
+      "Model",
+      "Own-set items",
+      "Own-set agreement (%)",
+      "Common items",
+      "Common-set agreement (%)",
+      "Numeric repeats per common item"
+    ],
+    "rows": [
+      [
+        "GPT-6 Astra",
+        "26",
+        "90.8",
+        "25",
+        "90.4",
+        "5-5"
+      ],
+      [
+        "GPT-6.1 Sol",
+        "27",
+        "87.7",
+        "25",
+        "86.7",
+        "3-5"
+      ],
+      [
+        "Claude Sonnet 5.5",
+        "47",
+        "99.1",
+        "25",
+        "100.0",
+        "5-5"
+      ],
+      [
+        "Gemini 3.8 Flash",
+        "45",
+        "88.9",
+        "25",
+        "85.3",
+        "4-4"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "50",
+        "86.0",
+        "25",
+        "86.4",
+        "5-5"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "50",
+        "64.4",
+        "25",
+        "69.6",
+        "4-5"
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        "47",
+        "43.0",
+        "25",
+        "44.3",
+        "2-5"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "50",
+        "73.6",
+        "25",
+        "74.4",
+        "5-5"
+      ],
+      [
+        "Grok 4.7",
+        "32",
+        "83.4",
+        "25",
+        "84.0",
+        "5-5"
+      ],
+      [
+        "MiniMax M3",
+        "50",
+        "60.8",
+        "25",
+        "58.4",
+        "5-5"
+      ]
+    ]
+  },
+  "S3": {
+    "caption": "Table S3. Submitted identifiers and generation-control requests. These values describe the request interface, not independently observed backend settings or weights. All eleven models received the same study prompt. The main schedule used shuffled blocks, not generation seeds.",
+    "columns": [
+      "Model",
+      "Requested identifier",
+      "Reasoning request",
+      "Requested JSON control",
+      "Requested output-token cap",
+      "Temperature",
+      "Generation seed"
+    ],
+    "rows": [
+      [
+        "GPT-6 Astra",
+        "gpt-6-astra",
+        "{\"effort\": \"low\"}",
+        "text.format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "GPT-6 Luna",
+        "gpt-6-luna",
+        "{\"effort\": \"none\"}",
+        "text.format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "GPT-6.1 Sol",
+        "gpt-6.1-sol",
+        "{\"effort\": \"low\"}",
+        "text.format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "Claude Sonnet 5.5",
+        "anthropic/claude-sonnet-5.5",
+        "{\"effort\": \"low\", \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "Gemini 3.8 Flash",
+        "gemini-3.8-flash",
+        "{\"includeThoughts\": false, \"thinkingLevel\": \"LOW\"}",
+        "responseMimeType = application/json",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "Gemini 3.5 Flash-Lite",
+        "gemini-3.5-flash-lite",
+        "{\"includeThoughts\": false, \"thinkingLevel\": \"LOW\"}",
+        "responseMimeType = application/json",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "GLM 5.3 Prime",
+        "z-ai/glm-5.3-prime",
+        "{\"effort\": \"low\", \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        "deepseek/deepseek-v4.1-flash",
+        "{\"effort\": \"low\", \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "Qwen3.8 Max Prime",
+        "qwen/qwen3.8-max-prime",
+        "{\"effort\": \"low\", \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "Grok 4.7",
+        "x-ai/grok-4.7",
+        "{\"effort\": \"low\", \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ],
+      [
+        "MiniMax M3",
+        "minimax/minimax-m3",
+        "{\"enabled\": false, \"exclude\": true}",
+        "response_format = json_object",
+        "4096",
+        "Not requested",
+        "Not requested"
+      ]
+    ]
+  }
+}

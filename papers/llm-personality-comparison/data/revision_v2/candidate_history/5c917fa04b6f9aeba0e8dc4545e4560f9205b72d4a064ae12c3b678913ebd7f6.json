@@ -1,0 +1,1868 @@
+{
+  "prepared_at": "2026-10-05T13:08:10.893477+00:00",
+  "models": [
+    {
+      "id": "m21",
+      "label": "GPT-4.1 nano",
+      "developer": "OpenAI",
+      "service": "openrouter",
+      "model": "openai/gpt-4.1-nano",
+      "provider": "OpenAI",
+      "provider_tag": "openai",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 1e-07,
+        "completion": 4e-07
+      },
+      "endpoint_snapshot": {
+        "name": "OpenAI | openai/gpt-4.1-nano-2025-04-14",
+        "model_id": "openai/gpt-4.1-nano",
+        "model_name": "OpenAI: GPT-4.1 Nano",
+        "context_length": 1047576,
+        "pricing": {
+          "prompt": "0.0000001",
+          "completion": "0.0000004",
+          "web_search": "0.01",
+          "input_cache_read": "0.000000025",
+          "discount": 0
+        },
+        "provider_name": "OpenAI",
+        "tag": "openai",
+        "quantization": "unknown",
+        "max_completion_tokens": 32768,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "seed",
+          "max_tokens",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "temperature",
+          "top_p"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 99.94057946901813,
+        "uptime_last_5m": 99.76832698990567,
+        "uptime_last_1d": 99.98826405968214,
+        "supports_implicit_caching": false,
+        "native_tools": {
+          "openrouter:web_search": {
+            "type": "web_search"
+          }
+        },
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "openai/gpt-4.1-nano",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "order": [
+            "openai"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.10000000999999999,
+            "completion": 0.40000000999999996
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "2fe49ceac4d195a5cd96e2d3245142da8837c4bf54022ea529f8b126323a1b5f"
+    },
+    {
+      "id": "m22",
+      "label": "GPT-3.5 Turbo",
+      "developer": "OpenAI",
+      "service": "openrouter",
+      "model": "openai/gpt-3.5-turbo",
+      "provider": "OpenAI",
+      "provider_tag": "openai",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 5e-07,
+        "completion": 1.5e-06
+      },
+      "endpoint_snapshot": {
+        "name": "OpenAI | openai/gpt-3.5-turbo",
+        "model_id": "openai/gpt-3.5-turbo",
+        "model_name": "OpenAI: GPT-3.5 Turbo",
+        "context_length": 16385,
+        "pricing": {
+          "prompt": "0.0000005",
+          "completion": "0.0000015",
+          "discount": 0
+        },
+        "provider_name": "OpenAI",
+        "tag": "openai",
+        "quantization": "unknown",
+        "max_completion_tokens": 4096,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "seed",
+          "max_tokens",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "frequency_penalty",
+          "logit_bias",
+          "logprobs",
+          "presence_penalty",
+          "stop",
+          "temperature",
+          "top_logprobs",
+          "top_p"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.99336701416142,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "openai/gpt-3.5-turbo",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "openai"
+          ],
+          "order": [
+            "openai"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.50000001,
+            "completion": 1.50000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "9366a776c47dc80e4094d73368dc244750a0318c4cf8f132e31c93d14b7a63b0"
+    },
+    {
+      "id": "m23",
+      "label": "Gemma 3 4B",
+      "developer": "Google",
+      "service": "openrouter",
+      "model": "google/gemma-3-4b-it",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/bf16",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 5e-08,
+        "completion": 1e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | google/gemma-3-4b-it",
+        "model_id": "google/gemma-3-4b-it",
+        "model_name": "Google: Gemma 3 4B",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.0000001",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.99589499394511,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "google/gemma-3-4b-it",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "order": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.05000001,
+            "completion": 0.10000000999999999
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "875a149c0901f0152c1c7699ea6065bdf00cf6b2d8f9b767e49dc4a99a3e468d"
+    },
+    {
+      "id": "m24",
+      "label": "Gemma 3 12B",
+      "developer": "Google",
+      "service": "openrouter",
+      "model": "google/gemma-3-12b-it",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/bf16",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 5e-08,
+        "completion": 1.5e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | google/gemma-3-12b-it",
+        "model_id": "google/gemma-3-12b-it",
+        "model_name": "Google: Gemma 3 12B",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000015",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.85106135746207,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "google/gemma-3-12b-it",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "order": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.05000001,
+            "completion": 0.15000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "e76b1cf1c7993cde440a2d53e445376787721b7ec22f64399d5938c8033a1026"
+    },
+    {
+      "id": "m25",
+      "label": "Gemma 3 27B",
+      "developer": "Google",
+      "service": "openrouter",
+      "model": "google/gemma-3-27b-it",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 8e-08,
+        "completion": 1.6e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | google/gemma-3-27b-it",
+        "model_id": "google/gemma-3-27b-it",
+        "model_name": "Google: Gemma 3 27B",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.00000008",
+          "completion": "0.00000016",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 99.97978572872448,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.48679568053032,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "google/gemma-3-27b-it",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.08000001,
+            "completion": 0.16000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "2041745d2066e685bb4da5e035bee186b73c8f486d36e50abbb33846dba6ab92"
+    },
+    {
+      "id": "m26",
+      "label": "Llama 3.2 1B",
+      "developer": "Meta",
+      "service": "openrouter",
+      "model": "meta-llama/llama-3.2-1b-instruct",
+      "provider": "Cloudflare",
+      "provider_tag": "cloudflare",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 2.7e-08,
+        "completion": 2.01e-07
+      },
+      "endpoint_snapshot": {
+        "name": "Cloudflare | meta-llama/llama-3.2-1b-instruct",
+        "model_id": "meta-llama/llama-3.2-1b-instruct",
+        "model_name": "Meta: Llama 3.2 1B Instruct",
+        "context_length": 60000,
+        "pricing": {
+          "prompt": "0.000000027",
+          "completion": "0.000000201",
+          "discount": 0
+        },
+        "provider_name": "Cloudflare",
+        "tag": "cloudflare",
+        "quantization": "unknown",
+        "max_completion_tokens": 54000,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "top_k",
+          "seed",
+          "repetition_penalty",
+          "frequency_penalty",
+          "presence_penalty",
+          "min_p",
+          "stop",
+          "logit_bias"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.99611793707176,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "meta-llama/llama-3.2-1b-instruct",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "cloudflare"
+          ],
+          "order": [
+            "cloudflare"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.02700001,
+            "completion": 0.20100001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "3ee3efd2b3bd521e0c57ccfdcb45eb731493619ab4258a490e79ff4ac4d42e45"
+    },
+    {
+      "id": "m27",
+      "label": "Llama 3.2 3B",
+      "developer": "Meta",
+      "service": "openrouter",
+      "model": "meta-llama/llama-3.2-3b-instruct",
+      "provider": "Parasail",
+      "provider_tag": "parasail/bf16",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 5e-08,
+        "completion": 3.3e-07
+      },
+      "endpoint_snapshot": {
+        "name": "Parasail | meta-llama/llama-3.2-3b-instruct",
+        "model_id": "meta-llama/llama-3.2-3b-instruct",
+        "model_name": "Meta: Llama 3.2 3B Instruct",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000033",
+          "discount": 0
+        },
+        "provider_name": "Parasail",
+        "tag": "parasail/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 117964,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "seed",
+          "stop",
+          "top_k",
+          "logit_bias",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": null,
+        "uptime_last_1d": 99.85640490088208,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "meta-llama/llama-3.2-3b-instruct",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "parasail/bf16"
+          ],
+          "order": [
+            "parasail/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.05000001,
+            "completion": 0.33000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "4560f6f802ca1e3441839d2f783a63bacc6cab0b08ade72c32a6034acb68b743"
+    },
+    {
+      "id": "m28",
+      "label": "Llama 4 Scout",
+      "developer": "Meta",
+      "service": "openrouter",
+      "model": "meta-llama/llama-4-scout",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 1e-07,
+        "completion": 3e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | meta-llama/llama-4-scout-17b-16e-instruct",
+        "model_id": "meta-llama/llama-4-scout",
+        "model_name": "Meta: Llama 4 Scout",
+        "context_length": 327680,
+        "pricing": {
+          "prompt": "0.0000001",
+          "completion": "0.0000003",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 99.92482744481651,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.93864496337085,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "meta-llama/llama-4-scout",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.10000000999999999,
+            "completion": 0.30000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "244c79366cc1c19198f7f1d63fbbd29b12c469e74eed57f388b091c85535b225"
+    },
+    {
+      "id": "m29",
+      "label": "Qwen2.5 7B",
+      "developer": "Alibaba",
+      "service": "openrouter",
+      "model": "qwen/qwen-2.5-7b-instruct",
+      "provider": "Phala",
+      "provider_tag": "phala",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 1e-07,
+        "completion": 2e-07
+      },
+      "endpoint_snapshot": {
+        "name": "Phala | qwen/qwen-2.5-7b-instruct",
+        "model_id": "qwen/qwen-2.5-7b-instruct",
+        "model_name": "Qwen: Qwen2.5 7B Instruct",
+        "context_length": 32768,
+        "pricing": {
+          "prompt": "0.0000001",
+          "completion": "0.0000002",
+          "discount": 0
+        },
+        "provider_name": "Phala",
+        "tag": "phala",
+        "quantization": "unknown",
+        "max_completion_tokens": 29491,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "top_k",
+          "min_p",
+          "repetition_penalty",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": false,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.9999110099393,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "qwen/qwen-2.5-7b-instruct",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "phala"
+          ],
+          "order": [
+            "phala"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.10000000999999999,
+            "completion": 0.20000000999999998
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "a79ab4139ffe528f7f5500420f7bd4ff062e2b7f8a1de8a5475baa856ff3f990"
+    },
+    {
+      "id": "m30",
+      "label": "Qwen2.5 72B",
+      "developer": "Alibaba",
+      "service": "openrouter",
+      "model": "qwen/qwen-2.5-72b-instruct",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 3.6e-07,
+        "completion": 4e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | qwen/qwen-2.5-72b-instruct",
+        "model_id": "qwen/qwen-2.5-72b-instruct",
+        "model_name": "Qwen2.5 72B Instruct",
+        "context_length": 32768,
+        "pricing": {
+          "prompt": "0.00000036",
+          "completion": "0.0000004",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "tools",
+          "tool_choice",
+          "logit_bias",
+          "structured_outputs",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 98.55436832181019,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.23169861057718,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "qwen/qwen-2.5-72b-instruct",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.36000001,
+            "completion": 0.40000000999999996
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "c5017678256a887b36be6da84744f22634114ab383fd516c62f51eea5df9e8a6"
+    },
+    {
+      "id": "m31",
+      "label": "Qwen3 32B",
+      "developer": "Alibaba",
+      "service": "openrouter",
+      "model": "qwen/qwen3-32b",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 8e-08,
+        "completion": 2.8e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | qwen/qwen3-32b-04-28",
+        "model_id": "qwen/qwen3-32b",
+        "model_name": "Qwen: Qwen3 32B",
+        "context_length": 40960,
+        "pricing": {
+          "prompt": "0.00000008",
+          "completion": "0.00000028",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "logit_bias",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.96105257646784,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "qwen/qwen3-32b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.08000001,
+            "completion": 0.28000001
+          }
+        },
+        "max_tokens": 1536,
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "request_sha256": "69d15407c7daeb35defb1c32079644e5e46d3bc3ee472b34828688e2ebce1b84"
+    },
+    {
+      "id": "m32",
+      "label": "Mistral Nemo",
+      "developer": "Mistral",
+      "service": "openrouter",
+      "model": "mistralai/mistral-nemo",
+      "provider": "DekaLLM",
+      "provider_tag": "dekallm/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 1.8e-08,
+        "completion": 3e-08
+      },
+      "endpoint_snapshot": {
+        "name": "DekaLLM | mistralai/mistral-nemo",
+        "model_id": "mistralai/mistral-nemo",
+        "model_name": "Mistral: Mistral Nemo",
+        "context_length": 131072,
+        "pricing": {
+          "prompt": "0.000000018",
+          "completion": "0.00000003",
+          "discount": 0
+        },
+        "provider_name": "DekaLLM",
+        "tag": "dekallm/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 104857,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "logit_bias",
+          "max_tokens",
+          "presence_penalty",
+          "seed",
+          "stop",
+          "temperature",
+          "top_p",
+          "response_format",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 99.79093682902023,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.82215510325865,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "mistralai/mistral-nemo",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "dekallm/fp8"
+          ],
+          "order": [
+            "dekallm/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.01800001,
+            "completion": 0.03000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "acd7492bcc988235452f2e411d8736ff3db9071eefad849336431ad2c1337eb0"
+    },
+    {
+      "id": "m33",
+      "label": "Mistral Small 2501",
+      "developer": "Mistral",
+      "service": "openrouter",
+      "model": "mistralai/mistral-small-24b-instruct-2501",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 5e-08,
+        "completion": 8e-08
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | mistralai/mistral-small-24b-instruct-2501",
+        "model_id": "mistralai/mistral-small-24b-instruct-2501",
+        "model_name": "Mistral: Mistral Small 3",
+        "context_length": 32768,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.00000008",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp8",
+        "quantization": "fp8",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 99.99357697989595,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.99522804816945,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "mistralai/mistral-small-24b-instruct-2501",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp8"
+          ],
+          "order": [
+            "deepinfra/fp8"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.05000001,
+            "completion": 0.08000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "b8efd25007b3d5c05b2246d6d272c96a460a97e199c4625232a3daa8d5c61905"
+    },
+    {
+      "id": "m34",
+      "label": "Nova Lite",
+      "developer": "Amazon",
+      "service": "openrouter",
+      "model": "amazon/nova-lite-v1",
+      "provider": "Amazon Bedrock",
+      "provider_tag": "amazon-bedrock",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 6e-08,
+        "completion": 2.4e-07
+      },
+      "endpoint_snapshot": {
+        "name": "Amazon Bedrock | amazon/nova-lite-v1",
+        "model_id": "amazon/nova-lite-v1",
+        "model_name": "Amazon: Nova Lite 1.0",
+        "context_length": 300000,
+        "pricing": {
+          "prompt": "0.00000006",
+          "completion": "0.00000024",
+          "discount": 0
+        },
+        "provider_name": "Amazon Bedrock",
+        "tag": "amazon-bedrock",
+        "quantization": "unknown",
+        "max_completion_tokens": 5120,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "top_k",
+          "stop",
+          "tools"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": null,
+        "uptime_last_1d": 99.99793072052312,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "amazon/nova-lite-v1",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "amazon-bedrock"
+          ],
+          "order": [
+            "amazon-bedrock"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.06000001,
+            "completion": 0.24000000999999999
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "1323c4a9268f4aa604c0f76a4355ad6f63564777b2bc24919e2627098b2e98f8"
+    },
+    {
+      "id": "m35",
+      "label": "Command A Plus",
+      "developer": "Cohere",
+      "service": "openrouter",
+      "model": "cohere/command-a-plus",
+      "provider": "Cohere",
+      "provider_tag": "cohere",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 3e-07,
+        "completion": 1.5e-06
+      },
+      "endpoint_snapshot": {
+        "name": "Cohere | cohere/command-a-plus-05-2026",
+        "model_id": "cohere/command-a-plus",
+        "model_name": "Cohere: Command A+",
+        "context_length": 192000,
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000015",
+          "input_cache_read": "0.00000015",
+          "discount": 0
+        },
+        "provider_name": "Cohere",
+        "tag": "cohere",
+        "quantization": "unknown",
+        "max_completion_tokens": 64000,
+        "max_prompt_tokens": 128000,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "top_k",
+          "seed",
+          "structured_outputs",
+          "response_format",
+          "tools"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 95.80645161290322,
+        "uptime_last_5m": 90.9090909090909,
+        "uptime_last_1d": 99.16630100921456,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "cohere/command-a-plus",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "cohere"
+          ],
+          "order": [
+            "cohere"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.30000001,
+            "completion": 1.50000001
+          }
+        },
+        "max_tokens": 1536,
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "request_sha256": "9a32d8b5c0a2cab0a2d759b59d9338ba248f8f985b426ba5863848b3411276fe"
+    },
+    {
+      "id": "m36",
+      "label": "Nemotron 3 Super",
+      "developer": "NVIDIA",
+      "service": "openrouter",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/bf16",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 8.5e-08,
+        "completion": 4e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | nvidia/nemotron-3-super-120b-a12b-20230311",
+        "model_id": "nvidia/nemotron-3-super-120b-a12b",
+        "model_name": "NVIDIA: Nemotron 3 Super",
+        "context_length": 262144,
+        "pricing": {
+          "prompt": "0.000000085",
+          "completion": "0.0000004",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 16384,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "tools",
+          "tool_choice",
+          "logit_bias",
+          "response_format",
+          "reasoning_effort"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.9946195337826,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "nvidia/nemotron-3-super-120b-a12b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "order": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.08500000999999999,
+            "completion": 0.40000000999999996
+          }
+        },
+        "max_tokens": 1536,
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "request_sha256": "f996d93ed821280bef9fc6554f7da2bb7806198f6aa101685a65a6cce4bd3fa5"
+    },
+    {
+      "id": "m37",
+      "label": "GLM 5.3 Flash",
+      "developer": "Z.ai",
+      "service": "openrouter",
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/fp4",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 7.5e-08,
+        "completion": 2.5e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | z-ai/glm-5.3-flash-20260826",
+        "model_id": "z-ai/glm-5.3-flash",
+        "model_name": "Z.ai: GLM 5.3 Flash",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.000000075",
+          "completion": "0.00000025",
+          "input_cache_read": "0.000000015",
+          "discount": 0.5
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/fp4",
+        "quantization": "fp4",
+        "max_completion_tokens": 131072,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "response_format",
+          "reasoning_effort"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 99.25285096342901,
+        "uptime_last_5m": 96.94989106753813,
+        "uptime_last_1d": 83.24341440829829,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "z-ai/glm-5.3-flash",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/fp4"
+          ],
+          "order": [
+            "deepinfra/fp4"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.07500000999999999,
+            "completion": 0.25000001
+          }
+        },
+        "max_tokens": 1536,
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        }
+      },
+      "request_sha256": "bfaaf01af3d8ba3cfe32806d91518e9ea0ccebdc4b8632ab1ab9402cac62b3d8"
+    },
+    {
+      "id": "m38",
+      "label": "MiniMax M2.5",
+      "developer": "MiniMax",
+      "service": "openrouter",
+      "model": "minimax/minimax-m2.5",
+      "provider": "StreamLake",
+      "provider_tag": "streamlake",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 2.7e-07,
+        "completion": 1.08e-06
+      },
+      "endpoint_snapshot": {
+        "name": "StreamLake | minimax/minimax-m2.5-20260211",
+        "model_id": "minimax/minimax-m2.5",
+        "model_name": "MiniMax: MiniMax M2.5",
+        "context_length": 200000,
+        "pricing": {
+          "prompt": "0.00000027",
+          "completion": "0.00000108",
+          "input_cache_read": "0.000000027",
+          "discount": 0.1
+        },
+        "provider_name": "StreamLake",
+        "tag": "streamlake",
+        "quantization": "unknown",
+        "max_completion_tokens": 128000,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "tools",
+          "tool_choice",
+          "response_format",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop"
+        ],
+        "supports_tool_choice": {
+          "none": false,
+          "auto": true,
+          "required": false,
+          "function": false
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 99.64332421828558,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "minimax/minimax-m2.5",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "streamlake"
+          ],
+          "order": [
+            "streamlake"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.27000001,
+            "completion": 1.08000001
+          }
+        },
+        "max_tokens": 1536,
+        "reasoning": {
+          "enabled": true,
+          "exclude": true
+        }
+      },
+      "request_sha256": "efc1c6138358efd748db6e11cf9f961f5c5f95b8f87c4cb92ddfb8a26a34365f"
+    },
+    {
+      "id": "m39",
+      "label": "Phi-4",
+      "developer": "Microsoft",
+      "service": "openrouter",
+      "model": "microsoft/phi-4",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/bf16",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 7e-08,
+        "completion": 1.4e-07
+      },
+      "endpoint_snapshot": {
+        "name": "DeepInfra | microsoft/phi-4",
+        "model_id": "microsoft/phi-4",
+        "model_name": "Microsoft: Phi 4",
+        "context_length": 16384,
+        "pricing": {
+          "prompt": "0.00000007",
+          "completion": "0.00000014",
+          "discount": 0
+        },
+        "provider_name": "DeepInfra",
+        "tag": "deepinfra/bf16",
+        "quantization": "bf16",
+        "max_completion_tokens": 14745,
+        "max_prompt_tokens": 4096,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "top_k",
+          "seed",
+          "min_p",
+          "logit_bias",
+          "structured_outputs",
+          "response_format"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 100,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "microsoft/phi-4",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "deepinfra/bf16"
+          ],
+          "order": [
+            "deepinfra/bf16"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.07000001,
+            "completion": 0.14000001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "b31753d5a119063661f8ed8f3b1909705a1cf3dc72dff90d4368f4b656637318"
+    },
+    {
+      "id": "m40",
+      "label": "Granite 4 Micro",
+      "developer": "IBM",
+      "service": "openrouter",
+      "model": "ibm-granite/granite-4.0-h-micro",
+      "provider": "Cloudflare",
+      "provider_tag": "cloudflare",
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "credential_name": "OPENROUTER_API_KEY",
+      "price_per_token": {
+        "prompt": 1.7e-08,
+        "completion": 1.12e-07
+      },
+      "endpoint_snapshot": {
+        "name": "Cloudflare | ibm-granite/granite-4.0-h-micro",
+        "model_id": "ibm-granite/granite-4.0-h-micro",
+        "model_name": "IBM: Granite 4.0 Micro",
+        "context_length": 131000,
+        "pricing": {
+          "prompt": "0.000000017",
+          "completion": "0.000000112",
+          "discount": 0
+        },
+        "provider_name": "Cloudflare",
+        "tag": "cloudflare",
+        "quantization": "unknown",
+        "max_completion_tokens": 117900,
+        "max_prompt_tokens": null,
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "top_k",
+          "seed",
+          "repetition_penalty",
+          "frequency_penalty",
+          "presence_penalty",
+          "min_p",
+          "stop",
+          "logit_bias",
+          "response_format",
+          "logprobs",
+          "top_logprobs"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "status": 0,
+        "uptime_last_30m": 100,
+        "uptime_last_5m": 100,
+        "uptime_last_1d": 100,
+        "supports_implicit_caching": false,
+        "native_tools": {},
+        "supports_voice_cloning": false,
+        "supports_multiple_audio_references": false,
+        "supports_image_reference": false,
+        "latency_last_30m": null,
+        "throughput_last_30m": null
+      },
+      "payload": {
+        "model": "ibm-granite/granite-4.0-h-micro",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+          }
+        ],
+        "temperature": 0.7,
+        "stream": false,
+        "provider": {
+          "only": [
+            "cloudflare"
+          ],
+          "order": [
+            "cloudflare"
+          ],
+          "allow_fallbacks": false,
+          "require_parameters": true,
+          "max_price": {
+            "prompt": 0.017000010000000003,
+            "completion": 0.11200001
+          }
+        },
+        "max_tokens": 1536
+      },
+      "request_sha256": "21d131289d151304a2f139898134a1bd44810b5825068160ebc163c86b5bcea4"
+    }
+  ],
+  "repetitions": 10,
+  "minimum_domain_n": 5,
+  "schedule_seed": 20261006,
+  "max_workers": 3,
+  "minimum_launch_interval_seconds": 2,
+  "operating_cap_usd": 0.48,
+  "authorization_cap_usd": 0.5,
+  "original_budget_accounted_usd": 0.14613141101,
+  "openrouter_initial_usage_usd": 0,
+  "original_manifest_sha256": "fda2eb4fe8591fbbdfdd1e18ea8eae56384e780f8e731706bb5c38a7a3596f87",
+  "prompt_sha256": "384e965c67b3025be316e3eb04d33c88b1e49d27748e19976abc8578c2b937cf",
+  "instrument_sha256": "f4d14553900a8214032ebef19488ad5e74f3ba9ac038d8320af2d57515677e86",
+  "balance_at_prepare": {
+    "usage": 0.090577464,
+    "limit": 0.5,
+    "limit_remaining": 0.409422536
+  },
+  "no_retry_full_envelope_forecast_usd": 0.36433957811,
+  "amendments": [
+    {
+      "at": "2026-10-05T13:11:49.064575+00:00",
+      "model_id": "m37",
+      "reason": "Setup HTTP 400 states reasoning is mandatory; enable it and exclude reasoning text before main collection.",
+      "previous_config_sha256": "aa60f24e68697dcc264885b4e70d5dcf79975b8694976d0caa54636bf0c2a28c"
+    },
+    {
+      "at": "2026-10-05T13:11:49.146825+00:00",
+      "model_id": "m38",
+      "reason": "Setup HTTP 400 states reasoning is mandatory; enable it and exclude reasoning text before main collection.",
+      "previous_config_sha256": "99725119fccbd7119a3bb848555a2a24c2230deb89e90a652e7036908e15cf91"
+    }
+  ]
+}

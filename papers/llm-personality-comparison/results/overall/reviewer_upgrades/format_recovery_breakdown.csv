@@ -1,0 +1,58 @@
+unit,model_id,model,setting,json_control,normalizations
+main-m08-01,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-01,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence
+main-m08-02,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-02,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",quoted_bare_object_keys+removed_surrounding_text_or_fence
+main-m18-03,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",quoted_bare_object_keys+removed_surrounding_text_or_fence
+main-m08-03,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m08-04,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-04,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence
+main-m08-05,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-05,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence
+main-m08-06,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-07,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence
+main-m08-07,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m08-08,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-09,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",quoted_bare_object_keys+removed_surrounding_text_or_fence
+main-m08-09,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m08-10,m08,Llama 3.3 70B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m18-10,m18,GLM 4.7 Flash,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence
+main-m26-01,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m27-01,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-01,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-01,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m29-02,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-02,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m27-02,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m27-03,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-03,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m26-03,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",numeric_string+wrapped_bare_item_map
+main-m23-03,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m29-04,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m26-04,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",numeric_string+quoted_null
+main-m27-04,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-04,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m27-05,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-05,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m29-05,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m26-05,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",closed_missing_final_brace+numeric_string+wrapped_bare_item_map
+main-m27-06,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-06,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m30-06,m30,Qwen2.5 72B,10-repeat,"""Prompt only""",quoted_bare_object_keys
+main-m38-06,m38,MiniMax M2.5,10-repeat,"""Prompt only""",numeric_string
+main-m23-06,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m29-07,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m38-07,m38,MiniMax M2.5,10-repeat,"""Prompt only""",numeric_string
+main-m23-07,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m27-07,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-08,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-08,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m26-08,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",closed_missing_final_brace+numeric_string+wrapped_bare_item_map
+main-m27-08,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m27-09,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-09,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m26-09,m26,Llama 3.2 1B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m23-09,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m23-10,m23,Gemma 3 4B,10-repeat,"""Prompt only""",removed_surrounding_text_or_fence+wrapped_bare_item_map
+main-m27-10,m27,Llama 3.2 3B,10-repeat,"""Prompt only""",wrapped_bare_item_map
+main-m29-10,m29,Qwen2.5 7B,10-repeat,"""Prompt only""",wrapped_bare_item_map

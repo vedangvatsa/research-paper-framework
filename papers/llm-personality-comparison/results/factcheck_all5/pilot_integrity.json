@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-10-12T20:04:35.782266+00:00",
+  "planned_main": 45,
+  "recorded_main": 43,
+  "independent_main_statuses": {
+    "valid": 42,
+    "unusable": 1
+  },
+  "unsent_units": [
+    "main-m55-C-03",
+    "main-m55-B-03"
+  ],
+  "request_records_checked": 51,
+  "literal_reader_agrees": true,
+  "frozen_sources_and_schedule_verified": true,
+  "additional_conservative_usd": "0.285703614425",
+  "cumulative_conservative_usd": "1.22802726903500000181",
+  "scope": "Integrity and accounting of retained partial records only; the experiment remains unfinished and no final condition-effect finding is asserted"
+}

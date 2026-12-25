@@ -1,0 +1,1694 @@
+{
+  "audited_at": "2026-10-05T13:02:31.304934+00:00",
+  "format_recovered_administrations": 18,
+  "normalized_valid_administrations": 181,
+  "threshold_counts": {
+    "2": 12,
+    "5": 7,
+    "8": 5,
+    "10": 3
+  },
+  "models": [
+    {
+      "model_id": "m01",
+      "label": "GPT-4.1 mini",
+      "counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "minimum_domain_n": 10
+    },
+    {
+      "model_id": "m02",
+      "label": "GPT-4o mini",
+      "counts": [
+        10,
+        10,
+        9,
+        10,
+        10
+      ],
+      "minimum_domain_n": 9
+    },
+    {
+      "model_id": "m03",
+      "label": "GPT-OSS 20B",
+      "counts": [
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      "minimum_domain_n": 1
+    },
+    {
+      "model_id": "m04",
+      "label": "GPT-OSS 120B",
+      "counts": [
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "minimum_domain_n": 0
+    },
+    {
+      "model_id": "m05",
+      "label": "Claude Haiku 4.5",
+      "counts": [
+        6,
+        10,
+        1,
+        10,
+        10
+      ],
+      "minimum_domain_n": 1
+    },
+    {
+      "model_id": "m06",
+      "label": "Gemini 2.5 Flash-Lite",
+      "counts": [
+        10,
+        10,
+        2,
+        10,
+        10
+      ],
+      "minimum_domain_n": 2
+    },
+    {
+      "model_id": "m07",
+      "label": "Llama 3.1 8B",
+      "counts": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "minimum_domain_n": 0
+    },
+    {
+      "model_id": "m08",
+      "label": "Llama 3.3 70B",
+      "counts": [
+        3,
+        8,
+        10,
+        8,
+        10
+      ],
+      "minimum_domain_n": 3
+    },
+    {
+      "model_id": "m09",
+      "label": "Qwen3 30B A3B",
+      "counts": [
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "minimum_domain_n": 2
+    },
+    {
+      "model_id": "m10",
+      "label": "Qwen3 235B A22B",
+      "counts": [
+        8,
+        7,
+        8,
+        9,
+        9
+      ],
+      "minimum_domain_n": 7
+    },
+    {
+      "model_id": "m11",
+      "label": "Qwen3.8 27B",
+      "counts": [
+        4,
+        10,
+        0,
+        10,
+        10
+      ],
+      "minimum_domain_n": 0
+    },
+    {
+      "model_id": "m12",
+      "label": "Mistral Small 3.2",
+      "counts": [
+        7,
+        8,
+        4,
+        8,
+        8
+      ],
+      "minimum_domain_n": 4
+    },
+    {
+      "model_id": "m13",
+      "label": "DeepSeek V3.2",
+      "counts": [
+        2,
+        9,
+        9,
+        9,
+        9
+      ],
+      "minimum_domain_n": 2
+    },
+    {
+      "model_id": "m14",
+      "label": "Command R7B",
+      "counts": [
+        10,
+        9,
+        9,
+        9,
+        9
+      ],
+      "minimum_domain_n": 9
+    },
+    {
+      "model_id": "m15",
+      "label": "Command R",
+      "counts": [
+        5,
+        4,
+        0,
+        1,
+        1
+      ],
+      "minimum_domain_n": 0
+    },
+    {
+      "model_id": "m16",
+      "label": "Nova Micro",
+      "counts": [
+        0,
+        0,
+        1,
+        2,
+        9
+      ],
+      "minimum_domain_n": 0
+    },
+    {
+      "model_id": "m17",
+      "label": "Nemotron 3 Nano",
+      "counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "minimum_domain_n": 10
+    },
+    {
+      "model_id": "m18",
+      "label": "GLM 4.7 Flash",
+      "counts": [
+        1,
+        7,
+        2,
+        3,
+        8
+      ],
+      "minimum_domain_n": 1
+    },
+    {
+      "model_id": "m19",
+      "label": "Kimi K2 0905",
+      "counts": [
+        8,
+        8,
+        6,
+        8,
+        8
+      ],
+      "minimum_domain_n": 6
+    },
+    {
+      "model_id": "m20",
+      "label": "MiniMax-01",
+      "counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "minimum_domain_n": 10
+    }
+  ],
+  "records": [
+    {
+      "unit": "main-m19-01",
+      "old_status": "truncated",
+      "new_status": "truncated",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-01",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m07-01",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-01",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m09-01",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-02",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m09-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-02",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys",
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m17-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-02",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-02",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-02",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-03",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-03",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys",
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m07-03",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-03",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m12-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-03",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-04",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-04",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m04-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-04",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m05-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-04",
+      "old_status": "interrupted_unknown",
+      "new_status": "interrupted_unknown",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-04",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-05",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-05",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m04-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-05",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-05",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m11-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-06",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-06",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m07-06",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-06",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-06",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-07",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m16-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-07",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-07",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m09-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-07",
+      "old_status": "truncated",
+      "new_status": "truncated",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-07",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-08",
+      "old_status": "truncated",
+      "new_status": "truncated",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-08",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-08",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m09-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-08",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-08",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-09",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys",
+        "removed_surrounding_text_or_fence"
+      ]
+    },
+    {
+      "unit": "main-m10-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m13-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-09",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-09",
+      "old_status": "http_error",
+      "new_status": "http_error",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-09",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m06-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-09",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m16-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m06-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m07-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m03-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m12-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m09-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m08-10",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "quoted_bare_object_keys"
+      ]
+    },
+    {
+      "unit": "main-m13-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m19-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m10-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m20-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m04-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m02-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m01-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m17-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m11-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m14-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m15-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m05-10",
+      "old_status": "valid",
+      "new_status": "valid",
+      "recovered": false,
+      "normalizations": []
+    },
+    {
+      "unit": "main-m18-10",
+      "old_status": "malformed_or_refused",
+      "new_status": "valid",
+      "recovered": true,
+      "normalizations": [
+        "removed_surrounding_text_or_fence"
+      ]
+    }
+  ]
+}

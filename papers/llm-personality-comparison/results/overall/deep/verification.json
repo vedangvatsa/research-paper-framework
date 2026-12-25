@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-25T16:17:02.952838+00:00",
+  "raw_main_responses_reconstructed": 460,
+  "completion_bound_cells": 275,
+  "ordinal_contrasts": 66,
+  "polarity_model_domains": 110,
+  "equal_repeat_profile_cells": 178,
+  "within_setting_pair_comparisons": 1930,
+  "ordinal_all_three_models": 18,
+  "bounded_all_three_models": 26,
+  "all_checks_passed": true,
+  "scope": "Independent finite-data arithmetic, not out-of-sample stability or behavioral validity",
+  "data_sha256": {
+    "polarity_summary.csv": "ccbb76ace96871d3620cf7b0408ae1e9de04a229c53eff838ad467fe894f8fb4",
+    "stability_summary.csv": "e2aa56e349e02ee917e63a71d84a97b8e00e55243a28a00e640cbf7e40a86f42",
+    "pair_stability.csv": "a98aa575f8ff32ea4f3cd31e264f970197aaa9541b2f2a8519233f7a66f6ed11",
+    "ordinal_profiles.csv": "c4fb7097fa549d3e54e05b06e71bd592d46fe761f530c8f09f3b2f95017251f6",
+    "polarity_models.csv": "6a3ba60b9054fde725af2f39fd7540f61a63f135d4973e8949628f33dda50f98",
+    "three_score_subsets.csv": "e3037b3ca41fa6a5853ee5d81e4f9ddf6342746b7d50f5e54ffb8eb636c42030",
+    "completion_bounds.csv": "df823448610b62b4e8d0787dea850d66a98e6dc5c4b65c99bcc4964200369be1",
+    "bounded_directions.csv": "5ccf627e70ff7ff21d8a1b167dfb47e31e1ee7a5c3d14884406f81cc714fcb95"
+  }
+}

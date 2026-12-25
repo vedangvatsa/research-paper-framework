@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-12-25T16:20:19.613460+00:00",
+  "status": "incomplete",
+  "planned_main_administrations": 45,
+  "recorded_main_administrations": 43,
+  "main_statuses": {
+    "valid": 42,
+    "http_error": 1
+  },
+  "unsent_main_administrations": [
+    {
+      "unit": "main-m55-C-03",
+      "model_id": "m55",
+      "condition": "C",
+      "repetition": 3
+    },
+    {
+      "unit": "main-m55-B-03",
+      "model_id": "m55",
+      "condition": "B",
+      "repetition": 3
+    }
+  ],
+  "paid_attempt_records": 51,
+  "phases": {
+    "main": 44,
+    "setup": 7
+  },
+  "additional_conservative_usd": "0.285703614425",
+  "cumulative_conservative_usd": "1.22802726903500000181",
+  "additional_authorization_usd": "1",
+  "remaining_additional_authorization_usd": "0.714296385575",
+  "publication_scope": "Current paper analyzes the completed 460-attempt comparison. This unfinished instruction pilot is retained separately and has no final reported effects."
+}

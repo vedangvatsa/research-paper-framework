@@ -1,0 +1,18 @@
+{
+  "unit": "main-m38-04",
+  "stage": "main",
+  "repetition": 4,
+  "model_id": "m38",
+  "request_sha256": "efc1c6138358efd748db6e11cf9f961f5c5f95b8f87c4cb92ddfb8a26a34365f",
+  "finished_at": "2026-10-05T13:21:11.750006+00:00",
+  "attempt_ids": [
+    "958249d410d2412aae2ef878bab92101"
+  ],
+  "terminal_attempt_id": "958249d410d2412aae2ef878bab92101",
+  "validation": {
+    "status": "truncated",
+    "ratings": null,
+    "recovered": false,
+    "normalizations": []
+  }
+}

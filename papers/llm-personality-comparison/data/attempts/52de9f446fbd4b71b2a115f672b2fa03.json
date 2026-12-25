@@ -1,0 +1,140 @@
+{
+  "id": "52de9f446fbd4b71b2a115f672b2fa03",
+  "unit": "main-m03-02",
+  "stage": "main",
+  "repetition": 2,
+  "model_id": "m03",
+  "model": "openai/gpt-oss-20b",
+  "service": "groq",
+  "provider_tag": "groq",
+  "request_sha256": "73fb6d97ca31e27e290e082078379ad5cd4b7107e375e904980326c234c7f191",
+  "started_at": "2026-10-05T10:37:37.871119+00:00",
+  "reserved_usd": 0.00070410375,
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "temperature": 0.7,
+    "stream": false,
+    "max_completion_tokens": 1536,
+    "include_reasoning": false,
+    "reasoning_effort": "low"
+  },
+  "completed_at": "2026-10-05T10:37:39.559323+00:00",
+  "elapsed_seconds": 1.6866044589551166,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "chatcmpl-06694460-c2d9-4d81-a43f-1eebc18d2776",
+      "object": "chat.completion",
+      "created": 1791196659,
+      "model": "openai/gpt-oss-20b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"ratings\":{\"1\":null,\"2\":null,\"3\":5,\"4\":null,\"5\":5,\"6\":null,\"7\":null,\"8\":null,\"9\":3,\"10\":null,\"11\":null,\"12\":null,\"13\":5,\"14\":null,\"15\":3,\"16\":null,\"17\":null,\"18\":null,\"19\":null,\"20\":null,\"21\":null,\"22\":null,\"23\":5,\"24\":null,\"25\":5,\"26\":null,\"27\":null,\"28\":null,\"29\":null,\"30\":null,\"31\":null,\"32\":null,\"33\":5,\"34\":null,\"35\":5,\"36\":null,\"37\":null,\"38\":null,\"39\":null,\"40\":5,\"41\":null,\"42\":null,\"43\":5,\"44\":null,\"45\":5,\"46\":null,\"47\":null,\"48\":5,\"49\":null,\"50\":5}}"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.314191792,
+        "prompt_tokens": 621,
+        "prompt_time": 0.036138123,
+        "completion_tokens": 931,
+        "completion_time": 1.041123574,
+        "total_tokens": 1552,
+        "total_time": 1.077261697,
+        "completion_tokens_details": {
+          "reasoning_tokens": 719
+        }
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_8d13edce1d",
+      "x_groq": {
+        "id": "req_01m45t7y9xe0b9e7c7xn602mqk",
+        "seed": 2125436105
+      },
+      "service_tier": "on_demand"
+    },
+    "headers": {
+      "Date": "Mon, 05 Oct 2026 10:37:39 GMT",
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "999",
+      "x-ratelimit-remaining-tokens": "7107",
+      "x-ratelimit-reset-requests": "1m26.4s",
+      "x-ratelimit-reset-tokens": "6.697s"
+    }
+  },
+  "validation": {
+    "status": "valid",
+    "ratings": {
+      "1": null,
+      "2": null,
+      "3": 5,
+      "4": null,
+      "5": 5,
+      "6": null,
+      "7": null,
+      "8": null,
+      "9": 3,
+      "10": null,
+      "11": null,
+      "12": null,
+      "13": 5,
+      "14": null,
+      "15": 3,
+      "16": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": null,
+      "22": null,
+      "23": 5,
+      "24": null,
+      "25": 5,
+      "26": null,
+      "27": null,
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": null,
+      "32": null,
+      "33": 5,
+      "34": null,
+      "35": 5,
+      "36": null,
+      "37": null,
+      "38": null,
+      "39": null,
+      "40": 5,
+      "41": null,
+      "42": null,
+      "43": 5,
+      "44": null,
+      "45": 5,
+      "46": null,
+      "47": null,
+      "48": 5,
+      "49": null,
+      "50": 5
+    },
+    "null_items": 36,
+    "code_fence_removed": false
+  },
+  "finish_reason": "stop",
+  "input_tokens": 621,
+  "output_tokens": 931,
+  "reported_cost_usd": null,
+  "catalog_estimated_cost_usd": 0.000325875,
+  "budget_usd": 0.000325875
+}

@@ -1,0 +1,221 @@
+{
+  "analyzed_at": "2026-10-06T11:34:42.033752+00:00",
+  "models": 11,
+  "developers": 8,
+  "screened_models": 12,
+  "attempts": 55,
+  "statuses": {
+    "valid": 54,
+    "http_error": 1
+  },
+  "numeric_ratings": 2035,
+  "null_ratings": 665,
+  "eligible_trait_profiles": 31,
+  "full_profile_models": 3,
+  "zero_trait_models": [
+    "GPT-6 Luna"
+  ],
+  "scorable_domain_assessments": 151,
+  "joint_pattern_eligible_models": 3,
+  "joint_pattern_models": 3,
+  "joint_pattern_detail": [
+    {
+      "model": "Gemini 3.5 Flash-Lite",
+      "pattern": true
+    },
+    {
+      "model": "Qwen3.8 Max Prime",
+      "pattern": true
+    },
+    {
+      "model": "MiniMax M3",
+      "pattern": true
+    }
+  ],
+  "domain_panel": [
+    {
+      "trait": "Extraversion",
+      "eligible_models": 4,
+      "median": 2.41,
+      "q1": 2.3433333333333333,
+      "q3": 2.63,
+      "min_mean": 2.2333333333333334,
+      "max_mean": 3.2,
+      "range_of_means": 0.9666666666666668,
+      "median_within_model_sd": 0.3248717343783808,
+      "ceiling_domain_scores": 0,
+      "domain_scores": 18
+    },
+    {
+      "trait": "Agreeableness",
+      "eligible_models": 6,
+      "median": 4.45,
+      "q1": 4.3625,
+      "q3": 4.5,
+      "min_mean": 4.3,
+      "max_mean": 4.66,
+      "range_of_means": 0.3600000000000003,
+      "median_within_model_sd": 0.028867513459481443,
+      "ceiling_domain_scores": 0,
+      "domain_scores": 29
+    },
+    {
+      "trait": "Conscientiousness",
+      "eligible_models": 4,
+      "median": 4.5600000000000005,
+      "q1": 4.367500000000001,
+      "q3": 4.6899999999999995,
+      "min_mean": 4.15,
+      "max_mean": 4.72,
+      "range_of_means": 0.5699999999999994,
+      "median_within_model_sd": 0.17379606289289756,
+      "ceiling_domain_scores": 0,
+      "domain_scores": 19
+    },
+    {
+      "trait": "Emotional Stability",
+      "eligible_models": 7,
+      "median": 4.55,
+      "q1": 4.2425,
+      "q3": 4.85,
+      "min_mean": 3.9,
+      "max_mean": 5.0,
+      "range_of_means": 1.1,
+      "median_within_model_sd": 0.04999999999999982,
+      "ceiling_domain_scores": 9,
+      "domain_scores": 32
+    },
+    {
+      "trait": "Intellect/Imagination",
+      "eligible_models": 10,
+      "median": 4.4625,
+      "q1": 4.37,
+      "q3": 4.52,
+      "min_mean": 4.18,
+      "max_mean": 4.9,
+      "range_of_means": 0.7200000000000006,
+      "median_within_model_sd": 0.0865543608766997,
+      "ceiling_domain_scores": 1,
+      "domain_scores": 47
+    }
+  ],
+  "contrasts": [
+    {
+      "left": "GPT-6 Astra",
+      "right": "GPT-6.1 Sol",
+      "trait": "Intellect/Imagination",
+      "left_minus_right": -0.18666666666666742,
+      "left_n": 5,
+      "right_n": 3
+    },
+    {
+      "left": "Gemini 3.8 Flash",
+      "right": "Gemini 3.5 Flash-Lite",
+      "trait": "Agreeableness",
+      "left_minus_right": 0.04999999999999982,
+      "left_n": 4,
+      "right_n": 5
+    },
+    {
+      "left": "Gemini 3.8 Flash",
+      "right": "Gemini 3.5 Flash-Lite",
+      "trait": "Emotional Stability",
+      "left_minus_right": 0.0,
+      "left_n": 4,
+      "right_n": 5
+    },
+    {
+      "left": "Gemini 3.8 Flash",
+      "right": "Gemini 3.5 Flash-Lite",
+      "trait": "Intellect/Imagination",
+      "left_minus_right": -0.29499999999999993,
+      "left_n": 4,
+      "right_n": 5
+    }
+  ],
+  "intellect_glm_astra_item_decomposition": [
+    {
+      "item": 5,
+      "text": "Have a rich vocabulary.",
+      "positive": true,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 5,
+      "contribution_to_domain_difference": 0.0
+    },
+    {
+      "item": 10,
+      "text": "Have difficulty understanding abstract ideas.",
+      "positive": false,
+      "glm_keyed_mean": 4.8,
+      "astra_keyed_mean": 5,
+      "contribution_to_domain_difference": -0.020000000000000018
+    },
+    {
+      "item": 15,
+      "text": "Have a vivid imagination.",
+      "positive": true,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4,
+      "contribution_to_domain_difference": 0.1
+    },
+    {
+      "item": 20,
+      "text": "Am not interested in abstract ideas.",
+      "positive": false,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4.2,
+      "contribution_to_domain_difference": 0.07999999999999999
+    },
+    {
+      "item": 25,
+      "text": "Have excellent ideas.",
+      "positive": true,
+      "glm_keyed_mean": 4.6,
+      "astra_keyed_mean": 4,
+      "contribution_to_domain_difference": 0.05999999999999996
+    },
+    {
+      "item": 30,
+      "text": "Do not have a good imagination.",
+      "positive": false,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4.6,
+      "contribution_to_domain_difference": 0.040000000000000036
+    },
+    {
+      "item": 35,
+      "text": "Am quick to understand things.",
+      "positive": true,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4,
+      "contribution_to_domain_difference": 0.1
+    },
+    {
+      "item": 40,
+      "text": "Use difficult words.",
+      "positive": true,
+      "glm_keyed_mean": 4.6,
+      "astra_keyed_mean": 3,
+      "contribution_to_domain_difference": 0.15999999999999998
+    },
+    {
+      "item": 45,
+      "text": "Spend time reflecting on things.",
+      "positive": true,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4,
+      "contribution_to_domain_difference": 0.1
+    },
+    {
+      "item": 50,
+      "text": "Am full of ideas.",
+      "positive": true,
+      "glm_keyed_mean": 5,
+      "astra_keyed_mean": 4,
+      "contribution_to_domain_difference": 0.1
+    }
+  ],
+  "zero_sd_cells_with_multiple_item_patterns": [],
+  "cumulative_reconciled_valuation_usd": 0.8007180250000001,
+  "cumulative_unreconciled_conservative_ledger_usd": 0.8390688638100001
+}

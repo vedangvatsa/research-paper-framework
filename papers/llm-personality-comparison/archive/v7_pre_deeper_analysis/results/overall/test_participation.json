@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-10-07T11:44:12.078572+00:00",
+  "screened_identities": 58,
+  "main_tested": 55,
+  "full_instrument_request_verified_models": 55,
+  "all_domain_analysis_verified_models": 55,
+  "planned_main_slots_accounted": 460,
+  "main_http_records_including_retries": 500,
+  "setup_administrations": 84,
+  "complete_profile_models": 21,
+  "some_eligible_domain_models": 46,
+  "numeric_agreement_evaluable_models": 53,
+  "setup_only_models": [
+    "GLM 5.3 Flash",
+    "Gemini 3.1 Pro",
+    "Step 3.7 Flash"
+  ],
+  "interpretation": "All main-tested configurations received the full IPIP-50 request in every recorded attempt and all five domains were processed. This does not mean every request succeeded or every model supplied a complete numeric profile. Setup-only candidates are not main-tested; the interrupted request has unknown server completion."
+}

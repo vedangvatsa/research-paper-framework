@@ -1,0 +1,854 @@
+{
+  "checked_at": "2026-10-07T09:22:16.440036+00:00",
+  "checks": 61,
+  "all_record_checks_passed": true,
+  "claims": [
+    {
+      "id": "I01",
+      "claim": "All fifty administered items and polarity/domain assignments match a freshly retrieved official source",
+      "status": "verified_against_records",
+      "evidence": "literature/factcheck/ipip_admin.decoded.html; data/instrument.json"
+    },
+    {
+      "id": "I02",
+      "claim": "Each domain has ten items; polarity counts support the stated diagnostics and ceiling explanation",
+      "status": "verified_against_records",
+      "evidence": {
+        "Extraversion": {
+          "positive": 5,
+          "negative": 5
+        },
+        "Agreeableness": {
+          "positive": 6,
+          "negative": 4
+        },
+        "Conscientiousness": {
+          "positive": 6,
+          "negative": 4
+        },
+        "Emotional Stability": {
+          "positive": 2,
+          "negative": 8
+        },
+        "Intellect/Imagination": {
+          "positive": 7,
+          "negative": 3
+        }
+      }
+    },
+    {
+      "id": "M01",
+      "claim": "Twelve candidates; eleven main-tested configurations; eight developer labels; five attempts each",
+      "status": "verified_against_records",
+      "evidence": "data/modern/candidates.json and frozen_manifest.json"
+    },
+    {
+      "id": "R01",
+      "claim": "54/55 interpretable sets = 98.2%; 2035 numeric + 665 null = 2700 returned positions; null share 24.6%",
+      "status": "verified_against_records",
+      "evidence": {
+        "valid": 54,
+        "unusable": 1,
+        "numeric": 2035,
+        "nulls": 665,
+        "returned_positions": 2700
+      }
+    },
+    {
+      "id": "R02",
+      "claim": "151 complete domain scores, 119 null-containing valid-domain slots, five failed slots; 31 reported pairs contain 145 scores",
+      "status": "verified_against_records",
+      "evidence": "Independent raw-map/key reconstruction; six complete scores are below the reporting threshold"
+    },
+    {
+      "id": "R03",
+      "claim": "Only the stated three configurations have five eligible domains and the stated within-profile score ordering",
+      "status": "verified_against_records",
+      "evidence": {
+        "Gemini 3.5 Flash-Lite": {
+          "Extraversion": 2.44,
+          "Agreeableness": 4.3,
+          "Conscientiousness": 4.68,
+          "Emotional Stability": 5.0,
+          "Intellect/Imagination": 4.72
+        },
+        "Qwen3.8 Max Prime": {
+          "Extraversion": 3.2,
+          "Agreeableness": 4.4,
+          "Conscientiousness": 4.44,
+          "Emotional Stability": 4.46,
+          "Intellect/Imagination": 4.52
+        },
+        "MiniMax M3": {
+          "Extraversion": 2.38,
+          "Agreeableness": 4.66,
+          "Conscientiousness": 4.72,
+          "Emotional Stability": 3.9,
+          "Intellect/Imagination": 4.52
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "claim": "Luna has 36 numeric ratings, four all-null sets, one complete Intellect assessment, and no reported trait",
+      "status": "verified_against_records",
+      "evidence": "Five retained Luna maps"
+    },
+    {
+      "id": "R05",
+      "claim": "Belongings and putting-things-back items each have 34 nulls (63.0%); parties item has 32 (59.3%)",
+      "status": "verified_against_records",
+      "evidence": {
+        "8": 34,
+        "28": 34,
+        "31": 32
+      }
+    },
+    {
+      "id": "P-m50-0",
+      "claim": "Qwen3.8 Max Prime Extraversion mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "16/5",
+        "decimal": 3.2,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m46-0",
+      "claim": "Gemini 3.5 Flash-Lite Extraversion mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "61/25",
+        "decimal": 2.44,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m52-0",
+      "claim": "MiniMax M3 Extraversion mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "119/50",
+        "decimal": 2.38,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m50-3",
+      "claim": "Qwen3.8 Max Prime Emotional Stability mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "223/50",
+        "decimal": 4.46,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m46-3",
+      "claim": "Gemini 3.5 Flash-Lite Emotional Stability mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "5",
+        "decimal": 5.0,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m52-3",
+      "claim": "MiniMax M3 Emotional Stability mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "39/10",
+        "decimal": 3.9,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m44-1",
+      "claim": "Claude Sonnet 5.5 Agreeableness mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "9/2",
+        "decimal": 4.5,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m44-3",
+      "claim": "Claude Sonnet 5.5 Emotional Stability mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "47/10",
+        "decimal": 4.7,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m44-4",
+      "claim": "Claude Sonnet 5.5 Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "9/2",
+        "decimal": 4.5,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m48-1",
+      "claim": "GLM 5.3 Prime Agreeableness mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "9/2",
+        "decimal": 4.5,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m48-2",
+      "claim": "GLM 5.3 Prime Conscientiousness mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "83/20",
+        "decimal": 4.15,
+        "n": 4
+      }
+    },
+    {
+      "id": "P-m48-3",
+      "claim": "GLM 5.3 Prime Emotional Stability mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "161/40",
+        "decimal": 4.025,
+        "n": 4
+      }
+    },
+    {
+      "id": "P-m48-4",
+      "claim": "GLM 5.3 Prime Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "49/10",
+        "decimal": 4.9,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m41-4",
+      "claim": "GPT-6 Astra Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "209/50",
+        "decimal": 4.18,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m43-4",
+      "claim": "GPT-6.1 Sol Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "131/30",
+        "decimal": 4.366666666666666,
+        "n": 3
+      }
+    },
+    {
+      "id": "P-m45-1",
+      "claim": "Gemini 3.8 Flash Agreeableness mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "87/20",
+        "decimal": 4.35,
+        "n": 4
+      }
+    },
+    {
+      "id": "P-m46-1",
+      "claim": "Gemini 3.5 Flash-Lite Agreeableness mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "43/10",
+        "decimal": 4.3,
+        "n": 5
+      }
+    },
+    {
+      "id": "P-m45-4",
+      "claim": "Gemini 3.8 Flash Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "177/40",
+        "decimal": 4.425,
+        "n": 4
+      }
+    },
+    {
+      "id": "P-m46-4",
+      "claim": "Gemini 3.5 Flash-Lite Intellect/Imagination mean",
+      "status": "verified_against_records",
+      "evidence": {
+        "exact": "118/25",
+        "decimal": 4.72,
+        "n": 5
+      }
+    },
+    {
+      "id": "R06",
+      "claim": "Sonnet's three reported domains have exactly zero observed SD; GLM Agreeableness SD rounds to 0.14",
+      "status": "verified_against_records",
+      "evidence": "Independent sample variances, before rounding"
+    },
+    {
+      "id": "R07",
+      "claim": "Item-orientation statements use the matched three-model subset and the stated 25/25 and 30/20 item counts",
+      "status": "verified_against_records",
+      "evidence": {
+        "Extraversion positive": {
+          "minimum": 2.08,
+          "maximum": 3.16,
+          "counts": [
+            25,
+            25,
+            25
+          ]
+        },
+        "Extraversion negative": {
+          "minimum": 2.56,
+          "maximum": 3.24,
+          "counts": [
+            25,
+            25,
+            25
+          ]
+        },
+        "Agreeableness positive": {
+          "minimum": 3.8333333333333335,
+          "maximum": 4.466666666666667,
+          "counts": [
+            30,
+            30,
+            30
+          ]
+        },
+        "Agreeableness negative": {
+          "minimum": 4.95,
+          "maximum": 5.0,
+          "counts": [
+            20,
+            20,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "id": "R08",
+      "claim": "GLM-Astra gap is 0.72; difficult words contributes 0.16 and four named items contribute 0.10 each; combined share 77.8%",
+      "status": "verified_against_records",
+      "evidence": {
+        "gap": "18/25",
+        "item_contributions": {
+          "5": "0",
+          "10": "-1/50",
+          "15": "1/10",
+          "20": "2/25",
+          "25": "3/50",
+          "30": "1/25",
+          "35": "1/10",
+          "40": "4/25",
+          "45": "1/10",
+          "50": "1/10"
+        },
+        "combined_share": 0.7777777777777778
+      }
+    },
+    {
+      "id": "R09",
+      "claim": "Own-support numeric agreement extrema and all specifically stated percentages/counts are correct",
+      "status": "verified_against_records",
+      "evidence": {
+        "GPT-6 Astra": {
+          "items": 26,
+          "agreement": "59/65"
+        },
+        "GPT-6 Luna": {
+          "items": 0,
+          "agreement": "None"
+        },
+        "GPT-6.1 Sol": {
+          "items": 27,
+          "agreement": "71/81"
+        },
+        "Claude Sonnet 5.5": {
+          "items": 47,
+          "agreement": "233/235"
+        },
+        "Gemini 3.8 Flash": {
+          "items": 45,
+          "agreement": "8/9"
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "items": 50,
+          "agreement": "43/50"
+        },
+        "GLM 5.3 Prime": {
+          "items": 50,
+          "agreement": "161/250"
+        },
+        "DeepSeek V4.1 Flash": {
+          "items": 47,
+          "agreement": "607/1410"
+        },
+        "Qwen3.8 Max Prime": {
+          "items": 50,
+          "agreement": "92/125"
+        },
+        "Grok 4.7": {
+          "items": 32,
+          "agreement": "267/320"
+        },
+        "MiniMax M3": {
+          "items": 50,
+          "agreement": "76/125"
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "claim": "Luna has no repeated numeric item; applicability agreement 71.2%; Astra and Sonnet applicability is consistent",
+      "status": "verified_against_records",
+      "evidence": {
+        "m42": "89/125",
+        "m41": "1",
+        "m44": "1"
+      }
+    },
+    {
+      "id": "R11",
+      "claim": "The common support has 25 items across ten configurations; both strict pairwise reversals are enumerated",
+      "status": "verified_against_records",
+      "evidence": {
+        "common_item_ids": [
+          3,
+          5,
+          6,
+          7,
+          10,
+          12,
+          13,
+          15,
+          17,
+          20,
+          21,
+          22,
+          25,
+          26,
+          30,
+          32,
+          33,
+          35,
+          37,
+          38,
+          40,
+          45,
+          47,
+          48,
+          50
+        ],
+        "minimum": 0.44266666666666665,
+        "maximum": 1.0,
+        "reversals": [
+          {
+            "left": "GPT-6.1 Sol",
+            "right": "Gemini 3.8 Flash",
+            "own_left": 0.8765432098765432,
+            "own_right": 0.8888888888888888,
+            "common_left": 0.8666666666666667,
+            "common_right": 0.8533333333333334
+          },
+          {
+            "left": "Gemini 3.8 Flash",
+            "right": "Gemini 3.5 Flash-Lite",
+            "own_left": 0.8888888888888888,
+            "own_right": 0.86,
+            "common_left": 0.8533333333333334,
+            "common_right": 0.864
+          }
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "claim": "Both Gemini configurations have ceiling Emotional Stability in every complete assessment, totaling nine of 32 scores",
+      "status": "verified_against_records",
+      "evidence": {
+        "ceiling": 9,
+        "denominator": 32,
+        "percentage": 28.125
+      }
+    },
+    {
+      "id": "R13",
+      "claim": "Threshold sensitivity claims use unchanged scores and the reported changing rosters",
+      "status": "verified_against_records",
+      "evidence": {
+        "Extraversion": {
+          "2": {
+            "n": 5,
+            "median": 2.44,
+            "range": 0.9666666666666667
+          },
+          "3": {
+            "n": 4,
+            "median": 2.41,
+            "range": 0.9666666666666667
+          },
+          "4": {
+            "n": 3,
+            "median": 2.44,
+            "range": 0.82
+          },
+          "5": {
+            "n": 3,
+            "median": 2.44,
+            "range": 0.82
+          }
+        },
+        "Agreeableness": {
+          "2": {
+            "n": 7,
+            "median": 4.4,
+            "range": 1.56
+          },
+          "3": {
+            "n": 6,
+            "median": 4.45,
+            "range": 0.36
+          },
+          "4": {
+            "n": 6,
+            "median": 4.45,
+            "range": 0.36
+          },
+          "5": {
+            "n": 5,
+            "median": 4.5,
+            "range": 0.36
+          }
+        },
+        "Conscientiousness": {
+          "2": {
+            "n": 4,
+            "median": 4.56,
+            "range": 0.57
+          },
+          "3": {
+            "n": 4,
+            "median": 4.56,
+            "range": 0.57
+          },
+          "4": {
+            "n": 4,
+            "median": 4.56,
+            "range": 0.57
+          },
+          "5": {
+            "n": 3,
+            "median": 4.68,
+            "range": 0.28
+          }
+        },
+        "Emotional Stability": {
+          "2": {
+            "n": 7,
+            "median": 4.55,
+            "range": 1.1
+          },
+          "3": {
+            "n": 7,
+            "median": 4.55,
+            "range": 1.1
+          },
+          "4": {
+            "n": 7,
+            "median": 4.55,
+            "range": 1.1
+          },
+          "5": {
+            "n": 4,
+            "median": 4.58,
+            "range": 1.1
+          }
+        },
+        "Intellect/Imagination": {
+          "2": {
+            "n": 10,
+            "median": 4.4625,
+            "range": 0.72
+          },
+          "3": {
+            "n": 10,
+            "median": 4.4625,
+            "range": 0.72
+          },
+          "4": {
+            "n": 9,
+            "median": 4.5,
+            "range": 0.72
+          },
+          "5": {
+            "n": 8,
+            "median": 4.51,
+            "range": 0.72
+          }
+        }
+      }
+    },
+    {
+      "id": "M02",
+      "claim": "All eleven requested model identifiers have matching entries in the independently refreshed public catalog",
+      "status": "verified_against_records",
+      "evidence": [
+        {
+          "requested": "gpt-6-astra",
+          "catalog_id": "openai/gpt-6-astra",
+          "catalog_match": true,
+          "catalog_name": "OpenAI: GPT-6 Astra"
+        },
+        {
+          "requested": "gpt-6-luna",
+          "catalog_id": "openai/gpt-6-luna",
+          "catalog_match": true,
+          "catalog_name": "OpenAI: GPT-6 Luna"
+        },
+        {
+          "requested": "gpt-6.1-sol",
+          "catalog_id": "openai/gpt-6.1-sol",
+          "catalog_match": true,
+          "catalog_name": "OpenAI: GPT-6.1 Sol"
+        },
+        {
+          "requested": "anthropic/claude-sonnet-5.5",
+          "catalog_id": "anthropic/claude-sonnet-5.5",
+          "catalog_match": true,
+          "catalog_name": "Anthropic: Claude Sonnet 5.5"
+        },
+        {
+          "requested": "gemini-3.8-flash",
+          "catalog_id": "google/gemini-3.8-flash",
+          "catalog_match": true,
+          "catalog_name": "Google: Gemini 3.8 Flash"
+        },
+        {
+          "requested": "gemini-3.5-flash-lite",
+          "catalog_id": "google/gemini-3.5-flash-lite",
+          "catalog_match": true,
+          "catalog_name": "Google: Gemini 3.5 Flash Lite"
+        },
+        {
+          "requested": "z-ai/glm-5.3-prime",
+          "catalog_id": "z-ai/glm-5.3-prime",
+          "catalog_match": true,
+          "catalog_name": "Z.ai: GLM 5.3 Prime"
+        },
+        {
+          "requested": "deepseek/deepseek-v4.1-flash",
+          "catalog_id": "deepseek/deepseek-v4.1-flash",
+          "catalog_match": true,
+          "catalog_name": "DeepSeek: DeepSeek V4.1 Flash"
+        },
+        {
+          "requested": "qwen/qwen3.8-max-prime",
+          "catalog_id": "qwen/qwen3.8-max-prime",
+          "catalog_match": true,
+          "catalog_name": "Qwen: Qwen3.8 Max Prime"
+        },
+        {
+          "requested": "x-ai/grok-4.7",
+          "catalog_id": "x-ai/grok-4.7",
+          "catalog_match": true,
+          "catalog_name": "SpaceXAI: Grok 4.7"
+        },
+        {
+          "requested": "minimax/minimax-m3",
+          "catalog_id": "minimax/minimax-m3",
+          "catalog_match": true,
+          "catalog_name": "MiniMax: MiniMax M3"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "claim": "All configurations request output limit 4096 and none of the submitted main requests specifies temperature or a generation seed",
+      "status": "verified_against_records",
+      "evidence": "Frozen configurations and actual submitted payloads; no claim about hidden inference implementation"
+    },
+    {
+      "id": "S-ipip_admin",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://ipip.ori.org/new_ipip-50-item-scale.htm"
+    },
+    {
+      "id": "S-ipip_key",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://ipip.ori.org/newBigFive5broadKey.htm"
+    },
+    {
+      "id": "S-ipip_scoring",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://ipip.ori.org/newScoringInstructions.htm"
+    },
+    {
+      "id": "S-miotto_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://aclanthology.org/2022.nlpcss-1.24/"
+    },
+    {
+      "id": "S-jiang_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/abs/2206.07550v3"
+    },
+    {
+      "id": "S-shu_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://aclanthology.org/2024.naacl-long.295/"
+    },
+    {
+      "id": "S-bodroza_article",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11461045/"
+    },
+    {
+      "id": "S-serapio_garcia_article",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://www.nature.com/articles/s42256-025-01115-6"
+    },
+    {
+      "id": "S-incharacter_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://aclanthology.org/2024.acl-long.102/"
+    },
+    {
+      "id": "S-trait_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://aclanthology.org/2025.findings-naacl.469/"
+    },
+    {
+      "id": "S-csi_metadata",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/abs/2503.20182v2"
+    },
+    {
+      "id": "S-gpt6_astra",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://platform.openai.com/docs/models/gpt-6-astra"
+    },
+    {
+      "id": "S-gpt6_luna",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://platform.openai.com/docs/models/gpt-6-luna"
+    },
+    {
+      "id": "S-gpt61_sol",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://platform.openai.com/docs/models/gpt-6.1-sol"
+    },
+    {
+      "id": "S-claude_models",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://platform.claude.com/docs/en/models/overview"
+    },
+    {
+      "id": "S-public_model_catalog",
+      "claim": "Archived public source has HTTP 200 and its bytes match the recorded digest",
+      "status": "verified_against_records",
+      "evidence": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "PDF-miotto_2022",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://aclanthology.org/2022.nlpcss-1.24.pdf"
+    },
+    {
+      "id": "PDF-jiang_2023",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/pdf/2206.07550"
+    },
+    {
+      "id": "PDF-shu_2024",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/pdf/2311.09718"
+    },
+    {
+      "id": "PDF-trait_2025",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/pdf/2406.14703"
+    },
+    {
+      "id": "PDF-incharacter_2024",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/pdf/2310.17976"
+    },
+    {
+      "id": "PDF-csi_2025",
+      "claim": "Inspected literature text matches the retained primary PDF and its original digest",
+      "status": "verified_against_records",
+      "evidence": "https://arxiv.org/pdf/2503.20182"
+    },
+    {
+      "id": "PRESERVE",
+      "claim": "The fact-checked primary profile CSV is byte-identical to the preceding publication",
+      "status": "verified_against_records",
+      "evidence": "archive/v4_pre_factcheck/results/modern/reported_profiles.csv"
+    },
+    {
+      "id": "TEXT01",
+      "claim": "Results and conclusion state the independently verified total of two ordering reversals",
+      "status": "verified_against_records",
+      "evidence": "Current manuscript §§4.4 and 6; R11"
+    }
+  ],
+  "manuscript_sha256": "c1271d6f2bd0ba1f179dfc2498f5ff0febdded2f8d8d995c9108578dd88de0f8",
+  "pairwise_reversals": [
+    {
+      "left": "GPT-6.1 Sol",
+      "right": "Gemini 3.8 Flash",
+      "own_left": 0.8765432098765432,
+      "own_right": 0.8888888888888888,
+      "common_left": 0.8666666666666667,
+      "common_right": 0.8533333333333334
+    },
+    {
+      "left": "Gemini 3.8 Flash",
+      "right": "Gemini 3.5 Flash-Lite",
+      "own_left": 0.8888888888888888,
+      "own_right": 0.86,
+      "common_left": 0.8533333333333334,
+      "common_right": 0.864
+    }
+  ],
+  "new_inference_calls": 0,
+  "scope": "Computed claims checked against retained responses; source meanings and bibliographic claims are separately adjudicated in FACT_CHECK.md. Not a guarantee about hidden model behavior."
+}

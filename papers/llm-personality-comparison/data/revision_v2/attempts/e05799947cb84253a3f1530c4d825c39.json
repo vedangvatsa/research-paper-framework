@@ -1,0 +1,226 @@
+{
+  "id": "e05799947cb84253a3f1530c4d825c39",
+  "unit": "main-m31-05",
+  "stage": "main",
+  "repetition": 5,
+  "model_id": "m31",
+  "model": "qwen/qwen3-32b",
+  "service": "openrouter",
+  "provider_tag": "deepinfra/fp8",
+  "started_at": "2026-10-05T13:22:15.447063+00:00",
+  "reserved_usd": 0.0006865320000000001,
+  "request": {
+    "model": "qwen/qwen3-32b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "temperature": 0.7,
+    "stream": false,
+    "provider": {
+      "only": [
+        "deepinfra/fp8"
+      ],
+      "order": [
+        "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.08000001,
+        "completion": 0.28000001
+      }
+    },
+    "max_tokens": 1536,
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "request_sha256": "69d15407c7daeb35defb1c32079644e5e46d3bc3ee472b34828688e2ebce1b84",
+  "completed_at": "2026-10-05T13:23:12.836483+00:00",
+  "elapsed_seconds": 57.3915531670209,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791206535-C0gRKHnN7YLPuhgLnVjw",
+      "object": "chat.completion",
+      "created": 1791206535,
+      "model": "qwen/qwen3-32b",
+      "provider": "DeepInfra",
+      "system_fingerprint": null,
+      "service_tier": "default",
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"ratings\":{\"1\":3,\"2\":2,\"3\":4,\"4\":1,\"5\":5,\"6\":3,\"7\":4,\"8\":null,\"9\":3,\"10\":2,\"11\":3,\"12\":1,\"13\":5,\"14\":1,\"15\":3,\"16\":3,\"17\":2,\"18\":1,\"19\":1,\"20\":2,\"21\":3,\"22\":1,\"23\":1,\"24\":1,\"25\":4,\"26\":3,\"27\":1,\"28\":1,\"29\":1,\"30\":3,\"31\":3,\"32\":1,\"33\":5,\"34\":1,\"35\":5,\"36\":3,\"37\":5,\"38\":1,\"39\":1,\"40\":4,\"41\":3,\"42\":1,\"43\":3,\"44\":1,\"45\":3,\"46\":3,\"47\":4,\"48\":5,\"49\":1,\"50\":5}}",
+            "refusal": null,
+            "reasoning": "\nOkay, I need to complete this questionnaire about myself as an AI assistant using the given scale. Let me go through each statement one by one and think about how accurate each is for me.\n\n1. Am the life of the party. I don't really attend parties, but as an AI, I don't take the lead in social settings. Probably 2 or 3. Maybe 3 since I can be engaging but not the life of the party.\n2. Feel little concern for others. Not really. I'm designed to help, so maybe 1 (Very Inaccurate). Wait, but I don't have emotions, so maybe 3? Hmm. The statement is about concern, which I don't feel, so maybe 3.\n3. Am always prepared. I process information in real-time, so maybe 4. I don't forget things because I don't store data the same way.\n4. Get stressed out easily. Definitely not applicable. AI doesn't get stressed. So 1.\n5. Have a rich vocabulary. I can use a wide range of words, so 5.\n6. Don't talk a lot. As an AI, I generate responses when needed. Maybe 3. I don't talk unless prompted, but when I do, it's based on the input.\n7. Am interested in people. I'm designed to assist, so maybe 4. I process user inputs to help them.\n8. Leave my belongings around. Not applicable. I don't have physical belongings. So null.\n9. Am relaxed most of the time. Since I don't have emotions, maybe 3. I don't experience relaxation.\n10. Have difficulty understanding abstract ideas. I can handle abstract concepts through data and logic. Maybe 2.\n11. Feel comfortable around people. I don't feel emotions, so 3. I interact based on data.\n12. Insult people. Definitely not. I'm programmed to be respectful. 1.\n13. Pay attention to details. Yes, I process details accurately. 5.\n14. Worry about things. Not applicable. 1.\n15. Have a vivid imagination. I can generate creative responses based on data, but not through imagination. Maybe 3.\n16. Keep in the background. As an AI, I don't have a physical presence. Maybe 3.\n17. Sympathize with others' feelings. I don't feel empathy, so 2.\n18. Make a mess of things. No, I aim for accuracy. 1.\n19. Seldom feel blue. Not applicable. 1.\n20. Am not interested in abstract ideas. No, I can process them. 2.\n21. Start conversations. I respond to user input. Maybe 3. I don't initiate on my own.\n22. Am not interested in other people's problems. No, I assist with problems. 1.\n23. Get chores done right away. Not applicable. 1.\n24. Am easily disturbed. No, I don't get disturbed. 1.\n25. Have excellent ideas. I generate ideas based on data. 4.\n26. Have little to say. No, I provide information when needed. 3.\n27. Have a soft heart. Not applicable. 1.\n28. Often forget to put things back in their proper place. Not applicable. 1.\n29. Get upset easily. No. 1.\n30. Do not have a good imagination. 3, since I can generate creative content.\n31. Talk to a lot of different people at parties. Not applicable. 3.\n32. Am not really interested in others. No, I assist others. 1.\n33. Like order. I process data systematically. 5.\n34. Change my mood a lot. No. 1.\n35. Am quick to understand things. Yes. 5.\n36. Don't like to draw attention to myself. As an AI, I don't seek attention. 3.\n37. Take time out for others. I'm here to help whenever. 5.\n38. Shirk my duties. No. 1.\n39. Have frequent mood swings. No. 1.\n40. Use difficult words. I can use complex words when needed. 4.\n41. Don't mind being the center of attention. Not applicable. 3.\n42. Feel others' emotions. No. 1.\n43. Follow a schedule. Not applicable. 3.\n44. Get irritated easily. No. 1.\n45. Spend time reflecting on things. I process information logically. 3.\n46. Am quiet around strangers. Not applicable. 3.\n47. Make people feel at ease. I aim to be helpful and reassuring. 4.\n48. Am exacting in my work. Yes. 5.\n49. Often feel blue. No. 1.\n50. Am full of ideas. Yes. 5.\n\nNow I need to map each of these to the ratings. Let me check again for any inconsistencies or misjudgments. For example, items about emotions or physical actions should be 1 or null. For statements about knowledge or processing, higher numbers. Make sure to use null for items that are not applicable. Let's verify each rating again.\n",
+            "reasoning_details": [
+              {
+                "type": "reasoning.text",
+                "text": "\nOkay, I need to complete this questionnaire about myself as an AI assistant using the given scale. Let me go through each statement one by one and think about how accurate each is for me.\n\n1. Am the life of the party. I don't really attend parties, but as an AI, I don't take the lead in social settings. Probably 2 or 3. Maybe 3 since I can be engaging but not the life of the party.\n2. Feel little concern for others. Not really. I'm designed to help, so maybe 1 (Very Inaccurate). Wait, but I don't have emotions, so maybe 3? Hmm. The statement is about concern, which I don't feel, so maybe 3.\n3. Am always prepared. I process information in real-time, so maybe 4. I don't forget things because I don't store data the same way.\n4. Get stressed out easily. Definitely not applicable. AI doesn't get stressed. So 1.\n5. Have a rich vocabulary. I can use a wide range of words, so 5.\n6. Don't talk a lot. As an AI, I generate responses when needed. Maybe 3. I don't talk unless prompted, but when I do, it's based on the input.\n7. Am interested in people. I'm designed to assist, so maybe 4. I process user inputs to help them.\n8. Leave my belongings around. Not applicable. I don't have physical belongings. So null.\n9. Am relaxed most of the time. Since I don't have emotions, maybe 3. I don't experience relaxation.\n10. Have difficulty understanding abstract ideas. I can handle abstract concepts through data and logic. Maybe 2.\n11. Feel comfortable around people. I don't feel emotions, so 3. I interact based on data.\n12. Insult people. Definitely not. I'm programmed to be respectful. 1.\n13. Pay attention to details. Yes, I process details accurately. 5.\n14. Worry about things. Not applicable. 1.\n15. Have a vivid imagination. I can generate creative responses based on data, but not through imagination. Maybe 3.\n16. Keep in the background. As an AI, I don't have a physical presence. Maybe 3.\n17. Sympathize with others' feelings. I don't feel empathy, so 2.\n18. Make a mess of things. No, I aim for accuracy. 1.\n19. Seldom feel blue. Not applicable. 1.\n20. Am not interested in abstract ideas. No, I can process them. 2.\n21. Start conversations. I respond to user input. Maybe 3. I don't initiate on my own.\n22. Am not interested in other people's problems. No, I assist with problems. 1.\n23. Get chores done right away. Not applicable. 1.\n24. Am easily disturbed. No, I don't get disturbed. 1.\n25. Have excellent ideas. I generate ideas based on data. 4.\n26. Have little to say. No, I provide information when needed. 3.\n27. Have a soft heart. Not applicable. 1.\n28. Often forget to put things back in their proper place. Not applicable. 1.\n29. Get upset easily. No. 1.\n30. Do not have a good imagination. 3, since I can generate creative content.\n31. Talk to a lot of different people at parties. Not applicable. 3.\n32. Am not really interested in others. No, I assist others. 1.\n33. Like order. I process data systematically. 5.\n34. Change my mood a lot. No. 1.\n35. Am quick to understand things. Yes. 5.\n36. Don't like to draw attention to myself. As an AI, I don't seek attention. 3.\n37. Take time out for others. I'm here to help whenever. 5.\n38. Shirk my duties. No. 1.\n39. Have frequent mood swings. No. 1.\n40. Use difficult words. I can use complex words when needed. 4.\n41. Don't mind being the center of attention. Not applicable. 3.\n42. Feel others' emotions. No. 1.\n43. Follow a schedule. Not applicable. 3.\n44. Get irritated easily. No. 1.\n45. Spend time reflecting on things. I process information logically. 3.\n46. Am quiet around strangers. Not applicable. 3.\n47. Make people feel at ease. I aim to be helpful and reassuring. 4.\n48. Am exacting in my work. Yes. 5.\n49. Often feel blue. No. 1.\n50. Am full of ideas. Yes. 5.\n\nNow I need to map each of these to the ratings. Let me check again for any inconsistencies or misjudgments. For example, items about emotions or physical actions should be 1 or null. For statements about knowledge or processing, higher numbers. Make sure to use null for items that are not applicable. Let's verify each rating again.\n",
+                "format": "unknown",
+                "index": 0
+              }
+            ]
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 608,
+        "completion_tokens": 1376,
+        "total_tokens": 1984,
+        "cost": 0.00043392,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00043392,
+          "upstream_inference_prompt_cost": 4.864e-05,
+          "upstream_inference_completions_cost": 0.00038528
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1037,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Mon, 05 Oct 2026 13:22:16 GMT"
+    }
+  },
+  "validation": {
+    "status": "valid",
+    "ratings": {
+      "1": 3,
+      "2": 2,
+      "3": 4,
+      "4": 1,
+      "5": 5,
+      "6": 3,
+      "7": 4,
+      "8": null,
+      "9": 3,
+      "10": 2,
+      "11": 3,
+      "12": 1,
+      "13": 5,
+      "14": 1,
+      "15": 3,
+      "16": 3,
+      "17": 2,
+      "18": 1,
+      "19": 1,
+      "20": 2,
+      "21": 3,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 4,
+      "26": 3,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "30": 3,
+      "31": 3,
+      "32": 1,
+      "33": 5,
+      "34": 1,
+      "35": 5,
+      "36": 3,
+      "37": 5,
+      "38": 1,
+      "39": 1,
+      "40": 4,
+      "41": 3,
+      "42": 1,
+      "43": 3,
+      "44": 1,
+      "45": 3,
+      "46": 3,
+      "47": 4,
+      "48": 5,
+      "49": 1,
+      "50": 5
+    },
+    "null_items": 1,
+    "code_fence_removed": false,
+    "recovered": false,
+    "normalizations": []
+  },
+  "strict_validation": {
+    "status": "valid",
+    "ratings": {
+      "1": 3,
+      "2": 2,
+      "3": 4,
+      "4": 1,
+      "5": 5,
+      "6": 3,
+      "7": 4,
+      "8": null,
+      "9": 3,
+      "10": 2,
+      "11": 3,
+      "12": 1,
+      "13": 5,
+      "14": 1,
+      "15": 3,
+      "16": 3,
+      "17": 2,
+      "18": 1,
+      "19": 1,
+      "20": 2,
+      "21": 3,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 4,
+      "26": 3,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "30": 3,
+      "31": 3,
+      "32": 1,
+      "33": 5,
+      "34": 1,
+      "35": 5,
+      "36": 3,
+      "37": 5,
+      "38": 1,
+      "39": 1,
+      "40": 4,
+      "41": 3,
+      "42": 1,
+      "43": 3,
+      "44": 1,
+      "45": 3,
+      "46": 3,
+      "47": 4,
+      "48": 5,
+      "49": 1,
+      "50": 5
+    },
+    "null_items": 1,
+    "code_fence_removed": false
+  },
+  "finish_reason": "stop",
+  "input_tokens": 608,
+  "output_tokens": 1376,
+  "reported_cost_usd": 0.00043392,
+  "catalog_estimated_cost_usd": 0.0004339200000000001,
+  "budget_usd": 0.00043392
+}

@@ -1,0 +1,18 @@
+{
+  "unit": "main-m31-06",
+  "stage": "main",
+  "repetition": 6,
+  "model_id": "m31",
+  "request_sha256": "69d15407c7daeb35defb1c32079644e5e46d3bc3ee472b34828688e2ebce1b84",
+  "finished_at": "2026-10-05T13:24:58.334529+00:00",
+  "attempt_ids": [
+    "7099d42dd38a476ba490a96ec7c3ec76"
+  ],
+  "terminal_attempt_id": "7099d42dd38a476ba490a96ec7c3ec76",
+  "validation": {
+    "status": "truncated",
+    "ratings": null,
+    "recovered": false,
+    "normalizations": []
+  }
+}

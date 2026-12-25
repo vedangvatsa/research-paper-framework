@@ -1,0 +1,6 @@
+# Direct libraries used in the tested retained-data/PDF/figure environment.
+# Python 3.14.6; Pandoc and Tectonic are separate CLI dependencies.
+numpy==2.4.4
+matplotlib==3.10.9
+PyMuPDF==1.27.2.3
+Pillow==12.2.0

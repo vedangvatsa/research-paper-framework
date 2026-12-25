@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-05T23:25:52.923464+00:00",
+  "main_administrations_verified": 390,
+  "independent_domain_scores": 1274,
+  "all_model_domain_cells": 195,
+  "comparison_models": 18,
+  "comparison_cells": 90,
+  "missing_comparison_cells": 0,
+  "minimum_domain_n": 5,
+  "strict_responses_preserved_exactly": 296,
+  "format_only_recoveries": 55,
+  "table_matches_generated_artifact": true,
+  "all_references_cited": true,
+  "archived_result_aliases_match": true,
+  "abstract_words": 130,
+  "both_frozen_manifests_verified": true
+}

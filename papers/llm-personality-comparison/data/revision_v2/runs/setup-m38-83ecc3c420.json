@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m38-83ecc3c420",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m38",
+  "request_sha256": "83ecc3c42071d9644dc37188309a93f90bcaa751d8dc42c479d5520abf1ce38d",
+  "finished_at": "2026-10-05T13:09:33.947520+00:00",
+  "attempt_ids": [
+    "e17e8ed1789f4d4a9f1dbc66fe922b42"
+  ],
+  "terminal_attempt_id": "e17e8ed1789f4d4a9f1dbc66fe922b42",
+  "validation": {
+    "status": "http_error",
+    "ratings": null,
+    "recovered": false
+  }
+}

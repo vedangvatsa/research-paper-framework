@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-10-05T23:27:32.059944+00:00",
+  "models_verified": 11,
+  "main_attempts_verified": 55,
+  "valid_sets": 54,
+  "numeric_ratings_verified": 2035,
+  "null_ratings_verified": 665,
+  "domain_assessments_verified": 151,
+  "reported_trait_profiles": 31,
+  "independent_reader_agreement": true,
+  "item_agreement_recomputed": true,
+  "frozen_hashes_verified": true,
+  "details": {
+    "official_items_and_keys_verified": 50,
+    "all_attempt_records_checked": 75,
+    "coverage_counts_checked": 55,
+    "secondary_statistics_recomputed": true,
+    "manuscript_numeric_tables_checked": 2,
+    "references_cited": 11,
+    "budget": {
+      "new_attempt_records": 75,
+      "phases": {
+        "main": 58,
+        "setup": 13,
+        "review": 4
+      },
+      "new_costs": [
+        {
+          "service": "gemini",
+          "scope": "modern collection and reviews only",
+          "attempts": 18,
+          "reported_usd": "0",
+          "estimated_usd": "0.0186335625",
+          "unknown_cost_reserved_usd": "0.208766250000",
+          "budget_usd": "0.227399812500",
+          "zero_quota_rejections": 2
+        },
+        {
+          "service": "openai",
+          "scope": "modern collection and reviews only",
+          "attempts": 21,
+          "reported_usd": "0",
+          "estimated_usd": "0.0707058750000000002739375",
+          "unknown_cost_reserved_usd": "0",
+          "budget_usd": "0.0707058750000000002739375",
+          "zero_quota_rejections": 0
+        },
+        {
+          "service": "openrouter",
+          "scope": "modern collection and reviews only",
+          "attempts": 36,
+          "reported_usd": "0.299043390",
+          "estimated_usd": "0.33304517450",
+          "unknown_cost_reserved_usd": "0",
+          "budget_usd": "0.299043390",
+          "zero_quota_rejections": 0
+        }
+      ],
+      "historical_reconciled_baseline_usd": "0.18822957249999999931",
+      "historical_conservative_baseline_usd": "0.22658041130999999971",
+      "modern_valuation_usd": "0.5971490775000000002739375",
+      "cumulative_reconciled_valuation_usd": "0.7853786499999999995839375",
+      "cumulative_conservative_ledger_usd": "0.8237294888099999999839375",
+      "authorization_usd": "1",
+      "invoices_verified": false
+    },
+    "manuscript_sha256": "a32ceb784bfabbacef398f444b987b861e36e60b4a2552943cdab2af589bfa2f"
+  },
+  "pdf": {
+    "pages": 11,
+    "printed_numeric_values_checked": 90,
+    "figure_pixel_matches": 2,
+    "reference_links": 11,
+    "out_of_page_words": 0,
+    "desktop_copy_matches": true,
+    "sha256": "0bf9390b34c25e8d326760a83725aa0d4ccb9496dce8fdda123d59bcfa949dae"
+  }
+}

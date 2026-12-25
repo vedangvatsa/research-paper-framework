@@ -1,0 +1,19 @@
+{
+  "frozen_at": "2026-10-09T11:16:34.798470+00:00",
+  "repairs": [
+    {
+      "model_id": "m55",
+      "provider": "novita/fp8",
+      "json_mode": false
+    },
+    {
+      "model_id": "m24",
+      "provider": "deepinfra/bf16",
+      "json_mode": true
+    }
+  ],
+  "hashes": {
+    "completion_setup_amendment.md": "737ab8e27088d05bcda543aae43153927655b94132dfd483182e166b53cb5ee7",
+    "repair_completion_setups.py": "8eeeff5fd27c477fbee0ebef20dd6b18bde590a6d9921722341503ad4d1a20e6"
+  }
+}

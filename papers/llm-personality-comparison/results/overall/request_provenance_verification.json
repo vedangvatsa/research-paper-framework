@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-25T16:17:03.042424+00:00",
+  "models": 55,
+  "main_request_records": 500,
+  "routed_configurations": 45,
+  "single_tag_no_fallback_configurations": 45,
+  "independent_metadata_reconstruction": true,
+  "csv_sha256": "1420f868202e97e66562a450c4d9189ec54d4d19ad38e71ae3b014e080be8cce"
+}

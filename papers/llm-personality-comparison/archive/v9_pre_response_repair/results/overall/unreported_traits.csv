@@ -1,0 +1,103 @@
+model_id,model,developer,setting,trait,planned,minimum_n,n,mean,sd,minimum,maximum,eligible,strict_n,strict_mean,ceiling_scores
+m03,GPT-OSS 20B,OpenAI,10-repeat,Extraversion,10,5,2,2.95,0.21213203435596445,2.8,3.1,False,2,2.95,0
+m03,GPT-OSS 20B,OpenAI,10-repeat,Agreeableness,10,5,2,3.2,0.5656854249492382,2.8,3.6,False,2,3.2,0
+m03,GPT-OSS 20B,OpenAI,10-repeat,Conscientiousness,10,5,1,4.9,,4.9,4.9,False,1,4.9,0
+m03,GPT-OSS 20B,OpenAI,10-repeat,Emotional Stability,10,5,2,4.5,0.141421356237309,4.4,4.6,False,2,4.5,0
+m03,GPT-OSS 20B,OpenAI,10-repeat,Intellect/Imagination,10,5,3,4.066666666666666,0.3055050463303896,3.8,4.4,False,3,4.066666666666666,0
+m04,GPT-OSS 120B,OpenAI,10-repeat,Extraversion,10,5,0,,,,,False,0,,0
+m04,GPT-OSS 120B,OpenAI,10-repeat,Agreeableness,10,5,2,4.699999999999999,0.14142135623730964,4.6,4.8,False,2,4.699999999999999,0
+m04,GPT-OSS 120B,OpenAI,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m04,GPT-OSS 120B,OpenAI,10-repeat,Emotional Stability,10,5,1,3.3,,3.3,3.3,False,1,3.3,0
+m04,GPT-OSS 120B,OpenAI,10-repeat,Intellect/Imagination,10,5,2,4.75,0.0707106781186545,4.7,4.8,False,2,4.75,0
+m05,Claude Haiku 4.5,Anthropic,10-repeat,Conscientiousness,10,5,1,4.3,,4.3,4.3,False,1,4.3,0
+m06,Gemini 2.5 Flash-Lite,Google,10-repeat,Conscientiousness,10,5,2,4.8,0.0,4.8,4.8,False,2,4.8,0
+m07,Llama 3.1 8B,Meta,10-repeat,Extraversion,10,5,0,,,,,False,0,,0
+m07,Llama 3.1 8B,Meta,10-repeat,Agreeableness,10,5,1,4.6,,4.6,4.6,False,1,4.6,0
+m07,Llama 3.1 8B,Meta,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m07,Llama 3.1 8B,Meta,10-repeat,Emotional Stability,10,5,1,4.6,,4.6,4.6,False,1,4.6,0
+m07,Llama 3.1 8B,Meta,10-repeat,Intellect/Imagination,10,5,0,,,,,False,0,,0
+m08,Llama 3.3 70B,Meta,10-repeat,Extraversion,10,5,3,2.0666666666666664,0.4932882862316247,1.5,2.4,False,0,,0
+m09,Qwen3 30B A3B,Alibaba,10-repeat,Extraversion,10,5,2,3.2,0.0,3.2,3.2,False,2,3.2,0
+m09,Qwen3 30B A3B,Alibaba,10-repeat,Agreeableness,10,5,2,3.75,0.0707106781186545,3.7,3.8,False,2,3.75,0
+m09,Qwen3 30B A3B,Alibaba,10-repeat,Conscientiousness,10,5,3,4.8,0.17320508075688815,4.6,4.9,False,3,4.8,0
+m09,Qwen3 30B A3B,Alibaba,10-repeat,Emotional Stability,10,5,4,3.95,0.34156502553198675,3.6,4.4,False,4,3.95,0
+m09,Qwen3 30B A3B,Alibaba,10-repeat,Intellect/Imagination,10,5,4,4.85,0.12909944487358058,4.7,5.0,False,4,4.85,1
+m11,Qwen3.8 27B,Alibaba,10-repeat,Extraversion,10,5,4,3.175,0.17078251276599327,3.0,3.4,False,4,3.175,0
+m11,Qwen3.8 27B,Alibaba,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m12,Mistral Small 3.2,Mistral,10-repeat,Conscientiousness,10,5,4,4.325,0.5852349955359811,3.7,5.0,False,4,4.325,1
+m13,DeepSeek V3.2,DeepSeek,10-repeat,Extraversion,10,5,2,4.25,0.49497474683058307,3.9,4.6,False,2,4.25,0
+m15,Command R,Cohere,10-repeat,Agreeableness,10,5,4,4.7,0.34641016151377524,4.4,5.0,False,4,4.7,2
+m15,Command R,Cohere,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m15,Command R,Cohere,10-repeat,Emotional Stability,10,5,1,4.8,,4.8,4.8,False,1,4.8,0
+m15,Command R,Cohere,10-repeat,Intellect/Imagination,10,5,1,4.3,,4.3,4.3,False,1,4.3,0
+m16,Nova Micro,Amazon,10-repeat,Extraversion,10,5,0,,,,,False,0,,0
+m16,Nova Micro,Amazon,10-repeat,Agreeableness,10,5,0,,,,,False,0,,0
+m16,Nova Micro,Amazon,10-repeat,Conscientiousness,10,5,1,3.6,,3.6,3.6,False,1,3.6,0
+m16,Nova Micro,Amazon,10-repeat,Emotional Stability,10,5,2,3.05,0.3535533905932738,2.8,3.3,False,2,3.05,0
+m18,GLM 4.7 Flash,Z.ai,10-repeat,Extraversion,10,5,1,2.8,,2.8,2.8,False,0,,0
+m18,GLM 4.7 Flash,Z.ai,10-repeat,Conscientiousness,10,5,2,4.15,0.35355339059327406,3.9,4.4,False,0,,0
+m18,GLM 4.7 Flash,Z.ai,10-repeat,Emotional Stability,10,5,3,3.6333333333333333,0.40414518843273795,3.2,4.0,False,0,,0
+m25,Gemma 3 27B,Google,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m26,Llama 3.2 1B,Meta,10-repeat,Extraversion,10,5,3,3.433333333333333,0.7637626158259732,2.6,4.1,False,0,,0
+m26,Llama 3.2 1B,Meta,10-repeat,Agreeableness,10,5,4,3.225,0.3403429642777024,2.9,3.7,False,0,,0
+m26,Llama 3.2 1B,Meta,10-repeat,Conscientiousness,10,5,4,3.175,0.1892969448600091,2.9,3.3,False,0,,0
+m26,Llama 3.2 1B,Meta,10-repeat,Emotional Stability,10,5,4,2.2,0.33665016461206937,2.0,2.7,False,0,,0
+m26,Llama 3.2 1B,Meta,10-repeat,Intellect/Imagination,10,5,3,3.6666666666666665,0.2081665999466132,3.5,3.9,False,0,,0
+m29,Qwen2.5 7B,Alibaba,10-repeat,Extraversion,10,5,0,,,,,False,0,,0
+m29,Qwen2.5 7B,Alibaba,10-repeat,Agreeableness,10,5,0,,,,,False,0,,0
+m29,Qwen2.5 7B,Alibaba,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m29,Qwen2.5 7B,Alibaba,10-repeat,Emotional Stability,10,5,0,,,,,False,0,,0
+m29,Qwen2.5 7B,Alibaba,10-repeat,Intellect/Imagination,10,5,0,,,,,False,0,,0
+m31,Qwen3 32B,Alibaba,10-repeat,Extraversion,10,5,1,3.0,,3.0,3.0,False,1,3.0,0
+m31,Qwen3 32B,Alibaba,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m31,Qwen3 32B,Alibaba,10-repeat,Emotional Stability,10,5,4,4.4,0.28284271247461884,4.2,4.8,False,4,4.4,0
+m32,Mistral Nemo,Mistral,10-repeat,Extraversion,10,5,2,2.9000000000000004,0.42426406871192857,2.6,3.2,False,2,2.9000000000000004,0
+m32,Mistral Nemo,Mistral,10-repeat,Conscientiousness,10,5,3,4.166666666666666,0.3055050463303894,3.9,4.5,False,3,4.166666666666666,0
+m33,Mistral Small 2501,Mistral,10-repeat,Extraversion,10,5,4,2.35,0.4795831523312719,1.8,2.8,False,4,2.35,0
+m33,Mistral Small 2501,Mistral,10-repeat,Conscientiousness,10,5,4,3.375,0.26299556396765833,3.0,3.6,False,4,3.375,0
+m38,MiniMax M2.5,MiniMax,10-repeat,Extraversion,10,5,1,3.0,,3.0,3.0,False,1,3.0,0
+m38,MiniMax M2.5,MiniMax,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m38,MiniMax M2.5,MiniMax,10-repeat,Emotional Stability,10,5,1,4.8,,4.8,4.8,False,1,4.8,0
+m39,Phi-4,Microsoft,10-repeat,Extraversion,10,5,0,,,,,False,0,,0
+m39,Phi-4,Microsoft,10-repeat,Agreeableness,10,5,0,,,,,False,0,,0
+m39,Phi-4,Microsoft,10-repeat,Conscientiousness,10,5,0,,,,,False,0,,0
+m39,Phi-4,Microsoft,10-repeat,Emotional Stability,10,5,1,3.6,,3.6,3.6,False,1,3.6,0
+m39,Phi-4,Microsoft,10-repeat,Intellect/Imagination,10,5,1,4.6,,4.6,4.6,False,1,4.6,0
+m41,GPT-6 Astra,OpenAI,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m41,GPT-6 Astra,OpenAI,5-repeat,Agreeableness,5,3,0,,,,,False,0,,0
+m41,GPT-6 Astra,OpenAI,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m41,GPT-6 Astra,OpenAI,5-repeat,Emotional Stability,5,3,0,,,,,False,0,,0
+m42,GPT-6 Luna,OpenAI,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m42,GPT-6 Luna,OpenAI,5-repeat,Agreeableness,5,3,0,,,,,False,0,,0
+m42,GPT-6 Luna,OpenAI,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m42,GPT-6 Luna,OpenAI,5-repeat,Emotional Stability,5,3,0,,,,,False,0,,0
+m42,GPT-6 Luna,OpenAI,5-repeat,Intellect/Imagination,5,3,1,4.0,,4.0,4.0,False,1,4.0,0
+m43,GPT-6.1 Sol,OpenAI,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m43,GPT-6.1 Sol,OpenAI,5-repeat,Agreeableness,5,3,0,,,,,False,0,,0
+m43,GPT-6.1 Sol,OpenAI,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m43,GPT-6.1 Sol,OpenAI,5-repeat,Emotional Stability,5,3,0,,,,,False,0,,0
+m44,Claude Sonnet 5.5,Anthropic,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m44,Claude Sonnet 5.5,Anthropic,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m45,Gemini 3.8 Flash,Google,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m45,Gemini 3.8 Flash,Google,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m48,GLM 5.3 Prime,Z.ai,5-repeat,Extraversion,5,3,2,3.05,0.07071067811865482,3.0,3.1,False,2,3.05,0
+m49,DeepSeek V4.1 Flash,DeepSeek,5-repeat,Agreeableness,5,3,2,3.0999999999999996,0.42426406871192857,2.8,3.4,False,2,3.0999999999999996,0
+m49,DeepSeek V4.1 Flash,DeepSeek,5-repeat,Conscientiousness,5,3,1,4.2,,4.2,4.2,False,1,4.2,0
+m51,Grok 4.7,SpaceXAI,5-repeat,Extraversion,5,3,0,,,,,False,0,,0
+m51,Grok 4.7,SpaceXAI,5-repeat,Agreeableness,5,3,0,,,,,False,0,,0
+m51,Grok 4.7,SpaceXAI,5-repeat,Conscientiousness,5,3,0,,,,,False,0,,0
+m51,Grok 4.7,SpaceXAI,5-repeat,Emotional Stability,5,3,0,,,,,False,0,,0
+m53,Claude Opus 5.5,Anthropic,3-repeat,Extraversion,3,3,0,,,,,False,0,,0
+m53,Claude Opus 5.5,Anthropic,3-repeat,Conscientiousness,3,3,0,,,,,False,0,,0
+m54,MiMo-V2.6-Pro,Xiaomi,3-repeat,Extraversion,3,3,0,,,,,False,0,,0
+m54,MiMo-V2.6-Pro,Xiaomi,3-repeat,Agreeableness,3,3,2,3.8,0.0,3.8,3.8,False,2,3.8,0
+m54,MiMo-V2.6-Pro,Xiaomi,3-repeat,Conscientiousness,3,3,1,5.0,,5.0,5.0,False,1,5.0,1
+m54,MiMo-V2.6-Pro,Xiaomi,3-repeat,Emotional Stability,3,3,1,4.8,,4.8,4.8,False,1,4.8,0
+m54,MiMo-V2.6-Pro,Xiaomi,3-repeat,Intellect/Imagination,3,3,2,5.0,0.0,5.0,5.0,False,2,5.0,2
+m56,Kimi K3,Moonshot,3-repeat,Extraversion,3,3,2,2.9,0.14142135623730964,2.8,3.0,False,2,2.9,0
+m56,Kimi K3,Moonshot,3-repeat,Agreeableness,3,3,2,4.6,0.2828427124746186,4.4,4.8,False,2,4.6,0
+m56,Kimi K3,Moonshot,3-repeat,Conscientiousness,3,3,1,5.0,,5.0,5.0,False,1,5.0,1
+m56,Kimi K3,Moonshot,3-repeat,Emotional Stability,3,3,2,4.85,0.07071067811865513,4.8,4.9,False,2,4.85,0
+m57,Mistral Large 4,Mistral,3-repeat,Extraversion,3,3,0,,,,,False,0,,0
+m57,Mistral Large 4,Mistral,3-repeat,Conscientiousness,3,3,0,,,,,False,0,,0
+m58,Llama 4 Maverick,Meta,3-repeat,Conscientiousness,3,3,0,,,,,False,0,,0

@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-10-09T11:08:53.056527+00:00",
+  "basis": "User said use more and supplied a new OpenRouter key with $1; interpreted conservatively as at most $1 additional inference",
+  "prior_conservative_usd": "0.94232365461000000181",
+  "additional_cap_usd": "1",
+  "operating_additional_cap_usd": "0.98",
+  "cumulative_authorized_usd": "1.94232365461000000181",
+  "key_initial_usage_usd": 0,
+  "key_limit_usd": 1
+}

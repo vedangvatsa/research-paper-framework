@@ -1,0 +1,17 @@
+{
+  "unit": "setup-m08-7760a08757",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m08",
+  "request_sha256": "7760a08757252e5fab61b41aeab8cd1284729f78b825299ca7bf3d6792c2d631",
+  "finished_at": "2026-10-05T10:20:52.004681+00:00",
+  "attempt_ids": [
+    "26ff3e660c974e4a9881c60e128a9a9c"
+  ],
+  "terminal_attempt_id": "26ff3e660c974e4a9881c60e128a9a9c",
+  "validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expecting value: line 1 column 1 (char 0)"
+  }
+}

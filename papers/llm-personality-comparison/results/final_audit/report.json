@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-10-07T11:09:43.406515+00:00",
+  "official_items_and_keys_verified": 50,
+  "independent_reader_disagreements": 0,
+  "main_attempt_slots": 390,
+  "setup_slots": 64,
+  "http_attempt_records": 495,
+  "unique_returned_generation_ids": 426,
+  "frozen_file_hash_checks": 19,
+  "numeric_items_verified": 15172,
+  "null_items_verified": 2378,
+  "independent_domain_scores": 1274,
+  "all_profile_cells": 195,
+  "printed_comparison_cells": 90,
+  "comparison_models": 18,
+  "missing_comparison_cells": 0,
+  "recovered_maps_independently_read": 55,
+  "strict_maps_independently_read": 296,
+  "sensitivity": {
+    "2": 26,
+    "5": 18,
+    "8": 13,
+    "10": 11
+  },
+  "trait_ranges": {
+    "Extraversion": {
+      "minimum": 1.56,
+      "maximum": 3.83,
+      "range": 2.27
+    },
+    "Agreeableness": {
+      "minimum": 3.3833333333333333,
+      "maximum": 5.0,
+      "range": 1.6166666666666667
+    },
+    "Conscientiousness": {
+      "minimum": 2.82,
+      "maximum": 4.98,
+      "range": 2.16
+    },
+    "Emotional Stability": {
+      "minimum": 2.43,
+      "maximum": 5.0,
+      "range": 2.57
+    },
+    "Intellect/Imagination": {
+      "minimum": 3.17,
+      "maximum": 5.0,
+      "range": 1.83
+    }
+  },
+  "costs": {
+    "openrouter": {
+      "reported": "0.14761869480",
+      "budget": "0.18618882381000000040",
+      "estimated": "0.149345376800000002094",
+      "attempts": 435
+    },
+    "groq": {
+      "reported": "0",
+      "budget": "0.03536677499999999946",
+      "estimated": "0.03536677499999999946",
+      "attempts": 36
+    },
+    "cohere": {
+      "reported": "0",
+      "budget": "0.00502481249999999985",
+      "estimated": "0.00502481249999999985",
+      "attempts": 24
+    }
+  },
+  "cumulative_budget_usd": "0.22658041130999999971",
+  "all_checks_passed": true,
+  "limits": [
+    "This is a computational consistency audit, not independent human peer review.",
+    "Direct Groq/Cohere invoices and hidden provider behavior are not verified."
+  ]
+}

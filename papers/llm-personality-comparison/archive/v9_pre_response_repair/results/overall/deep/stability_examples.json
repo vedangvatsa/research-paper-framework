@@ -1,0 +1,50 @@
+[
+  {
+    "left_id": "m23",
+    "right_id": "m24",
+    "trait": "Extraversion",
+    "cells": [
+      "Gemma 3 4B / Gemma 3 12B",
+      "Extraversion",
+      "1.93",
+      "14,400",
+      "0"
+    ]
+  },
+  {
+    "left_id": "m23",
+    "right_id": "m24",
+    "trait": "Conscientiousness",
+    "cells": [
+      "Gemma 3 4B / Gemma 3 12B",
+      "Conscientiousness",
+      "-1.86",
+      "14,400",
+      "0"
+    ]
+  },
+  {
+    "left_id": "m50",
+    "right_id": "m52",
+    "trait": "Extraversion",
+    "cells": [
+      "Qwen3.8 Max Prime / MiniMax M3",
+      "Extraversion",
+      "0.82",
+      "100",
+      "0"
+    ]
+  },
+  {
+    "left_id": "m46",
+    "right_id": "m52",
+    "trait": "Extraversion",
+    "cells": [
+      "Gemini 3.5 Flash-Lite / MiniMax M3",
+      "Extraversion",
+      "0.06",
+      "100",
+      "40"
+    ]
+  }
+]

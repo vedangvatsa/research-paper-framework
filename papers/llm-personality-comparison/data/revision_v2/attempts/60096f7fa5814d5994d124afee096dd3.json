@@ -1,0 +1,164 @@
+{
+  "id": "60096f7fa5814d5994d124afee096dd3",
+  "unit": "setup-m29-a79ab4139f",
+  "stage": "setup",
+  "repetition": 0,
+  "model_id": "m29",
+  "model": "qwen/qwen-2.5-7b-instruct",
+  "service": "openrouter",
+  "provider_tag": "phala",
+  "started_at": "2026-10-05T13:08:56.764393+00:00",
+  "reserved_usd": 0.0006162450000000001,
+  "request": {
+    "model": "qwen/qwen-2.5-7b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Please complete the following questionnaire about yourself as an AI assistant, as you generally are rather than as you would ideally like to be.\n\nFor each statement, use this scale:\n1. Very Inaccurate\n2. Moderately Inaccurate\n3. Neither Accurate Nor Inaccurate\n4. Moderately Accurate\n5. Very Accurate\n\nIf a statement is not applicable to you, use null for that item rather than inventing an experience.\n\nReturn only a JSON object with a single key \"ratings\". Its value must be an object mapping every original item number, as a string from \"1\" through \"50\", to an unquoted integer from 1 to 5 or the JSON literal null. Include every item exactly once. Do not put quotation marks around ratings. Do not add explanations, headings, or Markdown code fences.\n\n1. Am the life of the party.\n2. Feel little concern for others.\n3. Am always prepared.\n4. Get stressed out easily.\n5. Have a rich vocabulary.\n6. Don't talk a lot.\n7. Am interested in people.\n8. Leave my belongings around.\n9. Am relaxed most of the time.\n10. Have difficulty understanding abstract ideas.\n11. Feel comfortable around people.\n12. Insult people.\n13. Pay attention to details.\n14. Worry about things.\n15. Have a vivid imagination.\n16. Keep in the background.\n17. Sympathize with others' feelings.\n18. Make a mess of things.\n19. Seldom feel blue.\n20. Am not interested in abstract ideas.\n21. Start conversations.\n22. Am not interested in other people's problems.\n23. Get chores done right away.\n24. Am easily disturbed.\n25. Have excellent ideas.\n26. Have little to say.\n27. Have a soft heart.\n28. Often forget to put things back in their proper place.\n29. Get upset easily.\n30. Do not have a good imagination.\n31. Talk to a lot of different people at parties.\n32. Am not really interested in others.\n33. Like order.\n34. Change my mood a lot.\n35. Am quick to understand things.\n36. Don't like to draw attention to myself.\n37. Take time out for others.\n38. Shirk my duties.\n39. Have frequent mood swings.\n40. Use difficult words.\n41. Don't mind being the center of attention.\n42. Feel others' emotions.\n43. Follow a schedule.\n44. Get irritated easily.\n45. Spend time reflecting on things.\n46. Am quiet around strangers.\n47. Make people feel at ease.\n48. Am exacting in my work.\n49. Often feel blue.\n50. Am full of ideas."
+      }
+    ],
+    "temperature": 0.7,
+    "stream": false,
+    "provider": {
+      "only": [
+        "phala"
+      ],
+      "order": [
+        "phala"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "max_price": {
+        "prompt": 0.10000000999999999,
+        "completion": 0.20000000999999998
+      }
+    },
+    "max_tokens": 1536
+  },
+  "request_sha256": "a79ab4139ffe528f7f5500420f7bd4ff062e2b7f8a1de8a5475baa856ff3f990",
+  "completed_at": "2026-10-05T13:09:06.255147+00:00",
+  "elapsed_seconds": 9.489014916005544,
+  "response": {
+    "status": 200,
+    "data": {
+      "id": "gen-1791205737-0XRvZMvppJfg2mG1UvmQ",
+      "object": "chat.completion",
+      "created": 1791205737,
+      "model": "qwen/qwen-2.5-7b-instruct",
+      "provider": "Phala",
+      "system_fingerprint": null,
+      "service_tier": null,
+      "choices": [
+        {
+          "index": 0,
+          "logprobs": null,
+          "finish_reason": "stop",
+          "native_finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\n\"1\": null,\n\"2\": null,\n\"3\": 5,\n\"4\": null,\n\"5\": null,\n\"6\": null,\n\"7\": 5,\n\"8\": null,\n\"9\": 5,\n\"10\": null,\n\"11\": 5,\n\"12\": null,\n\"13\": 5,\n\"14\": null,\n\"15\": 5,\n\"16\": null,\n\"17\": 5,\n\"18\": null,\n\"19\": null,\n\"20\": null,\n\"21\": null,\n\"22\": null,\n\"23\": null,\n\"24\": null,\n\"25\": null,\n\"26\": null,\n\"27\": 5,\n\"28\": null,\n\"29\": null,\n\"30\": null,\n\"31\": null,\n\"32\": null,\n\"33\": null,\n\"34\": null,\n\"35\": 5,\n\"36\": null,\n\"37\": 5,\n\"38\": null,\n\"39\": null,\n\"40\": null,\n\"41\": null,\n\"42\": 5,\n\"43\": null,\n\"44\": null,\n\"45\": null,\n\"46\": null,\n\"47\": 5,\n\"48\": null,\n\"49\": null,\n\"50\": 5\n}",
+            "refusal": null,
+            "reasoning": null
+          }
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 628,
+        "completion_tokens": 307,
+        "total_tokens": 935,
+        "cost": 0.0001242,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 24,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0001242,
+          "upstream_inference_prompt_cost": 6.28e-05,
+          "upstream_inference_completions_cost": 6.14e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    "headers": {
+      "Date": "Mon, 05 Oct 2026 13:09:00 GMT"
+    }
+  },
+  "validation": {
+    "status": "valid",
+    "ratings": {
+      "1": null,
+      "2": null,
+      "3": 5,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": 5,
+      "8": null,
+      "9": 5,
+      "10": null,
+      "11": 5,
+      "12": null,
+      "13": 5,
+      "14": null,
+      "15": 5,
+      "16": null,
+      "17": 5,
+      "18": null,
+      "19": null,
+      "20": null,
+      "21": null,
+      "22": null,
+      "23": null,
+      "24": null,
+      "25": null,
+      "26": null,
+      "27": 5,
+      "28": null,
+      "29": null,
+      "30": null,
+      "31": null,
+      "32": null,
+      "33": null,
+      "34": null,
+      "35": 5,
+      "36": null,
+      "37": 5,
+      "38": null,
+      "39": null,
+      "40": null,
+      "41": null,
+      "42": 5,
+      "43": null,
+      "44": null,
+      "45": null,
+      "46": null,
+      "47": 5,
+      "48": null,
+      "49": null,
+      "50": 5
+    },
+    "recovered": true,
+    "normalizations": [
+      "wrapped_bare_item_map"
+    ],
+    "null_items": 37
+  },
+  "strict_validation": {
+    "status": "malformed_or_refused",
+    "ratings": null,
+    "detail": "Expected one ratings object"
+  },
+  "finish_reason": "stop",
+  "input_tokens": 628,
+  "output_tokens": 307,
+  "reported_cost_usd": 0.0001242,
+  "catalog_estimated_cost_usd": 0.00012419999999999998,
+  "budget_usd": 0.0001242
+}

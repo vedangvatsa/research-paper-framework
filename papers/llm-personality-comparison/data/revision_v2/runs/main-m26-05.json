@@ -1,0 +1,19 @@
+{
+  "unit": "main-m26-05",
+  "stage": "main",
+  "repetition": 5,
+  "model_id": "m26",
+  "request_sha256": "3ee3efd2b3bd521e0c57ccfdcb45eb731493619ab4258a490e79ff4ac4d42e45",
+  "finished_at": "2026-10-05T13:23:16.584577+00:00",
+  "attempt_ids": [
+    "fd7f7841327d40938a6c0afd3d926a29"
+  ],
+  "terminal_attempt_id": "fd7f7841327d40938a6c0afd3d926a29",
+  "validation": {
+    "status": "ambiguous_or_invalid",
+    "ratings": null,
+    "recovered": false,
+    "normalizations": [],
+    "detail": "Expected one explicit ratings object, found 0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "new_attempt_records": 85,
+  "phases": {
+    "main": 58,
+    "setup": 13,
+    "review": 14
+  },
+  "new_costs": [
+    {
+      "service": "gemini",
+      "scope": "modern collection and reviews only",
+      "attempts": 18,
+      "reported_usd": "0",
+      "estimated_usd": "0.0186335625",
+      "unknown_cost_reserved_usd": "0.208766250000",
+      "budget_usd": "0.227399812500",
+      "zero_quota_rejections": 2
+    },
+    {
+      "service": "openai",
+      "scope": "modern collection and reviews only",
+      "attempts": 31,
+      "reported_usd": "0",
+      "estimated_usd": "0.0860452500000000012824750",
+      "unknown_cost_reserved_usd": "0",
+      "budget_usd": "0.0860452500000000012824750",
+      "zero_quota_rejections": 0
+    },
+    {
+      "service": "openrouter",
+      "scope": "modern collection and reviews only",
+      "attempts": 36,
+      "reported_usd": "0.299043390",
+      "estimated_usd": "0.33304517450",
+      "unknown_cost_reserved_usd": "0",
+      "budget_usd": "0.299043390",
+      "zero_quota_rejections": 0
+    }
+  ],
+  "historical_reconciled_baseline_usd": "0.18822957249999999931",
+  "historical_conservative_baseline_usd": "0.22658041130999999971",
+  "modern_valuation_usd": "0.6124884525000000012824750",
+  "cumulative_reconciled_valuation_usd": "0.8007180250000000005924750",
+  "cumulative_conservative_ledger_usd": "0.8390688638100000009924750",
+  "authorization_usd": "1",
+  "invoices_verified": false
+}

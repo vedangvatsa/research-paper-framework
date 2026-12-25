@@ -1,0 +1,23 @@
+{
+  "archived_at": "2026-10-07T09:12:40.485103+00:00",
+  "version": "FC-1 before reader edit",
+  "sha256": {
+    "ipip50_comparison.md": "4256ac0cfee4744bc14a1d05fbbcf070abb32399c6a8b5afc1928e66d27937fe",
+    "template.pdf": "d293093d9b3fef04f74417c688d39c5c06a5847650fb03a9b265d0444a19c9ae",
+    "template.tex": "70dfc9996e92d600ef8ad44294a0a7664e136f05dd7c8c48b7a7d336b1d913e4",
+    "build_tex.py": "9dff7f15833296ef0c60bfab3f216eca8fe1916f884ec3025954e54f5fd25764",
+    "README.md": "cbd26fd6d5dec2ff30d3e7d9fb1ae5e8f9b4f10a3689f7299bb2b32b09085d5d",
+    "DRAFT_REVIEW.md": "026c3f15ede13cdd1533d051e9d0c9759f66fcbca815266196cff801fb1a3fb2",
+    "CORRECTNESS_AUDIT.md": "aff6ec6dcb27d5bdc18e0a66ab8765855addc26c40546b5d6a24c083b0b0399a",
+    "FACT_CHECK.md": "c09b31ce833c9653a152f6be3b5abf13b009157d16d5b4f59043a0f90bf82474",
+    "DATA_DICTIONARY.md": "839a5e5b200317c30cd6eaaf77778e2578c11386175d52d9107eb55fe399059d",
+    "supplement.md": "6752b67dfcfd7d164fb86094370a32fff7d143db3338ad9ae7f19d47e15799dd",
+    "supplement.html": "42348f5896bc9a9e43dcba391be4914dd07a03fe0c97f2596c204041e9f8dad0",
+    "manuscript.html": "b039bba32bedb10c892f06487a519ec97213c2a2df09f8664e784adc09913f9e",
+    "release_version.py": "90c6ba4cfa27a74c57d95055ac24a60edc2a01bb2e7143c52214cddb4085539f",
+    "results/modern/verification.json": "fb6a3f09158c69f57093d58c8ccda8fdf6a7ac04ada2e26dceeae76b93a1d67b",
+    "results/modern/reported_profiles.csv": "a8739c118ef8b9086bd1ad63198f563a02d3e81b5dc4dfa0c3d5f2c4f9fb1ad8",
+    "results/factcheck/record_claims.json": "509d7406f3a1dc33a96b14dc7010d76ff7b8b32973046aa1e3191a7384175b37",
+    "release/package_verification.json": "a862ffe1c55ab57290c06a0836b6efe158cd75e0f6efb8799ab9f94384b5c0af"
+  }
+}

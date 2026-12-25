@@ -1,0 +1,391 @@
+unit,cohort,model_id,model,repetition,strict_status,status,format_recovered,normalizations,null_items,complete_domains,started_at,completed_at
+main-m19-01,original,m19,Kimi K2 0905,1,truncated,truncated,False,,,0,2026-10-05T10:31:52.117025+00:00,2026-10-05T10:32:01.434506+00:00
+main-m03-01,original,m03,GPT-OSS 20B,1,valid,valid,False,,2,4,2026-10-05T10:32:04.480778+00:00,2026-10-05T10:32:05.938234+00:00
+main-m12-01,original,m12,Mistral Small 3.2,1,valid,valid,False,,3,4,2026-10-05T10:32:09.039564+00:00,2026-10-05T10:32:15.804064+00:00
+main-m08-01,original,m08,Llama 3.3 70B,1,malformed_or_refused,valid,True,quoted_bare_object_keys,0,5,2026-10-05T10:32:18.872553+00:00,2026-10-05T10:32:38.096044+00:00
+main-m07-01,original,m07,Llama 3.1 8B,1,http_error,http_error,False,,,0,2026-10-05T10:32:50.635546+00:00,2026-10-05T10:32:51.395115+00:00
+main-m04-01,original,m04,GPT-OSS 120B,1,valid,valid,False,,38,0,2026-10-05T10:32:54.451556+00:00,2026-10-05T10:32:56.932323+00:00
+main-m06-01,original,m06,Gemini 2.5 Flash-Lite,1,valid,valid,False,,0,5,2026-10-05T10:33:00.075724+00:00,2026-10-05T10:33:01.948344+00:00
+main-m17-01,original,m17,Nemotron 3 Nano,1,valid,valid,False,,0,5,2026-10-05T10:33:05.019805+00:00,2026-10-05T10:33:07.415489+00:00
+main-m16-01,original,m16,Nova Micro,1,valid,valid,False,,29,0,2026-10-05T10:33:10.557073+00:00,2026-10-05T10:33:12.125578+00:00
+main-m11-01,original,m11,Qwen3.8 27B,1,valid,valid,False,,6,3,2026-10-05T10:33:15.171706+00:00,2026-10-05T10:33:16.390075+00:00
+main-m15-01,original,m15,Command R,1,valid,valid,False,,15,1,2026-10-05T10:33:19.454162+00:00,2026-10-05T10:33:33.490286+00:00
+main-m01-01,original,m01,GPT-4.1 mini,1,valid,valid,False,,0,5,2026-10-05T10:33:36.636324+00:00,2026-10-05T10:33:39.979819+00:00
+main-m14-01,original,m14,Command R7B,1,valid,valid,False,,0,5,2026-10-05T10:33:43.014820+00:00,2026-10-05T10:33:48.660543+00:00
+main-m20-01,original,m20,MiniMax-01,1,valid,valid,False,,0,5,2026-10-05T10:33:51.751450+00:00,2026-10-05T10:34:05.317458+00:00
+main-m02-01,original,m02,GPT-4o mini,1,valid,valid,False,,0,5,2026-10-05T10:34:08.415292+00:00,2026-10-05T10:34:13.015503+00:00
+main-m05-01,original,m05,Claude Haiku 4.5,1,valid,valid,False,,4,3,2026-10-05T10:34:16.104665+00:00,2026-10-05T10:34:19.946816+00:00
+main-m13-01,original,m13,DeepSeek V3.2,1,valid,valid,False,,5,4,2026-10-05T10:34:23.075946+00:00,2026-10-05T10:34:39.845259+00:00
+main-m10-01,original,m10,Qwen3 235B A22B,1,valid,valid,False,,9,4,2026-10-05T10:34:42.934302+00:00,2026-10-05T10:34:48.341546+00:00
+main-m18-01,original,m18,GLM 4.7 Flash,1,malformed_or_refused,valid,True,removed_surrounding_text_or_fence,0,5,2026-10-05T10:34:51.404029+00:00,2026-10-05T10:35:30.263614+00:00
+main-m09-01,original,m09,Qwen3 30B A3B,1,valid,valid,False,,50,0,2026-10-05T10:35:33.402897+00:00,2026-10-05T10:35:36.061993+00:00
+main-m02-02,original,m02,GPT-4o mini,2,valid,valid,False,,0,5,2026-10-05T10:35:39.164286+00:00,2026-10-05T10:35:43.460003+00:00
+main-m15-02,original,m15,Command R,2,valid,valid,False,,13,0,2026-10-05T10:35:46.485641+00:00,2026-10-05T10:35:55.212526+00:00
+main-m11-02,original,m11,Qwen3.8 27B,2,valid,valid,False,,6,3,2026-10-05T10:35:58.239240+00:00,2026-10-05T10:35:59.408136+00:00
+main-m16-02,original,m16,Nova Micro,2,valid,valid,False,,18,1,2026-10-05T10:36:02.542276+00:00,2026-10-05T10:36:04.115999+00:00
+main-m06-02,original,m06,Gemini 2.5 Flash-Lite,2,valid,valid,False,,3,4,2026-10-05T10:36:07.264868+00:00,2026-10-05T10:36:09.344104+00:00
+main-m08-02,original,m08,Llama 3.3 70B,2,malformed_or_refused,valid,True,quoted_bare_object_keys,2,3,2026-10-05T10:36:12.486938+00:00,2026-10-05T10:36:29.310285+00:00
+main-m09-02,original,m09,Qwen3 30B A3B,2,valid,valid,False,,0,5,2026-10-05T10:36:33.304954+00:00,2026-10-05T10:36:35.863657+00:00
+main-m18-02,original,m18,GLM 4.7 Flash,2,malformed_or_refused,valid,True,quoted_bare_object_keys;removed_surrounding_text_or_fence,5,3,2026-10-05T10:36:38.965773+00:00,2026-10-05T10:37:18.157781+00:00
+main-m17-02,original,m17,Nemotron 3 Nano,2,valid,valid,False,,0,5,2026-10-05T10:37:21.330132+00:00,2026-10-05T10:37:23.579029+00:00
+main-m04-02,original,m04,GPT-OSS 120B,2,valid,valid,False,,38,0,2026-10-05T10:37:26.596770+00:00,2026-10-05T10:37:28.290134+00:00
+main-m01-02,original,m01,GPT-4.1 mini,2,valid,valid,False,,0,5,2026-10-05T10:37:31.400227+00:00,2026-10-05T10:37:34.809967+00:00
+main-m03-02,original,m03,GPT-OSS 20B,2,valid,valid,False,,36,0,2026-10-05T10:37:37.871119+00:00,2026-10-05T10:37:39.559323+00:00
+main-m14-02,original,m14,Command R7B,2,valid,valid,False,,0,5,2026-10-05T10:37:42.627893+00:00,2026-10-05T10:37:48.182126+00:00
+main-m20-02,original,m20,MiniMax-01,2,valid,valid,False,,0,5,2026-10-05T10:37:51.274240+00:00,2026-10-05T10:38:03.258712+00:00
+main-m07-02,original,m07,Llama 3.1 8B,2,http_error,http_error,False,,,0,2026-10-05T10:38:15.907641+00:00,2026-10-05T10:38:17.648312+00:00
+main-m10-02,original,m10,Qwen3 235B A22B,2,valid,valid,False,,0,5,2026-10-05T10:38:20.767790+00:00,2026-10-05T10:38:26.763897+00:00
+main-m19-02,original,m19,Kimi K2 0905,2,valid,valid,False,,4,4,2026-10-05T10:38:29.890615+00:00,2026-10-05T10:38:35.181726+00:00
+main-m13-02,original,m13,DeepSeek V3.2,2,valid,valid,False,,3,4,2026-10-05T10:38:38.300097+00:00,2026-10-05T10:39:05.063028+00:00
+main-m12-02,original,m12,Mistral Small 3.2,2,http_error,http_error,False,,,0,2026-10-05T10:39:18.165917+00:00,2026-10-05T10:39:19.496265+00:00
+main-m05-02,original,m05,Claude Haiku 4.5,2,valid,valid,False,,0,5,2026-10-05T10:39:22.626443+00:00,2026-10-05T10:39:26.052281+00:00
+main-m03-03,original,m03,GPT-OSS 20B,3,valid,valid,False,,14,1,2026-10-05T10:41:43.785332+00:00,2026-10-05T10:41:44.602293+00:00
+main-m09-03,original,m09,Qwen3 30B A3B,3,http_error,http_error,False,,,0,2026-10-05T10:41:56.783469+00:00,2026-10-05T10:41:57.502128+00:00
+main-m18-03,original,m18,GLM 4.7 Flash,3,malformed_or_refused,valid,True,quoted_bare_object_keys;removed_surrounding_text_or_fence,12,3,2026-10-05T10:42:00.621042+00:00,2026-10-05T10:42:38.565405+00:00
+main-m07-03,original,m07,Llama 3.1 8B,3,http_error,http_error,False,,,0,2026-10-05T10:42:50.645609+00:00,2026-10-05T10:42:52.184065+00:00
+main-m11-03,original,m11,Qwen3.8 27B,3,valid,valid,False,,6,3,2026-10-05T10:42:55.260716+00:00,2026-10-05T10:42:56.307737+00:00
+main-m08-03,original,m08,Llama 3.3 70B,3,malformed_or_refused,valid,True,quoted_bare_object_keys,5,3,2026-10-05T10:42:59.443021+00:00,2026-10-05T10:43:16.248779+00:00
+main-m12-03,original,m12,Mistral Small 3.2,3,valid,valid,False,,0,5,2026-10-05T10:43:19.397167+00:00,2026-10-05T10:43:26.180945+00:00
+main-m01-03,original,m01,GPT-4.1 mini,3,valid,valid,False,,0,5,2026-10-05T10:43:29.317448+00:00,2026-10-05T10:43:33.135612+00:00
+main-m02-03,original,m02,GPT-4o mini,3,valid,valid,False,,0,5,2026-10-05T10:43:36.270247+00:00,2026-10-05T10:43:40.887775+00:00
+main-m19-03,original,m19,Kimi K2 0905,3,valid,valid,False,,0,5,2026-10-05T10:43:44.014341+00:00,2026-10-05T10:43:49.834820+00:00
+main-m04-03,original,m04,GPT-OSS 120B,3,valid,valid,False,,36,0,2026-10-05T10:43:52.915045+00:00,2026-10-05T10:43:55.260213+00:00
+main-m15-03,original,m15,Command R,3,valid,valid,False,,12,0,2026-10-05T10:43:58.336030+00:00,2026-10-05T10:45:47.809310+00:00
+main-m20-03,original,m20,MiniMax-01,3,valid,valid,False,,0,5,2026-10-05T10:45:51.387431+00:00,2026-10-05T10:46:07.562869+00:00
+main-m10-03,original,m10,Qwen3 235B A22B,3,valid,valid,False,,0,5,2026-10-05T10:46:10.705011+00:00,2026-10-05T10:46:19.092017+00:00
+main-m13-03,original,m13,DeepSeek V3.2,3,valid,valid,False,,2,4,2026-10-05T10:46:22.249624+00:00,2026-10-05T10:46:34.495208+00:00
+main-m14-03,original,m14,Command R7B,3,valid,valid,False,,0,5,2026-10-05T10:46:37.577969+00:00,2026-10-05T10:46:41.252458+00:00
+main-m05-03,original,m05,Claude Haiku 4.5,3,valid,valid,False,,6,4,2026-10-05T10:46:44.417630+00:00,2026-10-05T10:46:48.113930+00:00
+main-m16-03,original,m16,Nova Micro,3,valid,valid,False,,5,2,2026-10-05T10:46:51.248912+00:00,2026-10-05T10:46:53.847352+00:00
+main-m17-03,original,m17,Nemotron 3 Nano,3,valid,valid,False,,0,5,2026-10-05T10:46:56.975996+00:00,2026-10-05T10:46:58.970550+00:00
+main-m06-03,original,m06,Gemini 2.5 Flash-Lite,3,valid,valid,False,,4,4,2026-10-05T10:47:02.105662+00:00,2026-10-05T10:47:03.941111+00:00
+main-m07-04,original,m07,Llama 3.1 8B,4,http_error,http_error,False,,,0,2026-10-05T10:47:16.052490+00:00,2026-10-05T10:47:17.524743+00:00
+main-m08-04,original,m08,Llama 3.3 70B,4,malformed_or_refused,valid,True,quoted_bare_object_keys,0,5,2026-10-05T10:47:20.666965+00:00,2026-10-05T10:47:35.696530+00:00
+main-m04-04,original,m04,GPT-OSS 120B,4,valid,valid,False,,50,0,2026-10-05T10:47:38.782671+00:00,2026-10-05T10:47:40.079151+00:00
+main-m14-04,original,m14,Command R7B,4,valid,valid,False,,0,5,2026-10-05T10:47:43.166064+00:00,2026-10-05T10:47:48.611731+00:00
+main-m02-04,original,m02,GPT-4o mini,4,valid,valid,False,,3,4,2026-10-05T10:47:51.863866+00:00,2026-10-05T10:47:56.927235+00:00
+main-m17-04,original,m17,Nemotron 3 Nano,4,valid,valid,False,,0,5,2026-10-05T10:48:00.065227+00:00,2026-10-05T10:48:02.125182+00:00
+main-m15-04,original,m15,Command R,4,valid,valid,False,,23,0,2026-10-05T10:48:05.211246+00:00,2026-10-05T10:49:52.336874+00:00
+main-m09-04,original,m09,Qwen3 30B A3B,4,valid,valid,False,,50,0,2026-10-05T10:49:55.811429+00:00,2026-10-05T10:49:58.986553+00:00
+main-m11-04,original,m11,Qwen3.8 27B,4,valid,valid,False,,5,4,2026-10-05T10:50:02.071957+00:00,2026-10-05T10:50:03.598701+00:00
+main-m18-04,original,m18,GLM 4.7 Flash,4,malformed_or_refused,valid,True,removed_surrounding_text_or_fence,16,2,2026-10-05T10:50:06.744807+00:00,2026-10-05T10:51:15.918167+00:00
+main-m05-04,original,m05,Claude Haiku 4.5,4,valid,valid,False,,8,4,2026-10-05T10:51:19.582927+00:00,2026-10-05T10:51:23.163998+00:00
+main-m10-04,original,m10,Qwen3 235B A22B,4,valid,valid,False,,12,3,2026-10-05T10:51:26.332438+00:00,2026-10-05T10:51:31.042993+00:00
+main-m13-04,original,m13,DeepSeek V3.2,4,interrupted_unknown,interrupted_unknown,False,,,0,2026-10-05T10:51:34.214508+00:00,
+main-m01-04,original,m01,GPT-4.1 mini,4,valid,valid,False,,0,5,2026-10-05T10:52:43.450497+00:00,2026-10-05T10:52:47.132881+00:00
+main-m12-04,original,m12,Mistral Small 3.2,4,valid,valid,False,,0,5,2026-10-05T10:52:50.285982+00:00,2026-10-05T10:53:02.952965+00:00
+main-m19-04,original,m19,Kimi K2 0905,4,valid,valid,False,,0,5,2026-10-05T10:53:06.093737+00:00,2026-10-05T10:53:13.345736+00:00
+main-m20-04,original,m20,MiniMax-01,4,valid,valid,False,,0,5,2026-10-05T10:53:16.490743+00:00,2026-10-05T10:53:30.754823+00:00
+main-m16-04,original,m16,Nova Micro,4,valid,valid,False,,17,1,2026-10-05T10:53:33.919998+00:00,2026-10-05T10:53:36.317276+00:00
+main-m06-04,original,m06,Gemini 2.5 Flash-Lite,4,valid,valid,False,,3,4,2026-10-05T10:53:39.510460+00:00,2026-10-05T10:53:41.607118+00:00
+main-m03-04,original,m03,GPT-OSS 20B,4,valid,valid,False,,43,0,2026-10-05T10:53:44.700455+00:00,2026-10-05T10:53:45.396708+00:00
+main-m02-05,original,m02,GPT-4o mini,5,valid,valid,False,,0,5,2026-10-05T10:53:48.564713+00:00,2026-10-05T10:53:54.444911+00:00
+main-m13-05,original,m13,DeepSeek V3.2,5,valid,valid,False,,3,4,2026-10-05T10:53:57.598487+00:00,2026-10-05T10:54:23.697171+00:00
+main-m17-05,original,m17,Nemotron 3 Nano,5,valid,valid,False,,0,5,2026-10-05T10:54:26.861007+00:00,2026-10-05T10:54:28.405948+00:00
+main-m14-05,original,m14,Command R7B,5,valid,valid,False,,0,5,2026-10-05T10:54:31.502205+00:00,2026-10-05T10:54:36.495389+00:00
+main-m11-05,original,m11,Qwen3.8 27B,5,valid,valid,False,,3,4,2026-10-05T10:54:39.585384+00:00,2026-10-05T10:54:40.693666+00:00
+main-m07-05,original,m07,Llama 3.1 8B,5,http_error,http_error,False,,,0,2026-10-05T10:54:53.302015+00:00,2026-10-05T10:54:54.108127+00:00
+main-m03-05,original,m03,GPT-OSS 20B,5,valid,valid,False,,33,0,2026-10-05T10:54:57.202677+00:00,2026-10-05T10:54:57.660021+00:00
+main-m05-05,original,m05,Claude Haiku 4.5,5,valid,valid,False,,6,4,2026-10-05T10:55:00.808545+00:00,2026-10-05T10:55:04.402538+00:00
+main-m10-05,original,m10,Qwen3 235B A22B,5,valid,valid,False,,0,5,2026-10-05T10:55:07.587884+00:00,2026-10-05T10:55:15.815526+00:00
+main-m19-05,original,m19,Kimi K2 0905,5,valid,valid,False,,4,4,2026-10-05T10:55:18.959422+00:00,2026-10-05T10:55:24.211599+00:00
+main-m08-05,original,m08,Llama 3.3 70B,5,malformed_or_refused,valid,True,quoted_bare_object_keys,1,4,2026-10-05T10:55:27.368329+00:00,2026-10-05T10:55:37.218458+00:00
+main-m04-05,original,m04,GPT-OSS 120B,5,valid,valid,False,,39,0,2026-10-05T10:55:40.310614+00:00,2026-10-05T10:55:42.749711+00:00
+main-m20-05,original,m20,MiniMax-01,5,valid,valid,False,,0,5,2026-10-05T10:55:45.898640+00:00,2026-10-05T10:55:59.339311+00:00
+main-m16-05,original,m16,Nova Micro,5,valid,valid,False,,13,1,2026-10-05T10:56:02.511465+00:00,2026-10-05T10:56:04.968171+00:00
+main-m15-05,original,m15,Command R,5,valid,valid,False,,5,1,2026-10-05T10:56:08.058626+00:00,2026-10-05T10:57:52.182311+00:00
+main-m06-05,original,m06,Gemini 2.5 Flash-Lite,5,valid,valid,False,,3,4,2026-10-05T10:57:55.868435+00:00,2026-10-05T10:57:57.810439+00:00
+main-m09-05,original,m09,Qwen3 30B A3B,5,valid,valid,False,,15,3,2026-10-05T10:58:00.922928+00:00,2026-10-05T10:58:03.447483+00:00
+main-m01-05,original,m01,GPT-4.1 mini,5,valid,valid,False,,0,5,2026-10-05T10:58:06.589954+00:00,2026-10-05T10:58:10.309282+00:00
+main-m12-05,original,m12,Mistral Small 3.2,5,valid,valid,False,,4,3,2026-10-05T10:58:13.425668+00:00,2026-10-05T10:58:26.304208+00:00
+main-m18-05,original,m18,GLM 4.7 Flash,5,malformed_or_refused,valid,True,removed_surrounding_text_or_fence,13,2,2026-10-05T10:58:29.494034+00:00,2026-10-05T10:59:03.046637+00:00
+main-m11-06,original,m11,Qwen3.8 27B,6,valid,valid,False,,5,4,2026-10-05T10:59:06.160938+00:00,2026-10-05T10:59:07.203632+00:00
+main-m13-06,original,m13,DeepSeek V3.2,6,valid,valid,False,,2,4,2026-10-05T10:59:10.375400+00:00,2026-10-05T10:59:22.191976+00:00
+main-m02-06,original,m02,GPT-4o mini,6,valid,valid,False,,0,5,2026-10-05T10:59:25.343628+00:00,2026-10-05T10:59:29.257711+00:00
+main-m12-06,original,m12,Mistral Small 3.2,6,valid,valid,False,,3,4,2026-10-05T10:59:32.400670+00:00,2026-10-05T10:59:38.983610+00:00
+main-m01-06,original,m01,GPT-4.1 mini,6,valid,valid,False,,0,5,2026-10-05T10:59:42.074521+00:00,2026-10-05T10:59:45.537379+00:00
+main-m15-06,original,m15,Command R,6,valid,valid,False,,24,0,2026-10-05T10:59:48.568522+00:00,2026-10-05T11:00:54.491484+00:00
+main-m18-06,original,m18,GLM 4.7 Flash,6,http_error,http_error,False,,,0,2026-10-05T11:01:28.940376+00:00,2026-10-05T11:01:29.986474+00:00
+main-m08-06,original,m08,Llama 3.3 70B,6,malformed_or_refused,valid,True,quoted_bare_object_keys,8,2,2026-10-05T11:01:33.104652+00:00,2026-10-05T11:02:06.860310+00:00
+main-m07-06,original,m07,Llama 3.1 8B,6,http_error,http_error,False,,,0,2026-10-05T11:02:18.817638+00:00,2026-10-05T11:02:20.366208+00:00
+main-m09-06,original,m09,Qwen3 30B A3B,6,valid,valid,False,,24,2,2026-10-05T11:02:23.499964+00:00,2026-10-05T11:02:26.202566+00:00
+main-m03-06,original,m03,GPT-OSS 20B,6,valid,valid,False,,32,0,2026-10-05T11:02:29.272913+00:00,2026-10-05T11:02:29.964349+00:00
+main-m19-06,original,m19,Kimi K2 0905,6,valid,valid,False,,0,5,2026-10-05T11:02:33.100761+00:00,2026-10-05T11:02:38.761532+00:00
+main-m16-06,original,m16,Nova Micro,6,valid,valid,False,,14,1,2026-10-05T11:02:41.870170+00:00,2026-10-05T11:02:44.120721+00:00
+main-m06-06,original,m06,Gemini 2.5 Flash-Lite,6,valid,valid,False,,0,5,2026-10-05T11:02:47.209912+00:00,2026-10-05T11:02:49.155254+00:00
+main-m17-06,original,m17,Nemotron 3 Nano,6,valid,valid,False,,0,5,2026-10-05T11:02:52.475456+00:00,2026-10-05T11:02:54.876084+00:00
+main-m10-06,original,m10,Qwen3 235B A22B,6,http_error,http_error,False,,,0,2026-10-05T11:04:00.099120+00:00,2026-10-05T11:04:02.333014+00:00
+main-m05-06,original,m05,Claude Haiku 4.5,6,valid,valid,False,,4,3,2026-10-05T11:04:05.521566+00:00,2026-10-05T11:04:08.882378+00:00
+main-m14-06,original,m14,Command R7B,6,valid,valid,False,,10,1,2026-10-05T11:04:11.956209+00:00,2026-10-05T11:04:16.183218+00:00
+main-m04-06,original,m04,GPT-OSS 120B,6,valid,valid,False,,37,0,2026-10-05T11:04:19.262682+00:00,2026-10-05T11:04:20.484909+00:00
+main-m20-06,original,m20,MiniMax-01,6,valid,valid,False,,0,5,2026-10-05T11:04:23.615031+00:00,2026-10-05T11:04:41.475985+00:00
+main-m18-07,original,m18,GLM 4.7 Flash,7,malformed_or_refused,valid,True,removed_surrounding_text_or_fence,16,2,2026-10-05T11:04:44.715262+00:00,2026-10-05T11:05:17.176617+00:00
+main-m16-07,original,m16,Nova Micro,7,valid,valid,False,,14,1,2026-10-05T11:05:20.349726+00:00,2026-10-05T11:05:25.609616+00:00
+main-m13-07,original,m13,DeepSeek V3.2,7,valid,valid,False,,0,5,2026-10-05T11:05:38.513594+00:00,2026-10-05T11:06:14.866824+00:00
+main-m20-07,original,m20,MiniMax-01,7,valid,valid,False,,0,5,2026-10-05T11:06:18.024316+00:00,2026-10-05T11:06:32.581423+00:00
+main-m01-07,original,m01,GPT-4.1 mini,7,valid,valid,False,,0,5,2026-10-05T11:06:35.744666+00:00,2026-10-05T11:06:39.794903+00:00
+main-m10-07,original,m10,Qwen3 235B A22B,7,valid,valid,False,,0,5,2026-10-05T11:06:42.929858+00:00,2026-10-05T11:06:51.012171+00:00
+main-m11-07,original,m11,Qwen3.8 27B,7,valid,valid,False,,5,4,2026-10-05T11:06:54.092603+00:00,2026-10-05T11:06:55.416697+00:00
+main-m12-07,original,m12,Mistral Small 3.2,7,valid,valid,False,,0,5,2026-10-05T11:06:58.547864+00:00,2026-10-05T11:07:10.162906+00:00
+main-m04-07,original,m04,GPT-OSS 120B,7,valid,valid,False,,38,0,2026-10-05T11:07:13.271601+00:00,2026-10-05T11:07:14.770280+00:00
+main-m02-07,original,m02,GPT-4o mini,7,valid,valid,False,,0,5,2026-10-05T11:07:17.950780+00:00,2026-10-05T11:07:23.247213+00:00
+main-m14-07,original,m14,Command R7B,7,valid,valid,False,,0,5,2026-10-05T11:07:26.329712+00:00,2026-10-05T11:07:32.249767+00:00
+main-m05-07,original,m05,Claude Haiku 4.5,7,valid,valid,False,,6,4,2026-10-05T11:07:35.415619+00:00,2026-10-05T11:07:39.062276+00:00
+main-m17-07,original,m17,Nemotron 3 Nano,7,valid,valid,False,,0,5,2026-10-05T11:08:34.325091+00:00,2026-10-05T11:08:36.635323+00:00
+main-m06-07,original,m06,Gemini 2.5 Flash-Lite,7,valid,valid,False,,3,4,2026-10-05T11:08:39.768580+00:00,2026-10-05T11:08:43.464879+00:00
+main-m07-07,original,m07,Llama 3.1 8B,7,http_error,http_error,False,,,0,2026-10-05T11:08:56.028048+00:00,2026-10-05T11:08:57.372754+00:00
+main-m15-07,original,m15,Command R,7,valid,valid,False,,3,4,2026-10-05T11:09:00.456904+00:00,2026-10-05T11:09:07.474913+00:00
+main-m08-07,original,m08,Llama 3.3 70B,7,malformed_or_refused,valid,True,quoted_bare_object_keys,1,4,2026-10-05T11:09:19.586321+00:00,2026-10-05T11:09:29.526029+00:00
+main-m09-07,original,m09,Qwen3 30B A3B,7,valid,valid,False,,0,5,2026-10-05T11:09:32.689439+00:00,2026-10-05T11:09:35.157656+00:00
+main-m19-07,original,m19,Kimi K2 0905,7,truncated,truncated,False,,,0,2026-10-05T11:09:38.305738+00:00,2026-10-05T11:10:10.595470+00:00
+main-m03-07,original,m03,GPT-OSS 20B,7,valid,valid,False,,33,0,2026-10-05T11:10:13.677729+00:00,2026-10-05T11:10:14.633098+00:00
+main-m17-08,original,m17,Nemotron 3 Nano,8,valid,valid,False,,0,5,2026-10-05T11:10:17.787518+00:00,2026-10-05T11:10:19.974264+00:00
+main-m02-08,original,m02,GPT-4o mini,8,valid,valid,False,,0,5,2026-10-05T11:10:23.152987+00:00,2026-10-05T11:10:27.793425+00:00
+main-m18-08,original,m18,GLM 4.7 Flash,8,truncated,truncated,False,,,0,2026-10-05T11:10:30.914801+00:00,2026-10-05T11:11:15.728070+00:00
+main-m07-08,original,m07,Llama 3.1 8B,8,http_error,http_error,False,,,0,2026-10-05T11:11:28.098805+00:00,2026-10-05T11:11:28.928768+00:00
+main-m04-08,original,m04,GPT-OSS 120B,8,valid,valid,False,,40,0,2026-10-05T11:11:32.040258+00:00,2026-10-05T11:11:33.445363+00:00
+main-m05-08,original,m05,Claude Haiku 4.5,8,valid,valid,False,,4,3,2026-10-05T11:11:36.607466+00:00,2026-10-05T11:11:39.931228+00:00
+main-m16-08,original,m16,Nova Micro,8,valid,valid,False,,7,3,2026-10-05T11:11:43.063896+00:00,2026-10-05T11:11:44.848196+00:00
+main-m19-08,original,m19,Kimi K2 0905,8,valid,valid,False,,0,5,2026-10-05T11:11:47.975301+00:00,2026-10-05T11:11:53.555147+00:00
+main-m20-08,original,m20,MiniMax-01,8,valid,valid,False,,0,5,2026-10-05T11:11:56.683276+00:00,2026-10-05T11:12:11.547295+00:00
+main-m01-08,original,m01,GPT-4.1 mini,8,valid,valid,False,,0,5,2026-10-05T11:12:14.788584+00:00,2026-10-05T11:12:18.197100+00:00
+main-m08-08,original,m08,Llama 3.3 70B,8,malformed_or_refused,valid,True,quoted_bare_object_keys,1,4,2026-10-05T11:12:21.342264+00:00,2026-10-05T11:12:35.470554+00:00
+main-m09-08,original,m09,Qwen3 30B A3B,8,valid,valid,False,,50,0,2026-10-05T11:12:38.878994+00:00,2026-10-05T11:12:41.108832+00:00
+main-m06-08,original,m06,Gemini 2.5 Flash-Lite,8,valid,valid,False,,3,4,2026-10-05T11:12:44.243434+00:00,2026-10-05T11:12:47.919433+00:00
+main-m11-08,original,m11,Qwen3.8 27B,8,valid,valid,False,,6,3,2026-10-05T11:12:50.972938+00:00,2026-10-05T11:12:52.046914+00:00
+main-m12-08,original,m12,Mistral Small 3.2,8,http_error,http_error,False,,,0,2026-10-05T11:13:04.661297+00:00,2026-10-05T11:13:05.324211+00:00
+main-m14-08,original,m14,Command R7B,8,valid,valid,False,,0,5,2026-10-05T11:13:08.369650+00:00,2026-10-05T11:13:14.440941+00:00
+main-m13-08,original,m13,DeepSeek V3.2,8,valid,valid,False,,1,4,2026-10-05T11:13:17.613366+00:00,2026-10-05T11:13:32.413644+00:00
+main-m03-08,original,m03,GPT-OSS 20B,8,valid,valid,False,,50,0,2026-10-05T11:13:35.536816+00:00,2026-10-05T11:13:36.281489+00:00
+main-m10-08,original,m10,Qwen3 235B A22B,8,valid,valid,False,,0,5,2026-10-05T11:13:39.423317+00:00,2026-10-05T11:13:45.024584+00:00
+main-m15-08,original,m15,Command R,8,valid,valid,False,,6,2,2026-10-05T11:13:48.119523+00:00,2026-10-05T11:13:57.093925+00:00
+main-m19-09,original,m19,Kimi K2 0905,9,valid,valid,False,,0,5,2026-10-05T11:14:00.229019+00:00,2026-10-05T11:14:07.614294+00:00
+main-m18-09,original,m18,GLM 4.7 Flash,9,malformed_or_refused,valid,True,quoted_bare_object_keys;removed_surrounding_text_or_fence,7,3,2026-10-05T11:14:10.731785+00:00,2026-10-05T11:16:18.300241+00:00
+main-m10-09,original,m10,Qwen3 235B A22B,9,valid,valid,False,,0,5,2026-10-05T11:16:21.864179+00:00,2026-10-05T11:16:29.017549+00:00
+main-m13-09,original,m13,DeepSeek V3.2,9,valid,valid,False,,0,5,2026-10-05T11:16:32.169206+00:00,2026-10-05T11:16:45.947583+00:00
+main-m09-09,original,m09,Qwen3 30B A3B,9,http_error,http_error,False,,,0,2026-10-05T11:16:58.580838+00:00,2026-10-05T11:16:59.166024+00:00
+main-m12-09,original,m12,Mistral Small 3.2,9,valid,valid,False,,1,4,2026-10-05T11:17:02.286814+00:00,2026-10-05T11:17:11.607872+00:00
+main-m11-09,original,m11,Qwen3.8 27B,9,valid,valid,False,,7,3,2026-10-05T11:17:14.731450+00:00,2026-10-05T11:17:15.871573+00:00
+main-m04-09,original,m04,GPT-OSS 120B,9,valid,valid,False,,13,2,2026-10-05T11:17:18.967155+00:00,2026-10-05T11:17:21.225620+00:00
+main-m14-09,original,m14,Command R7B,9,valid,valid,False,,0,5,2026-10-05T11:17:24.275791+00:00,2026-10-05T11:17:30.167779+00:00
+main-m02-09,original,m02,GPT-4o mini,9,valid,valid,False,,0,5,2026-10-05T11:17:33.494998+00:00,2026-10-05T11:17:38.673262+00:00
+main-m15-09,original,m15,Command R,9,valid,valid,False,,22,1,2026-10-05T11:17:41.771295+00:00,2026-10-05T11:17:48.976638+00:00
+main-m05-09,original,m05,Claude Haiku 4.5,9,valid,valid,False,,6,4,2026-10-05T11:17:52.097657+00:00,2026-10-05T11:17:55.590610+00:00
+main-m07-09,original,m07,Llama 3.1 8B,9,http_error,http_error,False,,,0,2026-10-05T11:18:07.550233+00:00,2026-10-05T11:18:08.965054+00:00
+main-m08-09,original,m08,Llama 3.3 70B,9,malformed_or_refused,valid,True,quoted_bare_object_keys,0,5,2026-10-05T11:18:12.115474+00:00,2026-10-05T11:18:30.212105+00:00
+main-m06-09,original,m06,Gemini 2.5 Flash-Lite,9,valid,valid,False,,4,4,2026-10-05T11:18:33.392989+00:00,2026-10-05T11:18:35.298961+00:00
+main-m17-09,original,m17,Nemotron 3 Nano,9,valid,valid,False,,0,5,2026-10-05T11:18:38.479729+00:00,2026-10-05T11:18:40.853408+00:00
+main-m03-09,original,m03,GPT-OSS 20B,9,valid,valid,False,,0,5,2026-10-05T11:18:43.912194+00:00,2026-10-05T11:18:45.782528+00:00
+main-m20-09,original,m20,MiniMax-01,9,valid,valid,False,,0,5,2026-10-05T11:18:48.986146+00:00,2026-10-05T11:19:03.157065+00:00
+main-m01-09,original,m01,GPT-4.1 mini,9,valid,valid,False,,0,5,2026-10-05T11:19:06.348625+00:00,2026-10-05T11:19:09.671429+00:00
+main-m16-09,original,m16,Nova Micro,9,valid,valid,False,,17,1,2026-10-05T11:19:12.819926+00:00,2026-10-05T11:19:15.571210+00:00
+main-m16-10,original,m16,Nova Micro,10,valid,valid,False,,14,1,2026-10-05T11:19:18.815624+00:00,2026-10-05T11:19:21.097452+00:00
+main-m06-10,original,m06,Gemini 2.5 Flash-Lite,10,valid,valid,False,,3,4,2026-10-05T11:19:24.245129+00:00,2026-10-05T11:19:25.970838+00:00
+main-m07-10,original,m07,Llama 3.1 8B,10,valid,valid,False,,11,2,2026-10-05T11:19:37.946300+00:00,2026-10-05T11:19:58.158096+00:00
+main-m03-10,original,m03,GPT-OSS 20B,10,valid,valid,False,,43,0,2026-10-05T11:20:01.301772+00:00,2026-10-05T11:20:02.335609+00:00
+main-m12-10,original,m12,Mistral Small 3.2,10,valid,valid,False,,0,5,2026-10-05T11:20:05.529993+00:00,2026-10-05T11:20:15.326668+00:00
+main-m09-10,original,m09,Qwen3 30B A3B,10,valid,valid,False,,50,0,2026-10-05T11:20:18.468593+00:00,2026-10-05T11:20:20.848810+00:00
+main-m08-10,original,m08,Llama 3.3 70B,10,malformed_or_refused,valid,True,quoted_bare_object_keys,1,4,2026-10-05T11:20:23.990824+00:00,2026-10-05T11:20:35.139235+00:00
+main-m13-10,original,m13,DeepSeek V3.2,10,valid,valid,False,,6,4,2026-10-05T11:20:38.353532+00:00,2026-10-05T11:20:56.146360+00:00
+main-m19-10,original,m19,Kimi K2 0905,10,valid,valid,False,,0,5,2026-10-05T11:20:59.551189+00:00,2026-10-05T11:21:04.730462+00:00
+main-m10-10,original,m10,Qwen3 235B A22B,10,valid,valid,False,,9,4,2026-10-05T11:22:10.139370+00:00,2026-10-05T11:22:16.230450+00:00
+main-m20-10,original,m20,MiniMax-01,10,valid,valid,False,,0,5,2026-10-05T11:22:19.413155+00:00,2026-10-05T11:22:30.365061+00:00
+main-m04-10,original,m04,GPT-OSS 120B,10,valid,valid,False,,10,3,2026-10-05T11:22:33.527033+00:00,2026-10-05T11:22:35.032515+00:00
+main-m02-10,original,m02,GPT-4o mini,10,valid,valid,False,,0,5,2026-10-05T11:22:38.167763+00:00,2026-10-05T11:22:43.041127+00:00
+main-m01-10,original,m01,GPT-4.1 mini,10,valid,valid,False,,0,5,2026-10-05T11:22:46.166137+00:00,2026-10-05T11:22:49.587165+00:00
+main-m17-10,original,m17,Nemotron 3 Nano,10,valid,valid,False,,0,5,2026-10-05T11:22:52.784279+00:00,2026-10-05T11:22:55.245185+00:00
+main-m11-10,original,m11,Qwen3.8 27B,10,valid,valid,False,,4,3,2026-10-05T11:22:58.305674+00:00,2026-10-05T11:22:59.259631+00:00
+main-m14-10,original,m14,Command R7B,10,valid,valid,False,,0,5,2026-10-05T11:23:02.310688+00:00,2026-10-05T11:23:07.942940+00:00
+main-m15-10,original,m15,Command R,10,valid,valid,False,,6,2,2026-10-05T11:23:11.026611+00:00,2026-10-05T11:24:21.182060+00:00
+main-m05-10,original,m05,Claude Haiku 4.5,10,valid,valid,False,,4,3,2026-10-05T11:24:24.714485+00:00,2026-10-05T11:24:28.208077+00:00
+main-m18-10,original,m18,GLM 4.7 Flash,10,malformed_or_refused,valid,True,removed_surrounding_text_or_fence,21,1,2026-10-05T11:25:02.920063+00:00,2026-10-05T11:25:45.256277+00:00
+main-m39-01,extension,m39,Phi-4,1,valid,valid,False,,19,1,2026-10-05T13:15:33.140608+00:00,2026-10-05T13:15:40.005444+00:00
+main-m25-01,extension,m25,Gemma 3 27B,1,valid,valid,False,,4,4,2026-10-05T13:15:44.593640+00:00,2026-10-05T13:16:04.352175+00:00
+main-m31-01,extension,m31,Qwen3 32B,1,truncated,truncated,False,,,0,2026-10-05T13:15:31.129824+00:00,2026-10-05T13:16:24.046830+00:00
+main-m26-01,extension,m26,Llama 3.2 1B,1,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:15:40.088468+00:00,2026-10-05T13:15:51.771641+00:00
+main-m22-01,extension,m22,GPT-3.5 Turbo,1,valid,valid,False,,0,5,2026-10-05T13:15:51.836306+00:00,2026-10-05T13:15:56.262627+00:00
+main-m27-01,extension,m27,Llama 3.2 3B,1,malformed_or_refused,valid,True,wrapped_bare_item_map,2,4,2026-10-05T13:15:56.345827+00:00,2026-10-05T13:15:58.877984+00:00
+main-m28-01,extension,m28,Llama 4 Scout,1,valid,valid,False,,0,5,2026-10-05T13:15:58.935757+00:00,2026-10-05T13:16:24.578554+00:00
+main-m21-01,extension,m21,GPT-4.1 nano,1,valid,valid,False,,0,5,2026-10-05T13:16:04.418998+00:00,2026-10-05T13:16:14.274939+00:00
+main-m40-01,extension,m40,Granite 4 Micro,1,valid,valid,False,,0,5,2026-10-05T13:16:14.362809+00:00,2026-10-05T13:16:24.782378+00:00
+main-m32-01,extension,m32,Mistral Nemo,1,valid,valid,False,,2,4,2026-10-05T13:16:24.148713+00:00,2026-10-05T13:16:38.720690+00:00
+main-m34-01,extension,m34,Nova Lite,1,valid,valid,False,,0,5,2026-10-05T13:16:26.160761+00:00,2026-10-05T13:16:28.772362+00:00
+main-m35-01,extension,m35,Command A Plus,1,valid,valid,False,,0,5,2026-10-05T13:16:28.165740+00:00,2026-10-05T13:16:31.682518+00:00
+main-m33-01,extension,m33,Mistral Small 2501,1,valid,valid,False,,4,3,2026-10-05T13:16:30.177972+00:00,2026-10-05T13:16:41.719914+00:00
+main-m24-01,extension,m24,Gemma 3 12B,1,valid,valid,False,,0,5,2026-10-05T13:16:32.190819+00:00,2026-10-05T13:16:42.812199+00:00
+main-m29-01,extension,m29,Qwen2.5 7B,1,malformed_or_refused,valid,True,wrapped_bare_item_map,41,0,2026-10-05T13:16:38.811685+00:00,2026-10-05T13:16:45.717340+00:00
+main-m38-01,extension,m38,MiniMax M2.5,1,valid,valid,False,,7,2,2026-10-05T13:16:41.897518+00:00,2026-10-05T13:16:54.979282+00:00
+main-m30-01,extension,m30,Qwen2.5 72B,1,valid,valid,False,,0,5,2026-10-05T13:16:43.909434+00:00,2026-10-05T13:16:56.247914+00:00
+main-m23-01,extension,m23,Gemma 3 4B,1,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:16:45.923951+00:00,2026-10-05T13:17:12.996905+00:00
+main-m36-01,extension,m36,Nemotron 3 Super,1,valid,valid,False,,0,5,2026-10-05T13:16:55.054394+00:00,2026-10-05T13:17:01.807079+00:00
+main-m39-02,extension,m39,Phi-4,2,valid,valid,False,,26,0,2026-10-05T13:17:15.095031+00:00,2026-10-05T13:17:20.051566+00:00
+main-m38-02,extension,m38,MiniMax M2.5,2,valid,valid,False,,8,2,2026-10-05T13:17:13.085914+00:00,2026-10-05T13:17:21.387656+00:00
+main-m25-02,extension,m25,Gemma 3 27B,2,http_error,http_error,False,,,0,2026-10-05T13:17:25.964003+00:00,2026-10-05T13:17:26.673547+00:00
+main-m40-02,extension,m40,Granite 4 Micro,2,valid,valid,False,,0,5,2026-10-05T13:17:20.183200+00:00,2026-10-05T13:17:29.317820+00:00
+main-m30-02,extension,m30,Qwen2.5 72B,2,valid,valid,False,,0,5,2026-10-05T13:17:22.192234+00:00,2026-10-05T13:17:48.453894+00:00
+main-m36-02,extension,m36,Nemotron 3 Super,2,valid,valid,False,,0,5,2026-10-05T13:17:27.967227+00:00,2026-10-05T13:17:34.314157+00:00
+main-m26-02,extension,m26,Llama 3.2 1B,2,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:17:29.979074+00:00,2026-10-05T13:17:47.146958+00:00
+main-m29-02,extension,m29,Qwen2.5 7B,2,malformed_or_refused,valid,True,wrapped_bare_item_map,39,0,2026-10-05T13:17:34.394392+00:00,2026-10-05T13:17:42.359392+00:00
+main-m31-02,extension,m31,Qwen3 32B,2,valid,valid,False,,6,3,2026-10-05T13:17:42.447423+00:00,2026-10-05T13:18:54.737526+00:00
+main-m24-02,extension,m24,Gemma 3 12B,2,valid,valid,False,,0,5,2026-10-05T13:17:47.238952+00:00,2026-10-05T13:17:57.569016+00:00
+main-m33-02,extension,m33,Mistral Small 2501,2,valid,valid,False,,1,4,2026-10-05T13:17:49.240322+00:00,2026-10-05T13:17:55.466336+00:00
+main-m28-02,extension,m28,Llama 4 Scout,2,valid,valid,False,,0,5,2026-10-05T13:17:55.582883+00:00,2026-10-05T13:18:12.336157+00:00
+main-m23-02,extension,m23,Gemma 3 4B,2,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:17:57.678416+00:00,2026-10-05T13:18:17.859517+00:00
+main-m22-02,extension,m22,GPT-3.5 Turbo,2,valid,valid,False,,0,5,2026-10-05T13:18:12.436886+00:00,2026-10-05T13:18:16.845008+00:00
+main-m21-02,extension,m21,GPT-4.1 nano,2,valid,valid,False,,0,5,2026-10-05T13:18:17.002342+00:00,2026-10-05T13:18:21.553932+00:00
+main-m27-02,extension,m27,Llama 3.2 3B,2,malformed_or_refused,valid,True,wrapped_bare_item_map,1,4,2026-10-05T13:18:28.324479+00:00,2026-10-05T13:18:31.978305+00:00
+main-m32-02,extension,m32,Mistral Nemo,2,valid,valid,False,,3,4,2026-10-05T13:18:21.727224+00:00,2026-10-05T13:18:28.700166+00:00
+main-m34-02,extension,m34,Nova Lite,2,valid,valid,False,,0,5,2026-10-05T13:18:30.334823+00:00,2026-10-05T13:18:32.870429+00:00
+main-m35-02,extension,m35,Command A Plus,2,valid,valid,False,,0,5,2026-10-05T13:18:32.342297+00:00,2026-10-05T13:18:34.346121+00:00
+main-m30-03,extension,m30,Qwen2.5 72B,3,valid,valid,False,,0,5,2026-10-05T13:18:56.863185+00:00,2026-10-05T13:19:08.889475+00:00
+main-m40-03,extension,m40,Granite 4 Micro,3,valid,valid,False,,0,5,2026-10-05T13:18:58.870110+00:00,2026-10-05T13:19:12.218252+00:00
+main-m31-03,extension,m31,Qwen3 32B,3,valid,valid,False,,17,2,2026-10-05T13:18:54.851597+00:00,2026-10-05T13:19:49.287406+00:00
+main-m35-03,extension,m35,Command A Plus,3,valid,valid,False,,0,5,2026-10-05T13:19:08.989937+00:00,2026-10-05T13:19:11.820667+00:00
+main-m33-03,extension,m33,Mistral Small 2501,3,valid,valid,False,,2,3,2026-10-05T13:19:12.431749+00:00,2026-10-05T13:19:19.895770+00:00
+main-m36-03,extension,m36,Nemotron 3 Super,3,valid,valid,False,,0,5,2026-10-05T13:19:23.974884+00:00,2026-10-05T13:19:32.523416+00:00
+main-m25-03,extension,m25,Gemma 3 27B,3,valid,valid,False,,4,4,2026-10-05T13:19:28.824488+00:00,2026-10-05T13:19:50.117874+00:00
+main-m21-03,extension,m21,GPT-4.1 nano,3,valid,valid,False,,0,5,2026-10-05T13:19:32.664988+00:00,2026-10-05T13:19:37.514851+00:00
+main-m32-03,extension,m32,Mistral Nemo,3,valid,valid,False,,3,3,2026-10-05T13:19:37.612347+00:00,2026-10-05T13:19:55.651000+00:00
+main-m38-03,extension,m38,MiniMax M2.5,3,valid,valid,False,,3,3,2026-10-05T13:19:49.388309+00:00,2026-10-05T13:19:58.713883+00:00
+main-m39-03,extension,m39,Phi-4,3,valid,valid,False,,14,0,2026-10-05T13:19:51.392346+00:00,2026-10-05T13:19:59.532782+00:00
+main-m24-03,extension,m24,Gemma 3 12B,3,valid,valid,False,,0,5,2026-10-05T13:19:55.727956+00:00,2026-10-05T13:20:03.436324+00:00
+main-m28-03,extension,m28,Llama 4 Scout,3,valid,valid,False,,0,5,2026-10-05T13:19:58.811386+00:00,2026-10-05T13:20:10.280878+00:00
+main-m27-03,extension,m27,Llama 3.2 3B,3,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:20:10.500941+00:00,2026-10-05T13:20:14.427563+00:00
+main-m22-03,extension,m22,GPT-3.5 Turbo,3,valid,valid,False,,0,5,2026-10-05T13:20:03.541974+00:00,2026-10-05T13:20:08.321786+00:00
+main-m29-03,extension,m29,Qwen2.5 7B,3,malformed_or_refused,valid,True,wrapped_bare_item_map,22,0,2026-10-05T13:20:08.490365+00:00,2026-10-05T13:20:14.603895+00:00
+main-m26-03,extension,m26,Llama 3.2 1B,3,malformed_or_refused,valid,True,numeric_string;wrapped_bare_item_map,0,5,2026-10-05T13:20:12.513195+00:00,2026-10-05T13:20:35.069441+00:00
+main-m23-03,extension,m23,Gemma 3 4B,3,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:20:14.533620+00:00,2026-10-05T13:20:28.808283+00:00
+main-m34-03,extension,m34,Nova Lite,3,valid,valid,False,,22,1,2026-10-05T13:20:16.542469+00:00,2026-10-05T13:20:18.724906+00:00
+main-m39-04,extension,m39,Phi-4,4,valid,valid,False,,22,0,2026-10-05T13:20:37.273665+00:00,2026-10-05T13:20:42.184906+00:00
+main-m30-04,extension,m30,Qwen2.5 72B,4,valid,valid,False,,0,5,2026-10-05T13:20:35.267636+00:00,2026-10-05T13:20:53.016553+00:00
+main-m35-04,extension,m35,Command A Plus,4,valid,valid,False,,0,5,2026-10-05T13:20:39.284825+00:00,2026-10-05T13:20:42.168167+00:00
+main-m31-04,extension,m31,Qwen3 32B,4,valid,valid,False,,6,3,2026-10-05T13:20:42.293569+00:00,2026-10-05T13:21:35.519887+00:00
+main-m32-04,extension,m32,Mistral Nemo,4,valid,valid,False,,1,4,2026-10-05T13:20:44.322581+00:00,2026-10-05T13:20:54.326002+00:00
+main-m29-04,extension,m29,Qwen2.5 7B,4,malformed_or_refused,valid,True,wrapped_bare_item_map,37,0,2026-10-05T13:20:53.135140+00:00,2026-10-05T13:20:59.668567+00:00
+main-m25-04,extension,m25,Gemma 3 27B,4,http_error,http_error,False,,,0,2026-10-05T13:21:03.913969+00:00,2026-10-05T13:21:05.596331+00:00
+main-m38-04,extension,m38,MiniMax M2.5,4,truncated,truncated,False,,,0,2026-10-05T13:20:59.862542+00:00,2026-10-05T13:21:11.720730+00:00
+main-m26-04,extension,m26,Llama 3.2 1B,4,malformed_or_refused,valid,True,numeric_string;quoted_null,2,3,2026-10-05T13:21:05.925347+00:00,2026-10-05T13:21:22.698600+00:00
+main-m27-04,extension,m27,Llama 3.2 3B,4,malformed_or_refused,valid,True,wrapped_bare_item_map,3,4,2026-10-05T13:21:20.667099+00:00,2026-10-05T13:21:27.499983+00:00
+main-m21-04,extension,m21,GPT-4.1 nano,4,valid,valid,False,,0,5,2026-10-05T13:21:22.790847+00:00,2026-10-05T13:21:26.812337+00:00
+main-m23-04,extension,m23,Gemma 3 4B,4,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:21:26.924394+00:00,2026-10-05T13:21:43.988437+00:00
+main-m33-04,extension,m33,Mistral Small 2501,4,valid,valid,False,,1,4,2026-10-05T13:21:28.934893+00:00,2026-10-05T13:21:37.696039+00:00
+main-m36-04,extension,m36,Nemotron 3 Super,4,http_error,http_error,False,,,0,2026-10-05T13:21:46.100109+00:00,2026-10-05T13:21:46.808451+00:00
+main-m28-04,extension,m28,Llama 4 Scout,4,valid,valid,False,,0,5,2026-10-05T13:21:37.775129+00:00,2026-10-05T13:21:50.311761+00:00
+main-m34-04,extension,m34,Nova Lite,4,valid,valid,False,,20,0,2026-10-05T13:21:44.098799+00:00,2026-10-05T13:21:46.921877+00:00
+main-m22-04,extension,m22,GPT-3.5 Turbo,4,valid,valid,False,,0,5,2026-10-05T13:21:48.107284+00:00,2026-10-05T13:21:51.526921+00:00
+main-m40-04,extension,m40,Granite 4 Micro,4,valid,valid,False,,0,5,2026-10-05T13:21:50.119175+00:00,2026-10-05T13:21:59.706895+00:00
+main-m24-04,extension,m24,Gemma 3 12B,4,valid,valid,False,,0,5,2026-10-05T13:21:52.130630+00:00,2026-10-05T13:22:00.466578+00:00
+main-m33-05,extension,m33,Mistral Small 2501,5,valid,valid,False,,0,5,2026-10-05T13:22:02.689815+00:00,2026-10-05T13:22:10.304949+00:00
+main-m30-05,extension,m30,Qwen2.5 72B,5,valid,valid,False,,0,5,2026-10-05T13:22:00.679333+00:00,2026-10-05T13:22:19.018852+00:00
+main-m38-05,extension,m38,MiniMax M2.5,5,valid,valid,False,,11,2,2026-10-05T13:22:04.700899+00:00,2026-10-05T13:22:15.353759+00:00
+main-m27-05,extension,m27,Llama 3.2 3B,5,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:22:21.142709+00:00,2026-10-05T13:22:26.677288+00:00
+main-m31-05,extension,m31,Qwen3 32B,5,valid,valid,False,,1,4,2026-10-05T13:22:15.447063+00:00,2026-10-05T13:23:12.836483+00:00
+main-m39-05,extension,m39,Phi-4,5,valid,valid,False,,35,0,2026-10-05T13:22:19.137852+00:00,2026-10-05T13:22:26.714156+00:00
+main-m24-05,extension,m24,Gemma 3 12B,5,valid,valid,False,,0,5,2026-10-05T13:22:26.886141+00:00,2026-10-05T13:22:36.446454+00:00
+main-m32-05,extension,m32,Mistral Nemo,5,valid,valid,False,,17,1,2026-10-05T13:22:28.896673+00:00,2026-10-05T13:22:42.629903+00:00
+main-m35-05,extension,m35,Command A Plus,5,valid,valid,False,,0,5,2026-10-05T13:22:36.545938+00:00,2026-10-05T13:22:38.830419+00:00
+main-m34-05,extension,m34,Nova Lite,5,valid,valid,False,,0,5,2026-10-05T13:22:38.957255+00:00,2026-10-05T13:22:41.204341+00:00
+main-m28-05,extension,m28,Llama 4 Scout,5,valid,valid,False,,0,5,2026-10-05T13:22:41.308012+00:00,2026-10-05T13:22:53.938164+00:00
+main-m22-05,extension,m22,GPT-3.5 Turbo,5,valid,valid,False,,0,5,2026-10-05T13:22:43.318471+00:00,2026-10-05T13:22:46.370132+00:00
+main-m23-05,extension,m23,Gemma 3 4B,5,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:22:46.447729+00:00,2026-10-05T13:23:01.780624+00:00
+main-m21-05,extension,m21,GPT-4.1 nano,5,valid,valid,False,,0,5,2026-10-05T13:22:54.156825+00:00,2026-10-05T13:22:57.390445+00:00
+main-m29-05,extension,m29,Qwen2.5 7B,5,malformed_or_refused,valid,True,wrapped_bare_item_map,23,0,2026-10-05T13:22:57.491824+00:00,2026-10-05T13:23:03.991048+00:00
+main-m25-05,extension,m25,Gemma 3 27B,5,valid,valid,False,,4,4,2026-10-05T13:23:10.680378+00:00,2026-10-05T13:23:26.862472+00:00
+main-m40-05,extension,m40,Granite 4 Micro,5,valid,valid,False,,0,5,2026-10-05T13:23:04.145223+00:00,2026-10-05T13:23:13.313974+00:00
+main-m26-05,extension,m26,Llama 3.2 1B,5,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:23:13.042053+00:00,2026-10-05T13:23:16.555386+00:00
+main-m36-05,extension,m36,Nemotron 3 Super,5,valid,valid,False,,0,5,2026-10-05T13:23:15.053620+00:00,2026-10-05T13:23:23.031056+00:00
+main-m26-06,extension,m26,Llama 3.2 1B,6,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:23:56.101468+00:00,2026-10-05T13:23:59.380411+00:00
+main-m35-06,extension,m35,Command A Plus,6,valid,valid,False,,0,5,2026-10-05T13:23:58.111850+00:00,2026-10-05T13:24:00.830632+00:00
+main-m31-06,extension,m31,Qwen3 32B,6,truncated,truncated,False,,,0,2026-10-05T13:24:00.123222+00:00,2026-10-05T13:24:58.290406+00:00
+main-m27-06,extension,m27,Llama 3.2 3B,6,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:24:02.134191+00:00,2026-10-05T13:24:06.353482+00:00
+main-m21-06,extension,m21,GPT-4.1 nano,6,valid,valid,False,,0,5,2026-10-05T13:24:04.146689+00:00,2026-10-05T13:24:08.648604+00:00
+main-m29-06,extension,m29,Qwen2.5 7B,6,malformed_or_refused,valid,True,wrapped_bare_item_map,29,0,2026-10-05T13:24:06.528757+00:00,2026-10-05T13:24:14.524372+00:00
+main-m25-06,extension,m25,Gemma 3 27B,6,valid,valid,False,,4,4,2026-10-05T13:24:17.563811+00:00,2026-10-05T13:24:40.245802+00:00
+main-m24-06,extension,m24,Gemma 3 12B,6,valid,valid,False,,0,5,2026-10-05T13:24:14.649575+00:00,2026-10-05T13:24:25.402251+00:00
+main-m36-06,extension,m36,Nemotron 3 Super,6,valid,valid,False,,0,5,2026-10-05T13:24:25.509127+00:00,2026-10-05T13:24:32.699004+00:00
+main-m34-06,extension,m34,Nova Lite,6,valid,valid,False,,0,5,2026-10-05T13:24:32.789073+00:00,2026-10-05T13:24:35.316205+00:00
+main-m22-06,extension,m22,GPT-3.5 Turbo,6,valid,valid,False,,0,5,2026-10-05T13:24:35.530602+00:00,2026-10-05T13:24:38.702242+00:00
+main-m33-06,extension,m33,Mistral Small 2501,6,valid,valid,False,,3,2,2026-10-05T13:24:38.821968+00:00,2026-10-05T13:24:47.233182+00:00
+main-m30-06,extension,m30,Qwen2.5 72B,6,malformed_or_refused,valid,True,quoted_bare_object_keys,0,5,2026-10-05T13:24:40.826585+00:00,2026-10-05T13:25:00.565148+00:00
+main-m28-06,extension,m28,Llama 4 Scout,6,valid,valid,False,,0,5,2026-10-05T13:24:47.419598+00:00,2026-10-05T13:24:59.614318+00:00
+main-m32-06,extension,m32,Mistral Nemo,6,valid,valid,False,,13,1,2026-10-05T13:24:58.417289+00:00,2026-10-05T13:25:07.724142+00:00
+main-m38-06,extension,m38,MiniMax M2.5,6,malformed_or_refused,valid,True,numeric_string,16,2,2026-10-05T13:25:00.428139+00:00,2026-10-05T13:25:08.874692+00:00
+main-m40-06,extension,m40,Granite 4 Micro,6,valid,valid,False,,0,5,2026-10-05T13:25:02.440410+00:00,2026-10-05T13:25:13.097588+00:00
+main-m23-06,extension,m23,Gemma 3 4B,6,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:25:07.989787+00:00,2026-10-05T13:25:17.151298+00:00
+main-m39-06,extension,m39,Phi-4,6,valid,valid,False,,25,1,2026-10-05T13:25:10.000040+00:00,2026-10-05T13:25:14.890534+00:00
+main-m34-07,extension,m34,Nova Lite,7,valid,valid,False,,10,3,2026-10-05T13:25:21.334756+00:00,2026-10-05T13:25:23.550284+00:00
+main-m29-07,extension,m29,Qwen2.5 7B,7,malformed_or_refused,valid,True,wrapped_bare_item_map,29,0,2026-10-05T13:25:19.322490+00:00,2026-10-05T13:25:27.315485+00:00
+main-m25-07,extension,m25,Gemma 3 27B,7,http_error,http_error,False,,,0,2026-10-05T13:25:26.952683+00:00,2026-10-05T13:25:28.051517+00:00
+main-m38-07,extension,m38,MiniMax M2.5,7,malformed_or_refused,valid,True,numeric_string,13,2,2026-10-05T13:25:23.645815+00:00,2026-10-05T13:25:43.476238+00:00
+main-m31-07,extension,m31,Qwen3 32B,7,valid,valid,False,,14,2,2026-10-05T13:25:28.963843+00:00,2026-10-05T13:26:18.314067+00:00
+main-m24-07,extension,m24,Gemma 3 12B,7,valid,valid,False,,0,5,2026-10-05T13:25:30.976474+00:00,2026-10-05T13:25:41.202326+00:00
+main-m32-07,extension,m32,Mistral Nemo,7,valid,valid,False,,1,4,2026-10-05T13:25:41.380412+00:00,2026-10-05T13:25:53.031109+00:00
+main-m23-07,extension,m23,Gemma 3 4B,7,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:25:43.614413+00:00,2026-10-05T13:25:56.060354+00:00
+main-m27-07,extension,m27,Llama 3.2 3B,7,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:25:53.154478+00:00,2026-10-05T13:25:56.773411+00:00
+main-m39-07,extension,m39,Phi-4,7,valid,valid,False,,16,0,2026-10-05T13:25:56.187192+00:00,2026-10-05T13:26:01.861540+00:00
+main-m30-07,extension,m30,Qwen2.5 72B,7,valid,valid,False,,0,5,2026-10-05T13:25:58.197555+00:00,2026-10-05T13:26:28.039951+00:00
+main-m28-07,extension,m28,Llama 4 Scout,7,valid,valid,False,,0,5,2026-10-05T13:26:01.996220+00:00,2026-10-05T13:26:16.339321+00:00
+main-m36-07,extension,m36,Nemotron 3 Super,7,valid,valid,False,,0,5,2026-10-05T13:26:16.547728+00:00,2026-10-05T13:26:23.596274+00:00
+main-m26-07,extension,m26,Llama 3.2 1B,7,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:26:18.558272+00:00,2026-10-05T13:26:23.080446+00:00
+main-m22-07,extension,m22,GPT-3.5 Turbo,7,valid,valid,False,,0,5,2026-10-05T13:26:23.204907+00:00,2026-10-05T13:26:26.599960+00:00
+main-m35-07,extension,m35,Command A Plus,7,valid,valid,False,,0,5,2026-10-05T13:26:25.215249+00:00,2026-10-05T13:26:28.084006+00:00
+main-m40-07,extension,m40,Granite 4 Micro,7,valid,valid,False,,0,5,2026-10-05T13:26:27.224716+00:00,2026-10-05T13:26:38.116589+00:00
+main-m33-07,extension,m33,Mistral Small 2501,7,valid,valid,False,,4,3,2026-10-05T13:26:29.228800+00:00,2026-10-05T13:27:13.220486+00:00
+main-m21-07,extension,m21,GPT-4.1 nano,7,valid,valid,False,,0,5,2026-10-05T13:26:31.239886+00:00,2026-10-05T13:26:35.425763+00:00
+main-m30-08,extension,m30,Qwen2.5 72B,8,valid,valid,False,,0,5,2026-10-05T13:27:15.389824+00:00,2026-10-05T13:27:33.758328+00:00
+main-m29-08,extension,m29,Qwen2.5 7B,8,malformed_or_refused,valid,True,wrapped_bare_item_map,39,0,2026-10-05T13:27:13.379332+00:00,2026-10-05T13:27:19.694382+00:00
+main-m23-08,extension,m23,Gemma 3 4B,8,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:27:17.402003+00:00,2026-10-05T13:27:30.186713+00:00
+main-m39-08,extension,m39,Phi-4,8,valid,valid,False,,17,0,2026-10-05T13:27:19.780668+00:00,2026-10-05T13:27:24.885030+00:00
+main-m26-08,extension,m26,Llama 3.2 1B,8,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:27:24.997785+00:00,2026-10-05T13:27:28.531232+00:00
+main-m36-08,extension,m36,Nemotron 3 Super,8,http_error,http_error,False,,,0,2026-10-05T13:27:38.071580+00:00,2026-10-05T13:27:39.387314+00:00
+main-m34-08,extension,m34,Nova Lite,8,valid,valid,False,,0,5,2026-10-05T13:27:30.664965+00:00,2026-10-05T13:27:33.156226+00:00
+main-m31-08,extension,m31,Qwen3 32B,8,valid,valid,False,,4,3,2026-10-05T13:27:33.265220+00:00,2026-10-05T13:28:50.192390+00:00
+main-m28-08,extension,m28,Llama 4 Scout,8,valid,valid,False,,0,5,2026-10-05T13:27:35.275526+00:00,2026-10-05T13:27:51.961846+00:00
+main-m24-08,extension,m24,Gemma 3 12B,8,valid,valid,False,,0,5,2026-10-05T13:27:40.082049+00:00,2026-10-05T13:27:48.370942+00:00
+main-m22-08,extension,m22,GPT-3.5 Turbo,8,valid,valid,False,,0,5,2026-10-05T13:27:48.502994+00:00,2026-10-05T13:27:51.797261+00:00
+main-m27-08,extension,m27,Llama 3.2 3B,8,malformed_or_refused,valid,True,wrapped_bare_item_map,1,4,2026-10-05T13:27:51.979027+00:00,2026-10-05T13:27:55.317048+00:00
+main-m25-08,extension,m25,Gemma 3 27B,8,http_error,http_error,False,,,0,2026-10-05T13:28:04.779035+00:00,2026-10-05T13:28:05.570830+00:00
+main-m33-08,extension,m33,Mistral Small 2501,8,valid,valid,False,,3,3,2026-10-05T13:27:56.002695+00:00,2026-10-05T13:28:02.634543+00:00
+main-m21-08,extension,m21,GPT-4.1 nano,8,valid,valid,False,,0,5,2026-10-05T13:28:02.773716+00:00,2026-10-05T13:28:06.617259+00:00
+main-m32-08,extension,m32,Mistral Nemo,8,valid,valid,False,,20,0,2026-10-05T13:28:06.781898+00:00,2026-10-05T13:28:23.452362+00:00
+main-m35-08,extension,m35,Command A Plus,8,valid,valid,False,,0,5,2026-10-05T13:28:08.793127+00:00,2026-10-05T13:28:11.701124+00:00
+main-m38-08,extension,m38,MiniMax M2.5,8,valid,valid,False,,4,3,2026-10-05T13:28:12.055486+00:00,2026-10-05T13:28:25.105467+00:00
+main-m40-08,extension,m40,Granite 4 Micro,8,valid,valid,False,,0,5,2026-10-05T13:28:23.603180+00:00,2026-10-05T13:28:32.560862+00:00
+main-m22-09,extension,m22,GPT-3.5 Turbo,9,valid,valid,False,,0,5,2026-10-05T13:28:54.390665+00:00,2026-10-05T13:28:57.574386+00:00
+main-m40-09,extension,m40,Granite 4 Micro,9,valid,valid,False,,0,5,2026-10-05T13:28:52.379111+00:00,2026-10-05T13:29:01.218197+00:00
+main-m27-09,extension,m27,Llama 3.2 3B,9,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:28:50.377556+00:00,2026-10-05T13:28:54.077538+00:00
+main-m29-09,extension,m29,Qwen2.5 7B,9,malformed_or_refused,valid,True,wrapped_bare_item_map,29,0,2026-10-05T13:28:56.405059+00:00,2026-10-05T13:29:02.460307+00:00
+main-m26-09,extension,m26,Llama 3.2 1B,9,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:28:58.417722+00:00,2026-10-05T13:29:01.752399+00:00
+main-m39-09,extension,m39,Phi-4,9,valid,valid,False,,36,0,2026-10-05T13:29:01.376834+00:00,2026-10-05T13:29:06.386841+00:00
+main-m25-09,extension,m25,Gemma 3 27B,9,http_error,http_error,False,,,0,2026-10-05T13:29:12.195807+00:00,2026-10-05T13:29:12.919424+00:00
+main-m38-09,extension,m38,MiniMax M2.5,9,valid,valid,False,,13,2,2026-10-05T13:29:05.399730+00:00,2026-10-05T13:29:16.973215+00:00
+main-m31-09,extension,m31,Qwen3 32B,9,truncated,truncated,False,,,0,2026-10-05T13:29:07.403301+00:00,2026-10-05T13:30:06.353904+00:00
+main-m32-09,extension,m32,Mistral Nemo,9,valid,valid,False,,1,4,2026-10-05T13:29:14.206609+00:00,2026-10-05T13:29:31.340295+00:00
+main-m33-09,extension,m33,Mistral Small 2501,9,valid,valid,False,,1,4,2026-10-05T13:29:17.105546+00:00,2026-10-05T13:29:25.260222+00:00
+main-m21-09,extension,m21,GPT-4.1 nano,9,valid,valid,False,,0,5,2026-10-05T13:29:25.418303+00:00,2026-10-05T13:29:29.116039+00:00
+main-m35-09,extension,m35,Command A Plus,9,valid,valid,False,,0,5,2026-10-05T13:29:29.250680+00:00,2026-10-05T13:29:32.251527+00:00
+main-m23-09,extension,m23,Gemma 3 4B,9,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:29:31.549297+00:00,2026-10-05T13:29:45.905022+00:00
+main-m28-09,extension,m28,Llama 4 Scout,9,valid,valid,False,,0,5,2026-10-05T13:29:33.553413+00:00,2026-10-05T13:29:41.837939+00:00
+main-m24-09,extension,m24,Gemma 3 12B,9,valid,valid,False,,0,5,2026-10-05T13:29:41.934871+00:00,2026-10-05T13:29:50.633212+00:00
+main-m34-09,extension,m34,Nova Lite,9,valid,valid,False,,14,2,2026-10-05T13:29:46.030700+00:00,2026-10-05T13:29:48.933196+00:00
+main-m36-09,extension,m36,Nemotron 3 Super,9,valid,valid,False,,0,5,2026-10-05T13:29:49.081577+00:00,2026-10-05T13:29:56.385853+00:00
+main-m30-09,extension,m30,Qwen2.5 72B,9,valid,valid,False,,0,5,2026-10-05T13:29:51.091909+00:00,2026-10-05T13:30:03.174395+00:00
+main-m40-10,extension,m40,Granite 4 Micro,10,valid,valid,False,,0,5,2026-10-05T13:30:08.545307+00:00,2026-10-05T13:30:19.109820+00:00
+main-m24-10,extension,m24,Gemma 3 12B,10,valid,valid,False,,0,5,2026-10-05T13:30:10.558650+00:00,2026-10-05T13:30:24.011668+00:00
+main-m23-10,extension,m23,Gemma 3 4B,10,malformed_or_refused,valid,True,removed_surrounding_text_or_fence;wrapped_bare_item_map,0,5,2026-10-05T13:30:06.534943+00:00,2026-10-05T13:30:19.784059+00:00
+main-m31-10,extension,m31,Qwen3 32B,10,truncated,truncated,False,,,0,2026-10-05T13:30:19.296268+00:00,2026-10-05T13:31:32.334727+00:00
+main-m22-10,extension,m22,GPT-3.5 Turbo,10,valid,valid,False,,0,5,2026-10-05T13:30:21.306576+00:00,2026-10-05T13:30:24.738698+00:00
+main-m32-10,extension,m32,Mistral Nemo,10,valid,valid,False,,5,2,2026-10-05T13:30:24.127163+00:00,2026-10-05T13:30:40.331818+00:00
+main-m33-10,extension,m33,Mistral Small 2501,10,valid,valid,False,,4,4,2026-10-05T13:30:26.137437+00:00,2026-10-05T13:30:37.486046+00:00
+main-m28-10,extension,m28,Llama 4 Scout,10,valid,valid,False,,0,5,2026-10-05T13:30:37.653580+00:00,2026-10-05T13:30:49.001400+00:00
+main-m39-10,extension,m39,Phi-4,10,valid,valid,False,,30,0,2026-10-05T13:30:40.451157+00:00,2026-10-05T13:30:46.524470+00:00
+main-m25-10,extension,m25,Gemma 3 27B,10,valid,valid,False,,7,4,2026-10-05T13:30:46.668864+00:00,2026-10-05T13:31:07.654479+00:00
+main-m36-10,extension,m36,Nemotron 3 Super,10,http_error,http_error,False,,,0,2026-10-05T13:30:57.967721+00:00,2026-10-05T13:30:59.806790+00:00
+main-m27-10,extension,m27,Llama 3.2 3B,10,malformed_or_refused,valid,True,wrapped_bare_item_map,0,5,2026-10-05T13:30:59.978054+00:00,2026-10-05T13:31:03.035176+00:00
+main-m29-10,extension,m29,Qwen2.5 7B,10,malformed_or_refused,valid,True,wrapped_bare_item_map,39,0,2026-10-05T13:31:03.169810+00:00,2026-10-05T13:31:09.070709+00:00
+main-m38-10,extension,m38,MiniMax M2.5,10,truncated,truncated,False,,,0,2026-10-05T13:31:07.799610+00:00,2026-10-05T13:31:30.220460+00:00
+main-m35-10,extension,m35,Command A Plus,10,valid,valid,False,,0,5,2026-10-05T13:31:09.809991+00:00,2026-10-05T13:31:13.792470+00:00
+main-m34-10,extension,m34,Nova Lite,10,valid,valid,False,,29,0,2026-10-05T13:31:13.945236+00:00,2026-10-05T13:31:15.977305+00:00
+main-m21-10,extension,m21,GPT-4.1 nano,10,valid,valid,False,,0,5,2026-10-05T13:31:16.108980+00:00,2026-10-05T13:31:19.958829+00:00
+main-m30-10,extension,m30,Qwen2.5 72B,10,valid,valid,False,,0,5,2026-10-05T13:31:20.125119+00:00,2026-10-05T13:31:34.398305+00:00
+main-m26-10,extension,m26,Llama 3.2 1B,10,malformed_or_refused,ambiguous_or_invalid,False,,,0,2026-10-05T13:31:30.373181+00:00,2026-10-05T13:31:36.398274+00:00

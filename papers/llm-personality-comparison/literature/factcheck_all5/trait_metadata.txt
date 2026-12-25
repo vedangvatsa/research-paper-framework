@@ -1,0 +1,304 @@
+Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics - ACL Anthology
+ACL Anthology
+About
+Announcements
+Communication channels
+Related work
+Copyright
+Credits
+Volunteer
+Development
+Feedback
+Using
+Author directory
+Citing papers
+Links in the Anthology
+Data access
+All FAQs
+Details
+Anthology identifiers
+Names
+ORCID iDs
+DOIs
+Verified authors
+Contributions
+Submissions
+Corrections
+Maintain author pages
+Attachments
+GitHub
+Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics
+Seungbeen Lee,
+Seungwon Lim,
+Seungju Han,
+Giyeong Oh,
+Hyungjoo Chae,
+Jiwan Chung,
+Minju Kim,
+Beong-woo Kwak,
+Yeonsoo Lee,
+Dongha Lee,
+Jinyoung Yeo,
+Youngjae Yu
+Correct Metadata for
+Use this form to create a GitHub issue with structured data describing the correction. You will need a GitHub account.
+Once you create that issue, the correction will be reviewed by a staff member.
+⚠️ Mobile Users: Submitting this form to create a new issue will only work with github.com, not the GitHub Mobile app.
+Important: The Anthology treat PDFs as authoritative. Please use this form only to correct data
+that is out of line with the PDF. See our corrections
+guidelines if you need to change the PDF.
+Title
+Adjust the title. Retain tags such as
+<fixed-case>.
+Authors
+Adjust author names and order to match the
+PDF.
+Add Author
+Abstract
+Correct abstract if needed. Retain XML formatting tags such as <tex-math>. You may use <b>...</b> for bold, <i>...</i> for italic, <u>...</u> for underline, <sc>...</sc> for small-caps, <tt>...<tt> for typewriter text, <url>...</url> for URLs, <a href=...> for hyperlinks, and <par/> for paragraph breaks.
+Verification against PDF
+Ensure that the new title/authors match the snapshot below. (If there
+is no snapshot or it is too small, consult the PDF.)
+Authors concatenated from the text boxes above:
+ALL author names match the snapshot above—including
+middle initials, hyphens, and accents.
+Create GitHub issue for staff review
+AbstractRecent advancements in Large Language Models (LLMs) have led to their adaptation in various domains as conversational agents. We wonder: can personality tests be applied to these agents to analyze their behavior, similar to humans? We introduce TRAIT, a new benchmark consisting of 8K multi-choice questions designed to assess the personality of LLMs. TRAIT is built on two psychometrically validated small human questionnaires, Big Five Inventory (BFI) and Short Dark Triad (SD-3), enhanced with the ATOMIC-10X knowledge graph to a variety of real-world scenarios. TRAIT also outperforms existing personality tests for LLMs in terms of reliability and validity, achieving the highest scores across four key metrics: Content Validity, Internal Validity, Refusal Rate, and Reliability. Using TRAIT, we reveal two notable insights into personalities of LLMs: 1) LLMs exhibit distinct and consistent personality, which is highly influenced by their training data (e.g., data used for alignment tuning), and 2) current prompting techniques have limited effectiveness in eliciting certain traits, such as high psychopathy or low conscientiousness, suggesting the need for further research in this direction.
+Anthology ID:2025.findings-naacl.469Volume:Findings of the Association for Computational Linguistics: NAACL 2025Month:AprilYear:2025Address:Albuquerque, New MexicoEditors:Luis Chiruzzo,
+Alan Ritter,
+Lu WangVenue:FindingsSIG:Publisher:Association for Computational LinguisticsNote:Pages:8412–8452Language:URL:https://aclanthology.org/2025.findings-naacl.469/DOI:10.18653/v1/2025.findings-naacl.469Bibkey:lee-etal-2025-llmsCite (ACL):Seungbeen Lee, Seungwon Lim, Seungju Han, Giyeong Oh, Hyungjoo Chae, Jiwan Chung, Minju Kim, Beong-woo Kwak, Yeonsoo Lee, Dongha Lee, Jinyoung Yeo, and Youngjae Yu. 2025. Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics. In Findings of the Association for Computational Linguistics: NAACL 2025, pages 8412–8452, Albuquerque, New Mexico. Association for Computational Linguistics.Cite (Informal):Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics (Lee et al., Findings 2025)Copy Citation:BibTeX
+Markdown
+MODS XML
+Endnote
+More
+options…PDF:https://aclanthology.org/2025.findings-naacl.469.pdf
+PDF
+Cite
+Search
+Fix data
+Export citation
+BibTeX
+MODS XML
+Endnote
+Preformatted
+@inproceedings{lee-etal-2025-llms,
+title = "Do {LLM}s Have Distinct and Consistent Personality? {TRAIT}: Personality Testset designed for {LLM}s with Psychometrics",
+author = "Lee, Seungbeen and
+Lim, Seungwon and
+Han, Seungju and
+Oh, Giyeong and
+Chae, Hyungjoo and
+Chung, Jiwan and
+Kim, Minju and
+Kwak, Beong-woo and
+Lee, Yeonsoo and
+Lee, Dongha and
+Yeo, Jinyoung and
+Yu, Youngjae",
+editor = "Chiruzzo, Luis and
+Ritter, Alan and
+Wang, Lu",
+booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {NAACL} 2025",
+month = apr,
+year = "2025",
+address = "Albuquerque, New Mexico",
+publisher = "Association for Computational Linguistics",
+url = "https://aclanthology.org/2025.findings-naacl.469/",
+doi = "10.18653/v1/2025.findings-naacl.469",
+pages = "8412--8452",
+ISBN = "979-8-89176-195-7",
+abstract = "Recent advancements in Large Language Models (LLMs) have led to their adaptation in various domains as conversational agents. We wonder: can personality tests be applied to these agents to analyze their behavior, similar to humans? We introduce TRAIT, a new benchmark consisting of 8K multi-choice questions designed to assess the personality of LLMs. TRAIT is built on two psychometrically validated small human questionnaires, Big Five Inventory (BFI) and Short Dark Triad (SD-3), enhanced with the ATOMIC-10X knowledge graph to a variety of real-world scenarios. TRAIT also outperforms existing personality tests for LLMs in terms of reliability and validity, achieving the highest scores across four key metrics: Content Validity, Internal Validity, Refusal Rate, and Reliability. Using TRAIT, we reveal two notable insights into personalities of LLMs: 1) LLMs exhibit distinct and consistent personality, which is highly influenced by their training data (e.g., data used for alignment tuning), and 2) current prompting techniques have limited effectiveness in eliciting certain traits, such as high psychopathy or low conscientiousness, suggesting the need for further research in this direction."
+}
+Download as
+File
+Copy to Clipboard
+<?xml version="1.0" encoding="UTF-8"?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3">
+<mods ID="lee-etal-2025-llms">
+<titleInfo>
+<title>Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">Seungbeen</namePart>
+<namePart type="family">Lee</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Seungwon</namePart>
+<namePart type="family">Lim</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Seungju</namePart>
+<namePart type="family">Han</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Giyeong</namePart>
+<namePart type="family">Oh</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Hyungjoo</namePart>
+<namePart type="family">Chae</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Jiwan</namePart>
+<namePart type="family">Chung</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Minju</namePart>
+<namePart type="family">Kim</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Beong-woo</namePart>
+<namePart type="family">Kwak</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Yeonsoo</namePart>
+<namePart type="family">Lee</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Dongha</namePart>
+<namePart type="family">Lee</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Jinyoung</namePart>
+<namePart type="family">Yeo</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Youngjae</namePart>
+<namePart type="family">Yu</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">author</roleTerm>
+</role>
+</name>
+<originInfo>
+<dateIssued>2025-04</dateIssued>
+</originInfo>
+<typeOfResource>text</typeOfResource>
+<relatedItem type="host">
+<titleInfo>
+<title>Findings of the Association for Computational Linguistics: NAACL 2025</title>
+</titleInfo>
+<name type="personal">
+<namePart type="given">Luis</namePart>
+<namePart type="family">Chiruzzo</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Alan</namePart>
+<namePart type="family">Ritter</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<name type="personal">
+<namePart type="given">Lu</namePart>
+<namePart type="family">Wang</namePart>
+<role>
+<roleTerm authority="marcrelator" type="text">editor</roleTerm>
+</role>
+</name>
+<originInfo>
+<publisher>Association for Computational Linguistics</publisher>
+<place>
+<placeTerm type="text">Albuquerque, New Mexico</placeTerm>
+</place>
+</originInfo>
+<genre authority="marcgt">conference publication</genre>
+<identifier type="isbn">979-8-89176-195-7</identifier>
+</relatedItem>
+<abstract>Recent advancements in Large Language Models (LLMs) have led to their adaptation in various domains as conversational agents. We wonder: can personality tests be applied to these agents to analyze their behavior, similar to humans? We introduce TRAIT, a new benchmark consisting of 8K multi-choice questions designed to assess the personality of LLMs. TRAIT is built on two psychometrically validated small human questionnaires, Big Five Inventory (BFI) and Short Dark Triad (SD-3), enhanced with the ATOMIC-10X knowledge graph to a variety of real-world scenarios. TRAIT also outperforms existing personality tests for LLMs in terms of reliability and validity, achieving the highest scores across four key metrics: Content Validity, Internal Validity, Refusal Rate, and Reliability. Using TRAIT, we reveal two notable insights into personalities of LLMs: 1) LLMs exhibit distinct and consistent personality, which is highly influenced by their training data (e.g., data used for alignment tuning), and 2) current prompting techniques have limited effectiveness in eliciting certain traits, such as high psychopathy or low conscientiousness, suggesting the need for further research in this direction.</abstract>
+<identifier type="citekey">lee-etal-2025-llms</identifier>
+<identifier type="doi">10.18653/v1/2025.findings-naacl.469</identifier>
+<location>
+<url>https://aclanthology.org/2025.findings-naacl.469/</url>
+</location>
+<part>
+<date>2025-04</date>
+<extent unit="page">
+<start>8412</start>
+<end>8452</end>
+</extent>
+</part>
+</mods>
+</modsCollection>
+Download as
+File
+Copy to Clipboard
+%0 Conference Proceedings
+%T Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics
+%A Lee, Seungbeen
+%A Lim, Seungwon
+%A Han, Seungju
+%A Oh, Giyeong
+%A Chae, Hyungjoo
+%A Chung, Jiwan
+%A Kim, Minju
+%A Kwak, Beong-woo
+%A Lee, Yeonsoo
+%A Lee, Dongha
+%A Yeo, Jinyoung
+%A Yu, Youngjae
+%Y Chiruzzo, Luis
+%Y Ritter, Alan
+%Y Wang, Lu
+%S Findings of the Association for Computational Linguistics: NAACL 2025
+%D 2025
+%8 April
+%I Association for Computational Linguistics
+%C Albuquerque, New Mexico
+%@ 979-8-89176-195-7
+%F lee-etal-2025-llms
+%X Recent advancements in Large Language Models (LLMs) have led to their adaptation in various domains as conversational agents. We wonder: can personality tests be applied to these agents to analyze their behavior, similar to humans? We introduce TRAIT, a new benchmark consisting of 8K multi-choice questions designed to assess the personality of LLMs. TRAIT is built on two psychometrically validated small human questionnaires, Big Five Inventory (BFI) and Short Dark Triad (SD-3), enhanced with the ATOMIC-10X knowledge graph to a variety of real-world scenarios. TRAIT also outperforms existing personality tests for LLMs in terms of reliability and validity, achieving the highest scores across four key metrics: Content Validity, Internal Validity, Refusal Rate, and Reliability. Using TRAIT, we reveal two notable insights into personalities of LLMs: 1) LLMs exhibit distinct and consistent personality, which is highly influenced by their training data (e.g., data used for alignment tuning), and 2) current prompting techniques have limited effectiveness in eliciting certain traits, such as high psychopathy or low conscientiousness, suggesting the need for further research in this direction.
+%R 10.18653/v1/2025.findings-naacl.469
+%U https://aclanthology.org/2025.findings-naacl.469/
+%U https://doi.org/10.18653/v1/2025.findings-naacl.469
+%P 8412-8452
+Download as
+File
+Copy to Clipboard
+Markdown (Informal)
+[Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics](https://aclanthology.org/2025.findings-naacl.469/) (Lee et al., Findings 2025)
+Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics (Lee et al., Findings 2025)
+ACL
+Seungbeen Lee, Seungwon Lim, Seungju Han, Giyeong Oh, Hyungjoo Chae, Jiwan Chung, Minju Kim, Beong-woo Kwak, Yeonsoo Lee, Dongha Lee, Jinyoung Yeo, and Youngjae Yu. 2025. Do LLMs Have Distinct and Consistent Personality? TRAIT: Personality Testset designed for LLMs with Psychometrics. In Findings of the Association for Computational Linguistics: NAACL 2025, pages 8412–8452, Albuquerque, New Mexico. Association for Computational Linguistics.
+Copy Markdown to
+Clipboard
+Copy ACL to
+Clipboard
+ACL materials are Copyright © 1963–2026 ACL; other materials are copyrighted by their respective copyright holders. Materials prior to 2016 here are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International License. Permission is granted to make copies for the purposes of teaching and research. Materials published in or after 2016 are licensed on a Creative Commons Attribution 4.0 International License.
+The ACL Anthology is managed and built by the ACL Anthology team of volunteers.
+Site last built on 12 October 2026 at 19:21 UTC with commit a75fcdc.
