@@ -48,9 +48,9 @@ def keep_profile_table_together(latex):
             )
         elif caption.startswith("Approaches to measuring personality"):
             columns = (
-                r"@{}>{\raggedright\arraybackslash}p{0.23\linewidth}"
-                r">{\raggedright\arraybackslash}p{0.43\linewidth}"
-                r">{\raggedright\arraybackslash}p{\dimexpr0.34\linewidth-4\tabcolsep\relax}@{}"
+                r"@{}>{\raggedright\arraybackslash}p{0.20\linewidth}"
+                r">{\raggedright\arraybackslash}p{0.42\linewidth}"
+                r">{\raggedright\arraybackslash}p{\dimexpr0.38\linewidth-4\tabcolsep\relax}@{}"
             )
         elif caption.startswith("Examples of stable and unstable"):
             columns = (
@@ -141,7 +141,7 @@ def main():
 \iclrfinalcopy
 \AtBeginEnvironment{longtable}{\footnotesize}
 \setlength{\emergencystretch}{2em}
-\setlength{\parskip}{0.45em}
+\setlength{\parskip}{0.40em}
 \hyphenpenalty=1500
 \tolerance=2000
 \clubpenalty=10000

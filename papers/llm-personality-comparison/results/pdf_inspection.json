@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-25T16:19:00.658873+00:00",
+  "checked_at": "2026-12-30T22:07:24.448405+00:00",
   "pages": [
     {
       "page": 1,
-      "words": 437,
+      "words": 461,
       "images": 0,
       "table_captions": [],
       "figure_captions": [],
@@ -14,7 +14,7 @@
     },
     {
       "page": 2,
-      "words": 566,
+      "words": 613,
       "images": 0,
       "table_captions": [
         "1"
@@ -25,9 +25,20 @@
     },
     {
       "page": 3,
-      "words": 523,
+      "words": 670,
       "images": 0,
       "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 4,
+      "words": 309,
+      "images": 0,
+      "table_captions": [
+        "2"
+      ],
       "figure_captions": [
         "1"
       ],
@@ -35,23 +46,10 @@
       "external_links": []
     },
     {
-      "page": 4,
-      "words": 620,
-      "images": 0,
-      "table_captions": [
-        "2"
-      ],
-      "figure_captions": [],
-      "contains_coverage_roster": false,
-      "external_links": []
-    },
-    {
       "page": 5,
-      "words": 443,
+      "words": 530,
       "images": 0,
-      "table_captions": [
-        "3"
-      ],
+      "table_captions": [],
       "figure_captions": [
         "2"
       ],
@@ -60,9 +58,11 @@
     },
     {
       "page": 6,
-      "words": 486,
+      "words": 225,
       "images": 0,
-      "table_captions": [],
+      "table_captions": [
+        "3"
+      ],
       "figure_captions": [
         "3"
       ],
@@ -71,11 +71,20 @@
     },
     {
       "page": 7,
-      "words": 172,
+      "words": 614,
       "images": 0,
       "table_captions": [
         "4"
       ],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 8,
+      "words": 482,
+      "images": 0,
+      "table_captions": [],
       "figure_captions": [
         "4"
       ],
@@ -83,17 +92,8 @@
       "external_links": []
     },
     {
-      "page": 8,
-      "words": 600,
-      "images": 0,
-      "table_captions": [],
-      "figure_captions": [],
-      "contains_coverage_roster": false,
-      "external_links": []
-    },
-    {
       "page": 9,
-      "words": 384,
+      "words": 528,
       "images": 0,
       "table_captions": [
         "5"
@@ -104,7 +104,7 @@
     },
     {
       "page": 10,
-      "words": 749,
+      "words": 712,
       "images": 0,
       "table_captions": [],
       "figure_captions": [
@@ -138,6 +138,6 @@
     }
   ],
   "page_count": 11,
-  "pdf_sha256": "d5d3aaab3fa0f04c1c1861913fc89711d12dc7a8becfbb53e541bfd1e0e77d38",
+  "pdf_sha256": "921cd65853312b756a3c3a76e7dffd59f7f2acefde4904a5cbe0de8f501cd045",
   "out_of_page_words": 0
 }

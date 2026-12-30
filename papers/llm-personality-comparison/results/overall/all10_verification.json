@@ -1,8 +1,8 @@
 {
   "version": "ALL-10",
   "manuscript_title": "A Comparison of LLM Personality Profiles",
-  "manuscript_sha256": "421cd7a18eea10470a92583b0cfa284bc8d1535ab7e3d711bd0a6162bc659535",
-  "abstract_words": 66,
+  "manuscript_sha256": "a6a66518c29cce0ecc024c8178139c3f52b2dadc94397b5045b300a40388a5b1",
+  "abstract_words": 70,
   "independent_raw_reader_agrees": true,
   "frozen_hashes_verified": true,
   "vector_figures": {
@@ -20,8 +20,8 @@
   },
   "pdf": {
     "pages": 11,
-    "bytes": 246812,
-    "sha256": "d5d3aaab3fa0f04c1c1861913fc89711d12dc7a8becfbb53e541bfd1e0e77d38",
+    "bytes": 248835,
+    "sha256": "921cd65853312b756a3c3a76e7dffd59f7f2acefde4904a5cbe0de8f501cd045",
     "raster_images": 0,
     "overfull_hboxes": 0,
     "missing_characters": 0,
