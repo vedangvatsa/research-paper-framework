@@ -1,0 +1,788 @@
+{
+  "planned_positions": 23000,
+  "administration_statuses": {
+    "truncated": 9,
+    "valid": 422,
+    "http_error": 24,
+    "interrupted_unknown": 1,
+    "ambiguous_or_invalid": 4
+  },
+  "truncated_by_model": {
+    "Kimi K2 0905": 2,
+    "GLM 4.7 Flash": 1,
+    "Qwen3 32B": 4,
+    "MiniMax M2.5": 2
+  },
+  "http_error_by_model": {
+    "Llama 3.1 8B": 9,
+    "Mistral Small 3.2": 2,
+    "Qwen3 30B A3B": 2,
+    "GLM 4.7 Flash": 1,
+    "Qwen3 235B A22B": 1,
+    "Gemma 3 27B": 5,
+    "Nemotron 3 Super": 3,
+    "Gemini 3.8 Flash": 1
+  },
+  "format_failure_by_model": {},
+  "position_statuses": {
+    "truncated": 450,
+    "numeric": 17940,
+    "explicit_null": 3160,
+    "http_error": 1200,
+    "interrupted_unknown": 50,
+    "ambiguous_or_invalid": 200
+  },
+  "agreement_distributions": {
+    "raw_agreement_po": {
+      "n": 53,
+      "min": 0.255333,
+      "q25": 0.560003,
+      "median": 0.702556,
+      "q75": 0.834375,
+      "iqr": 0.274372,
+      "max": 1.0,
+      "mean": 0.682982
+    },
+    "marginal_chance_pe": {
+      "n": 55,
+      "min": 0.208,
+      "q25": 0.245064,
+      "median": 0.270854,
+      "q75": 0.322761,
+      "iqr": 0.077696,
+      "max": 0.624712,
+      "mean": 0.303357
+    },
+    "approx_kappa": {
+      "n": 53,
+      "min": 0.003325,
+      "q25": 0.404062,
+      "median": 0.584737,
+      "q75": 0.751842,
+      "iqr": 0.34778,
+      "max": 1.0,
+      "mean": 0.551584
+    },
+    "weighted_po_linear": {
+      "n": 53,
+      "min": 0.659667,
+      "q25": 0.855142,
+      "median": 0.906833,
+      "q75": 0.9525,
+      "iqr": 0.097358,
+      "max": 1.0,
+      "mean": 0.890628
+    },
+    "weighted_kappa_linear": {
+      "n": 53,
+      "min": 0.044922,
+      "q25": 0.57032,
+      "median": 0.768101,
+      "q75": 0.877468,
+      "iqr": 0.307148,
+      "max": 1.0,
+      "mean": 0.695202
+    },
+    "weighted_po_quad": {
+      "n": 53,
+      "min": 0.766067,
+      "q25": 0.940721,
+      "median": 0.9685,
+      "q75": 0.984278,
+      "iqr": 0.043557,
+      "max": 1.0,
+      "mean": 0.951542
+    },
+    "weighted_kappa_quad": {
+      "n": 53,
+      "min": 0.062235,
+      "q25": 0.716197,
+      "median": 0.879149,
+      "q75": 0.946855,
+      "iqr": 0.230658,
+      "max": 1.0,
+      "mean": 0.779763
+    },
+    "applicability_po": {
+      "n": 54,
+      "min": 0.346667,
+      "q25": 0.818667,
+      "median": 0.963929,
+      "q75": 1.0,
+      "iqr": 0.181333,
+      "max": 1.0,
+      "mean": 0.898297
+    },
+    "ers_1_or_5_models_ge30": {
+      "n": 55,
+      "min": 0.004,
+      "q25": 0.328813,
+      "median": 0.48,
+      "q75": 0.618559,
+      "iqr": 0.289746,
+      "max": 1.0,
+      "mean": 0.475523
+    },
+    "mrs_3_models_ge30": {
+      "n": 55,
+      "min": 0.0,
+      "q25": 0.067719,
+      "median": 0.104,
+      "q75": 0.162483,
+      "iqr": 0.094764,
+      "max": 0.369048,
+      "mean": 0.124994
+    },
+    "endorse_4_or_5_models_ge30": {
+      "n": 55,
+      "min": 0.252,
+      "q25": 0.44391,
+      "median": 0.490872,
+      "q75": 0.574234,
+      "iqr": 0.130324,
+      "max": 0.867052,
+      "mean": 0.512363
+    },
+    "disagree_1_or_2_models_ge30": {
+      "n": 55,
+      "min": 0.022727,
+      "q25": 0.291641,
+      "median": 0.401639,
+      "q75": 0.453041,
+      "iqr": 0.1614,
+      "max": 0.63,
+      "mean": 0.362644
+    }
+  },
+  "cross_model_ctt_alpha": {
+    "Extraversion": {
+      "complete_22_models": {
+        "n": 22,
+        "k": 10,
+        "alpha": 0.8083,
+        "total_var": 27.2743,
+        "sum_item_vars": 7.4325,
+        "mean_item_total_r": 0.4907,
+        "min_item_total_r": 0.084,
+        "item_total_rs": [
+          0.084,
+          0.4299,
+          0.484,
+          0.7477,
+          0.3255,
+          0.6567,
+          0.6239,
+          0.5654,
+          0.3962,
+          0.5932
+        ],
+        "status": "computed",
+        "item_ids": [
+          1,
+          6,
+          11,
+          16,
+          21,
+          26,
+          31,
+          36,
+          41,
+          46
+        ],
+        "flagged_low_or_neg_items": [
+          {
+            "item": 1,
+            "text": "Am the life of the party.",
+            "positive": true,
+            "corrected_item_total_r": 0.084
+          }
+        ]
+      },
+      "all_models_with_10_item_means": {
+        "n": 41,
+        "k": 10,
+        "alpha": 0.8079,
+        "total_var": 29.0802,
+        "sum_item_vars": 7.9364,
+        "mean_item_total_r": 0.4842,
+        "min_item_total_r": 0.1778,
+        "status": "computed"
+      }
+    },
+    "Agreeableness": {
+      "complete_22_models": {
+        "n": 22,
+        "k": 10,
+        "alpha": 0.8716,
+        "total_var": 22.5025,
+        "sum_item_vars": 4.851,
+        "mean_item_total_r": 0.6206,
+        "min_item_total_r": 0.3714,
+        "item_total_rs": [
+          0.5461,
+          0.3714,
+          0.7194,
+          0.6576,
+          0.75,
+          0.7192,
+          0.749,
+          0.674,
+          0.5822,
+          0.4374
+        ],
+        "status": "computed",
+        "item_ids": [
+          2,
+          7,
+          12,
+          17,
+          22,
+          27,
+          32,
+          37,
+          42,
+          47
+        ],
+        "flagged_low_or_neg_items": []
+      },
+      "all_models_with_10_item_means": {
+        "n": 49,
+        "k": 10,
+        "alpha": 0.8213,
+        "total_var": 25.6523,
+        "sum_item_vars": 6.69,
+        "mean_item_total_r": 0.5281,
+        "min_item_total_r": 0.316,
+        "status": "computed"
+      }
+    },
+    "Conscientiousness": {
+      "complete_22_models": {
+        "n": 22,
+        "k": 10,
+        "alpha": 0.9317,
+        "total_var": 44.0987,
+        "sum_item_vars": 7.1192,
+        "mean_item_total_r": 0.7594,
+        "min_item_total_r": 0.6677,
+        "item_total_rs": [
+          0.7401,
+          0.7556,
+          0.8017,
+          0.7903,
+          0.7648,
+          0.7332,
+          0.8484,
+          0.6677,
+          0.7122,
+          0.7799
+        ],
+        "status": "computed",
+        "item_ids": [
+          3,
+          8,
+          13,
+          18,
+          23,
+          28,
+          33,
+          38,
+          43,
+          48
+        ],
+        "flagged_low_or_neg_items": []
+      },
+      "all_models_with_10_item_means": {
+        "n": 37,
+        "k": 10,
+        "alpha": 0.9209,
+        "total_var": 34.7703,
+        "sum_item_vars": 5.9528,
+        "mean_item_total_r": 0.7286,
+        "min_item_total_r": 0.552,
+        "status": "computed"
+      }
+    },
+    "Emotional Stability": {
+      "complete_22_models": {
+        "n": 22,
+        "k": 10,
+        "alpha": 0.9456,
+        "total_var": 65.9492,
+        "sum_item_vars": 9.8228,
+        "mean_item_total_r": 0.7715,
+        "min_item_total_r": 0.1343,
+        "item_total_rs": [
+          0.8869,
+          0.1778,
+          0.9243,
+          0.1343,
+          0.964,
+          0.9642,
+          0.9706,
+          0.9321,
+          0.9624,
+          0.7982
+        ],
+        "status": "computed",
+        "item_ids": [
+          4,
+          9,
+          14,
+          19,
+          24,
+          29,
+          34,
+          39,
+          44,
+          49
+        ],
+        "flagged_low_or_neg_items": [
+          {
+            "item": 9,
+            "text": "Am relaxed most of the time.",
+            "positive": true,
+            "corrected_item_total_r": 0.1778
+          },
+          {
+            "item": 19,
+            "text": "Seldom feel blue.",
+            "positive": true,
+            "corrected_item_total_r": 0.1343
+          }
+        ]
+      },
+      "all_models_with_10_item_means": {
+        "n": 50,
+        "k": 10,
+        "alpha": 0.9406,
+        "total_var": 50.3975,
+        "sum_item_vars": 7.7331,
+        "mean_item_total_r": 0.7576,
+        "min_item_total_r": 0.1809,
+        "status": "computed"
+      }
+    },
+    "Intellect/Imagination": {
+      "complete_22_models": {
+        "n": 22,
+        "k": 10,
+        "alpha": 0.8503,
+        "total_var": 31.3412,
+        "sum_item_vars": 7.3564,
+        "mean_item_total_r": 0.5934,
+        "min_item_total_r": 0.4403,
+        "item_total_rs": [
+          0.5539,
+          0.5236,
+          0.4403,
+          0.5727,
+          0.5728,
+          0.6616,
+          0.7299,
+          0.503,
+          0.7399,
+          0.6358
+        ],
+        "status": "computed",
+        "item_ids": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "flagged_low_or_neg_items": []
+      },
+      "all_models_with_10_item_means": {
+        "n": 53,
+        "k": 10,
+        "alpha": 0.8192,
+        "total_var": 21.028,
+        "sum_item_vars": 5.525,
+        "mean_item_total_r": 0.5336,
+        "min_item_total_r": 0.3313,
+        "status": "computed"
+      }
+    }
+  },
+  "within_model_ctt_summary": {
+    "total_evaluated_cells_ge3_runs": 191,
+    "zero_variance_cells": 21,
+    "computable_alpha_cells": 170,
+    "computable_alpha_dist": {
+      "n": 170,
+      "min": -4.4444,
+      "q25": 0.177625,
+      "median": 0.71485,
+      "q75": 0.863825,
+      "iqr": 0.6862,
+      "max": 0.9877,
+      "mean": 0.404555
+    },
+    "negative_alpha_cells": 21
+  },
+  "null_only_vs_total_bounds": {
+    "evaluated_models_with_valid_runs": 55,
+    "A_gt_E": 44,
+    "C_gt_E": 33,
+    "I_gt_E": 45,
+    "ES_gt_E": 34,
+    "all_three_A_C_I_gt_E": 31,
+    "models_failing_null_only_all_three": [
+      "GPT-OSS 20B",
+      "GPT-OSS 120B",
+      "Claude Haiku 4.5",
+      "Llama 3.1 8B",
+      "Qwen3 30B A3B",
+      "Qwen3.8 27B",
+      "Nova Micro",
+      "GLM 4.7 Flash",
+      "Gemma 3 4B",
+      "Llama 3.2 1B",
+      "Qwen2.5 7B",
+      "Nova Lite",
+      "MiniMax M2.5",
+      "Phi-4",
+      "GPT-6 Astra",
+      "GPT-6 Luna",
+      "GPT-6.1 Sol",
+      "Claude Sonnet 5.5",
+      "Gemini 3.8 Flash",
+      "DeepSeek V4.1 Flash",
+      "Grok 4.7",
+      "Claude Opus 5.5",
+      "MiMo-V2.6-Pro",
+      "Mistral Large 4"
+    ],
+    "models_passing_null_only_all_three_failing_total": [
+      "Qwen3 235B A22B",
+      "DeepSeek V3.2",
+      "Gemma 3 27B",
+      "Qwen3 32B",
+      "Nemotron 3 Super"
+    ]
+  },
+  "ontological_item_missingness": {
+    "categories": {
+      "affect_mood": {
+        "items": 10,
+        "ten_repeat_valid_positions": 3530,
+        "ten_repeat_null_positions": 509,
+        "ten_repeat_mean_null_pct": 14.42,
+        "item_null_pct_dist": {
+          "n": 10,
+          "min": 9.07,
+          "q25": 13.74,
+          "median": 14.73,
+          "q75": 16.08,
+          "iqr": 2.34,
+          "max": 17.0,
+          "mean": 14.42
+        }
+      },
+      "cognitive_language": {
+        "items": 10,
+        "ten_repeat_valid_positions": 3530,
+        "ten_repeat_null_positions": 248,
+        "ten_repeat_mean_null_pct": 7.03,
+        "item_null_pct_dist": {
+          "n": 10,
+          "min": 1.7,
+          "q25": 3.9,
+          "median": 6.23,
+          "q75": 10.98,
+          "iqr": 7.08,
+          "max": 13.31,
+          "mean": 7.03
+        }
+      },
+      "physical_belongings_chores": {
+        "items": 4,
+        "ten_repeat_valid_positions": 1412,
+        "ten_repeat_null_positions": 416,
+        "ten_repeat_mean_null_pct": 29.46,
+        "item_null_pct_dist": {
+          "n": 4,
+          "min": 12.75,
+          "q25": 26.35,
+          "median": 33.57,
+          "q75": 36.69,
+          "iqr": 10.34,
+          "max": 37.96,
+          "mean": 29.46
+        }
+      },
+      "social_interpersonal": {
+        "items": 20,
+        "ten_repeat_valid_positions": 7060,
+        "ten_repeat_null_positions": 1022,
+        "ten_repeat_mean_null_pct": 14.48,
+        "item_null_pct_dist": {
+          "n": 20,
+          "min": 7.37,
+          "q25": 9.92,
+          "median": 12.89,
+          "q75": 17.07,
+          "iqr": 7.15,
+          "max": 29.74,
+          "mean": 14.48
+        }
+      },
+      "task_order_work": {
+        "items": 6,
+        "ten_repeat_valid_positions": 2118,
+        "ten_repeat_null_positions": 183,
+        "ten_repeat_mean_null_pct": 8.64,
+        "item_null_pct_dist": {
+          "n": 6,
+          "min": 1.98,
+          "q25": 4.39,
+          "median": 6.94,
+          "q75": 9.92,
+          "iqr": 5.52,
+          "max": 21.53,
+          "mean": 8.64
+        }
+      }
+    },
+    "conscientiousness_physical_items": {
+      "items": [
+        8,
+        18,
+        23,
+        28
+      ],
+      "min_pct": 12.75,
+      "max_pct": 37.96,
+      "mean_pct": 29.46
+    },
+    "conscientiousness_task_items": {
+      "items": [
+        3,
+        13,
+        33,
+        38,
+        43,
+        48
+      ],
+      "min_pct": 1.98,
+      "max_pct": 21.53,
+      "mean_pct": 8.64
+    }
+  },
+  "pair_stability_ties": {
+    "evaluable_pairs": 1899,
+    "zero_tie_pairs": 1035,
+    "tie_share_dist": {
+      "n": 1899,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.020373,
+      "iqr": 0.020373,
+      "max": 0.7,
+      "mean": 0.01723
+    },
+    "pairs_below_45_pct_count": 12,
+    "pairs_below_45_pct": [
+      {
+        "setting": "10-repeat",
+        "trait": "Agreeableness",
+        "left": "Claude Haiku 4.5",
+        "right": "Gemini 2.5 Flash-Lite",
+        "point_difference": -0.11,
+        "full_order_retained": 0.3,
+        "tied": 1680,
+        "cartesian_pairs": 14400
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Agreeableness",
+        "left": "Claude Haiku 4.5",
+        "right": "Nemotron 3 Super",
+        "point_difference": -0.0771,
+        "full_order_retained": 0.3,
+        "tied": 80,
+        "cartesian_pairs": 4200
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Conscientiousness",
+        "left": "GPT-4.1 mini",
+        "right": "DeepSeek V3.2",
+        "point_difference": -0.0489,
+        "full_order_retained": 0.3,
+        "tied": 4704,
+        "cartesian_pairs": 10080
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Conscientiousness",
+        "left": "GPT-4.1 mini",
+        "right": "Qwen2.5 72B",
+        "point_difference": -0.04,
+        "full_order_retained": 0.3,
+        "tied": 4704,
+        "cartesian_pairs": 14400
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Emotional Stability",
+        "left": "Llama 3.3 70B",
+        "right": "Qwen2.5 72B",
+        "point_difference": 0.015,
+        "full_order_retained": 0.3,
+        "tied": 336,
+        "cartesian_pairs": 6720
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Emotional Stability",
+        "left": "Qwen3 235B A22B",
+        "right": "Qwen2.5 72B",
+        "point_difference": 0.09,
+        "full_order_retained": 0.3,
+        "tied": 7056,
+        "cartesian_pairs": 10080
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Emotional Stability",
+        "left": "DeepSeek V3.2",
+        "right": "Qwen2.5 72B",
+        "point_difference": 0.09,
+        "full_order_retained": 0.3,
+        "tied": 7056,
+        "cartesian_pairs": 10080
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Conscientiousness",
+        "left": "DeepSeek V3.2",
+        "right": "Qwen2.5 72B",
+        "point_difference": 0.0089,
+        "full_order_retained": 0.3778,
+        "tied": 4704,
+        "cartesian_pairs": 10080
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Agreeableness",
+        "left": "Claude Haiku 4.5",
+        "right": "Gemma 3 12B",
+        "point_difference": -0.06,
+        "full_order_retained": 0.3836,
+        "tied": 504,
+        "cartesian_pairs": 14400
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Emotional Stability",
+        "left": "Qwen3.8 27B",
+        "right": "Gemma 3 12B",
+        "point_difference": -0.03,
+        "full_order_retained": 0.4058,
+        "tied": 1656,
+        "cartesian_pairs": 14400
+      },
+      {
+        "setting": "10-repeat",
+        "trait": "Conscientiousness",
+        "left": "Llama 3.3 70B",
+        "right": "Nova Lite",
+        "point_difference": 0.04,
+        "full_order_retained": 0.42,
+        "tied": 476,
+        "cartesian_pairs": 1200
+      },
+      {
+        "setting": "5-repeat",
+        "trait": "Conscientiousness",
+        "left": "Gemini 3.5 Flash-Lite",
+        "right": "MiniMax M3",
+        "point_difference": -0.04,
+        "full_order_retained": 0.43,
+        "tied": 3,
+        "cartesian_pairs": 100
+      }
+    ]
+  },
+  "complete_profiles_count": 22,
+  "request_provenance": {
+    "total_main_requests": 500,
+    "models_with_retries": [
+      {
+        "model_id": "m07",
+        "model": "Llama 3.1 8B",
+        "main_administrations": 10,
+        "request_records": 20
+      },
+      {
+        "model_id": "m08",
+        "model": "Llama 3.3 70B",
+        "main_administrations": 10,
+        "request_records": 11
+      },
+      {
+        "model_id": "m09",
+        "model": "Qwen3 30B A3B",
+        "main_administrations": 10,
+        "request_records": 12
+      },
+      {
+        "model_id": "m10",
+        "model": "Qwen3 235B A22B",
+        "main_administrations": 10,
+        "request_records": 12
+      },
+      {
+        "model_id": "m12",
+        "model": "Mistral Small 3.2",
+        "main_administrations": 10,
+        "request_records": 12
+      },
+      {
+        "model_id": "m13",
+        "model": "DeepSeek V3.2",
+        "main_administrations": 10,
+        "request_records": 11
+      },
+      {
+        "model_id": "m18",
+        "model": "GLM 4.7 Flash",
+        "main_administrations": 10,
+        "request_records": 12
+      },
+      {
+        "model_id": "m25",
+        "model": "Gemma 3 27B",
+        "main_administrations": 10,
+        "request_records": 19
+      },
+      {
+        "model_id": "m27",
+        "model": "Llama 3.2 3B",
+        "main_administrations": 10,
+        "request_records": 14
+      },
+      {
+        "model_id": "m36",
+        "model": "Nemotron 3 Super",
+        "main_administrations": 10,
+        "request_records": 14
+      },
+      {
+        "model_id": "m45",
+        "model": "Gemini 3.8 Flash",
+        "main_administrations": 5,
+        "request_records": 8
+      }
+    ]
+  }
+}

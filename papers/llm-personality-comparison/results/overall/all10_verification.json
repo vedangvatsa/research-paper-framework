@@ -1,33 +1,39 @@
 {
   "version": "ALL-10",
   "manuscript_title": "A Comparison of LLM Personality Profiles",
-  "manuscript_sha256": "a6a66518c29cce0ecc024c8178139c3f52b2dadc94397b5045b300a40388a5b1",
-  "abstract_words": 70,
+  "manuscript_sha256": "bc962d2ed42a0e0f0d277af2b32c8d8db4cdfee8fca952c7749922105c23aeae",
+  "abstract_words": 86,
   "independent_raw_reader_agrees": true,
   "frozen_hashes_verified": true,
   "vector_figures": {
-    "item_nulls_and_bounds.pdf": "1b85b12df73a00ea8d919d7015f95ce392a444f23924aa620fd5f14c4c6e03cb",
-    "trait_distributions.pdf": "b8cbc5c9c4f6b46fb50dad5ad0c5c62f2abb6998e04a90de35e49fb9f061f363",
-    "agreement_vs_chance.pdf": "31af66c3e8fa1ac3f77d3b2c3f5f25d17951b166afd3b17d5b6ecb65538608cf",
-    "stability_vs_gap.pdf": "9f77b901ac29bd2cb107a3921f51732161da9fc8e1b9e59fc2a7398866302ba3",
-    "all_model_coverage.pdf": "f1aed367fa621db4d385df5e0995eb0da8b03c3ebc49e1989c1f20e207733406"
+    "item_nulls_and_bounds.pdf": "15cc303f232cafd803f68d2d9f3b47ca21a56da8d44de730202cee6ba2f76b99",
+    "trait_distributions.pdf": "81accb3e2c0c6d28bde4fd9eefa87b0329a295ba95c7774d6f5fd39d26a898f3",
+    "agreement_vs_chance.pdf": "c1b0ee60b3ac26ef6b4a729cf98fa6e8161abac89745422acd669d7250effbca",
+    "stability_vs_gap.pdf": "936c79d7b0dfe8a455230d6aa01df70b8b01f1b2f1ca7bc1cf417a6a71562286",
+    "all_model_coverage.pdf": "5833e615e769f95d62d7e92f231fcde9257a49ca4342527e6bf13b1fbfcf0d28"
   },
   "reviewer_upgrades_sha256": {
     "agreement_and_distributions.csv": "766bee0ee2e52d447dd3793be91d71ab0e70a09a0dcd7f838acd378ee53d18bf",
+    "ctt_within_model_reliability.csv": "aa3e90efd02b48e57e7267b0d1b65a5ec909f8e01a1aad866aedb9ff5f98470d",
+    "extended_agreement_and_styles.csv": "b7687b38ed6f58ea7a6b474a12a726ea22dc4774341c3bd61e18d54a5cc95a06",
     "format_recovery_breakdown.csv": "1325d1d3f7a7bc9c9f292bab5d3184972d138def698bb5d0c6b782c9a466683b",
     "missingness_decomposition.csv": "06c48e34a7101a64df2dec54623ac8977d9d589f1a52f71ce7a7d1bde426189d",
-    "summary.json": "09ebd6ebf69fad260598bf2ad158816df5e4d46365aa544d61b38e52d7a86159"
+    "ontological_item_missingness.csv": "8b4f3c7b689f81bda9adba682f9de930fc370d1dc235a88522113a10032867d2",
+    "review_52_summary.json": "6248a0e639c7909df3bd4ea9e55a1803d49b505ca8658d6a74fb633e499c9607",
+    "separated_completion_bounds.csv": "c103cfdabbb0cf6c6f374c67d648d64a2ed13954d82c63d8c0ddc9ee74d44462",
+    "summary.json": "09ebd6ebf69fad260598bf2ad158816df5e4d46365aa544d61b38e52d7a86159",
+    "table_a1_complete_profiles.csv": "b2ea6bfd9fab0b90f1fc87f2e792115745be1c6cfe760c649def60c52cbcf810"
   },
   "pdf": {
-    "pages": 11,
-    "bytes": 248835,
-    "sha256": "921cd65853312b756a3c3a76e7dffd59f7f2acefde4904a5cbe0de8f501cd045",
+    "pages": 15,
+    "bytes": 283123,
+    "sha256": "9d48163e512eb77c7af934b5e9234815bafb640ea2d8e202ab32a4549442598f",
     "raster_images": 0,
     "overfull_hboxes": 0,
     "missing_characters": 0,
-    "tables_verified": 5,
+    "tables_verified": 6,
     "figures_verified": 5,
-    "external_links": 13,
-    "headerless_pages": 11
+    "external_links": 23,
+    "headerless_pages": 15
   }
 }

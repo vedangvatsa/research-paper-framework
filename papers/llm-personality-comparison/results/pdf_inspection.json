@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-30T22:07:24.448405+00:00",
+  "checked_at": "2026-12-30T22:45:48.962776+00:00",
   "pages": [
     {
       "page": 1,
-      "words": 461,
+      "words": 458,
       "images": 0,
       "table_captions": [],
       "figure_captions": [],
@@ -14,7 +14,7 @@
     },
     {
       "page": 2,
-      "words": 613,
+      "words": 686,
       "images": 0,
       "table_captions": [
         "1"
@@ -25,7 +25,7 @@
     },
     {
       "page": 3,
-      "words": 670,
+      "words": 760,
       "images": 0,
       "table_captions": [],
       "figure_captions": [],
@@ -34,11 +34,18 @@
     },
     {
       "page": 4,
-      "words": 309,
+      "words": 730,
       "images": 0,
-      "table_captions": [
-        "2"
-      ],
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 5,
+      "words": 653,
+      "images": 0,
+      "table_captions": [],
       "figure_captions": [
         "1"
       ],
@@ -46,10 +53,12 @@
       "external_links": []
     },
     {
-      "page": 5,
-      "words": 530,
+      "page": 6,
+      "words": 223,
       "images": 0,
-      "table_captions": [],
+      "table_captions": [
+        "2"
+      ],
       "figure_captions": [
         "2"
       ],
@@ -57,8 +66,17 @@
       "external_links": []
     },
     {
-      "page": 6,
-      "words": 225,
+      "page": 7,
+      "words": 769,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 8,
+      "words": 247,
       "images": 0,
       "table_captions": [
         "3"
@@ -70,8 +88,8 @@
       "external_links": []
     },
     {
-      "page": 7,
-      "words": 614,
+      "page": 9,
+      "words": 649,
       "images": 0,
       "table_captions": [
         "4"
@@ -81,8 +99,8 @@
       "external_links": []
     },
     {
-      "page": 8,
-      "words": 482,
+      "page": 10,
+      "words": 527,
       "images": 0,
       "table_captions": [],
       "figure_captions": [
@@ -92,8 +110,17 @@
       "external_links": []
     },
     {
-      "page": 9,
-      "words": 528,
+      "page": 11,
+      "words": 651,
+      "images": 0,
+      "table_captions": [],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 12,
+      "words": 306,
       "images": 0,
       "table_captions": [
         "5"
@@ -103,8 +130,8 @@
       "external_links": []
     },
     {
-      "page": 10,
-      "words": 712,
+      "page": 13,
+      "words": 764,
       "images": 0,
       "table_captions": [],
       "figure_captions": [
@@ -114,8 +141,19 @@
       "external_links": []
     },
     {
-      "page": 11,
-      "words": 316,
+      "page": 14,
+      "words": 303,
+      "images": 0,
+      "table_captions": [
+        "6"
+      ],
+      "figure_captions": [],
+      "contains_coverage_roster": false,
+      "external_links": []
+    },
+    {
+      "page": 15,
+      "words": 544,
       "images": 0,
       "table_captions": [],
       "figure_captions": [],
@@ -133,11 +171,21 @@
         "https://aclanthology.org/2024.acl-long.102/",
         "https://aclanthology.org/2025.findings-naacl.469/",
         "https://arxiv.org/abs/2503.20182v2",
-        "https://artificialanalysis.ai/models"
+        "https://artificialanalysis.ai/models",
+        "https://doi.org/10.1037/1040-3590.4.1.26",
+        "https://doi.org/10.1016/j.jrp.2005.08.007",
+        "https://doi.org/10.1016/j.paid.2005.01.011",
+        "https://doi.org/10.1177/001316446002000104",
+        "https://doi.org/10.1037/h0026256",
+        "https://doi.org/10.1016/0895-4356(90)90158-L",
+        "https://doi.org/10.1177/17456916231214460",
+        "https://doi.org/10.1093/pnasnexus/pgae533",
+        "https://doi.org/10.1007/bf02310555",
+        "https://ipip.ori.org/newNorms.htm"
       ]
     }
   ],
-  "page_count": 11,
-  "pdf_sha256": "921cd65853312b756a3c3a76e7dffd59f7f2acefde4904a5cbe0de8f501cd045",
+  "page_count": 15,
+  "pdf_sha256": "9d48163e512eb77c7af934b5e9234815bafb640ea2d8e202ab32a4549442598f",
   "out_of_page_words": 0
 }

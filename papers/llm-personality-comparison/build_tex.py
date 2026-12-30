@@ -48,36 +48,77 @@ def keep_profile_table_together(latex):
             )
         elif caption.startswith("Approaches to measuring personality"):
             columns = (
-                r"@{}>{\raggedright\arraybackslash}p{0.20\linewidth}"
+                r"@{}>{\raggedright\arraybackslash}p{0.22\linewidth}"
                 r">{\raggedright\arraybackslash}p{0.42\linewidth}"
-                r">{\raggedright\arraybackslash}p{\dimexpr0.38\linewidth-4\tabcolsep\relax}@{}"
+                r">{\raggedright\arraybackslash}p{\dimexpr0.36\linewidth-4\tabcolsep\relax}@{}"
             )
         elif caption.startswith("Examples of stable and unstable"):
             columns = (
-                r"@{}>{\raggedright\arraybackslash}p{0.39\linewidth}"
-                r">{\raggedright\arraybackslash}p{0.23\linewidth}"
+                r"@{}>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-10\tabcolsep\relax}"
+                r">{\raggedright\arraybackslash}p{0.21\linewidth}"
                 r">{\raggedleft\arraybackslash}p{0.11\linewidth}"
-                r">{\raggedleft\arraybackslash}p{0.11\linewidth}"
-                r">{\raggedleft\arraybackslash}p{\dimexpr0.16\linewidth-8\tabcolsep\relax}@{}"
-            )
-        elif caption.startswith("Observed raw item agreement"):
-            columns = (
-                r"@{}>{\raggedright\arraybackslash}p{0.23\linewidth}"
-                r">{\raggedleft\arraybackslash}p{0.07\linewidth}"
-                r">{\raggedleft\arraybackslash}p{0.14\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.10\linewidth}"
                 r">{\raggedleft\arraybackslash}p{0.12\linewidth}"
-                r">{\raggedleft\arraybackslash}p{0.11\linewidth}"
-                r">{\raggedright\arraybackslash}p{\dimexpr0.33\linewidth-10\tabcolsep\relax}@{}"
+                r">{\raggedleft\arraybackslash}p{0.09\linewidth}@{}"
             )
             header = (
                 "\\toprule\n"
-                "Configuration & Runs & Observed ($P_o$) & Chance ($P_e$) & Approx.~$\\kappa$ & Notable pattern \\\\\n"
+                "Models compared (first / second) & Trait & Mean diff. & Pairs & Reversed & Tied \\\\\n"
                 "\\midrule\n"
             )
             return (
                 r"\begin{table}[htbp]" + "\n"
                 + r"\centering\footnotesize" + "\n"
                 + r"\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.18}" + "\n"
+                + r"\begin{tabular}{" + columns + "}\n"
+                + header + match[4] + "\n" + r"\bottomrule\end{tabular}" + "\n"
+                + r"\caption{" + caption + "}\n" + r"\end{table}"
+            )
+        elif caption.startswith("Observed raw item agreement"):
+            columns = (
+                r"@{}>{\raggedright\arraybackslash}p{0.21\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.06\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.09\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.09\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.09\linewidth}"
+                r">{\raggedleft\arraybackslash}p{0.09\linewidth}"
+                r">{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-12\tabcolsep\relax}@{}"
+            )
+            header = (
+                "\\toprule\n"
+                "Configuration & Runs & $P_o$ & $P_e$ & $\\kappa$ & $\\kappa_w$ & Notable pattern \\\\\n"
+                "\\midrule\n"
+            )
+            return (
+                r"\begin{table}[htbp]" + "\n"
+                + r"\centering\footnotesize" + "\n"
+                + r"\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.18}" + "\n"
+                + r"\begin{tabular}{" + columns + "}\n"
+                + header + match[4] + "\n" + r"\bottomrule\end{tabular}" + "\n"
+                + r"\caption{" + caption + "}\n" + r"\end{table}"
+            )
+        elif caption.startswith("Complete-profile means"):
+            columns = (
+                r"@{}>{\raggedright\arraybackslash}p{\dimexpr0.24\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{0.05\linewidth}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.102\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.102\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.102\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.102\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.102\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.068\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.060\linewidth-2\tabcolsep\relax}"
+                r">{\raggedleft\arraybackslash}p{\dimexpr0.072\linewidth-2\tabcolsep\relax}@{}"
+            )
+            header = (
+                "\\toprule\n"
+                "Configuration & Runs & E & A & C & ES & I & $P_o$ & $\\kappa$ & ERS \\\\\n"
+                "\\midrule\n"
+            )
+            return (
+                r"\begin{table}[htbp]" + "\n"
+                + r"\centering\scriptsize" + "\n"
+                + r"\setlength{\tabcolsep}{2.0pt}\renewcommand{\arraystretch}{1.15}" + "\n"
                 + r"\begin{tabular}{" + columns + "}\n"
                 + header + match[4] + "\n" + r"\bottomrule\end{tabular}" + "\n"
                 + r"\caption{" + caption + "}\n" + r"\end{table}"
@@ -140,10 +181,10 @@ def main():
 \setcitestyle{numbers,square}
 \iclrfinalcopy
 \AtBeginEnvironment{longtable}{\footnotesize}
-\setlength{\emergencystretch}{2em}
+\setlength{\emergencystretch}{3em}
 \setlength{\parskip}{0.40em}
-\hyphenpenalty=1500
-\tolerance=2000
+\hyphenpenalty=100
+\tolerance=3000
 \clubpenalty=10000
 \widowpenalty=10000
 \title{""" + title + r"""}
@@ -161,7 +202,7 @@ def main():
     # Render Related Work topic titles nicely without harsh formatting
     body_latex = body_latex.replace("\\section{Model Coverage}", "\\subsection*{A.1 Full Model Coverage}")
     body_latex = body_latex.replace("\\section{Data and Disclosure}", "\\subsection*{A.2 Data and Disclosure}")
-    document += body_latex + "\n\n\\FloatBarrier\n\\small\n\\begin{thebibliography}{" + str(len(references)) + "}\n\\raggedright\n"
+    document += body_latex + "\n\n\\FloatBarrier\n\\small\n\\begin{thebibliography}{" + str(len(references)) + "}\n\\setlength{\\itemsep}{0pt}\\setlength{\\parsep}{0pt}\\setlength{\\parskip}{0pt}\n\\raggedright\n"
     document += "\n\n".join(references) + "\n\\end{thebibliography}\n\\end{document}\n"
 
     (ROOT / "template.tex").write_text(document)

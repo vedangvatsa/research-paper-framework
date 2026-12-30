@@ -16,8 +16,14 @@ Key upgrades in ALL-10:
   - Full 23,000-position missingness decomposition (`17,940` numeric / `78.0%`, `3,160` explicit `null` / `13.7%`, `1,900` API/truncation/invalid failures / `8.3%`).
   - Complete 57-map format-recovery breakdown and strict-parser impact (21 dropped estimates across 5 models).
   - Cohort skew across 10-, 5-, and 3-repeat settings (`19/39`, `3/11`, `0/5` complete profiles; `5.1%`, `22.6%`, `63.6%` zero-SD cells).
-- **Five pure-vector PDF figures** (`make_publication_figures.py` → `figures/overall/*.pdf`): `item_nulls_and_bounds.pdf`, `trait_distributions.pdf`, `agreement_vs_chance.pdf`, `stability_vs_gap.pdf`, and `all_model_coverage.pdf`.
-- **Clean compilation**: `template.pdf` compiles to **11 pages** (**239 KB**, 0 raster images, 0 Overfull hboxes, 0 missing characters, 13 clickable external links) via `tectonic`. Reference [5] uses the official NeurIPS 2023 proceedings URL.
+- **Five pure-vector PDF figures** (`make_publication_figures.py` → `figures/overall/*.pdf`): `item_nulls_and_bounds.pdf` (invariant trait colors across both panels), `trait_distributions.pdf`, `agreement_vs_chance.pdf`, `stability_vs_gap.pdf` (unclipped down to 25% showing all 12 pairs below 45%), and `all_model_coverage.pdf` (0% to 100% vector colorbar strip and HTTP-429 outage tags).
+- **Additional 52-perspective psychometric and audit metrics** (`review_52_metrics.py`, `test_review_52_metrics.py` → `results/overall/reviewer_upgrades/`):
+  - Linearly and quadratically weighted ordinal agreement ($\kappa_{w,\text{lin}}$ median `0.768`, IQR `0.307`; applicability agreement median `96.4%`) alongside unweighted $\kappa$ (median `0.585`).
+  - Cross-model CTT Cronbach's $\alpha$ across the 22 complete profiles (`0.81` to `0.95`) exposing decoupled positive Emotional Stability items (`Item 9` $r_{\text{it}}=0.18$, `Item 19` $r_{\text{it}}=0.13$) and Extraversion `Item 1` ($r_{\text{it}}=0.08$), plus within-model run $\alpha$.
+  - Extreme Response Style (`ERS` median `48.0%`, `0.4%` to `100.0%`) and Midpoint Response Style (`10.4%`), plus complete 22-profile Appendix Table 6 (`table_a1_complete_profiles.csv`).
+  - Pre-specified ontological item grouping showing a 3.4x within-domain `null` gap in Conscientiousness (`29.5%` physical belongings/chores vs. `8.6%` task/order/work).
+  - Separated `null`-only bounds (`31/55` models guaranteed `A, C, I > E` vs. `26/55` combined) and exact tie statistics across `1,899` pairs (`54.5%` zero-tie).
+- **Clean compilation**: `template.pdf` compiles to **15 pages** (**276 KB**, 0 raster images, 0 Overfull/Underfull hboxes, 0 missing characters, 6 tables, 5 vector figures, 23 clickable external links across 22 references) via `tectonic`.
 
 Core empirical totals remain unchanged from the frozen raw records:
 
@@ -41,8 +47,9 @@ Core empirical totals remain unchanged from the frozen raw records:
 ## Reproduce ALL-10 offline (no API calls)
 
 ```bash
-python3 -B -m unittest -v test_study test_recovery test_revision test_full_audit test_modern_io test_reader_review test_overall test_deeper_analysis test_completion_pilot test_closing_brace_recovery test_request_provenance test_reviewer_upgrades
+python3 -B -m unittest -v test_study test_recovery test_revision test_full_audit test_modern_io test_reader_review test_overall test_deeper_analysis test_completion_pilot test_closing_brace_recovery test_request_provenance test_reviewer_upgrades test_review_52_metrics
 python3 -B reviewer_upgrades.py
+python3 -B review_52_metrics.py
 DYLD_LIBRARY_PATH="/opt/homebrew/opt/expat/lib${DYLD_LIBRARY_PATH:+:$DYLD_LIBRARY_PATH}" python3 -B make_publication_figures.py
 python3 -B build_tex.py --compile
 python3 -B verify_all10.py
