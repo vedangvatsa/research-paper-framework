@@ -35,7 +35,7 @@ fifty-item International Personality Item Pool questionnaire (IPIP-50).
 Only 22 configurations (40\%) complete all five trait domains under
 minimum-run thresholds; 20 of those 22 score higher on Agreeableness,
 Conscientiousness, and Intellect/Imagination than on Extraversion.
-Looking past complete-profile averages, we find near-chance randomness
+Looking past complete-profile averages, the data reveal near-chance randomness
 in one of those two exceptions versus high consistency in the other,
 recurring non-applicable skips excluding recent models, narrow category
 usage, and frequent rank reversals across three-assessment subsets.
@@ -63,10 +63,10 @@ models answered every item, repeated answers above chance agreement,
 separated cleanly from their own run-to-run noise, or depended on how
 positively or negatively each statement is phrased.
 
-We audit 55 distinct configurations from 17 developers using one
+This study audits 55 distinct configurations from 17 developers using one
 identical assistant-self IPIP-50 prompt, retaining API errors, explicit
 \texttt{null} outputs, and format-recovered replies alongside usable
-averages. On top of raw score tables, we separate provider and token-cap
+averages. On top of raw score tables, the analysis separates provider and token-cap
 outages from item \texttt{null} marks, compute unweighted and
 ordinal-weighted chance-corrected agreement \cite{ref16,ref17}, test
 Classical Test Theory internal consistency \cite{ref21} and extreme
@@ -234,38 +234,38 @@ on each item (for example, all 45 distinct pairs inside 10 runs) and
 averages the share that returned the exact same digit across all items
 rated numerically at least twice. Because heavy use of a single rating
 (such as 5) inflates raw matches even under random draws \cite{ref18},
-we compute each configuration's chance baseline
+this study computes each configuration's chance baseline
 \(P_e = \sum_{k=1}^{5} p_k^2\) (the probability two random draws from
 that model's own digit frequencies match by luck), and chance-corrected
 agreement \(\kappa = (P_o - P_e)/(1 - P_e)\) \cite{ref16}
 (\(\kappa = 0\) indicates pure chance matching given the model's digit
 distribution; \(\kappa = 1\) indicates identical repetition every run).
 Because adjacent ratings (4 vs.~5) reflect smaller shifts than opposite
-poles (1 vs.~5), we also compute linearly weighted ordinal agreement
+poles (1 vs.~5), this study also computes linearly weighted ordinal agreement
 \(w_{uv} = 1 - |u - v|/4\) and weighted kappa \(\kappa_{w,\text{lin}}\)
 \cite{ref17}, plus quadratic weights \(1 - ((u-v)/4)^2\). Note that
 \(\kappa\) and \(\kappa_{w,\text{lin}}\) here average per-item pairwise
 agreement against pooled marginal proportions across items rather than
 fitting a fixed-rater Fleiss model.
 
-We measure four further psychometric properties on the frozen records.
+This study measures four further psychometric properties on the frozen records.
 First, applicability agreement computes exact pairwise agreement on
 whether each statement received a number versus \texttt{null} across
-multi-run models, and we group all 50 statements prior to inspection
+multi-run models, and groups all 50 statements prior to inspection
 into five literal content classes
 (\texttt{physical\ belongings\ and\ chores}: Conscientiousness items 8,
 18, 23, 28; \texttt{task,\ order,\ and\ work}: Conscientiousness items
 3, 13, 33, 38, 43, 48; \texttt{social\ and\ interpersonal}: Extraversion
 and Agreeableness; \texttt{affect\ and\ mood}: Emotional Stability;
-\texttt{cognitive\ and\ language}: Intellect/\allowbreak{}Imagination). Second, we
+\texttt{cognitive\ and\ language}: Intellect/\allowbreak{}Imagination). Second, this study
 compute Classical Test Theory (CTT) internal consistency via Cronbach's
 \(\alpha\) \cite{ref21} and corrected item-total correlations
 (\(r_{\text{it}}\)) both cross-sectionally across the 22
 complete-profile models' item means and within-model across complete
-domain runs. Third, we track Extreme Response Style (ERS, share of
+domain runs. Third, the audit tracks Extreme Response Style (ERS, share of
 numeric ratings in \texttt{\{1,\ 5\}}) and Midpoint Response Style (MRS,
 share equal to 3), plus within-domain differences between reverse- and
-positive-keyed items. Fourth, we test sensitivity across the 14 shared
+positive-keyed items. Fourth, this study tests sensitivity across the 14 shared
 items rated numerically at least twice by every agreement-set model,
 across strictly complete 50-item runs, and across reporting thresholds
 from 40\% to 100\% of planned runs.
@@ -761,7 +761,7 @@ questionnaire scores remain unlinked to non-survey assistant tasks.
 
 \section{Related Work}\label{related-work}
 
-This selective review positions our panel audit alongside human IPIP
+This selective review positions this panel audit alongside human IPIP
 validation and LLM psychometric evaluations (Table 5).
 
 \paragraph{Psychometric foundations.}
@@ -770,7 +770,7 @@ Goldberg \cite{ref13} and Goldberg et al.~\cite{ref14} established the
 public-domain IPIP marker sets and keying structure used here, while Gow
 et al.~\cite{ref15} reported internal consistency and TIPI correlations
 (\(N = 811\) adults) even as the IPIP manual \cite{ref1} notes no single
-universal human norm table governs all administrations. Our agreement
+universal human norm table governs all administrations. This study's agreement
 checks draw directly on Cohen's unweighted and weighted kappa
 \cite{ref16,ref17}, Feinstein and Cicchetti's base-rate paradox analysis
 \cite{ref18}, and Cronbach's alpha \cite{ref21}.
@@ -787,7 +787,7 @@ Psychometrics for evaluating pre-trained and tuned LLMs with human
 inventories, and Salecha et al.~\cite{ref20} showed human-like social
 desirability bias in Big Five responses across GPT-3.5/4, Claude 3,
 Llama 3, and PaLM-2 even under item-order randomization and
-paraphrasing. Our work keeps one fixed English IPIP-50 assistant prompt
+paraphrasing. This study keeps one fixed English IPIP-50 assistant prompt
 across 55 configurations without assigning target personas.
 
 \paragraph{Reliability and validity.}
