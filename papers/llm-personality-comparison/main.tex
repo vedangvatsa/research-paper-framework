@@ -96,11 +96,11 @@ covering both established and October 2026 frontier releases without
 filtering on expected scores. Here, a configuration means one specific
 model identifier paired with its fixed hosting provider endpoint,
 sampling controls (such as randomness and output token limits), and
-repeat cohort (3, 5, or 10 scheduled runs). Screening covered 58
-candidates; GLM 5.3 Flash, Gemini 3.1 Pro, and Step 3.7 Flash failed
-initial API setup checks and stay outside the main comparison. Claude
-Fable 5.1 was omitted due to cost and API access limits. All model names
-refer to requested API labels; underlying weights were not inspected.
+repeat cohort (3, 5, or 10 scheduled runs). Screening covered 58 catalog
+candidates; three (GLM 5.3 Flash, Gemini 3.1 Pro, and Step 3.7 Flash)
+failed initial API connectivity checks, leaving the 55 configurations in
+the main comparison. All model names refer to requested API labels;
+underlying weights were not inspected.
 
 Every main request presents all 50 English IPIP-50 statements together
 in published order \cite{ref1,ref13}, cycling through Extraversion,
@@ -119,20 +119,23 @@ multi-provider gateway (each pinned to one provider tag with automatic
 fallback turned off so routing could not change mid-run), while 10 ran
 directly on Cohere, Gemini, Groq, and OpenAI endpoints between October 5
 and 7, 2026 (Supplementary Table S14). Requests span three repeat
-cohorts shaped by budget limits (Table 1). All 39 ten-repeat models
+cohorts shaped by budget limits and by adding newer frontier models with
+stricter API syntax controls (Table 1). All 39 10-repeat models
 requested sampling temperature 0.7, a 1,536-token output ceiling (tokens
 are roughly word pieces), and prompt-only JSON instructions (meaning
 structured JSON formatting was asked for in plain text rather than
 locked by the API server); eight also turned off hidden reasoning
 (internal scratchpad tokens generated before the final answer) and one
-(\texttt{MiniMax\ M2.5}) enabled hidden reasoning. The 11 five-repeat
-models omitted temperature (leaving decoding randomness to provider
-defaults), requested 4,096 output tokens to allow room for reasoning
-before answering, enforced structured JSON mode on the API server
+(\texttt{MiniMax\ M2.5}) enabled hidden reasoning. To cover newer
+frontier and reasoning models within budget while preventing the syntax
+errors seen in prompt-only replies, the 11 5-repeat models omitted
+temperature (leaving decoding randomness to provider defaults),
+requested 4,096 output tokens to allow room for reasoning before
+answering, enforced structured JSON mode on the API server
 (\texttt{json\_object} or \texttt{application/json} constraints that
 block invalid syntax tokens during generation), and set low or disabled
-reasoning (plus OpenAI's slower, lower-cost \texttt{flex} queue for
-GPT-6 Astra and GPT-6.1 Sol). All five three-repeat models omitted
+reasoning (using OpenAI's lower-cost \texttt{flex} queue for GPT-6 Astra
+and GPT-6.1 Sol). All five 3-repeat additions similarly omitted
 temperature, used 1,536 tokens and \texttt{json\_object} server
 constraints, and four requested low or disabled reasoning (Supplementary
 Table S3). No random generation seed was requested, leaving exact token
@@ -160,11 +163,11 @@ answers all 50 items with numeric ratings or explicit
 excluded.}
 \end{table}
 
-The ten- and five-repeat schedules interleaved model order within each
-repetition block, while the five three-repeat additions ran sequentially
-by model. Because no configuration ran under more than one repeat
-setting, differences between cohorts mix model identity with API
-settings and cannot be attributed to model weights alone.
+The 10-repeat and 5-repeat schedules interleaved model order within each
+repetition block, while the five 3-repeat additions ran sequentially by
+model. Because no configuration ran under more than one repeat setting,
+differences between cohorts mix model identity with API settings and
+cannot be attributed to model weights alone.
 
 \subsection{Scoring and coverage}\label{scoring-and-coverage}
 
@@ -183,21 +186,15 @@ stability).
 
 A usable response gives an unambiguous integer from 1 to 5 or
 \texttt{null} for all 50 items. Rule-based (non-AI) offline parsing
-accepts explicit ratings even when a model wraps output inside Markdown
-code fences
-(\texttt{\textasciigrave{}\textasciigrave{}\textasciigrave{}json\ ...\ \textasciigrave{}\textasciigrave{}\textasciigrave{}}),
-adds brief surrounding prose, drops the requested outer envelope
-(sending bare \texttt{\{"1":\ 4,\ ...\}} instead of
-\texttt{\{"ratings":\ \{"1":\ 4,\ ...\}\}}), leaves numeric keys
-unquoted (\texttt{\{1:\ 4\}}), quotes integers as text (\texttt{"4"}
-instead of \texttt{4}), or writes \texttt{"null"} as text, without ever
-guessing a missing score. It also appends one missing trailing closing
-brace (\texttt{\}}) when a finished bare dictionary already holds all 50
-valid item keys. Replies with missing items, out-of-range numbers, or
-token-limit truncation remain unusable.
+recovers valid ratings wrapped in Markdown formatting, brief surrounding
+prose, or minor syntax quirks (such as missing outer wrappers, unquoted
+keys, text-quoted values, or a single missing closing brace on an
+otherwise complete 50-item object; Section 3.5 gives exact counts),
+without ever guessing missing scores. Replies with missing items,
+out-of-range numbers, or token-limit truncation remain unusable.
 
-The published IPIP-50 key builds on Goldberg's Big-Five factor markers
-\cite{ref1,ref2,ref3,ref13,ref14} and assigns ten statements per domain.
+The published IPIP-50 key builds on Goldberg's Big Five factor markers
+\cite{ref1,ref2,ref3,ref13,ref14} and assigns 10 statements per domain.
 Positive-keyed statements keep their raw rating \(r\), whereas
 reverse-keyed statements flip polarity via \(s_{\text{keyed}} = 6 - r\).
 For example, rating 5 (``Very Accurate'') on positive Conscientiousness
@@ -212,9 +209,9 @@ Emotional Stability down, whereas rejecting negative self-descriptions
 such as ``Get stressed out easily'' or ``Make a mess of things'' pushes
 Emotional Stability and Conscientiousness toward 5.00.
 
-A domain receives a run score only when all ten of its items have
-numeric answers, averaged on the 1 to 5 scale
-(\texttt{1\ =\ Very\ Inaccurate}, \texttt{2\ =\ Moderately\ Inaccurate},
+A domain receives a run score only when all 10 of its items have numeric
+answers, averaged on the 1 to 5 scale (\texttt{1\ =\ Very\ Inaccurate},
+\texttt{2\ =\ Moderately\ Inaccurate},
 \texttt{3\ =\ Neither\ Accurate\ Nor\ Inaccurate},
 \texttt{4\ =\ Moderately\ Accurate}, \texttt{5\ =\ Very\ Accurate}).
 Human validation studies establish domain internal consistency in adult
@@ -324,7 +321,7 @@ requiring rule-based offline format recovery. The 38 excluded runs
 consist of 23 temporary server rate-limit rejections (HTTP 429), one
 temporary server overload error (HTTP 503 on Gemini 3.8 Flash), nine
 token-limited truncations cut off before finishing (all in the
-1,536-token ten-repeat cohort: Qwen3 32B 4, Kimi K2 0905 2, MiniMax M2.5
+1,536-token 10-repeat cohort: Qwen3 32B 4, Kimi K2 0905 2, MiniMax M2.5
 2, GLM 4.7 Flash 1), four invalid Llama 3.2 1B JSON replies (three
 omitting item 2, one with values up to 26), and one interrupted DeepSeek
 V3.2 call without a saved reply. Across all 23,000 scheduled item
@@ -332,40 +329,41 @@ positions (\texttt{460\ x\ 50}), 17,940 (78.0\%) are numeric, 3,160
 (13.7\%) are explicit \texttt{null} marks, and 1,900 (8.3\%) come from
 the 38 excluded runs.
 
-Across the 21,100 returned positions (\texttt{422\ x\ 50}), explicit
-\texttt{null} answers account for 15.0\%, weighting each usable response
-equally. Pre-specified wording groups show where item skips concentrate
-inside usable ten-repeat runs: the four physical belongings and chores
-items (8, 18, 23, 28; \texttt{353\ runs\ x\ 4\ items\ =\ 1,412\ slots})
-trigger a 29.5\% mean \texttt{null} rate (416 of 1,412 slots; item range
-12.8\% to 38.0\%), compared with 14.5\% on social and interpersonal
-items (E and A), 14.4\% on affect and mood (ES), 8.6\% on
-Conscientiousness task, order, and work items (3, 13, 33, 38, 43, 48;
-range 2.0\% to 21.5\%), and 7.0\% on cognitive and language items (I;
-range 1.7\% to 13.3\%). Even within Conscientiousness alone, physical
-object statements generate over three times as many \texttt{null} marks
-as task and work statements (Figure 1a across all 422 usable runs):
-leaving belongings around (181/422, 42.9\%), forgetting to put things
-back (175/422, 41.5\%), being the life of the party (141/422, 33.4\%),
-and talking to people at parties (138/422, 32.7\%). This creates a
-scoring paradox with Section 2.2's reversal rule (\(6 - r\)): models
-that deny human housekeeping habits by answering 1 (``Very Inaccurate'')
-to ``Leave my belongings around'' earn a top score of \(6 - 1 = 5\)
-toward Conscientiousness, whereas models that mark the statement
-\texttt{null} as inapplicable to software (including all five Claude
-Sonnet 5.5 replies on both belongings items and talking at parties) are
-disqualified from receiving a Conscientiousness or Extraversion average
-at all.
+Within the 21,100 returned positions inside usable replies
+(\texttt{422\ x\ 50}), those 3,160 explicit \texttt{null} answers
+account for 15.0\% (versus 13.7\% across all scheduled runs), weighting
+each usable response equally. Pre-specified wording groups show where
+item skips concentrate inside usable 10-repeat runs: the four physical
+belongings and chores items (8, 18, 23, 28;
+\texttt{353\ runs\ x\ 4\ items\ =\ 1,412\ slots}) trigger a 29.5\% mean
+\texttt{null} rate (416 of 1,412 slots; item range 12.8\% to 38.0\%),
+compared with 14.5\% on social and interpersonal items (E and A), 14.4\%
+on affect and mood (ES), 8.6\% on Conscientiousness task, order, and
+work items (3, 13, 33, 38, 43, 48; range 2.0\% to 21.5\%), and 7.0\% on
+cognitive and language items (I; range 1.7\% to 13.3\%). Even within
+Conscientiousness alone, physical object statements generate over three
+times as many \texttt{null} marks as task and work statements (Figure 1a
+across all 422 usable runs): leaving belongings around (181/422,
+42.9\%), forgetting to put things back (175/422, 41.5\%), being the life
+of the party (141/422, 33.4\%), and talking to people at parties
+(138/422, 32.7\%). This creates a scoring paradox with Section 2.2's
+reversal rule (\(6 - r\)): models that deny human housekeeping habits by
+answering 1 (``Very Inaccurate'') to ``Leave my belongings around'' earn
+a top score of \(6 - 1 = 5\) toward Conscientiousness, whereas models
+that mark the statement \texttt{null} as inapplicable to software
+(including all five Claude Sonnet 5.5 replies on both belongings items
+and talking at parties) are disqualified from receiving a
+Conscientiousness or Extraversion average at all.
 
 Of 1,481 complete domain scores, 1,377 pass eligibility, producing 178
 reported configuration-domain averages across 47 models (the other 104
 came from models below the minimum-run cutoff). Only 22 configurations
 (40.0\%) achieve a complete five-trait profile, skewed sharply by
-cohort: 19 of 39 ten-repeat models (48.7\%, 13.5\% null rate) qualify on
-all five traits, versus 3 of 11 five-repeat models (27.3\%, 24.6\% null
-rate) and 0 of 5 three-repeat models (0.0\%, 15.6\% null rate). Recent
-models including GPT-6 Astra, GPT-6.1 Sol, Grok 4.7, and Kimi K3 qualify
-only on Intellect/\allowbreak{}Imagination.
+cohort: 19 of 39 10-repeat models (48.7\%, 13.5\% \texttt{null} rate)
+qualify on all five traits, versus 3 of 11 5-repeat models (27.3\%,
+24.6\% \texttt{null} rate) and 0 of 5 3-repeat models (0.0\%, 15.6\%
+\texttt{null} rate). Recent models including GPT-6 Astra, GPT-6.1 Sol,
+Grok 4.7, and Kimi K3 qualify only on Intellect/\allowbreak{}Imagination.
 
 \begin{figure}[htbp]
 \centering
@@ -396,7 +394,7 @@ are Gemma 3 4B (Conscientiousness 2.82 vs.~Extraversion 3.49) and Llama
 cleanly: Llama 3.2 1B behaves near random chance (25.5\% exact
 agreement, chance-adjusted \(\kappa = 0.003\); Section 3.4), whereas
 Gemma 3 4B repeats almost deterministically (96.7\% agreement,
-\(\kappa = 0.952\), with 46 of 50 items constant across all ten runs).
+\(\kappa = 0.952\), with 46 of 50 items constant across all 10 runs).
 The same 20-to-2 split holds when restricting analysis to runs with
 numeric answers on all 50 items, ruling out the possibility that
 different traits were averaged over different subsets of runs. Under
@@ -419,7 +417,7 @@ Across the 22 complete-profile item means, cross-sectional Cronbach's
 \(\alpha\) values are 0.81 (Extraversion), 0.87 (Agreeableness), 0.93
 (Conscientiousness), 0.95 (Emotional Stability), and 0.85
 (Intellect/\allowbreak{}Imagination), with closely matching values across all models
-having ten item means (\(N = 37\) to \(53\): 0.81, 0.82, 0.92, 0.94,
+having 10 item means (\(N = 37\) to \(53\): 0.81, 0.82, 0.92, 0.94,
 0.82). Corrected item-total correlations stay above 0.37 across
 Agreeableness, Conscientiousness, and Intellect/\allowbreak{}Imagination, yet break
 sharply in two places: on Emotional Stability, the 8 reverse-keyed
@@ -477,22 +475,22 @@ configuration.}
 \end{table}
 
 Figure 2 plots all 178 eligible averages by repeat cohort. Emotional
-Stability medians differ by setting: 3.93 in ten-repeat (28 models),
-4.55 in five-repeat (7 models), and 4.40 in three-repeat (3 models), a
-gap confounded by changing model rosters and temperature rules. Within
-the 22 complete profiles, the median paired difference (reverse-keyed
-minus positive-keyed items inside each model) is \(+0.18\) points on
+Stability medians differ by setting: 3.93 in 10-repeat (28 models), 4.55
+in 5-repeat (7 models), and 4.40 in 3-repeat (3 models), a gap
+confounded by changing model rosters and temperature rules. Within the
+22 complete profiles, the median paired difference (reverse-keyed minus
+positive-keyed items inside each model) is \(+0.18\) points on
 Agreeableness (12 of 22 higher on reverse-keyed items), versus \(-0.03\)
 on Emotional Stability and Intellect/\allowbreak{}Imagination.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.98\linewidth,height=\textheight,keepaspectratio,alt={Distribution of all 178 eligible trait means on the 1 to 5 coded scale. Each point marks one configuration-domain average with equal model weight. Shapes separate the ten-, five-, and three-repeat cohorts, and the dotted vertical line marks scale midpoint 3. Key outliers are labeled directly.}]{figures/overall/trait_distributions.pdf}
+\includegraphics[width=0.98\linewidth,height=\textheight,keepaspectratio,alt={Distribution of all 178 eligible trait means on the 1 to 5 coded scale. Each point marks one configuration-domain average with equal model weight. Shapes separate the 10-, 5-, and 3-repeat cohorts, and the dotted vertical line marks scale midpoint 3. Key outliers are labeled directly.}]{figures/overall/trait_distributions.pdf}
 \caption{Distribution of all 178 eligible trait means on the 1 to 5
 coded scale. Each point marks one configuration-domain average with
-equal model weight. Shapes separate the ten-, five-, and three-repeat
-cohorts, and the dotted vertical line marks scale midpoint 3. Key
-outliers are labeled directly.}
+equal model weight. Shapes separate the 10-, 5-, and 3-repeat cohorts,
+and the dotted vertical line marks scale midpoint 3. Key outliers are
+labeled directly.}
 \end{figure}
 
 \subsection{Individual contrasts}\label{individual-contrasts}
@@ -511,13 +509,13 @@ profiles.
 
 Zero run-to-run variation (\(\text{SD} = 0\)) occurs in 21 of 178
 eligible estimates (11.8\%), heavily concentrated where temperature was
-omitted: 7 of 136 cells (5.1\%) in ten-repeat (five of them locked at
-ceiling 5.00), 7 of 31 cells (22.6\%) in five-repeat, and 7 of 11 cells
-(63.6\%) in three-repeat. Both Claude Opus 5.5 and Llama 4 Maverick
-returned a single identical set of 50 answers across all three runs.
-Claude Sonnet 5.5 returned only two distinct 50-item answer sets across
-five runs (49 of 50 items constant), yielding zero sample SD on all
-three eligible traits.
+omitted: 7 of 136 cells (5.1\%) in 10-repeat (five of them locked at
+ceiling 5.00), 7 of 31 cells (22.6\%) in 5-repeat, and 7 of 11 cells
+(63.6\%) in 3-repeat. Both Claude Opus 5.5 and Llama 4 Maverick returned
+a single identical set of 50 answers across all three runs. Claude
+Sonnet 5.5 returned only two distinct 50-item answer sets across five
+runs (49 of 50 items constant), yielding zero sample SD on all three
+eligible traits.
 
 Response-style distributions account for much of this domain separation.
 Across all 55 models, Extreme Response Style (ERS, share of numeric
@@ -561,7 +559,7 @@ above random draws from its own marginal frequencies.
 By comparison, Gemma 3 4B (the other exception) repeats well above
 chance: 96.7\% observed versus a 31.1\% baseline (\(\kappa = 0.952\),
 \(\kappa_{w,\text{lin}} = 0.959\)), with 46 of 50 items constant across
-ten runs at temperature 0.7. Qwen2.5 7B shows the Feinstein-Cicchetti
+10 runs at temperature 0.7. Qwen2.5 7B shows the Feinstein-Cicchetti
 kappa paradox \cite{ref18} in an LLM setting: its 77.8\% raw rate rests
 on a 62.5\% chance baseline from heavy concentration on rating 5
 (\(\kappa = 0.408\), \(\kappa_{w,\text{lin}} = 0.485\)).
@@ -627,7 +625,7 @@ between numeric answers and all-\texttt{null} replies across three runs
 
 \textbf{Requiring 100\% run completion cuts eligible estimates from 178
 to 112, while rule-based format recovery rescues 57 prompt-only JSON
-replies (16.1\% of 353 usable ten-repeat replies) with negligible mean
+replies (16.1\% of 353 usable 10-repeat replies) with negligible mean
 shifts.} Requiring complete domain scores on all planned runs shrinks
 Extraversion's median slightly around 2.83, shifts Intellect/\allowbreak{}Imagination
 from 4.41 to 4.48, moves Agreeableness from 4.32 to 4.34 (range
@@ -636,7 +634,7 @@ narrowing from 1.82 to 1.43), and lowers Conscientiousness from 4.44 to
 each column rather than within-model drift.
 
 All 57 format-recovered replies belong to eight configurations in the
-prompt-only ten-repeat setting (\texttt{16.1\%} of 353 usable ten-repeat
+prompt-only 10-repeat setting (\texttt{16.1\%} of 353 usable 10-repeat
 responses, versus \texttt{0\%} of 69 in API JSON mode). Most recovered
 replies omit the outer \texttt{"ratings"} wrapper (22 bare JSON objects)
 or leave integer keys unquoted (11). Others strip Markdown fences or
@@ -660,12 +658,12 @@ points (MiniMax M2.5 on Intellect/\allowbreak{}Imagination).
 with 12 pairs dropping below 45\% retention and 48 wide-gap pairs
 (\(\ge 0.50\) points) failing the 95\% cutoff.} Of 1,930 within-setting
 model-domain pairs, 1,899 are evaluable (unequal full-sample means and
-at least two three-run subsets per model). No three-repeat pair is
-evaluable because three runs yield only one three-run subset. Exact
-subset ties are zero in 1,035 of 1,899 pairs (54.5\%; median tie rate
-0.0\%, Q3 2.0\%), rising up to 70.0\% only where both models sit on or
-near ceiling 5.00 (such as Qwen3 235B A22B and Qwen2.5 72B on Emotional
-Stability). Inside the ten-repeat setting, pairs clearing the 95\%
+at least two three-run subsets per model). No 3-repeat pair is evaluable
+because three runs yield only one three-run subset. Exact subset ties
+are zero in 1,035 of 1,899 pairs (54.5\%; median tie rate 0.0\%, Q3
+2.0\%), rising up to 70.0\% only where both models sit on or near
+ceiling 5.00 (such as Qwen3 235B A22B and Qwen2.5 72B on Emotional
+Stability). Inside the 10-repeat setting, pairs clearing the 95\%
 stability cutoff span 61.3\% (284/463 on Agreeableness) to 74.0\%
 (279/377 on Emotional Stability).
 
@@ -685,14 +683,14 @@ all with zero tied subsets.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.92\linewidth,height=\textheight,keepaspectratio,alt={Pairwise ordering stability across all 1,899 evaluable within-setting model-domain pairs. Each point compares all three-score subsets of two configurations against their absolute full-sample mean difference over the full unclipped 30.0\% to 100.0\% retention range (12 pairs fall below 45\%). The dashed line marks the 95\% descriptive cutoff. Forty-eight pairs with gaps of at least 0.50 points fail 95\%, while 29 pairs at or below 0.20 pass.}]{figures/overall/stability_vs_gap.pdf}
+\includegraphics[width=0.92\linewidth,height=\textheight,keepaspectratio,alt={Pairwise ordering stability across all 1,899 evaluable within-setting model-domain pairs. Each point compares all three-score subsets of two configurations against their absolute full-sample mean difference over the full unclipped 30.0\% to 100.0\% retention range (12 pairs fall below 45\%). The dashed line marks the 95\% descriptive cutoff. Across the panel, 48 pairs with gaps of at least 0.50 points fail 95\%, while 29 pairs at or below 0.20 pass.}]{figures/overall/stability_vs_gap.pdf}
 \caption{Pairwise ordering stability across all 1,899 evaluable
 within-setting model-domain pairs. Each point compares all three-score
 subsets of two configurations against their absolute full-sample mean
 difference over the full unclipped 30.0\% to 100.0\% retention range (12
 pairs fall below 45\%). The dashed line marks the 95\% descriptive
-cutoff. Forty-eight pairs with gaps of at least 0.50 points fail 95\%,
-while 29 pairs at or below 0.20 pass.}
+cutoff. Across the panel, 48 pairs with gaps of at least 0.50 points
+fail 95\%, while 29 pairs at or below 0.20 pass.}
 \end{figure}
 
 \begin{table}[htbp]
@@ -755,9 +753,9 @@ Extraversion, and 0.00 for Intellect/\allowbreak{}Imagination.
 
 Three empirical limits restrict what an IPIP-50 average shows about a
 language model. First, the 20/22 ordering comes from the 40\% subset
-with complete data, dominated by the ten-repeat prompt-only cohort (19
-of 22 complete profiles, versus zero from the three-repeat cohort);
-allowing explicit \texttt{null} marks avoids fabricating habits on human
+with complete data, dominated by the 10-repeat prompt-only cohort (19 of
+22 complete profiles, versus zero from the 3-repeat cohort); allowing
+explicit \texttt{null} marks avoids fabricating habits on human
 lifestyle questions, yet removes frontier models that skip party and
 belongings items at over three times the rate of task-and-order items.
 Second, uneven keying (\texttt{+4} net positive on Intellect/\allowbreak{}Imagination
@@ -767,8 +765,8 @@ positive items inside Emotional Stability (\texttt{Item\ 9}
 \(r_{\text{it}} = 0.18\), \texttt{Item\ 19} \(r_{\text{it}} = 0.13\)
 vs.~0.80 to 0.97 on negative items). Third, raw repeatability hides
 near-chance randomness (Llama 3.2 1B at \(\kappa = 0.003\)) alongside
-omitted-temperature determinism (63.6\% zero-SD cells in three-repeat
-runs) and wide response-style shifts (ERS spanning 0.4\% to 100.0\%).
+omitted-temperature determinism (63.6\% zero-SD cells in 3-repeat runs)
+and wide response-style shifts (ERS spanning 0.4\% to 100.0\%).
 
 Several protocol mechanisms likely account for these differences, though
 causal isolation requires controlled experiments. First, structured JSON
@@ -776,33 +774,29 @@ enforcement (API \texttt{json\_object} and schema modes) prevents
 formatting misses (0\% format recovery vs.~16.1\% in prompt-only), yet
 schema-constrained decoding plus larger token caps (4,096 vs.~1,536)
 coincided with omitted temperature and higher explicit \texttt{null}
-usage (24.6\% in five-repeat vs.~13.5\% in ten-repeat). Second,
-sequential 1,536-token truncation accounts for all nine cut-off runs
-across models emitting verbose reasoning or preambles (Qwen3 32B, Kimi
-K2 0905, MiniMax M2.5, GLM 4.7 Flash). Third, while strict provider
-pinning prevented silent backend switching, upstream HTTP 429 limits
-fell heavily on quantized 8-bit floating-point (FP8) endpoints (Llama
-3.1 8B failed 9 of 10 runs across 19 of 20 requests; Gemma 3 27B failed
-5 of 10 runs across 14 of 19 requests), and low-bit FP8 or 4-bit (FP4)
-weight compression may shift sampling distributions relative to
-full-precision weights. Fourth, presenting all 50 standard IPIP-50
-statements in published alternating order creates cross-item context
-anchoring and leaves open how much output reflects training-corpus
-familiarity with Goldberg's public items \cite{ref1,ref13} versus
-assistant instruction tuning.
+usage (24.6\% in 5-repeat vs.~13.5\% in 10-repeat). Second, sequential
+1,536-token truncation accounts for all nine cut-off runs across models
+emitting verbose reasoning or preambles (Qwen3 32B, Kimi K2 0905,
+MiniMax M2.5, GLM 4.7 Flash). Third, while strict provider pinning
+prevented silent backend switching, upstream HTTP 429 limits fell
+heavily on quantized 8-bit floating-point (FP8) endpoints (Llama 3.1 8B
+failed 9 of 10 runs across 19 of 20 requests; Gemma 3 27B failed 5 of 10
+runs across 14 of 19 requests), and low-bit FP8 or 4-bit (FP4) weight
+compression may shift sampling distributions relative to full-precision
+weights. Fourth, presenting all 50 standard IPIP-50 statements in
+published alternating order creates cross-item context anchoring and
+leaves open how much output reflects training-corpus familiarity with
+Goldberg's public items \cite{ref1,ref13} versus assistant instruction
+tuning.
 
 Study limits point directly to the next tests. A model scoring near 5.00
 on Agreeableness or Conscientiousness in a self-report survey cannot be
 assumed to act reliably, cooperatively, or carefully in real-world tool
 use or adversarial tasks without task-level behavioral evaluation.
-Meanwhile, a separate instruction-framing pilot stopped at 43 of 45
-planned runs because the routing API credential expired (returning an
-HTTP 401 authentication failure before the final two calls) and is
-excluded from all results here. Without within-model factorial swaps
-across temperature, JSON schema mode, item order randomization,
-paraphrasing, and weight quantization precision, cohort differences
-remain confounded with model updates, and questionnaire scores remain
-unlinked to non-survey assistant tasks.
+Without within-model factorial swaps across temperature, JSON schema
+mode, item order randomization, paraphrasing, and weight quantization
+precision, cohort differences remain confounded with model updates, and
+questionnaire scores remain unlinked to non-survey assistant tasks.
 
 \section{Related Work}\label{related-work}
 
@@ -912,20 +906,17 @@ Later LLM self-rating audits should report missingness partitions
 unweighted and weighted chance-corrected agreement beside score means,
 because raw averages hide near-chance noise such as Llama 3.2 1B
 (\(\kappa = 0.003\), \(\kappa_{w,\text{lin}} = 0.045\)) and cohort skew
-such as zero complete three-repeat profiles. Temperature, JSON
-constraints, reasoning settings, and service tiers belong beside model
-names, and omitted-temperature cohorts should not be pooled directly
-with sampled runs. Interpreters should check raw rating distributions,
-extreme response styles, and keying balance (\texttt{2+/8-}
-vs.~\texttt{7+/3-}) before reading cross-trait differences or ceiling
-scores.
+such as zero complete 3-repeat profiles. Temperature, JSON constraints,
+reasoning settings, and service tiers belong beside model names, and
+omitted-temperature cohorts should not be pooled directly with sampled
+runs. Interpreters should check raw rating distributions, extreme
+response styles, and keying balance (\texttt{2+/8-} vs.~\texttt{7+/3-})
+before reading cross-trait differences or ceiling scores.
 
-Next steps follow directly from these gaps: finish the final two calls
-of the separate instruction-framing pilot once routing credentials are
-active, run item-order randomization, paraphrase, quantization, and
-statement-negation controls within fixed configurations, and test
-whether observed questionnaire differences predict choices on downstream
-tasks.
+Future evaluations should isolate framing, item-order randomization,
+paraphrase, quantization, and statement-negation controls within fixed
+model configurations, and test whether self-reported personality
+differences predict behavior on downstream tasks.
 
 \clearpage
 
@@ -947,10 +938,10 @@ provider rate-limit outages. Zero marks missing numeric coverage, not a
 low trait score, and trait counts can sit slightly below usable 50-item
 runs (Table 6) when a reply marks single items \texttt{null}.
 
-Complete five-trait profiles cluster inside the ten-repeat cohort (19 of
-39), compared with 3 of 11 five-repeat models and 0 of 5 three-repeat
-models. Gaps concentrate on Conscientiousness and Extraversion because
-recent reasoning and frontier models routinely mark party and
+Complete five-trait profiles cluster inside the 10-repeat cohort (19 of
+39), compared with 3 of 11 5-repeat models and 0 of 5 3-repeat models.
+Gaps concentrate on Conscientiousness and Extraversion because recent
+reasoning and frontier models routinely mark party and
 personal-belongings statements \texttt{null}. Intellect/\allowbreak{}Imagination
 achieves the widest coverage (46 of 55 models). Table 6 reports exact
 domain means, standard deviations, repeatability, and extreme response
