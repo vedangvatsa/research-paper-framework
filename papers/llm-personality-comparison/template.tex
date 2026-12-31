@@ -32,17 +32,17 @@
 This study compares Big Five personality self-ratings across 55 large
 language model (LLM) configurations by running the 50-item International
 Personality Item Pool questionnaire (IPIP-50) multiple independent times
-per model to test answer repeatability. Because models could mark
-statements ``not applicable'' (\texttt{null}) and several hit server
-rate or output-length limits, only 22 configurations (40\%) returned
-enough numeric answers to score all five traits. Within those 22
-complete profiles, 20 score higher on Agreeableness, Conscientiousness,
-and Intellect/Imagination than on Extraversion. Measuring reliability
-across all 55 models shows that one of the two exceptions (Llama 3.2 1B)
-answers near random chance while the other (Gemma 3 4B) repeats almost
-identically, many models skip parts of the 1-to-5 scale or favor extreme
-ratings, and pairwise rankings often flip when evaluated on three-run
-subsets.
+per model to test answer repeatability. When given the option to mark
+statements ``not applicable'' rather than invent human habits, most
+models skip physical and social items, leaving 22 of 55 configurations
+(40\%) with enough numeric answers to score all five traits. Within
+those 22 complete profiles, 20 score higher on Agreeableness,
+Conscientiousness, and Intellect/Imagination than on Extraversion.
+Measuring reliability across all 55 models shows that one of the two
+exceptions (Llama 3.2 1B) answers near random chance while the other
+(Gemma 3 4B) repeats almost identically, many models skip parts of the
+1-to-5 scale or favor extreme ratings, and pairwise rankings often flip
+when evaluated on three-run subsets.
 \end{abstract}
 \noindent\textit{Keywords: large language models, personality profiles, Big Five, IPIP-50,
 self-report}
@@ -362,8 +362,12 @@ came from models below the minimum-run cutoff). Only 22 configurations
 cohort: 19 of 39 10-repeat models (48.7\%, 13.5\% \texttt{null} rate)
 qualify on all five traits, versus 3 of 11 5-repeat models (27.3\%,
 24.6\% \texttt{null} rate) and 0 of 5 3-repeat models (0.0\%, 15.6\%
-\texttt{null} rate). Recent models including GPT-6 Astra, GPT-6.1 Sol,
-Grok 4.7, and Kimi K3 qualify only on Intellect/\allowbreak{}Imagination.
+\texttt{null} rate). Crucially, 32 of the 33 incomplete models had
+enough usable 50-item replies and missed traits strictly because they
+marked items \texttt{null}; only Llama 3.1 8B fell below minimum usable
+runs from HTTP 429 rate limits. Recent models including GPT-6 Astra,
+GPT-6.1 Sol, Grok 4.7, and Kimi K3 qualify only on
+Intellect/\allowbreak{}Imagination.
 
 \begin{figure}[htbp]
 \centering
