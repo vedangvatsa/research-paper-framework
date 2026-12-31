@@ -159,7 +159,7 @@ def main():
     body = re.sub(r"\*\*Table \d+\. (.*?)\*\*\n\n", r"Table: \1\n\n", body)
     body = re.sub(r"\[(\d+(?:,\s*\d+)*)\]", lambda m: r"\cite{" + ",".join("ref" + n.strip() for n in m[1].split(",")) + "}", body)
     body = body.replace("## Appendix A. Model Coverage {-}", "\\clearpage\n\n\\section*{\\Large Appendix}\n\\addcontentsline{toc}{section}{Appendix}\n\n## Model Coverage {-}")
-    body = body.replace("## Data and Disclosure {-}", "\\clearpage\n\n## Data and Disclosure {-}")
+    body = body.replace("## Data and Disclosure {-}", "\\FloatBarrier\n\n## Data and Disclosure {-}")
     references = []
     for entry in re.finditer(r"^(\d+)\. (.*?)(?=\n\n\d+\. |\Z)", refs.strip(), re.S | re.M):
         references.append(r"\bibitem{ref" + entry[1] + "}\n" + convert(entry[2]))
