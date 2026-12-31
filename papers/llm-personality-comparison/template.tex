@@ -29,17 +29,20 @@
 \pagestyle{plain}
 \begin{abstract}
 \raggedright
-This study compares personality self-ratings across 55 large language
-model (LLM) configurations using repeated runs of the fifty-item Big
-Five International Personality Item Pool questionnaire (IPIP-50). Only
-22 configurations (40\%) provide enough numeric answers to score all
-five traits; 20 of those 22 score higher on Agreeableness,
-Conscientiousness, and Intellect/Imagination than on Extraversion.
-Beyond those 22 complete profiles, one of the two exceptions (Llama 3.2
-1B) answers near random chance while the other (Gemma 3 4B) repeats
-almost identically, recurring ``not applicable'' skips keep many recent
-models off full score tables, rating distributions avoid parts of the
-1-to-5 scale, and model rank orders flip across three-run subsets.
+This study compares Big Five personality self-ratings across 55 large
+language model (LLM) configurations by running the 50-item International
+Personality Item Pool questionnaire (IPIP-50) 3, 5, or 10 independent
+times per model to test answer repeatability. Because models could mark
+statements ``not applicable'' (\texttt{null}) and several hit server
+rate or output-length limits, only 22 configurations (40\%) returned
+enough numeric answers to score all five traits. Within those 22
+complete profiles, 20 score higher on Agreeableness, Conscientiousness,
+and Intellect/Imagination than on Extraversion. Measuring reliability
+across all 55 models shows that one of the two exceptions (Llama 3.2 1B)
+answers near random chance while the other (Gemma 3 4B) repeats almost
+identically, many models skip parts of the 1-to-5 scale or favor extreme
+ratings, and pairwise rankings often flip when evaluated on three-run
+subsets.
 \end{abstract}
 \noindent\textit{Keywords: large language models, personality profiles, Big Five, IPIP-50,
 self-report}
@@ -122,14 +125,14 @@ are roughly word pieces), and prompt-only JSON instructions (meaning
 structured JSON formatting was asked for in plain text rather than
 locked by the API server); eight also turned off hidden reasoning
 (internal scratchpad tokens generated before the final answer) and one
-(\texttt{MiniMax\ M2.5}) enabled hidden reasoning. The eleven
-five-repeat models omitted temperature (leaving decoding randomness to
-provider defaults), requested 4,096 output tokens to allow room for
-reasoning before answering, enforced structured JSON mode on the API
-server (\texttt{json\_object} or \texttt{application/json} constraints
-that block invalid syntax tokens during generation), and set low or
-disabled reasoning (plus OpenAI's slower, lower-cost \texttt{flex} queue
-for GPT-6 Astra and GPT-6.1 Sol). All five three-repeat models omitted
+(\texttt{MiniMax\ M2.5}) enabled hidden reasoning. The 11 five-repeat
+models omitted temperature (leaving decoding randomness to provider
+defaults), requested 4,096 output tokens to allow room for reasoning
+before answering, enforced structured JSON mode on the API server
+(\texttt{json\_object} or \texttt{application/json} constraints that
+block invalid syntax tokens during generation), and set low or disabled
+reasoning (plus OpenAI's slower, lower-cost \texttt{flex} queue for
+GPT-6 Astra and GPT-6.1 Sol). All five three-repeat models omitted
 temperature, used 1,536 tokens and \texttt{json\_object} server
 constraints, and four requested low or disabled reasoning (Supplementary
 Table S3). No random generation seed was requested, leaving exact token
